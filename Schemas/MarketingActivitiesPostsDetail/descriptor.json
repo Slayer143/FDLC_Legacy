@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b31a61d0-a4e9-47d1-ada9-81deda8e7f6c",
+    "Name": "MarketingActivitiesPostsDetail",
+    "ModifiedOnUtc": "\/Date(1679059875000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Posts\""
+  }
+}

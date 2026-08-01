@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileAccountCommunicationRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.primaryColumnSetAccountCommunication_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionAccountCommunication_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

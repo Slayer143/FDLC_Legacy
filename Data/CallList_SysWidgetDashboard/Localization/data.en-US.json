@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "6defbc1d-f44c-441b-b383-4f192c05fa39"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicator254f207f-87b1-4f68-9c57-5c4c46bfdcdc\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Contact in the Call List\",\"sectionBindingColumn\":\"CallList\",\"sectionId\":\"c3342247-dc5c-4495-b6ca-697d89eb8783\",\"entitySchemaName\":\"ContactinCallList\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"ContactinCallList\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"big-indicator-font-size\"}},\"Indicator82801319-f6ec-4ce9-b79e-2f9821aaa90a\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Contacts waiting for a call\",\"sectionBindingColumn\":null,\"sectionId\":\"c3342247-dc5c-4495-b6ca-697d89eb8783\",\"entitySchemaName\":\"ContactinCallList\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"32c88943-5a49-4fe0-92ec-84351723f5bb\\\":{\\\"className\\\":\\\"Terrasoft.InFilter\\\",\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Result\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"32c88943-5a49-4fe0-92ec-84351723f5bb\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Result\\\",\\\"referenceSchemaName\\\":\\\"ResultCallList\\\",\\\"rightExpressions\\\":[{\\\"className\\\":\\\"Terrasoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"Terrasoft.Parameter\\\",\\\"dataValueType\\\":10,\\\"value\\\":{\\\"Name\\\":\\\"Call Waiting\\\",\\\"Id\\\":\\\"95ef2e83-7061-436f-bf8a-ad1d79699299\\\",\\\"value\\\":\\\"95ef2e83-7061-436f-bf8a-ad1d79699299\\\",\\\"displayValue\\\":\\\"Call Waiting\\\"}}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"ContactinCallList\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

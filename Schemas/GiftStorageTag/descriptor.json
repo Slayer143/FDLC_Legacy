@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a1f3e628-42e9-4748-86b6-9a0b2fcfe535",
+    "Name": "GiftStorageTag",
+    "ModifiedOnUtc": "\/Date(1664822262000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gift Storage section tag",
+    "DependsOn": []
+  }
+}

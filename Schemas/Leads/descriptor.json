@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a584bfa6-de08-4380-8ff7-de2ba893708c",
+    "Name": "Leads",
+    "ModifiedOnUtc": "\/Date(1682320648000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Leads",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "21b83ab7-f163-4682-8125-51732b01e63b",
+    "Name": "TypeProposal",
+    "ModifiedOnUtc": "\/Date(1681720138000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Type Proposal",
+    "DependsOn": []
+  }
+}

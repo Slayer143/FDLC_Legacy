@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AdditionalSettingsCaption.Value" Value="Additional settings. In your domain's DNS settings create new TXT record to set the following functions:." />
+			<Item Name="LocalizableStrings.DKIMTextLabelCaption.Value" Value="DKIM settings. In your domain's DNS settings create second TXT record with DKIM key. Copy and paste there the following text:" />
+			<Item Name="LocalizableStrings.DMARCSettingCaption.Value" Value="DMARC settings. In your domain's DNS settings create new TXT record with DMARC key. Copy and paste there the following text:" />
+			<Item Name="LocalizableStrings.MxTextLabelCaption.Value" Value="MX settings. In your domain's DNS settings create first MX record for your subdomain. Copy and paste there the following text:" />
+			<Item Name="LocalizableStrings.ProvidersDataNotAvailableBlankSlate.Value" Value="Email provider list is not available. Check the connections to Email service in &quot;General settings&quot; tab." />
+			<Item Name="LocalizableStrings.SenderDomainsHelpTextCaption.Value" Value="In order to send emails from your domain, you should ask your domain admins to modify the DNS record in your domain hosting. Use the following instructions for setup. For setup guides for the most popular hosting providers please visit our Academy.Instructions for different domains are different. You have to add and select each domain to get different instructions.1. Add and select the domain from the list on this page." />
+			<Item Name="LocalizableStrings.SPFTextLabelCaption.Value" Value="SPF settings. In your domain's DNS settings create first TXT record for your SPF key. Copy and paste there the following text:" />
+			<Item Name="LocalizableStrings.WebHooksInfoMessage.Value" Value="Your Creatio application domain URL accessible from the Internet in the format: http://yourdomain.com&quot;. Creatio cloud email service will send responses to this URL:  http://yourdomain.com/0/ServiceModel/CESWebhooksService.svc/HandleWebHooks" />
+		</Items>
+	</Group>
+</Resources>

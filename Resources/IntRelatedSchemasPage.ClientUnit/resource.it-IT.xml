@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Schema della carta: &quot;Schemi correlati&quot;" />
+			<Item Name="LocalizableStrings.MasterEntitySchemaColumnCaption.Value" Value="Colonna principale" />
+			<Item Name="LocalizableStrings.RelatedEntitySchemaColumnCaption.Value" Value="Colonna dei dettagli" />
+			<Item Name="LocalizableStrings.TabSettingsLabelCaption.Value" Value="Impostazioni" />
+		</Items>
+	</Group>
+</Resources>

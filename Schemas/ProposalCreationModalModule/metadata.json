@@ -1,0 +1,31 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "4b1fc26c-6ed4-4313-a07b-c9e36c4998c6",
+      "A2": "ProposalCreationModalModule",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [
+        {
+          "UId": "fdd74391-86f6-e5f1-e5da-f21a55cb69d7",
+          "A2": "CallReloadGridData",
+          "A3": "4b1fc26c-6ed4-4313-a07b-c9e36c4998c6",
+          "A4": "4b1fc26c-6ed4-4313-a07b-c9e36c4998c6",
+          "HX1": 1,
+          "HX2": 1
+        }
+      ],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

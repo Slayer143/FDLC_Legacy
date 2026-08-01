@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "78f258a1-2d82-4e9d-b98b-83b6abcda11e",
+    "Name": "CallsPlansFile",
+    "ModifiedOnUtc": "\/Date(1683725590000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Calls Plan attachment",
+    "DependsOn": []
+  }
+}

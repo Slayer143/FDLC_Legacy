@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "862cbdf5-8031-4389-905d-3480485fd74d",
+      "A2": "MobileEducationActivityRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "4874df4d-c739-49c9-afb9-b730ce8d755a",
+          "A2": "SocialMessageDetailCaptionEducationActivity_caption",
+          "A3": "862cbdf5-8031-4389-905d-3480485fd74d",
+          "A4": "862cbdf5-8031-4389-905d-3480485fd74d",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "f4ab706d-2985-4450-84ff-ea8549f8e345",
+          "A2": "primaryColumnSetEducationActivity_caption",
+          "A3": "862cbdf5-8031-4389-905d-3480485fd74d",
+          "A4": "862cbdf5-8031-4389-905d-3480485fd74d",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

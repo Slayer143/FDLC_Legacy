@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "440dacad-3813-4570-8430-89da9b6f68c7",
+    "Name": "ContactAnniversaryTag",
+    "ModifiedOnUtc": "\/Date(1660224236000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Noteworthy event of contact section tag",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,544 @@
+= MetaData.Schema.UId "ddb8f827-03d0-48f8-b4df-d28d1ce145dd"
+= MetaData.Schema.A2 "Invoices"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.UId "8bb0c151-05a8-44dc-955d-6f0685f3a3a6"
+= MetaData.Schema.EG1.A2 "InvoicesEventsProcess"
+= MetaData.Schema.EG1.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
++ MetaData.Schema.EG1.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK4.["08594d74-60b0-45ce-bf17-bac1a8b127f7"].CK2.["496d4a3c-b644-4a65-b0ed-2534d9236da5"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["90027ac8-c9c3-4d21-a4f9-da1cde752cd1"].CK2.["d8b8410f-5c8a-4ddc-8fc2-353483452aed"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["5f3bfbbe-1820-44ca-92f1-6f993169b2dd"].CK2.["d7c806b7-a29b-4ce5-9167-b3319472e772"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["dbf48103-dcf6-4f53-a052-d727a95ea0b4"].CK2.["933bf2fc-d052-40c8-a3e0-bf60049da5d8"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["f0646c74-f291-474f-9a10-143ee868f1c9"].CK2.["b3d5b61f-7afe-48b5-a8cc-40317ea9c428"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["8140d7e7-fb91-4999-8347-543345440efb"].CK2.["c803a450-c8dc-47a4-b704-7125c23db317"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D15 true
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "0d9cdaea-0151-4488-bce0-c861b0940137"
++ MetaData.Schema.D2 {
+  "UId": "0d9cdaea-0151-4488-bce0-c861b0940137",
+  "A2": "Name",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "4bab60e5-d5ea-4de6-a7fc-c7c7fee559f1",
+  "A2": "Notes",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "6f8585ca-9927-4d53-9cb3-855c0fd6435e",
+  "A2": "Owner",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "OwnerId",
+  "E18": "OwnerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "29dc9f49-8ec7-47df-ad61-693ce462d9dd",
+  "A2": "Date",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "784807d4-5e30-404a-b07e-f9e86b8ccd9e",
+  "A2": "Customer",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "CustomerId",
+  "E18": "CustomerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "5889fc8b-277b-4f13-9df0-76616b4e6ddf",
+  "A2": "Supplier",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "25d7c1ab-1de0-4501-b402-02e0e5a72d6e",
+  "E6": true,
+  "E17": "SupplierId",
+  "E18": "SupplierName"
+}
++ MetaData.Schema.D2 {
+  "UId": "076f1bd4-7264-4c1e-85d9-e4e009c45893",
+  "A2": "RemindOwner",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "ef036a1f-d4f3-49d5-b5bb-e9e0095ea9fc",
+  "A2": "RemindOn",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "d21e9ef4-c064-4012-b286-fa1a8171da44"
+}
++ MetaData.Schema.D2 {
+  "UId": "3b5092e5-dc86-4bc9-909e-b22afbe620d0",
+  "A2": "Contract",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "2a051e99-9afd-400d-8de0-c4cea27e4d8a",
+  "E6": true,
+  "E17": "ContractId",
+  "E18": "ContractName"
+}
++ MetaData.Schema.D2 {
+  "UId": "592cf68d-e2c2-40ee-84c1-41c45e7b63a0",
+  "A2": "Opportunity",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "97c0a93a-60fc-4758-8f2e-07ca0d59d4bc",
+  "E6": true,
+  "E17": "OpportunityId",
+  "E18": "OpportunityName"
+}
++ MetaData.Schema.D2 {
+  "UId": "39858c1f-796b-4ccc-8d27-ac609a1d86f3",
+  "A2": "PaidOn",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "33ed6942-cd45-400a-9462-180f8afa7ac5",
+  "A2": "PaymentStatus",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fe28e612-da8d-4f52-826a-644c93345fc0",
+  "E6": true,
+  "E20": true,
+  "E17": "PaymentStatusId",
+  "E18": "PaymentStatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "3d30de13-952d-4c52-8074-9054a4c57dfc",
+  "A2": "PaymentAmount",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "016d60ea-b113-4639-b4b1-f8b18ce1174d",
+  "A2": "Amount",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "d3e92ce1-934f-435e-a5ed-9af639a7b8b4",
+  "A2": "CustomerDetail",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "3f6eadae-2342-4604-b6f7-4d61a5728c60",
+  "E6": true,
+  "E20": true,
+  "E17": "CustomerDetailId",
+  "E18": "CustomerDetailName"
+}
++ MetaData.Schema.D2 {
+  "UId": "684cdb18-f844-4d59-94d3-9fe07bf18097",
+  "A2": "SupplierDetails",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "3f6eadae-2342-4604-b6f7-4d61a5728c60",
+  "E6": true,
+  "E20": true,
+  "E17": "SupplierDetailsId",
+  "E18": "SupplierDetailsName"
+}
++ MetaData.Schema.D2 {
+  "UId": "10c1fe71-41f7-6b9a-4df0-8f9213ffcba9",
+  "A2": "ContractStatus",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "d7148066-c620-49c8-b340-4d85a9e3d3aa",
+  "E6": true,
+  "E17": "ContractStatusId",
+  "E18": "ContractStatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "8e79be94-81b7-c7a8-1381-130cec38abbb",
+  "A2": "Account",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "25d7c1ab-1de0-4501-b402-02e0e5a72d6e",
+  "E6": true,
+  "E17": "AccountId",
+  "E18": "AccountName"
+}
++ MetaData.Schema.D2 {
+  "UId": "f0775353-b2c5-6fb3-5d28-aa8c7d7a46b4",
+  "A2": "Projects",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "bb7a60be-5d64-44e9-9125-d6a832ad7ee7",
+  "E6": true,
+  "E17": "ProjectsId",
+  "E18": "ProjectsName"
+}
++ MetaData.Schema.D2 {
+  "UId": "e26719e3-e73d-4a5b-b429-a9a7ba57f262",
+  "A2": "From",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "25d7c1ab-1de0-4501-b402-02e0e5a72d6e",
+  "E6": true,
+  "E17": "FromId",
+  "E18": "FromName"
+}
++ MetaData.Schema.D2 {
+  "UId": "422b8023-474a-4ebd-8196-f821abc94e36",
+  "A2": "DateBilInv",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "e735aa80-eace-4789-987d-ee7a490952fb",
+  "A2": "InvoiceNr",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "2001c556-5985-4730-b989-7bf2f0a1e2a6",
+  "A2": "Currency",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "0af307e2-7ab0-4fb9-b70c-75d38e1fef33",
+  "E6": true,
+  "E20": true,
+  "E17": "CurrencyId",
+  "E18": "CurrencyName"
+}
++ MetaData.Schema.D2 {
+  "UId": "5666845d-4863-40c1-b6f7-45833d031779",
+  "A2": "Country",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "09fce1f8-515c-4296-95cd-8cd93f79a6cf",
+  "E6": true,
+  "E17": "CountryId",
+  "E18": "CountryName"
+}
++ MetaData.Schema.D2 {
+  "UId": "acbe97d1-2e97-499d-b1a4-8d14c90c7f0d",
+  "A2": "Region",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fa4eb497-e6a3-4f8c-8568-5df4bd2a8b91",
+  "E6": true,
+  "E17": "RegionId",
+  "E18": "RegionName"
+}
++ MetaData.Schema.D2 {
+  "UId": "b338b052-b675-4991-a37f-81dd1bc56421",
+  "A2": "City",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "5ca90b6a-93e7-4448-befe-ab5166ec2cfe",
+  "E6": true,
+  "E17": "CityId",
+  "E18": "CityName"
+}
++ MetaData.Schema.D2 {
+  "UId": "04216de9-f1a6-4cf2-aa14-fd380de31c17",
+  "A2": "Code",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "5f045937-1de0-422e-b0b1-7822bcd2e8cb",
+  "A2": "Street",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "9f3cfd30-ecc8-4dd3-a19c-06dd0193ac13",
+  "A2": "ZIP",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "8c72ef9f-b38f-48e0-82f9-7e043dbb8722",
+  "A2": "BilledTo",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "25d7c1ab-1de0-4501-b402-02e0e5a72d6e",
+  "E6": true,
+  "E17": "BilledToId",
+  "E18": "BilledToName"
+}
++ MetaData.Schema.D2 {
+  "UId": "5321879e-579e-4905-a998-3384afd62096",
+  "A2": "KVK",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "3669818b-7c8b-458c-bb90-64d20a15ff03",
+  "A2": "VATID",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "0468bd44-884e-4d97-ba97-ae710878ef96",
+  "A2": "For",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "36277904-e2d2-4e95-9309-4f53fb1fd577",
+  "A2": "CountryFor",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "09fce1f8-515c-4296-95cd-8cd93f79a6cf",
+  "E6": true,
+  "E17": "CountryForId",
+  "E18": "CountryForName"
+}
++ MetaData.Schema.D2 {
+  "UId": "a7cc9745-6a99-41be-ad5d-71ef74d2ef88",
+  "A2": "StateProvince",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fa4eb497-e6a3-4f8c-8568-5df4bd2a8b91",
+  "E6": true,
+  "E17": "StateProvinceId",
+  "E18": "StateProvinceName"
+}
++ MetaData.Schema.D2 {
+  "UId": "d5b26f5b-fd15-4aa5-9474-d5b9ad858711",
+  "A2": "CityFor",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "5ca90b6a-93e7-4448-befe-ab5166ec2cfe",
+  "E6": true,
+  "E17": "CityForId",
+  "E18": "CityForName"
+}
++ MetaData.Schema.D2 {
+  "UId": "11e18166-9f9a-4b8f-8db6-7cd7de1e9055",
+  "A2": "CodeFor",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "033bec79-8e57-469f-9995-d21bed88d022",
+  "A2": "StreetFor",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "232f98f7-9c18-41cb-b06e-fdeba56fc2b4",
+  "A2": "ZipFor",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "8a4557e5-53c0-45bb-a468-d7f7af4c484b",
+  "A2": "ReverseCharge",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+}
++ MetaData.Schema.D2 {
+  "UId": "568c676d-a788-4180-8166-0cceeceb924a",
+  "A2": "PaymentTerms",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+}
++ MetaData.Schema.D2 {
+  "UId": "dac159ee-0b43-494d-8d9f-52a17f2d8063",
+  "A2": "Subtotal",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "1e3d663b-921a-40f8-a09b-c576c6f03354",
+  "A2": "Tax",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "61c88587-24c5-4735-a757-39089b1d208b",
+  "A2": "Vat",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "2a0e2b7e-fea2-4566-9448-6cf8f9aaca36",
+  "A2": "TOTAL",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "4313da92-13ac-3241-ca4f-656f02d19e9f",
+  "A2": "PrimaryContact",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "PrimaryContactId",
+  "E18": "PrimaryContactName"
+}
++ MetaData.Schema.D2 {
+  "UId": "81040794-d8f4-4345-b8a5-138558fcf4be",
+  "A2": "Status",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "bc2579ae-4a5d-430f-82d7-66dc0db12bbe",
+  "E6": true,
+  "E20": true,
+  "E17": "StatusId",
+  "E18": "StatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "7fbdd34e-4535-4e5d-811c-3659eecaf2d2",
+  "A2": "LoyaltyCard",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "5e8c48b1-69b5-4002-925a-f1dbf7ef05ab",
+  "E6": true,
+  "E17": "LoyaltyCardId",
+  "E18": "LoyaltyCardName"
+}
++ MetaData.Schema.D2 {
+  "UId": "61f6773b-04b5-6dcf-e176-07a511a161af",
+  "A2": "Client",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "17e77b14-0f41-4c9c-aa93-d3e14e3c5c28",
+  "E6": true,
+  "E17": "ClientId",
+  "E18": "ClientName"
+}
++ MetaData.Schema.D2 {
+  "UId": "3d735648-fbff-456d-aa27-97a48e8d01df",
+  "A2": "Discount",
+  "A3": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A4": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","0d9cdaea-0151-4488-bce0-c861b0940137","4bab60e5-d5ea-4de6-a7fc-c7c7fee559f1","6f8585ca-9927-4d53-9cb3-855c0fd6435e","29dc9f49-8ec7-47df-ad61-693ce462d9dd","784807d4-5e30-404a-b07e-f9e86b8ccd9e","5889fc8b-277b-4f13-9df0-76616b4e6ddf","076f1bd4-7264-4c1e-85d9-e4e009c45893","ef036a1f-d4f3-49d5-b5bb-e9e0095ea9fc","3b5092e5-dc86-4bc9-909e-b22afbe620d0","592cf68d-e2c2-40ee-84c1-41c45e7b63a0","39858c1f-796b-4ccc-8d27-ac609a1d86f3","33ed6942-cd45-400a-9462-180f8afa7ac5","3d30de13-952d-4c52-8074-9054a4c57dfc","016d60ea-b113-4639-b4b1-f8b18ce1174d","d3e92ce1-934f-435e-a5ed-9af639a7b8b4","684cdb18-f844-4d59-94d3-9fe07bf18097","10c1fe71-41f7-6b9a-4df0-8f9213ffcba9","8e79be94-81b7-c7a8-1381-130cec38abbb","f0775353-b2c5-6fb3-5d28-aa8c7d7a46b4","e26719e3-e73d-4a5b-b429-a9a7ba57f262","422b8023-474a-4ebd-8196-f821abc94e36","e735aa80-eace-4789-987d-ee7a490952fb","2001c556-5985-4730-b989-7bf2f0a1e2a6","5666845d-4863-40c1-b6f7-45833d031779","acbe97d1-2e97-499d-b1a4-8d14c90c7f0d","b338b052-b675-4991-a37f-81dd1bc56421","04216de9-f1a6-4cf2-aa14-fd380de31c17","5f045937-1de0-422e-b0b1-7822bcd2e8cb","9f3cfd30-ecc8-4dd3-a19c-06dd0193ac13","8c72ef9f-b38f-48e0-82f9-7e043dbb8722","5321879e-579e-4905-a998-3384afd62096","3669818b-7c8b-458c-bb90-64d20a15ff03","0468bd44-884e-4d97-ba97-ae710878ef96","36277904-e2d2-4e95-9309-4f53fb1fd577","a7cc9745-6a99-41be-ad5d-71ef74d2ef88","d5b26f5b-fd15-4aa5-9474-d5b9ad858711","11e18166-9f9a-4b8f-8db6-7cd7de1e9055","033bec79-8e57-469f-9995-d21bed88d022","232f98f7-9c18-41cb-b06e-fdeba56fc2b4","8a4557e5-53c0-45bb-a468-d7f7af4c484b","568c676d-a788-4180-8166-0cceeceb924a","dac159ee-0b43-494d-8d9f-52a17f2d8063","1e3d663b-921a-40f8-a09b-c576c6f03354","61c88587-24c5-4735-a757-39089b1d208b","2a0e2b7e-fea2-4566-9448-6cf8f9aaca36","4313da92-13ac-3241-ca4f-656f02d19e9f","81040794-d8f4-4345-b8a5-138558fcf4be","7fbdd34e-4535-4e5d-811c-3659eecaf2d2","61f6773b-04b5-6dcf-e176-07a511a161af","3d735648-fbff-456d-aa27-97a48e8d01df"]
+= MetaData.Schema.D20.A2 "InvoicesEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA12
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

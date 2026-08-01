@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Noteworthy event of contact&quot;" />
+			<Item Name="LocalizableStrings.GiftListTabLabelTabCaption.Value" Value="Gift List" />
+			<Item Name="LocalizableStrings.GiftListDetailDetailCaptionOnPage.Value" Value="Gift List" />
+		</Items>
+	</Group>
+</Resources>

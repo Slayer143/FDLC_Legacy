@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActionsButtonCaption.Value" Value="Azioni" />
+			<Item Name="LocalizableStrings.DeleteConfirmationMessage.Value" Value="Sei sicuro di voler eliminare il record selezionato?" />
+			<Item Name="LocalizableStrings.MultiDeleteConfirmationMessage.Value" Value="Sei sicuro di voler eliminare i record selezionati?" />
+			<Item Name="LocalizableStrings.ToolsButtonHint.Value" Value="Azioni" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Real Estate" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Address.Caption" Value="Address" />
+			<Item Name="Columns.AddressType.Caption" Value="Address type" />
+			<Item Name="Columns.AirConditioner.Caption" Value="Air conditioner" />
+			<Item Name="Columns.CeilingHeight.Caption" Value="Ceiling height" />
+			<Item Name="Columns.City.Caption" Value="City" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Contract.Caption" Value="Contract" />
+			<Item Name="Columns.Country.Caption" Value="Country" />
+			<Item Name="Columns.DescriptionEstate.Caption" Value="Description Estate" />
+			<Item Name="Columns.Elevator.Caption" Value="Elevator" />
+			<Item Name="Columns.EstateAddress.Caption" Value="Estate Address" />
+			<Item Name="Columns.EstateCategory.Caption" Value="Estate Category" />
+			<Item Name="Columns.Floor.Caption" Value="Floor" />
+			<Item Name="Columns.FloorsBuilding.Caption" Value="Floors in the building" />
+			<Item Name="Columns.LivingArea.Caption" Value="Living area, sq.m" />
+			<Item Name="Columns.Name.Caption" Value="Estate Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.NumberBathrooms.Caption" Value="Number of bathrooms" />
+			<Item Name="Columns.NumberBedrooms.Caption" Value=" Number of bedrooms" />
+			<Item Name="Columns.NumberRooms.Caption" Value="Number of rooms" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Seat.Caption" Value="Seat" />
+			<Item Name="Columns.State.Caption" Value="State/province" />
+			<Item Name="Columns.Ststus.Caption" Value="Status" />
+			<Item Name="Columns.TotalArea.Caption" Value="Total area, sq.m" />
+			<Item Name="Columns.TypeRealEstate.Caption" Value="Type of real estate" />
+			<Item Name="Columns.YearConstruction.Caption" Value="Year of construction" />
+			<Item Name="Columns.ZIP.Caption" Value="ZIP/Postal code" />
+		</Items>
+	</Group>
+</Resources>

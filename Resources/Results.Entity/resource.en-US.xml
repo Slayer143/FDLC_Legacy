@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Results (Project)" />
+			<Item Name="Columns.Event.Caption" Value="Event" />
+			<Item Name="Columns.ProjectId.Caption" Value="Project Id" />
+			<Item Name="Columns.Result.Caption" Value="Result" />
+		</Items>
+	</Group>
+</Resources>

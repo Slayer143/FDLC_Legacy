@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2d8004f7-484d-44aa-a3de-8610a98ec0b1",
+    "Name": "LeadQualifyAnswerPage",
+    "ModifiedOnUtc": "\/Date(1678433124000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Lead Qualify Answer\""
+  }
+}

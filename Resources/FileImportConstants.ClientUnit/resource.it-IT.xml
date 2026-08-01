@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.UriFormatExceptionMessage.Value" Value="Il file non è pronto per l'importazione! Per importare il file con successo assicurarsi che struttura e contenuto siano allineati" />
+		</Items>
+	</Group>
+</Resources>

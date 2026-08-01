@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Family ties" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.DateOfChildBirth.Caption" Value="Date Of Child Birth" />
+			<Item Name="Columns.Education.Caption" Value="Education" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.PlaceOfWork.Caption" Value="Place of work" />
+			<Item Name="Columns.Relative.Caption" Value="Relative" />
+		</Items>
+	</Group>
+</Resources>

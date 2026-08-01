@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Affermazioni" />
+			<Item Name="Columns.Account.Caption" Value="Azienda" />
+			<Item Name="Columns.Client.Caption" Value="Cliente" />
+			<Item Name="Columns.ClientName.Caption" Value="Cliente" />
+			<Item Name="Columns.ClientOwner.Caption" Value="Proprietario del cliente" />
+			<Item Name="Columns.ClientStatus.Caption" Value="Stato cliente" />
+			<Item Name="Columns.ClientType.Caption" Value="Tipo di cliente" />
+			<Item Name="Columns.ContactStatus.Caption" Value="Stato del contatto" />
+			<Item Name="Columns.ContactType.Caption" Value="Tipo di contatto" />
+			<Item Name="Columns.DateHappening.Caption" Value="Data di accadimento" />
+			<Item Name="Columns.DescriptionResolution.Caption" Value="Descrizione" />
+			<Item Name="Columns.DescriptionSituation.Caption" Value="Descrizione" />
+			<Item Name="Columns.FullName.Caption" Value="Nome e cognome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.Number.Caption" Value="Numero" />
+			<Item Name="Columns.OldID.Caption" Value="Vecchio documento d'identità" />
+			<Item Name="Columns.Owner.Caption" Value="Proprietario" />
+			<Item Name="Columns.Policy.Caption" Value="Politica" />
+			<Item Name="Columns.Status.Caption" Value="Stato" />
+			<Item Name="Columns.TypeClaim.Caption" Value="Tipo di reclamo" />
+		</Items>
+	</Group>
+</Resources>

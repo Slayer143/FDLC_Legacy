@@ -1,0 +1,25 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e3189f12-d809-4d7c-afc2-7beb039995f2"
+        },
+        {
+          "SchemaColumnUId": "78ed4015-b81f-49fc-9d50-847cf8df5e6c",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "9eedf8ab-d02e-4a4a-9f9d-19ede1c873bc",
+          "Value": "6281abeb-c19d-429c-b35a-a25a357654da",
+          "DisplayValue": "Clients"
+        },
+        {
+          "SchemaColumnUId": "fb750eb9-35b6-463e-b3b8-1a69ec871e43",
+          "Value": "[{\"layout\":{\"column\":0,\"row\":0,\"colSpan\":12,\"rowSpan\":3},\"name\":\"Indicatord2e8b3abafca\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":0,\"colSpan\":12,\"rowSpan\":3},\"name\":\"Indicatore663a8d2dacf\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":3,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator66f112150129\",\"itemType\":4},{\"layout\":{\"column\":6,\"row\":3,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator912ed8def6e5\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":3,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicatorba9676392894\",\"itemType\":4},{\"layout\":{\"column\":18,\"row\":3,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator0be21590cb04\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":6,\"colSpan\":12,\"rowSpan\":3},\"name\":\"Indicator6675221500cb\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":6,\"colSpan\":12,\"rowSpan\":3},\"name\":\"Indicator73baf8e2e344\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":9,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicatored1425b1d7d5\",\"itemType\":4},{\"layout\":{\"column\":6,\"row\":9,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator9fccca8b8199\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":9,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicatorcbebb402ef99\",\"itemType\":4},{\"layout\":{\"column\":18,\"row\":9,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator85354f89e6d7\",\"itemType\":4}]"
+        }
+      ]
+    }
+  ]
+}

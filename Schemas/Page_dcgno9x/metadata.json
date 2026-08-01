@@ -1,0 +1,64 @@
+= MetaData.Schema.UId "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133"
+= MetaData.Schema.A2 "Page_dcgno9x"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
++ MetaData.Schema.B2 {
+  "UId": "fe9819a0-77bf-ebc1-bf1d-ab67ef8452a7",
+  "A2": "Button_wdwvy3q_caption",
+  "A3": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A4": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "ffaa1001-2c8d-fefe-7a71-dfd59feba4ce",
+  "A2": "Button_mydrh5f_caption",
+  "A3": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A4": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "1ce444bd-3d44-fb2c-faf7-467ecfc457f1",
+  "A2": "Button_ba9dvgl_caption",
+  "A3": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A4": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "f1a53da9-00c2-96c9-f242-0204e4bfb78f",
+  "A2": "Button_g2r8up8_caption",
+  "A3": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A4": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "79fbc83a-b57a-5043-51f0-29d5d4e22fa4",
+  "A2": "Button_r6zqnn1_caption",
+  "A3": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A4": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "821419d3-2026-2414-6c62-c8e456ffc3bb",
+  "A2": "FullPipelineWidget_2nu6km3_title",
+  "A3": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A4": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "64a534ea-bb08-992b-25d1-ad161875cea6",
+  "A2": "FunnelWidget_lwvkwhj_title",
+  "A3": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A4": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "5216f4b7-751d-fc72-97a5-d2a66ed15ed0",
+  "A2": "FullPipelineWidget_0emzzs2_title",
+  "A3": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A4": "bb9e16cc-a3bd-4751-a6f7-4a5da15e0133",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
+~ MetaData.Schema.B2 ["fe9819a0-77bf-ebc1-bf1d-ab67ef8452a7","ffaa1001-2c8d-fefe-7a71-dfd59feba4ce","1ce444bd-3d44-fb2c-faf7-467ecfc457f1","f1a53da9-00c2-96c9-f242-0204e4bfb78f","79fbc83a-b57a-5043-51f0-29d5d4e22fa4","821419d3-2026-2414-6c62-c8e456ffc3bb","64a534ea-bb08-992b-25d1-ad161875cea6","5216f4b7-751d-fc72-97a5-d2a66ed15ed0"]
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.HD1 "0c5cfb7a-1ed9-41b8-905e-9a38c6915550"
++ MetaData.Schema.B7 false

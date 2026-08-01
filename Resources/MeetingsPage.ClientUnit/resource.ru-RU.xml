@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Meetings&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV2b653a985DetailCaptionOnPage.Value" Value="Активности" />
+			<Item Name="LocalizableStrings.ActivityDetailV2c21fa4beDetailCaptionOnPage.Value" Value="Активности" />
+			<Item Name="LocalizableStrings.ContractDetailV1fd85ebbcDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadsDetailcb684086DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.MeetingQuestionMultiLookupDetailDetailCaptionOnPage.Value" Value="Meeting Questions" />
+			<Item Name="LocalizableStrings.MeetingGoDiscussedButtonCaption.Value" Value="Discussed" />
+			<Item Name="LocalizableStrings.MeetingGoTabLabelTabCaption.Value" Value="Meeting Go" />
+			<Item Name="LocalizableStrings.MeetingQuestionsTabLabelTabCaption.Value" Value="Meeting Questions" />
+			<Item Name="LocalizableStrings.NotesAndFilesTabCaption.Value" Value="Файлы и примечания" />
+			<Item Name="LocalizableStrings.NotesGroupCaption.Value" Value="Примечания" />
+			<Item Name="LocalizableStrings.OpportunityHistoryActivityDetail4af2a316DetailCaptionOnPage.Value" Value="Активности" />
+			<Item Name="LocalizableStrings.QuestionsMeetingGoTabLabelGroupGroupCaption.Value" Value="Questions" />
+			<Item Name="LocalizableStrings.QuestionsMultiLookupCaption.Value" Value="Question" />
+			<Item Name="LocalizableStrings.QuestionsMultiLookupSaveButtonCaption.Value" Value="Save meeting question" />
+		</Items>
+	</Group>
+</Resources>

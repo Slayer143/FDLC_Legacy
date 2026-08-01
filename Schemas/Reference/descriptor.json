@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bea63646-8ddf-45b2-b09b-1dc88045f0f4",
+    "Name": "Reference",
+    "ModifiedOnUtc": "\/Date(1658311443000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Reference",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "505c0c48-0454-4345-9a43-c7ceb39a4aa1",
+    "Name": "MarketingActivitiesStatus",
+    "ModifiedOnUtc": "\/Date(1662385968000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Marketing Activities Status",
+    "DependsOn": []
+  }
+}

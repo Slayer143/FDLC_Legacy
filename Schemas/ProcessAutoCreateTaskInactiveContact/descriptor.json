@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "b71256e5-8517-4145-a9ae-190edc9f6ddf",
+    "Name": "ProcessAutoCreateTaskInactiveContact",
+    "ModifiedOnUtc": "\/Date(1664956176000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Automatic Task Creation for Inactive Contacts",
+    "DependsOn": []
+  }
+}

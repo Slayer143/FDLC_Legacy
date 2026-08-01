@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Meetings" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Ageenda.Caption" Value="Agenda Meeting" />
+			<Item Name="Columns.Claims.Caption" Value="Claims" />
+			<Item Name="Columns.Cleint.Caption" Value="Client" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Contract.Caption" Value="Contract" />
+			<Item Name="Columns.DateStartPlan.Caption" Value="Start Planned" />
+			<Item Name="Columns.Duration.Caption" Value="Duration Planned" />
+			<Item Name="Columns.DurationFact.Caption" Value="Duration Fact" />
+			<Item Name="Columns.Employee.Caption" Value="Employee" />
+			<Item Name="Columns.EndFact.Caption" Value="End Fact" />
+			<Item Name="Columns.EndPlanned.Caption" Value="End Planned" />
+			<Item Name="Columns.MeetingPoint.Caption" Value="Meeting Point" />
+			<Item Name="Columns.MeetingQuestAbout.Caption" Value="Question About" />
+			<Item Name="Columns.MeetingQuestOffers.Caption" Value="Question Offers" />
+			<Item Name="Columns.MeetingQuestOther.Caption" Value="Question Others" />
+			<Item Name="Columns.MeetingQuestProblems.Caption" Value="Question Problems" />
+			<Item Name="Columns.MeetingQuestProducts.Caption" Value="Question Products" />
+			<Item Name="Columns.MeetingQuestServices.Caption" Value="Question Services" />
+			<Item Name="Columns.MeetingTemplate.Caption" Value="Meeting Template" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Proposal.Caption" Value="Proposal" />
+			<Item Name="Columns.Question.Caption" Value="Question" />
+			<Item Name="Columns.Result.Caption" Value="Result" />
+			<Item Name="Columns.StartFact.Caption" Value="Start Fact" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Subtype.Caption" Value="Subtype" />
+			<Item Name="Columns.Topic.Caption" Value="Topic of the Meeting" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+			<Item Name="Columns.URLMeeting.Caption" Value="URL Meeting" />
+			<Item Name="Columns.Yes.Caption" Value="Yes" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,49 @@
+= MetaData.Schema.UId "608024a7-d3b4-46a4-9830-acc09ff8a123"
+= MetaData.Schema.A2 "ActionPlansInFolder"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.UId "0cb728c2-751b-4ebe-8488-469e003fa2e4"
+= MetaData.Schema.EG1.A2 "ActionPlansInFolderEventsProcess"
+= MetaData.Schema.EG1.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.FJ1 []
++ MetaData.Schema.EG1.BK8 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "4f63bafb-e9e7-4082-b92e-66b97c14017c"
+= MetaData.Schema.D2.["9e46bb69-9788-423c-b7cd-4c624081082d"].S4 "8b02d5ed-6cd1-4c8d-823f-caa0b7329109"
++ MetaData.Schema.D2 {
+  "UId": "f0325e6a-02b3-4c54-833a-a8756d0cce8e",
+  "A2": "ActionPlans",
+  "A3": "608024a7-d3b4-46a4-9830-acc09ff8a123",
+  "A4": "608024a7-d3b4-46a4-9830-acc09ff8a123",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "5bc1b88c-5d22-4ee9-8556-a332bed74c34",
+  "E2": 1,
+  "E5": false,
+  "E9": true,
+  "E17": "ActionPlansId",
+  "E18": "ActionPlansName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","9e46bb69-9788-423c-b7cd-4c624081082d","3fabd836-6a53-4d8d-9069-6df88d9dae1e","f0325e6a-02b3-4c54-833a-a8756d0cce8e"]
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["9e46bb69-9788-423c-b7cd-4c624081082d"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

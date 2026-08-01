@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contatta Auto" />
+			<Item Name="Columns.Brand.Caption" Value="Marca" />
+			<Item Name="Columns.Capacity.Caption" Value="Capacità" />
+			<Item Name="Columns.CarBody.Caption" Value="Carrozzeria" />
+			<Item Name="Columns.CarMileage.Caption" Value="Chilometraggio auto" />
+			<Item Name="Columns.CarPlateNumber.Caption" Value="Numero di targa dell'auto" />
+			<Item Name="Columns.Color.Caption" Value="Colore" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.DateFirstRegister.Caption" Value="Data di prima immatricolazione" />
+			<Item Name="Columns.DatePurchase.Caption" Value="Data di acquisto" />
+			<Item Name="Columns.DateWarranty.Caption" Value="Garanzia fino a" />
+			<Item Name="Columns.Drivetrain.Caption" Value="Trasmissione" />
+			<Item Name="Columns.EngineNumber.Caption" Value="Numero motore" />
+			<Item Name="Columns.Gearbox.Caption" Value="Riduttore" />
+			<Item Name="Columns.InteriorColor.Caption" Value="Colore degli interni" />
+			<Item Name="Columns.MaxWeight.Caption" Value="Peso massimo" />
+			<Item Name="Columns.Mileage.Caption" Value="Chilometraggio" />
+			<Item Name="Columns.Model.Caption" Value="Modello" />
+			<Item Name="Columns.Name.Caption" Value="Nome dell'auto" />
+			<Item Name="Columns.SalesOrganization.Caption" Value="Organizzazione di vendita" />
+			<Item Name="Columns.ServiceGarage.Caption" Value="Garage di servizio" />
+			<Item Name="Columns.UpholsteryType.Caption" Value="Tipo di tappezzeria" />
+			<Item Name="Columns.VIN.Caption" Value="VIN" />
+			<Item Name="Columns.YearManufa.Caption" Value="Anno di produzione" />
+		</Items>
+	</Group>
+</Resources>

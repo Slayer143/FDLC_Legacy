@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bfc02989-0b62-411a-b3f3-bf0fc423ac67",
+    "Name": "EventsTag",
+    "ModifiedOnUtc": "\/Date(1662459247000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Supervisor section tag",
+    "DependsOn": []
+  }
+}

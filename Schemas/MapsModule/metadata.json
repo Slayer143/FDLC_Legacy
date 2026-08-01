@@ -1,0 +1,244 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+      "A2": "MapsModule",
+      "A5": "0b5742b1-a858-40ba-a44f-8582ab526110",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "81d2eaac-9dd1-c212-1a73-daf1c387d23f",
+          "A2": "GettingCoordinate",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A5": "0b5742b1-a858-40ba-a44f-8582ab526110"
+        },
+        {
+          "UId": "6ab396f0-c87a-eab5-6747-3eb60989ae4d",
+          "A2": "getRouteError",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A5": "0b5742b1-a858-40ba-a44f-8582ab526110"
+        },
+        {
+          "UId": "d080cd17-d11b-f162-225d-d7449f21259f",
+          "A2": "defaultPosition",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A5": "0b5742b1-a858-40ba-a44f-8582ab526110"
+        },
+        {
+          "UId": "ad7f27bd-303a-64f5-4941-d37270ab11f8",
+          "A2": "DataWithoutAddresses",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A5": "0b5742b1-a858-40ba-a44f-8582ab526110"
+        },
+        {
+          "UId": "e1db0fdd-0e06-77ce-9ef6-8a4751058f24",
+          "A2": "CloseMapButtonHint",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A5": "0b5742b1-a858-40ba-a44f-8582ab526110"
+        },
+        {
+          "UId": "46992359-2e58-fe63-da68-4354ac58f092",
+          "A2": "AddressesNotFound",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A5": "0b5742b1-a858-40ba-a44f-8582ab526110"
+        },
+        {
+          "UId": "8baa689b-c26a-b747-f0be-6e78e0f890f8",
+          "A2": "AddressesFoundPartially",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A5": "0b5742b1-a858-40ba-a44f-8582ab526110"
+        },
+        {
+          "UId": "216f497b-ef5f-c5f0-334d-531d25880181",
+          "A2": "AddressesFoundFull",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A5": "0b5742b1-a858-40ba-a44f-8582ab526110"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [
+        {
+          "UId": "5157f4eb-a90a-1577-0cd1-8779e077b854",
+          "A2": "SetMapsConfig",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "HX2": 1
+        },
+        {
+          "UId": "c63fada0-3d7e-2371-3420-39afc6d35f0f",
+          "A2": "GetMapsConfig",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "HX1": 1,
+          "HX2": 1
+        },
+        {
+          "UId": "ac303e41-c84b-745b-34fe-581d6b60252e",
+          "A2": "GetCoordinates",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "HX1": 1,
+          "HX2": 1
+        },
+        {
+          "UId": "69775274-66e4-dcfb-1651-ec9c751d06db",
+          "A2": "AfterRenderMap",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "HX1": 1,
+          "HX2": 1
+        }
+      ],
+      "HD8": [
+        {
+          "UId": "0c52d02c-950a-af2f-35e5-e0ab183c5534",
+          "A2": "RedMarkerIcon",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "0b903512-94ae-58a8-ee30-73c93feaf830",
+          "A2": "MarkerShadow",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "0054553d-b80b-e63e-71dc-2957ebe0d505",
+          "A2": "MarkerIcon2x",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "efff8324-918f-dc20-b33c-5353fb77d1de",
+          "A2": "MarkerIcon",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "beda8ca8-c023-4f6e-df79-210b7c39a367",
+          "A2": "DayMarkerWednesdayCurrentLocation",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "63e18910-0ada-f4e1-9028-ee6592dfd382",
+          "A2": "DayMarkerWednesday",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "c697e238-73f4-c20f-e4c6-43a16ea21025",
+          "A2": "DayMarkerTuesdayCurrentLocation",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "57a315e3-0783-3f76-4312-4c525986a942",
+          "A2": "DayMarkerTuesday",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "4306857a-ac8b-9b6b-78b2-e69a0096d71b",
+          "A2": "DayMarkerThursdayCurrentLocation",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "e7663264-185e-b4e1-519e-d891cb590380",
+          "A2": "DayMarkerThursday",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "943296c1-e95b-0212-5b7a-353b6e86088e",
+          "A2": "DayMarkerSundayCurrentLocation",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "caa4daef-f567-4850-73dd-e14197f64413",
+          "A2": "DayMarkerSunday",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "606638f5-c102-be2f-7297-420f51d807b9",
+          "A2": "DayMarkerSaturdayCurrentLocation",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "13df3c31-2fb5-33f1-9284-0ffbf0217895",
+          "A2": "DayMarkerSaturday",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "7f207306-0752-5827-221e-47895bf7eafc",
+          "A2": "DayMarkerMondayCurrentLocation",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "0f988b82-f89d-3332-1993-2e2109665925",
+          "A2": "DayMarkerMonday",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "296ec1d4-9985-2444-91a5-e3e28fbe39c0",
+          "A2": "DayMarkerFridayCurrentLocation",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "75b39687-0b31-c3fd-0acc-9398ea1976aa",
+          "A2": "DayMarkerFriday",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "4c3ab9b4-8e5d-8727-b1da-8ed5748b1793",
+          "A2": "CloseMapIcon",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "10e49925-9563-3efa-b625-bc59a19df7c8",
+          "A2": "CloseIcon",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "187947a7-7703-f164-7d57-adee3361f942",
+          "A2": "BlueMarkerIconShadow",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        },
+        {
+          "UId": "11c096bb-244c-d9fb-28d4-049a71ad9630",
+          "A2": "BlueMarkerIcon",
+          "A3": "9223c0b1-f620-499c-a7e2-f6341adc41a1",
+          "A4": "9223c0b1-f620-499c-a7e2-f6341adc41a1"
+        }
+      ],
+      "HD11": []
+    }
+  }
+}

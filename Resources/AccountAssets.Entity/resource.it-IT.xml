@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Attività del conto" />
+			<Item Name="Columns.Account.Caption" Value="Azienda" />
+			<Item Name="Columns.AssetComments.Caption" Value="Commenti sulle risorse" />
+			<Item Name="Columns.AssetDescription.Caption" Value="Descrizione della risorsa" />
+			<Item Name="Columns.Name.Caption" Value="Nome risorsa" />
+		</Items>
+	</Group>
+</Resources>

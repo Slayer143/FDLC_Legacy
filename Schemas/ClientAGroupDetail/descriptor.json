@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "46d48219-01db-44bf-a1c5-d77f9d31dee3",
+    "Name": "ClientAGroupDetail",
+    "ModifiedOnUtc": "\/Date(1663450468000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"ClientAGroupDetail\""
+  }
+}

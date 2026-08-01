@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="FillContactWithSocialAziendeDataModule" />
+			<Item Name="LocalizableStrings.AccountCaption.Caption" Value="AziendeCaption" />
+			<Item Name="LocalizableStrings.GenderCaption.Caption" Value="Didascalia di genere" />
+			<Item Name="LocalizableStrings.NotesCaption.Value" Value="Appunti" />
+			<Item Name="LocalizableStrings.SocialNetworkAuthError.Value" Value="Impossibie reperire i dati del social network. Effettuare la login a" />
+			<Item Name="LocalizableStrings.SocialNetworkError.Value" Value="Impossibile reperire i dati del social network" />
+		</Items>
+	</Group>
+</Resources>

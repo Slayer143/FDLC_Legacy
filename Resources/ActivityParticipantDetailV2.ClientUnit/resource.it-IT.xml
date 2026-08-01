@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.DeleteMeetingWithInvitationsConfirmationMessage.Value" Value="Sei sicuro di voler eliminare il record selezionato? Il partecipante eliminato riceverà una notifica sull'annullamento della riunione. Si prega di confermare che si desidera procedere." />
+			<Item Name="LocalizableStrings.MultiDeleteMeetingWithInvitationsConfirmationMessage.Value" Value="Sei sicuro di voler eliminare i record selezionati? I partecipanti eliminati riceveranno una notifica sull'annullamento della riunione. Si prega di confermare che si desidera procedere." />
+			<Item Name="LocalizableStrings.SynchronizationNotEnabledHintTemplate.Value" Value="Please set up the calendar synchronization in order to send the invitationsand use all the features of the calendars.Synchronization configuration for Microsoft ExchangeSynchronization configuration for Google Calendars" />
+		</Items>
+	</Group>
+</Resources>

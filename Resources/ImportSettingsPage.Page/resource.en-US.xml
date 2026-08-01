@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.LocalizableStrings.ErrorMessage.Value" Value="Import error." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.ImportMessageWithUnique.Value" Value="Nonunique values." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.ImportStartedMessage.Value" Value="Import started. The system will generate a notification upon completion." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.MissingDisplayValueErrorMessage.Value" Value="Primary display field is missing." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.NotUniqueRecord.Value" Value=": Nonunique value" />
+		</Items>
+	</Group>
+</Resources>

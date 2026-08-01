@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "290c1daf-a104-46bf-9c8b-62be663219bf",
+    "Name": "BusinessTripsTag",
+    "ModifiedOnUtc": "\/Date(1665661988000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Business Trips section tag",
+    "DependsOn": []
+  }
+}

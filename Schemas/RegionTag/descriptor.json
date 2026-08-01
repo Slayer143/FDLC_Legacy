@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f548a5e8-b993-4874-8ba2-e81ae96c46e1",
+    "Name": "RegionTag",
+    "ModifiedOnUtc": "\/Date(1660742415000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Regions section tag",
+    "DependsOn": []
+  }
+}

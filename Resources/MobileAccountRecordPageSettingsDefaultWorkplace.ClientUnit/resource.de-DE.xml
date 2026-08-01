@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AccountAddressDetailV2EmbeddedDetailAccount_caption.Value" Value="Account addresses" />
+			<Item Name="LocalizableStrings.AccountAnniversaryDetailV2EmbeddedDetailAccount_caption.Value" Value="Noteworthy events of account" />
+			<Item Name="LocalizableStrings.AccountAnniversaryDetailV2StandardDetailAccount_caption.Value" Value="Noteworthy events of account" />
+			<Item Name="LocalizableStrings.AccountBillingInfoDetailV2EmbeddedDetailAccount_caption.Value" Value="Banking details" />
+			<Item Name="LocalizableStrings.AccountBillingInfoDetailV2StandardDetailAccount_caption.Value" Value="Banking details" />
+			<Item Name="LocalizableStrings.AccountCommunicationDetailEmbeddedDetailAccount_caption.Value" Value="Account communication options" />
+			<Item Name="LocalizableStrings.AccountContactsDetailV2StandardDetailAccount_caption.Value" Value="Contacts" />
+			<Item Name="LocalizableStrings.AccountContactsDetailV2StandartDetailAccount_caption.Value" Value="Contacts" />
+			<Item Name="LocalizableStrings.AccountOrganizationChartDetailV2StandardDetailAccount_caption.Value" Value="Organizational structure" />
+			<Item Name="LocalizableStrings.ActivityDetailV2StandartDetailAccount_caption.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.ConfItemInAccountDetailEmbeddedDetailAccount_caption.Value" Value="Configuration items (by column Account)" />
+			<Item Name="LocalizableStrings.ConfItemInAccountDetailStandardDetailAccount_caption.Value" Value="Configuration items (by column Account)" />
+			<Item Name="LocalizableStrings.EmbeddedDetailAccount_caption.Value" Value="Account history" />
+			<Item Name="LocalizableStrings.FileDetailV2EmbeddedDetailAccount_caption.Value" Value="Account attachments" />
+			<Item Name="LocalizableStrings.FileDetailV2StandardDetailAccount_caption.Value" Value="Account attachments" />
+			<Item Name="LocalizableStrings.AccountAssetsDetailEmbeddedDetailAccount_caption.Value" Value="Account Assets" />
+			<Item Name="LocalizableStrings.AccountAssetsDetailStandardDetailAccount_caption.Value" Value="Account Assets" />
+			<Item Name="LocalizableStrings.primaryColumnSetAccount_caption.Value" Value="Account info" />
+			<Item Name="LocalizableStrings.StandardDetailAccount_caption.Value" Value="Account history" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "5ecfc89e-94c7-41ea-bf0f-7aed6b0d80b5",
+      "A2": "MobileBulkEmailSubscriptionRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "39d0781e-897f-415c-beb4-f96e60174687",
+          "A2": "SocialMessageDetailCaptionBulkEmailSubscription_caption",
+          "A3": "5ecfc89e-94c7-41ea-bf0f-7aed6b0d80b5",
+          "A4": "5ecfc89e-94c7-41ea-bf0f-7aed6b0d80b5",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "1852fa85-ff1f-4fe6-930a-13cbead770df",
+          "A2": "primaryColumnSetBulkEmailSubscription_caption",
+          "A3": "5ecfc89e-94c7-41ea-bf0f-7aed6b0d80b5",
+          "A4": "5ecfc89e-94c7-41ea-bf0f-7aed6b0d80b5",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

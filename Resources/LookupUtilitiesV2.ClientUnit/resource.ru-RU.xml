@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="LookupUtilitiesV2" />
+			<Item Name="LocalizableStrings.CanNotUseKeepAlive.Value" Value="Lookup не может использовать keepAlive. Это вызовет запуск цепи в нескольких контейнерах" />
+			<Item Name="LocalizableStrings.NotFoundSandbox.Value" Value="Не найден sandbox в параметрах функции" />
+		</Items>
+	</Group>
+</Resources>

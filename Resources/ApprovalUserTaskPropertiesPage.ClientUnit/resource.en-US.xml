@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Creates an approval for specified record. This element is completed once the user set the approval status. The approval status determine the results of the process element. Read more..." />
+			<Item Name="LocalizableStrings.SectionSelectInfoButtonCaption.Value" Value="There are no sections for which the approvals are enabled. Read more..." />
+			<Item Name="LocalizableStrings.VisaMailboxSettings.Value" Value="Set up mailbox for email notification. Set up..." />
+		</Items>
+	</Group>
+</Resources>

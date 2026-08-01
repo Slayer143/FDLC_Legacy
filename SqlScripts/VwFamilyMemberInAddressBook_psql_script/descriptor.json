@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "50b33755-6a9a-45c3-ae26-bf33d0bf0581",
+    "Name": "VwFamilyMemberInAddressBook_psql_script",
+    "DBEngineType": 2,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1676971123000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,1122 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "0783532f-4e13-479f-ab46-e3117363333c"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "0cb3629b-9cd3-43a1-8b39-aeb9efd0b679"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "0e839b72-ebd6-4d99-a00e-6158d683f2a8"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyI2ZWRhYzNiMi04YjdhLTQzM2ItYWVmNC04ODIxM2ZjMjdkNjciOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiNmVkYWMzYjItOGI3YS00MzNiLWFlZjQtODgyMTNmYzI3ZDY3IiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQW5udWFsIFRyYW5zcG9ydCBJbnN1cmFuY2UiLCJJZCI6IjVlYjNiMDViLWRjZDktNDdmZi05YWYzLWVlMzk5ZDcyN2M4ZSIsInZhbHVlIjoiNWViM2IwNWItZGNkOS00N2ZmLTlhZjMtZWUzOTlkNzI3YzhlIiwiZGlzcGxheVZhbHVlIjoiQW5udWFsIFRyYW5zcG9ydCBJbnN1cmFuY2UifX19XX19LCJsb2dpY2FsT3BlcmF0aW9uIjowLCJpc0VuYWJsZWQiOnRydWUsImZpbHRlclR5cGUiOjYsInJvb3RTY2hlbWFOYW1lIjoiQ29udHJhY3QiLCJrZXkiOiIifQ=="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "13bb1ae0-c91c-491d-8215-604603dc5af0"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "13c61382-a858-4f3a-8cfb-25baf762b959"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyIyYzFhZjM3YS1kMDE4LTRiMjktOTI2Ny01ZTA5Y2Y1YTYyYWEiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiMmMxYWYzN2EtZDAxOC00YjI5LTkyNjctNWUwOWNmNWE2MmFhIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiRWxlY3Ryb25pYyBEYXRhIFByb2Nlc3NpbmcgRXF1aXBtZW50IEluc3VyYW5jZSIsIklkIjoiZWY0ZDdiNDgtMTNiMC00YzAyLTg1NzktYWRmNGU2ZjhhMzgxIiwidmFsdWUiOiJlZjRkN2I0OC0xM2IwLTRjMDItODU3OS1hZGY0ZTZmOGEzODEiLCJkaXNwbGF5VmFsdWUiOiJFbGVjdHJvbmljIERhdGEgUHJvY2Vzc2luZyBFcXVpcG1lbnQgSW5zdXJhbmNlIn19fV19fSwibG9naWNhbE9wZXJhdGlvbiI6MCwiaXNFbmFibGVkIjp0cnVlLCJmaWx0ZXJUeXBlIjo2LCJyb290U2NoZW1hTmFtZSI6IkNvbnRyYWN0Iiwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "1517ba04-62c0-4ded-9ab4-ccaedb985d94"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "1b0dc84c-95af-4c7f-8b48-a0ce9dae9ca6"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyJiZTM0ZDIwYy0xMDc3LTRiZTctYWVmMC1iYzkyMDRlYjMwMGUiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiYmUzNGQyMGMtMTA3Ny00YmU3LWFlZjAtYmM5MjA0ZWIzMDBlIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiIENvbnRyYWN0b3IncyBBbGwgUmlzayBJbnN1cmFuY2UiLCJJZCI6IjdiNWM2NjhlLTRlOTctNDExOC04MTIwLWQ3OTVlYmYyNTZiOSIsInZhbHVlIjoiN2I1YzY2OGUtNGU5Ny00MTE4LTgxMjAtZDc5NWViZjI1NmI5IiwiZGlzcGxheVZhbHVlIjoiIENvbnRyYWN0b3IncyBBbGwgUmlzayBJbnN1cmFuY2UifX19XX19LCJsb2dpY2FsT3BlcmF0aW9uIjowLCJpc0VuYWJsZWQiOnRydWUsImZpbHRlclR5cGUiOjYsInJvb3RTY2hlbWFOYW1lIjoiQ29udHJhY3QiLCJrZXkiOiIifQ=="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "1d558d89-8e15-4576-960b-e1a0387b177b"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyIwZmRhYjhlZC02YTBjLTQzM2UtYTEzNy01ODg4MjFjN2E5MTgiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LklzTnVsbEZpbHRlciIsImZpbHRlclR5cGUiOjIsImNvbXBhcmlzb25UeXBlIjoyLCJpc0VuYWJsZWQiOnRydWUsInRyaW1EYXRlVGltZVBhcmFtZXRlclRvRGF0ZSI6ZmFsc2UsImxlZnRFeHByZXNzaW9uIjp7ImNsYXNzTmFtZSI6IlRlcnJhc29mdC5Db2x1bW5FeHByZXNzaW9uIiwiZXhwcmVzc2lvblR5cGUiOjAsImNvbHVtblBhdGgiOiJPd25lciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiMGZkYWI4ZWQtNmEwYy00MzNlLWExMzctNTg4ODIxYzdhOTE4IiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6Ik93bmVyIiwicmVmZXJlbmNlU2NoZW1hTmFtZSI6IkNvbnRhY3QiLCJpc051bGwiOmZhbHNlfX0sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwicm9vdFNjaGVtYU5hbWUiOiJDb250cmFjdCIsImtleSI6IiJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "21cb1f26-6ea7-4300-aaf3-2aec986a6e77"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyI5ZmJiZDVhMC01Y2Y2LTQyNWUtODFlOC0wYjA2NDQ4MTRiYzgiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiOWZiYmQ1YTAtNWNmNi00MjVlLTgxZTgtMGIwNjQ0ODE0YmM4IiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQ1IgUHJpbmNpcGFsIiwiSWQiOiI4YTE2NTFhNy1mNjAxLTQ1ZTQtODFkMC1kODhjODExZjVkMWUiLCJ2YWx1ZSI6IjhhMTY1MWE3LWY2MDEtNDVlNC04MWQwLWQ4OGM4MTFmNWQxZSIsImRpc3BsYXlWYWx1ZSI6IkNSIFByaW5jaXBhbCJ9fX1dfX0sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwicm9vdFNjaGVtYU5hbWUiOiJDb250cmFjdCIsImtleSI6IiJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "24ca7c7f-0723-4330-affb-0fda14936804"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyJiMjY1MDUwMS0yNDY1LTQ0YmMtYThlZS1kNWIyZTc3MWY1NTQiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiYjI2NTA1MDEtMjQ2NS00NGJjLWE4ZWUtZDViMmU3NzFmNTU0IiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQWNjaWRlbnQgSW5zdXJhbmNlIC0gTEFBIiwiSWQiOiJhNzBmYWVjZS0xZTg2LTRlZjUtODExNy03YjBmYmI3OTc3ZjYiLCJ2YWx1ZSI6ImE3MGZhZWNlLTFlODYtNGVmNS04MTE3LTdiMGZiYjc5NzdmNiIsImRpc3BsYXlWYWx1ZSI6IkFjY2lkZW50IEluc3VyYW5jZSAtIExBQSJ9fX1dfX0sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwicm9vdFNjaGVtYU5hbWUiOiJDb250cmFjdCIsImtleSI6IiJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "28ee505b-c53a-4ab4-9520-550850662d7a"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "2b845edb-3dcc-43f7-9e77-747c3233c269"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "2ce825d8-8f1c-438c-a11f-f3b133772290"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "2d21ed4d-86c1-494a-9fbe-b6793dade530"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "36c3ace8-8000-4e93-8ec4-dfb89d4ba973"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyI0MGZlYWE3Mi0wOTk5LTQyNjYtYjk1ZC1hZWJlZDczZDM4NTciOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiNDBmZWFhNzItMDk5OS00MjY2LWI5NWQtYWViZWQ3M2QzODU3IiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiTW90b3IgLSBWZWhpY2xlIEluc3VyYW5jZSAtIFByaXZhdGUiLCJJZCI6IjhmMGQ1MTk0LTI1OWYtNGVjMy05NGM3LTlkNWZkODdmNTY3NCIsInZhbHVlIjoiOGYwZDUxOTQtMjU5Zi00ZWMzLTk0YzctOWQ1ZmQ4N2Y1Njc0IiwiZGlzcGxheVZhbHVlIjoiTW90b3IgLSBWZWhpY2xlIEluc3VyYW5jZSAtIFByaXZhdGUifX19XX19LCJsb2dpY2FsT3BlcmF0aW9uIjowLCJpc0VuYWJsZWQiOnRydWUsImZpbHRlclR5cGUiOjYsInJvb3RTY2hlbWFOYW1lIjoiQ29udHJhY3QiLCJrZXkiOiIifQ=="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "458f18c3-98d8-4b77-ab66-33ed178d785d"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyI0YzMxNDE3Mi1jNzQ4LTQ0YmQtYTIwNi00MzI0YjYzZTA0NmUiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiNGMzMTQxNzItYzc0OC00NGJkLWEyMDYtNDMyNGI2M2UwNDZlIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiRmxvYXRpbmcgVHJhbnNwb3J0IEluc3VyYW5jZSIsIklkIjoiNzU5YmNkNjAtNjYwOC00NDcwLTg2MGQtNzI0OGI3YTE1OTRjIiwidmFsdWUiOiI3NTliY2Q2MC02NjA4LTQ0NzAtODYwZC03MjQ4YjdhMTU5NGMiLCJkaXNwbGF5VmFsdWUiOiJGbG9hdGluZyBUcmFuc3BvcnQgSW5zdXJhbmNlIn19fV19fSwibG9naWNhbE9wZXJhdGlvbiI6MCwiaXNFbmFibGVkIjp0cnVlLCJmaWx0ZXJUeXBlIjo2LCJyb290U2NoZW1hTmFtZSI6IkNvbnRyYWN0Iiwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4ab73161-65b5-42ef-8ef4-ca6130571ae2"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4c2f39a7-cf88-41f4-a42f-10e78f00ef72"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyI0YmE3MjlhYy01ZThmLTQxZmYtOTIzNi0yYzQwYjFmODI4Y2EiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiNGJhNzI5YWMtNWU4Zi00MWZmLTkyMzYtMmM0MGIxZjgyOGNhIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQnVpbGRpbmdzIFByb3BlcnR5IEluc3VyYW5jZSIsIklkIjoiMjY1M2MyN2MtZmE1Mi00NjgwLWJjNDktZGUzOWM2Mjc5MDM4IiwidmFsdWUiOiIyNjUzYzI3Yy1mYTUyLTQ2ODAtYmM0OS1kZTM5YzYyNzkwMzgiLCJkaXNwbGF5VmFsdWUiOiJCdWlsZGluZ3MgUHJvcGVydHkgSW5zdXJhbmNlIn19fV19fSwibG9naWNhbE9wZXJhdGlvbiI6MCwiaXNFbmFibGVkIjp0cnVlLCJmaWx0ZXJUeXBlIjo2LCJyb290U2NoZW1hTmFtZSI6IkNvbnRyYWN0Iiwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4d988fa1-93dd-487d-8680-2298bfc7810b"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyIxM2FmYmE0MS02YjkwLTRlNDktYjMyMC03NDA0NDc3MjU5YWMiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiMTNhZmJhNDEtNmI5MC00ZTQ5LWIzMjAtNzQwNDQ3NzI1OWFjIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQ1IgUHJvZmVzc2lvbmFsIiwiSWQiOiI3NDAxZjUyNC0yZTlmLTQ1ZjAtOTRlMC1kMWMwMzc5ZDU3ODUiLCJ2YWx1ZSI6Ijc0MDFmNTI0LTJlOWYtNDVmMC05NGUwLWQxYzAzNzlkNTc4NSIsImRpc3BsYXlWYWx1ZSI6IkNSIFByb2Zlc3Npb25hbCJ9fX1dfX0sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwicm9vdFNjaGVtYU5hbWUiOiJDb250cmFjdCIsImtleSI6IiJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "516dda16-3321-4244-bc16-7d5a273459a3"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "51d6229c-ca99-4888-acbd-13020ccd0579"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyIyOWQ4MmQ5NC0zYzEyLTRjYzAtOGE0Ni03MTNjOTJmZmI4ZTQiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiMjlkODJkOTQtM2MxMi00Y2MwLThhNDYtNzEzYzkyZmZiOGU0IiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQ29uc3RydWN0aW9uIFJpc2sgSW5zdXJhbmNlIiwiSWQiOiI5MGMwZjc0MC0yYWRhLTQ4ZjItYjRkOS1jYWIyZmEwNjZkN2YiLCJ2YWx1ZSI6IjkwYzBmNzQwLTJhZGEtNDhmMi1iNGQ5LWNhYjJmYTA2NmQ3ZiIsImRpc3BsYXlWYWx1ZSI6IkNvbnN0cnVjdGlvbiBSaXNrIEluc3VyYW5jZSJ9fX1dfX0sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwicm9vdFNjaGVtYU5hbWUiOiJDb250cmFjdCIsImtleSI6IiJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "651ea7cc-896a-483d-bab7-b04a336f8e9f"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyJmMzQwZTc1Yi1mMWE5LTQyZjctYmY4Ny05MWVlYTc4NTI1NDQiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiZjM0MGU3NWItZjFhOS00MmY3LWJmODctOTFlZWE3ODUyNTQ0IiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQ1IgQnVpbGRpbmdzIiwiSWQiOiJiOTcwYzdlYy0yYjA1LTRjOTgtYWY2ZC01ZWM5MTFkNjIwZmIiLCJ2YWx1ZSI6ImI5NzBjN2VjLTJiMDUtNGM5OC1hZjZkLTVlYzkxMWQ2MjBmYiIsImRpc3BsYXlWYWx1ZSI6IkNSIEJ1aWxkaW5ncyJ9fX1dfX0sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwicm9vdFNjaGVtYU5hbWUiOiJDb250cmFjdCIsImtleSI6IiJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "7240fa42-d86d-4863-90ab-9f6dcc2d8d1f"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyJlZGIzNjE0My01ZTg0LTRjMGYtYWE0MC0wYjNjYzJlOWNhZmQiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiZWRiMzYxNDMtNWU4NC00YzBmLWFhNDAtMGIzY2MyZTljYWZkIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQWNjaWRlbnQgSW5zdXJhbmNlIC0gSW5kaXZpZHVhbCIsIklkIjoiMzEyYzI2YjctNzgwNS00MDVhLWFiM2EtMWY4NDc1MWY0ZDY3IiwidmFsdWUiOiIzMTJjMjZiNy03ODA1LTQwNWEtYWIzYS0xZjg0NzUxZjRkNjciLCJkaXNwbGF5VmFsdWUiOiJBY2NpZGVudCBJbnN1cmFuY2UgLSBJbmRpdmlkdWFsIn19fV19fSwibG9naWNhbE9wZXJhdGlvbiI6MCwiaXNFbmFibGVkIjp0cnVlLCJmaWx0ZXJUeXBlIjo2LCJyb290U2NoZW1hTmFtZSI6IkNvbnRyYWN0Iiwia2V5IjoiRm9sZGVyRmlsdGVycyJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "728c60e7-b5bc-42be-b8b2-bd49bc11546d"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyJmNWViOWVkMy0xYzEwLTQwOWItYWU3MS03OTNmZTU1OTM2YzgiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbXBhcmVGaWx0ZXIiLCJmaWx0ZXJUeXBlIjoxLCJjb21wYXJpc29uVHlwZSI6MywiaXNFbmFibGVkIjp0cnVlLCJ0cmltRGF0ZVRpbWVQYXJhbWV0ZXJUb0RhdGUiOnRydWUsImxlZnRFeHByZXNzaW9uIjp7ImNsYXNzTmFtZSI6IlRlcnJhc29mdC5Db2x1bW5FeHByZXNzaW9uIiwiZXhwcmVzc2lvblR5cGUiOjAsImNvbHVtblBhdGgiOiJDcmVhdGVkT24ifSwiaXNBZ2dyZWdhdGl2ZSI6ZmFsc2UsImtleSI6ImY1ZWI5ZWQzLTFjMTAtNDA5Yi1hZTcxLTc5M2ZlNTU5MzZjOCIsImRhdGFWYWx1ZVR5cGUiOjcsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IkNyZWF0ZWQgb24iLCJyaWdodEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlckV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MiwicGFyYW1ldGVyIjp7ImNsYXNzTmFtZSI6IlRlcnJhc29mdC5QYXJhbWV0ZXIiLCJkYXRhVmFsdWVUeXBlIjo3LCJkYXRlVmFsdWUiOiIyMDIyLTA3LTI2VDEzOjA1OjExLjY2OFoiLCJ2YWx1ZSI6IlwiMjAyMi0wNy0yNlQxNjowNToxMS42NjhcIiJ9fX19LCJsb2dpY2FsT3BlcmF0aW9uIjowLCJpc0VuYWJsZWQiOnRydWUsImZpbHRlclR5cGUiOjYsInJvb3RTY2hlbWFOYW1lIjoiQ29udHJhY3QiLCJrZXkiOiJGb2xkZXJGaWx0ZXJzIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "774ce194-0bcc-4d61-a299-c6b07bb45f95"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "77f29e55-1247-45cc-9785-1546486a4d8f"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyJhYjA4YTQ2MS05NDJhLTQ1MWEtOTcxNy1hZjI4MzQ5ODQzZWMiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiYWIwOGE0NjEtOTQyYS00NTFhLTk3MTctYWYyODM0OTg0M2VjIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiIENvbW1lcmNpYWwgSW5zdXJhbmNlIiwiSWQiOiIyNGM0MzIyMy1iYmMwLTRmM2MtOWY2MS1kMTQyZTQzMTAyNzciLCJ2YWx1ZSI6IjI0YzQzMjIzLWJiYzAtNGYzYy05ZjYxLWQxNDJlNDMxMDI3NyIsImRpc3BsYXlWYWx1ZSI6IiBDb21tZXJjaWFsIEluc3VyYW5jZSJ9fX1dfX0sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwicm9vdFNjaGVtYU5hbWUiOiJDb250cmFjdCIsImtleSI6IiJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "79845515-fa1d-4d79-aada-4039b3244b52"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "7c1fb009-1048-4b9a-870a-827afaf17894"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "857af778-5876-4a5f-8233-9308aa05e3b2"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "9262efc0-f279-47ae-9d9b-2215501b02f3"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyJhNTAyMzVjOS02MTc2LTQ2OGEtYjNiNS03YjZmM2E4OWNmNGYiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiYTUwMjM1YzktNjE3Ni00NjhhLWIzYjUtN2I2ZjNhODljZjRmIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQWNjaWRlbnQgSW5zdXJhbmNlIC0gU3VwcCBhbmQgc3VycGx1cyIsIklkIjoiZjAzMWQyYjctNDAyNS00ZmM5LWJlMWQtMjRiMThmNDE5MmZmIiwidmFsdWUiOiJmMDMxZDJiNy00MDI1LTRmYzktYmUxZC0yNGIxOGY0MTkyZmYiLCJkaXNwbGF5VmFsdWUiOiJBY2NpZGVudCBJbnN1cmFuY2UgLSBTdXBwIGFuZCBzdXJwbHVzIn19fV19fSwibG9naWNhbE9wZXJhdGlvbiI6MCwiaXNFbmFibGVkIjp0cnVlLCJmaWx0ZXJUeXBlIjo2LCJyb290U2NoZW1hTmFtZSI6IkNvbnRyYWN0Iiwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "9f1bb8ea-96df-4706-9632-1215f83e2b8a"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "a333583e-414e-45be-92cc-885534340d6d"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ab6eaa90-d131-4e44-8c2f-c140225ba7e1"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "b8a77cae-f49f-48bd-b49a-ca0d2586a889"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "d00e6385-0e12-44e6-a38a-0fbc1d253caa"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "d639f4b2-2a19-49fd-9246-80e80fdea416"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyI1ODc5MThhOS1mOTEwLTQ5ZDItYTAxYS00NzUxNGJiMDI5NTEiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiNTg3OTE4YTktZjkxMC00OWQyLWEwMWEtNDc1MTRiYjAyOTUxIiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQ29tYmkgSG91c2Vob2xkIiwiSWQiOiJhZGUzNmNlYy00OWU1LTQ4YTMtOWI0MS0wOGI2ZDMzNDdhNzkiLCJ2YWx1ZSI6ImFkZTM2Y2VjLTQ5ZTUtNDhhMy05YjQxLTA4YjZkMzM0N2E3OSIsImRpc3BsYXlWYWx1ZSI6IkNvbWJpIEhvdXNlaG9sZCJ9fX1dfX0sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwicm9vdFNjaGVtYU5hbWUiOiJDb250cmFjdCIsImtleSI6IiJ9"
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e54d3c4f-2930-465b-ba55-01f2c35ce35d"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyI5NWQ3ZWIxYS1hNjc0LTRmMzYtODQ3MS1jNzk2ZGY2Mzc3MDYiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LklzTnVsbEZpbHRlciIsImZpbHRlclR5cGUiOjIsImNvbXBhcmlzb25UeXBlIjoyLCJpc0VuYWJsZWQiOnRydWUsInRyaW1EYXRlVGltZVBhcmFtZXRlclRvRGF0ZSI6ZmFsc2UsImxlZnRFeHByZXNzaW9uIjp7ImNsYXNzTmFtZSI6IlRlcnJhc29mdC5Db2x1bW5FeHByZXNzaW9uIiwiZXhwcmVzc2lvblR5cGUiOjAsImNvbHVtblBhdGgiOiJTZWN0b3IifSwiaXNBZ2dyZWdhdGl2ZSI6ZmFsc2UsImtleSI6Ijk1ZDdlYjFhLWE2NzQtNGYzNi04NDcxLWM3OTZkZjYzNzcwNiIsImRhdGFWYWx1ZVR5cGUiOjEwLCJsZWZ0RXhwcmVzc2lvbkNhcHRpb24iOiJTZWN0b3IiLCJyZWZlcmVuY2VTY2hlbWFOYW1lIjoiU2VjdG9yIiwiaXNOdWxsIjpmYWxzZX19LCJsb2dpY2FsT3BlcmF0aW9uIjowLCJpc0VuYWJsZWQiOnRydWUsImZpbHRlclR5cGUiOjYsInJvb3RTY2hlbWFOYW1lIjoiQ29udHJhY3QiLCJrZXkiOiIifQ=="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ec73730e-5890-41ef-abfd-77231c54ee60"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ed59a6c8-9b92-49ba-8e21-e4666d77b21f"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "eddd9034-0ee9-46a5-ac66-cd943a6619f8"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6eyJjZWVmMjYxMy00YjM1LTRmYWYtOGE4Zi05OWM2NWVmOGFiZTQiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkluRmlsdGVyIiwiZmlsdGVyVHlwZSI6NCwiY29tcGFyaXNvblR5cGUiOjMsImlzRW5hYmxlZCI6dHJ1ZSwidHJpbURhdGVUaW1lUGFyYW1ldGVyVG9EYXRlIjpmYWxzZSwibGVmdEV4cHJlc3Npb24iOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LkNvbHVtbkV4cHJlc3Npb24iLCJleHByZXNzaW9uVHlwZSI6MCwiY29sdW1uUGF0aCI6IlNlY3RvciJ9LCJpc0FnZ3JlZ2F0aXZlIjpmYWxzZSwia2V5IjoiY2VlZjI2MTMtNGIzNS00ZmFmLThhOGYtOTljNjVlZjhhYmU0IiwiZGF0YVZhbHVlVHlwZSI6MTAsImxlZnRFeHByZXNzaW9uQ2FwdGlvbiI6IlNlY3RvciIsInJlZmVyZW5jZVNjaGVtYU5hbWUiOiJTZWN0b3IiLCJyaWdodEV4cHJlc3Npb25zIjpbeyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuUGFyYW1ldGVyRXhwcmVzc2lvbiIsImV4cHJlc3Npb25UeXBlIjoyLCJwYXJhbWV0ZXIiOnsiY2xhc3NOYW1lIjoiVGVycmFzb2Z0LlBhcmFtZXRlciIsImRhdGFWYWx1ZVR5cGUiOjEwLCJ2YWx1ZSI6eyJOYW1lIjoiQ1IgUHJpdmF0ZSIsIklkIjoiYzgzMjIwYTUtZDQ1Yy00ZjE3LWJjYmYtZDhjYzQyNmU5ZjA5IiwidmFsdWUiOiJjODMyMjBhNS1kNDVjLTRmMTctYmNiZi1kOGNjNDI2ZTlmMDkiLCJkaXNwbGF5VmFsdWUiOiJDUiBQcml2YXRlIn19fV19fSwibG9naWNhbE9wZXJhdGlvbiI6MCwiaXNFbmFibGVkIjp0cnVlLCJmaWx0ZXJUeXBlIjo2LCJyb290U2NoZW1hTmFtZSI6IkNvbnRyYWN0Iiwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "f6dbc0a5-3b23-4b04-89df-5fa7fbe590f5"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "f81b74d3-748b-4828-b043-2399b21ab4ad"
+        },
+        {
+          "SchemaColumnUId": "4d5be702-fa8a-4b6b-97d0-f666b99f108e",
+          "Value": "eyJjbGFzc05hbWUiOiJUZXJyYXNvZnQuRmlsdGVyR3JvdXAiLCJpdGVtcyI6e30sImxvZ2ljYWxPcGVyYXRpb24iOjAsImlzRW5hYmxlZCI6dHJ1ZSwiZmlsdGVyVHlwZSI6Niwia2V5IjoiIn0="
+        },
+        {
+          "SchemaColumnUId": "527b9e4e-7dbf-4721-a112-72b423b3365a",
+          "Value": "e7bc7208-00f5-4144-acb8-5948ba94cb95",
+          "DisplayValue": "Contracts by sector"
+        },
+        {
+          "SchemaColumnUId": "7194c633-a5a9-48cf-a96c-d8b548878b2f",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "e44c8807-bc0e-4415-b41c-2272c8fbdf42",
+          "Value": "65ca0946-0084-4874-b117-c13199af3b95",
+          "DisplayValue": "Dynamic"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1341b10f-4262-40b9-a46b-09fb9d61a26b",
+    "Name": "MedicineInsuranceInFolder",
+    "ModifiedOnUtc": "\/Date(1660744771000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "MedicineInsurance in Folder",
+    "DependsOn": []
+  }
+}

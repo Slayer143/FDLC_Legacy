@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ClearAllBtnTpl.Value" Value="Clear all ({0})" />
+			<Item Name="LocalizableStrings.SelectAllBtnTpl.Value" Value="Select all ({0})" />
+		</Items>
+	</Group>
+</Resources>

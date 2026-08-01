@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "d38dd28c-04e3-4809-93b7-4f24dad60c1c",
+    "Name": "ClientCheckDetail",
+    "ModifiedOnUtc": "\/Date(1657185222000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Client Check\""
+  }
+}

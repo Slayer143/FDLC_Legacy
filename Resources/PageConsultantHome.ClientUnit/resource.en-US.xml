@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Consultant homepage (Active)" />
+			<Item Name="LocalizableStrings.AccountCaption.Value" Value="Account" />
+			<Item Name="LocalizableStrings.AmmounPremium_Indicator_template.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.AmmounPremium_Indicator_title.Value" Value="Amount Premium" />
+			<Item Name="LocalizableStrings.AmmounPremium_IndicatorTemplate.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.AmmounPremium_IndicatorTitle.Value" Value="Amount Premium" />
+			<Item Name="LocalizableStrings.AmountACQ_Indicator_template.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.AmountACQ_Indicator_title.Value" Value="Amount ACQ" />
+			<Item Name="LocalizableStrings.AmountACQ_IndicatorTemplate.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.AmountACQ_IndicatorTitle.Value" Value="Amount ACQ" />
+			<Item Name="LocalizableStrings.AmountCOU_Indicator_template.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.AmountCOU_Indicator_title.Value" Value="Amount COU" />
+			<Item Name="LocalizableStrings.AmountCOU_IndicatorTemplate.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.AmountCOU_IndicatorTitle.Value" Value="Amount COU" />
+			<Item Name="LocalizableStrings.CalendarCaption.Value" Value="Calendar" />
+			<Item Name="LocalizableStrings.Claims_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.Claims_IndicatorTitle.Value" Value="Claims" />
+			<Item Name="LocalizableStrings.ClientCaption.Value" Value="Client" />
+			<Item Name="LocalizableStrings.ContactCaption.Value" Value="Contact" />
+			<Item Name="LocalizableStrings.ContractCaption.Value" Value="Contract" />
+			<Item Name="LocalizableStrings.MandateContractCaption.Value" Value="Mandate Contract" />
+			<Item Name="LocalizableStrings.MyEmailsCaption.Value" Value="My Emails" />
+			<Item Name="LocalizableStrings.MyMeetings_Indicator_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.MyMeetings_Indicator_title.Value" Value="My Meetings" />
+			<Item Name="LocalizableStrings.MyMeetings_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.MyMeetings_IndicatorTitle.Value" Value="My Meetings" />
+			<Item Name="LocalizableStrings.NewDocCaption.Value" Value="New Doc" />
+			<Item Name="LocalizableStrings.NewEmailCaption.Value" Value="New Email" />
+			<Item Name="LocalizableStrings.NewNameCaption.Value" Value="New Name" />
+			<Item Name="LocalizableStrings.NewSOG_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.NewSOG_IndicatorTitle.Value" Value="New SOG" />
+			<Item Name="LocalizableStrings.NewTaskCaption.Value" Value="New task" />
+			<Item Name="LocalizableStrings.NoteworthyEvents_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.NoteworthyEvents_IndicatorTitle.Value" Value="Feature Noteworthy Events" />
+			<Item Name="LocalizableStrings.OfferCaption.Value" Value="Offer" />
+			<Item Name="LocalizableStrings.OpportunitiesAmount_Indicator_template.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.OpportunitiesAmount_Indicator_title.Value" Value="Opportunities Amount" />
+			<Item Name="LocalizableStrings.OpportunitiesAmount_IndicatorTemplate.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.OpportunitiesAmount_IndicatorTitle.Value" Value="Opportunities Amount" />
+			<Item Name="LocalizableStrings.OpportunityCaption.Value" Value="Opportunity" />
+			<Item Name="LocalizableStrings.ProposalsAmount_Indicator_template.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.ProposalsAmount_Indicator_title.Value" Value="Proposals Amount" />
+			<Item Name="LocalizableStrings.ProposalsAmount_IndicatorTemplate.Value" Value="{0} ₣" />
+			<Item Name="LocalizableStrings.ProposalsAmount_IndicatorTitle.Value" Value="Proposals Amount" />
+			<Item Name="LocalizableStrings.QuantityAccounts_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityAccounts_IndicatorTitle.Value" Value="Account" />
+			<Item Name="LocalizableStrings.QuantityActivity_Indicator_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityActivity_Indicator_title.Value" Value="Activity" />
+			<Item Name="LocalizableStrings.QuantityActivity_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityActivity_IndicatorTitle.Value" Value="Activity" />
+			<Item Name="LocalizableStrings.QuantityClient_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityClient_IndicatorTitle.Value" Value="Client" />
+			<Item Name="LocalizableStrings.QuantityContact_Indicator_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityContact_Indicator_title.Value" Value="Contact" />
+			<Item Name="LocalizableStrings.QuantityContact_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityContact_IndicatorTitle.Value" Value="Contact" />
+			<Item Name="LocalizableStrings.QuantityContracts_Indicator_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityContracts_Indicator_title.Value" Value="Quantity of Contracts" />
+			<Item Name="LocalizableStrings.QuantityContracts_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityContracts_IndicatorTitle.Value" Value="Quantity of Contracts" />
+			<Item Name="LocalizableStrings.QuantityOpportunities_Indicator_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityOpportunities_Indicator_title.Value" Value="Quantity of Opportunities" />
+			<Item Name="LocalizableStrings.QuantityOpportunities_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityOpportunities_IndicatorTitle.Value" Value="Quantity of Opportunities" />
+			<Item Name="LocalizableStrings.QuantityProposals_Indicator_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityProposals_Indicator_title.Value" Value="Quantity of Proposals" />
+			<Item Name="LocalizableStrings.QuantityProposals_IndicatorTemplate.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.QuantityProposals_IndicatorTitle.Value" Value="Quantity of Proposals" />
+			<Item Name="LocalizableStrings.TodayEventsCaption.Value" Value="Today events" />
+			<Item Name="LocalizableStrings.TodayTasksCaption.Value" Value="Today tasks" />
+			<Item Name="LocalizableStrings.MenuItem_d1wu9ij_caption.Value" Value="New Meeting" />
+			<Item Name="LocalizableStrings.MenuItem_o1wldtg_caption.Value" Value="New Task" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a2740970-0661-4b0a-8d7e-1ab300c9197e",
+    "Name": "MeetingSubtype",
+    "ModifiedOnUtc": "\/Date(1670380895000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meeting Subtype",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileOrderProductRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.primaryColumnSetOrderProduct_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionOrderProduct_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

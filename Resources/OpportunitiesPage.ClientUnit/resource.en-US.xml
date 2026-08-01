@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Opportunities&quot;" />
+			<Item Name="Images.bb6cef4b-271a-5673-d639-2763bdbc510c.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALDAAACwwBP0AiyAAAAAd0SU1FB90FGhEkEROMlckAAAMhSURBVDhPnZNZSJRRFMfv9+lszYzf52huow0JaepDZiXlSuqDBIKESAY9tBEUEgQplaFGRQhpaS65YQ+5lZkLo+YypaWViVuY5bxkgk1I9eKDkJ7OmWZp0jYffjP33Hvu//7Pvedj8JLnEB5xRqSIAlEjIqJB3C3QmOZUCOVQrhNCezkAYAQJ0gQtUMIGxAVxQ7wRX0RngcZeCK3RgSQqQWgvmTKLWgVpQY6QGLnRIv7IViTYQiCyGfFBrKK0hyqzuSRBqzsl4oqQM/+ZnqiM150JTZMdsc0TyFh7VNNQnX/jk2qXTFwnp1Q+VWQt3SZIJ8gQuhs62c9k0EaM6vctmqby4GN/IMwbdGB8KIe6PHF2slEWsdhvLp/ulEzY73INQSp307h+b/3c+BUAYwqsvGAw2SCF8lzh66MSWepsGx+Cgn6YR4fTnlWCFNgcznRtS3zVFr+8slAHGIOxWQIVucJS/TV5+tNKPuJ9Gx/0N4cU0CTdhzjSntBjmi4EmIqElSEG+lLNcssNZXZPMR89Wc+Hfu4xP5YnIlj22F/aImjtQflYW0zqu8F0AFMRwHNsq2cMFjoVMHFfB/11O6G7Sgett1wHxxqUAZhPFVFlq17Z3IemXlHeV+X6prXYCwzV7jDXLgUYQNHHDOYfOIE+XwHFF1xqDbcl2oVuc3tRy1jdOQiavxR9kVKouayOPX1QuqU8W5020poAyx9KYPouPkiO+C3/rDr74lFOW3CGc+u4ydHdOYrZBPGHguPJnGRXMHMJD2EeA/fiuj69LYPh2gAoyRK/5JxUpqXEc76Hkzj3rCOcavjOamdWbAPc4JS4h5O1VESEjer3w1BTMhSeE4ynDigidwQxz6RoTkSH8r5Szn5nv4gRDkH2MY4faNhdMdpxCAoyhd64cKm/z0amidnOqaiChqvcj9f8jRjhEHTXhHp3lmmWCs8LhX5evJegYqLWgyliw8yu/ihkxSFoL9HkVF4STzDGXBE1IkXMDfuv2AeMcdczhCD8VyFKREJzPyf/C/YBOkHIkQxxRv5bjLAPUABxQkh4XWLEmpPrB9h3Ry5SZUGZEHsAAAAASUVORK5CYII=" />
+			<Item Name="LocalizableStrings.ActivityDetailV2ac395363DetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.ActivityDetailV2eeb2d37dDetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.ConfidenceLevelCaption.Value" Value="Confidence Level" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailV2DetailCaptionOnPage.Value" Value="Noteworhy Events" />
+			<Item Name="LocalizableStrings.ContractDetailV2ef407373DetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.DaysAtStageCaption.Value" Value="Days at current stage:" />
+			<Item Name="LocalizableStrings.DelayedOpportunitiesTabLabelTabCaption.Value" Value="Delayed Opportunities" />
+			<Item Name="LocalizableStrings.AccountOldIdCaption.Value" Value="Account Old Id" />
+			<Item Name="LocalizableStrings.AccountOwnerCaption.Value" Value="Account Owner" />
+			<Item Name="LocalizableStrings.AccountPrimaryContactCaption.Value" Value="Account Primary Contact" />
+			<Item Name="LocalizableStrings.AccountStatusCaption.Value" Value="Account Status" />
+			<Item Name="LocalizableStrings.AccountTypeCaption.Value" Value="Account Type" />
+			<Item Name="LocalizableStrings.ContractDetailDetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.ContractDetailV1d2f8baa0DetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.ContractDetailV1DetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.DaysAtStageCaption.Value" Value="Days at current stage:" />
+			<Item Name="LocalizableStrings.DelayedOpportunitiesDetailDetailCaptionOnPage.Value" Value="Delayed Opportunities" />
+			<Item Name="LocalizableStrings.EventsDetail0d0e28b1DetailCaptionOnPage.Value" Value="Events" />
+			<Item Name="LocalizableStrings.EventsDetailDetailCaptionOnPage.Value" Value="Events" />
+			<Item Name="LocalizableStrings.InvoicesDetail064fd521DetailCaptionOnPage.Value" Value="Invoices" />
+			<Item Name="LocalizableStrings.InvoicesDetailDetailCaptionOnPage.Value" Value="Invoices" />
+			<Item Name="LocalizableStrings.MeetingsDetailbc3d946eDetailCaptionOnPage.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.MeetingsDetaild26b3daaDetailCaptionOnPage.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.OpportunitiesDetaild8a8ed9eDetailCaptionOnPage.Value" Value="Similar Cases" />
+			<Item Name="LocalizableStrings.OpportunitiesDetailDetailCaptionOnPage.Value" Value="Similar Cases" />
+			<Item Name="LocalizableStrings.OpportunitiesDetaile7d530a5DetailCaptionOnPage.Value" Value="Opportunities by Client" />
+			<Item Name="LocalizableStrings.OpportunityInStageDetailCaptionOnPage.Value" Value="Stage" />
+			<Item Name="LocalizableStrings.OrdersDetail3db7cfa7DetailCaptionOnPage.Value" Value="Orders Ready" />
+			<Item Name="LocalizableStrings.OrdersDetail50f79301DetailCaptionOnPage.Value" Value="Orders" />
+			<Item Name="LocalizableStrings.OrdersDetailc9d96917DetailCaptionOnPage.Value" Value="Orders Ready" />
+			<Item Name="LocalizableStrings.OrdersDetailDetailCaptionOnPage.Value" Value="Orders" />
+			<Item Name="LocalizableStrings.OrdersReadyDetailCaptionOnPage.Value" Value="Orders Ready" />
+			<Item Name="LocalizableStrings.ProductsDetail48b8b0abDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProposalDetail48192ae4DetailCaptionOnPage.Value" Value="Proposals" />
+			<Item Name="LocalizableStrings.ProposalDetail59277e4eDetailCaptionOnPage.Value" Value="Proposals Lost" />
+			<Item Name="LocalizableStrings.ProposalDetail59f331a3DetailCaptionOnPage.Value" Value="Proposals Win" />
+			<Item Name="LocalizableStrings.ProposalDetail677eec1fDetailCaptionOnPage.Value" Value="Proposals Ready" />
+			<Item Name="LocalizableStrings.ProposalDetailf3dd8decDetailCaptionOnPage.Value" Value="Proposals" />
+			<Item Name="LocalizableStrings.ProposalLostDetail21bca0b1DetailCaptionOnPage.Value" Value="Proposal Lost" />
+			<Item Name="LocalizableStrings.ProposalReadyDetail11131fadDetailCaptionOnPage.Value" Value="Proposal Ready" />
+			<Item Name="LocalizableStrings.ProposalWinDetailfa7c92d6DetailCaptionOnPage.Value" Value="Proposal Win" />
+			<Item Name="LocalizableStrings.PlansDetailbd30dbddDetailCaptionOnPage.Value" Value="Plans" />
+			<Item Name="LocalizableStrings.PlansDetailbe301128DetailCaptionOnPage.Value" Value="Plans" />
+			<Item Name="LocalizableStrings.SimilarOpportunitiesDetailDetailCaptionOnPage.Value" Value="Similar cases" />
+			<Item Name="LocalizableStrings.KnowledgeBaseInCaseDetaild7eccbd8DetailCaptionOnPage.Value" Value="Consulting Materials" />
+			<Item Name="LocalizableStrings.MetricCaption0.Value" Value="Predictive probability" />
+			<Item Name="LocalizableStrings.MetricCaption1.Value" Value="Days in funnel" />
+			<Item Name="LocalizableStrings.OpportunityCompetitorDetailV20b1cd9fdDetailCaptionOnPage.Value" Value="Competitors" />
+			<Item Name="LocalizableStrings.ProbabilityCaption.Value" Value="probality" />
+			<Item Name="LocalizableStrings.ProbabilityMetricHint.Value" Value="You can change the probability in the \&quot;Probability, %\&quot; field on the \&quot;Opportunity details\&quot; tab" />
+			<Item Name="LocalizableStrings.Schema0e1d3129Detail54a8f158DetailCaptionOnPage.Value" Value="Action Plans" />
+			<Item Name="LocalizableStrings.Schema21a91c4dDetailcdce3ed3DetailCaptionOnPage.Value" Value="Gifts" />
+			<Item Name="LocalizableStrings.Schema44d8356cDetail43b74e79DetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.Tab152b2076TabLabelTabCaption.Value" Value="Sales Path" />
+			<Item Name="LocalizableStrings.Tab42f5812fTabLabelTabCaption.Value" Value="History" />
+			<Item Name="LocalizableStrings.Tab464d7aefTabLabelTabCaption.Value" Value="System Information" />
+			<Item Name="LocalizableStrings.Tab66f4dea9TabLabelTabCaption.Value" Value="Activities " />
+			<Item Name="LocalizableStrings.Tab80a72685TabLabelTabCaption.Value" Value="Tactics and Competitors" />
+			<Item Name="LocalizableStrings.Tab99e8a5b3TabLabelGroup248dd653GroupCaption.Value" Value="ANUM" />
+			<Item Name="LocalizableStrings.Tab99e8a5b3TabLabelGroupb75af071GroupCaption.Value" Value="GPCTBA" />
+			<Item Name="LocalizableStrings.Tab99e8a5b3TabLabelGroupe09d9440GroupCaption.Value" Value="BANT" />
+			<Item Name="LocalizableStrings.Tab99e8a5b3TabLabelTabCaption.Value" Value="Leads Info" />
+			<Item Name="LocalizableStrings.Tabc46a8d72TabLabelGroup022a76afGroupCaption.Value" Value="Contact/Client" />
+			<Item Name="LocalizableStrings.Tabc46a8d72TabLabelGroup3722d662GroupCaption.Value" Value="Description" />
+			<Item Name="LocalizableStrings.Tabc46a8d72TabLabelGroupa3e38567GroupCaption.Value" Value="Bussines" />
+			<Item Name="LocalizableStrings.Tabc46a8d72TabLabelTabCaption.Value" Value="Main information" />
+			<Item Name="LocalizableStrings.Tabc77434eeTabLabelTabCaption.Value" Value="Discription" />
+			<Item Name="LocalizableStrings.Tabdbe06d62TabLabelTabCaption.Value" Value="Tactics" />
+			<Item Name="LocalizableStrings.Tabf19ef915TabLabelGroup6f5bd45eGroupCaption.Value" Value="Description" />
+			<Item Name="LocalizableStrings.Tabf19ef915TabLabelGroupd095784cGroupCaption.Value" Value="Reason" />
+			<Item Name="LocalizableStrings.Tabf19ef915TabLabelTabCaption.Value" Value="Opportunity details" />
+		</Items>
+	</Group>
+</Resources>

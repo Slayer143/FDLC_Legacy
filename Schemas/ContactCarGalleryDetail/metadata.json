@@ -1,0 +1,17 @@
+= MetaData.Schema.UId "3759fa1a-eff1-4e25-932e-96a9b48cca84"
+= MetaData.Schema.A2 "ContactCarGalleryDetail"
+= MetaData.Schema.B2.["f3a869ba-8ef6-77e5-b220-04ff9dad025b"].A4 "3759fa1a-eff1-4e25-932e-96a9b48cca84"
+= MetaData.Schema.B2.["f3a869ba-8ef6-77e5-b220-04ff9dad025b"].A5 "a7525e98-f081-4e4a-b577-416c48000ef2"
+= MetaData.Schema.B2.["8f7c31a4-b656-47c9-a503-a72d0b3dd077"].A4 "3759fa1a-eff1-4e25-932e-96a9b48cca84"
+= MetaData.Schema.B2.["8f7c31a4-b656-47c9-a503-a72d0b3dd077"].A5 "a7525e98-f081-4e4a-b577-416c48000ef2"
+= MetaData.Schema.B2.["b68b7b81-c292-4317-55c0-0264b7966191"].A4 "3759fa1a-eff1-4e25-932e-96a9b48cca84"
+= MetaData.Schema.B2.["b68b7b81-c292-4317-55c0-0264b7966191"].A5 "a7525e98-f081-4e4a-b577-416c48000ef2"
+= MetaData.Schema.B2.["0cebe889-3591-4888-ba5d-cd61856f7e0f"].A4 "3759fa1a-eff1-4e25-932e-96a9b48cca84"
+= MetaData.Schema.B2.["0cebe889-3591-4888-ba5d-cd61856f7e0f"].A5 "a7525e98-f081-4e4a-b577-416c48000ef2"
+= MetaData.Schema.B2.["55755de1-108b-b2c9-2466-38b752f4acb2"].A4 "3759fa1a-eff1-4e25-932e-96a9b48cca84"
+= MetaData.Schema.B2.["55755de1-108b-b2c9-2466-38b752f4acb2"].A5 "a7525e98-f081-4e4a-b577-416c48000ef2"
+~ MetaData.Schema.B2 ["f3a869ba-8ef6-77e5-b220-04ff9dad025b","8f7c31a4-b656-47c9-a503-a72d0b3dd077","b68b7b81-c292-4317-55c0-0264b7966191","0cebe889-3591-4888-ba5d-cd61856f7e0f","55755de1-108b-b2c9-2466-38b752f4acb2"]
+= MetaData.Schema.HD1 "f50b619e-a12e-4a23-9589-c52f18a2f479"
+- MetaData.Schema.B7
+- MetaData.Schema.HD12
++ MetaData.Schema.B7 false

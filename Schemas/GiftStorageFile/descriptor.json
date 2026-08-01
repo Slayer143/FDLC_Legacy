@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4b259244-56db-4d45-af35-472e2e1dfa5f",
+    "Name": "GiftStorageFile",
+    "ModifiedOnUtc": "\/Date(1664822220000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gift Storage attachment",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4c4e28ac-40f7-4156-9f81-e422fe140873",
+    "Name": "Plans",
+    "ModifiedOnUtc": "\/Date(1673936795000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Plans",
+    "DependsOn": []
+  }
+}

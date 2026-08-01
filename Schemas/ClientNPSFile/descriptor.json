@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "77289335-f45e-4fce-a72d-7e3593af9edd",
+    "Name": "ClientNPSFile",
+    "ModifiedOnUtc": "\/Date(1673424855000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client NPS attachment",
+    "DependsOn": []
+  }
+}

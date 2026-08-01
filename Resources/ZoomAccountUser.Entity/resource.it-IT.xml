@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Utente dell'Aziende Zoom" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.CreatedAt.Caption" Value="Creato a" />
+			<Item Name="Columns.Department.Caption" Value="Dipartimento" />
+			<Item Name="Columns.Email.Caption" Value="E-mail" />
+			<Item Name="Columns.FirstName.Caption" Value="Nome di battesimo" />
+			<Item Name="Columns.LastClientVersion.Caption" Value="Ultima versione client" />
+			<Item Name="Columns.LastLoginTime.Caption" Value="Ultimo accesso" />
+			<Item Name="Columns.LastName.Caption" Value="Cognome" />
+			<Item Name="Columns.PMI.Caption" Value="PMI" />
+			<Item Name="Columns.RowHash.Caption" Value="Riga Hash" />
+			<Item Name="Columns.TimeZone.Caption" Value="Fuso orario" />
+			<Item Name="Columns.Type.Caption" Value="Tipo" />
+			<Item Name="Columns.Verified.Caption" Value="Verificato" />
+			<Item Name="Columns.ZoomAccount.Caption" Value="Conto Zoom" />
+		</Items>
+	</Group>
+</Resources>

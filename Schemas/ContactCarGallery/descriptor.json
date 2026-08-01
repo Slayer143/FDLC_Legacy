@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ce7cb405-f1d1-4fc0-9833-5e7e0c2d339b",
+    "Name": "ContactCarGallery",
+    "ModifiedOnUtc": "\/Date(1669366147000)\/",
+    "Parent": {
+      "UId": "82ee2c8a-e168-42a0-b730-a519710be11e",
+      "Name": "GalleryImage"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Car Gallery"
+  }
+}

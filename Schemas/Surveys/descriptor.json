@@ -1,0 +1,15 @@
+﻿{
+  "Descriptor": {
+    "UId": "11712719-38a4-4207-86d3-808bf4908415",
+    "Name": "Surveys",
+    "ModifiedOnUtc": "\/Date(1680619327000)\/",
+    "Parent": {
+      "UId": "621e5147-a44b-4480-8a6f-7018b181631d",
+      "Name": "Surveys"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Surveys",
+    "DependsOn": []
+  }
+}

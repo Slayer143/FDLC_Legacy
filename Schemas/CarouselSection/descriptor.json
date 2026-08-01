@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6f63ed9d-2418-476d-ac11-e245709170e8",
+    "Name": "CarouselSection",
+    "ModifiedOnUtc": "\/Date(1679491978000)\/",
+    "Parent": {
+      "UId": "c09d7512-4fb9-4dfc-ade8-d5df9c75bcef",
+      "Name": "CarouselSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Posts\""
+  }
+}

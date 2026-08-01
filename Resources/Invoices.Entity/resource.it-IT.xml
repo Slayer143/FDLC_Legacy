@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Invoices" />
+			<Item Name="Columns.For.Caption" Value="Per" />
+			<Item Name="Columns.InvoiceNr.Caption" Value="fattura nr." />
+			<Item Name="Columns.KVK.Caption" Value="KVK" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.PaidOn.Caption" Value="Pagato" />
+			<Item Name="Columns.PaymentTerms.Caption" Value="Termini di pagamento" />
+			<Item Name="Columns.RemindOn.Caption" Value="Ricordamelo il" />
+			<Item Name="Columns.ReverseCharge.Caption" Value="Carica inversa" />
+			<Item Name="Columns.Subtotal.Caption" Value="Subtotale, €" />
+			<Item Name="Columns.Vat.Caption" Value="IVA, €" />
+			<Item Name="Columns.VATID.Caption" Value="partita Iva" />
+		</Items>
+	</Group>
+</Resources>

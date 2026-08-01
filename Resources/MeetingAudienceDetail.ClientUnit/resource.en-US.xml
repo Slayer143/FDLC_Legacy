@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MeetingAudienceDetail" />
+			<Item Name="LocalizableStrings.AddContactButtonCaption.Value" Value="Add Contact" />
+			<Item Name="LocalizableStrings.AddGroupOfContactButtonCaption.Value" Value="Add Group of Contact" />
+			<Item Name="LocalizableStrings.AddNewContactButtonCaption.Value" Value="Add New Contact" />
+		</Items>
+	</Group>
+</Resources>

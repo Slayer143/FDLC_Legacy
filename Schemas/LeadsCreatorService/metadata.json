@@ -1,0 +1,87 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+      "A2": "LeadsCreatorService",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "8acff479-8f79-aca7-da2a-27344c802a60",
+          "A2": "LeadCommentariesMask",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "3893b84a-2598-a7a8-b472-78bebcec9a36",
+          "A2": "SuccessResponse",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "d184aa7f-5839-a5e1-a651-85b2a49fec7e",
+          "A2": "ErrorResponse",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "cea0ef11-327b-e325-c262-51da3d5a69f7",
+          "A2": "EventAudienceNotFoundErrorResponse",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "39d18517-e6f0-e445-67ac-7ced33c8358b",
+          "A2": "ContactNotFoundErrorResponse",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "8ba91e9d-e39f-0f53-4da2-6089ef5be013",
+          "A2": "LeadEventParticipantMask",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "a92acd75-fdc5-d72c-a881-55e5a53a838b",
+          "A2": "NoIdsProvidedResponse",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "115feb46-0e96-a7ef-87a1-f4d5cc65a210",
+          "A2": "NoIdProvidedResponse",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "0934f7a3-16f3-742d-433f-eb9df500c38e",
+          "A2": "LeadMeetingParticipantMask",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "77ee3b4d-0a4a-fa73-e386-8539c2e8b598",
+          "A2": "MeetingAudienceNotFoundErrorResponse",
+          "A3": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A4": "2437d9d1-9d8e-4360-af9f-e12b268ccb70",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Modifica pagina: &quot;Reclami&quot;" />
+			<Item Name="LocalizableStrings.AdditionalMaterialsTabLabelTabCaption.Value" Value="Materiali aggiuntivi" />
+			<Item Name="LocalizableStrings.ContractDetailV1a8fc13f8DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.Tab5b7408deTabLabelGroup1e363477GroupCaption.Value" Value="Risoluzione interna" />
+			<Item Name="LocalizableStrings.Tab5b7408deTabLabelGroupfe2085b6GroupCaption.Value" Value="Descrizione della situazione" />
+			<Item Name="LocalizableStrings.Tab5b7408deTabLabelTabCaption.Value" Value="Informazioni generali" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b72d8700-f30b-4d51-8643-3aca0dc42ce5",
+    "Name": "CampaignsSection",
+    "ModifiedOnUtc": "\/Date(1676438393000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Campaigns\""
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bd786416-1042-4220-8ff4-2d263d8bb1c8",
+    "Name": "FacebookLeadSection",
+    "ModifiedOnUtc": "\/Date(1663582035000)\/",
+    "Parent": {
+      "UId": "9df0ad4b-2fe9-40d0-9eaf-d997e190e6b7",
+      "Name": "FacebookLeadSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Facebook Leads\""
+  }
+}

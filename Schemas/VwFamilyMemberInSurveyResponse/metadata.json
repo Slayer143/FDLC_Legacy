@@ -1,0 +1,120 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "EntitySchemaManager",
+      "UId": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+      "A2": "VwFamilyMemberInSurveyResponse",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "EG1": {
+        "UId": "83427507-e090-4914-91bb-722db30eea39",
+        "A2": "Entity_556562dEventsProcess",
+        "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+        "B1": [],
+        "B2": [],
+        "B3": [],
+        "B8": "8.0.4.1870",
+        "FJ1": [],
+        "IJ3": false,
+        "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+        "BK15": [],
+        "BK37": {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+          "A2": "NotificationCaption",
+          "A3": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+          "A4": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+          "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+          "L8": {
+            "GS1": 3,
+            "GS2": "[#[PropertyValue:Caption]#]"
+          }
+        },
+        "BK1": "FFFFFFFF",
+        "BK2": "FFBBBBBB",
+        "BK3": [],
+        "BK5": [],
+        "BK4": [],
+        "BK9": [],
+        "BK10": true,
+        "BK34": "null",
+        "Labels": [],
+        "BK24": [],
+        "JC1": []
+      },
+      "D10": true,
+      "D8": "1b56b061-4e91-4974-9038-df8340e534f2",
+      "D29": "null",
+      "D30": "null",
+      "D31": "null",
+      "D3": "2a92d127-2dc1-e40b-3609-19e64c906b4d",
+      "D2": [
+        {
+          "UId": "95b188ee-3967-0337-44bb-117f66083880",
+          "A2": "Family",
+          "A3": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A4": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "f91c97da-76d7-49ab-bf1c-aaa6b4584747",
+          "E6": true,
+          "E17": "FamilyId",
+          "E18": "FamilyTitle"
+        },
+        {
+          "UId": "a60c787c-f966-0de5-419e-3fc5e838f8c0",
+          "A2": "FamilyMember",
+          "A3": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A4": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "34e8c3c5-3eb3-4cef-b386-b7dc032dea44",
+          "E6": true,
+          "E17": "FamilyMemberId",
+          "E18": "FamilyMemberName"
+        },
+        {
+          "UId": "338cdb45-342a-ace8-f48b-4afb1da8754c",
+          "A2": "Contact",
+          "A3": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A4": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+          "E6": true,
+          "E17": "ContactId",
+          "E18": "ContactName"
+        },
+        {
+          "UId": "45a40dd3-f214-c031-de97-9a5f44c128e0",
+          "A2": "Response",
+          "A3": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A4": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "272b27b8-f1ab-4ea3-af55-74ca5608b927",
+          "E6": true,
+          "E17": "ResponseId",
+          "E18": "ResponseResponseId"
+        },
+        {
+          "UId": "2a92d127-2dc1-e40b-3609-19e64c906b4d",
+          "A2": "Id",
+          "A3": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A4": "d10885c5-ba3f-4372-bbd2-d51d0ea02a2a",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "23018567-a13c-4320-8687-fd6f9e3699bd"
+        }
+      ],
+      "D6": [],
+      "D20": {
+        "A2": "VwFamilyMemberInSurveyResponseEvents"
+      },
+      "D35": {}
+    }
+  }
+}

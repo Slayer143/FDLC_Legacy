@@ -1,0 +1,47 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e0adf71a-a600-4a77-bbcf-29bc19656ae4"
+        },
+        {
+          "SchemaColumnUId": "09ad639a-d97b-457f-89a6-7a173badefb5",
+          "Value": false
+        },
+        {
+          "SchemaColumnUId": "28c4f9c4-259b-4e3d-b174-fc03b0ec3b1b",
+          "Value": true
+        },
+        {
+          "SchemaColumnUId": "46e3c8e9-74e4-4da6-af3f-06ec44c5dc73",
+          "Value": "e0adf71a-a600-4a77-bbcf-29bc19656ae4",
+          "DisplayValue": "Family main contact`s family member"
+        },
+        {
+          "SchemaColumnUId": "60278f83-fc0f-4bbf-8609-bf5e2705e222",
+          "Value": "56d730bf-27f5-42d9-83df-183df2ec06a1",
+          "DisplayValue": "Formal"
+        },
+        {
+          "SchemaColumnUId": "6838568d-88cd-402c-bddf-c798342238f0",
+          "Value": false
+        },
+        {
+          "SchemaColumnUId": "a4671b71-f200-4c14-b7fa-2cb2fe5492b4",
+          "Value": false
+        },
+        {
+          "SchemaColumnUId": "a5ae7770-8661-4a18-a8e9-51367653dded",
+          "Value": "0048f78f-4a26-4fa0-806b-dce39965e551",
+          "DisplayValue": "Direct connection"
+        },
+        {
+          "SchemaColumnUId": "f4e69913-fe63-4238-bf3c-1107f516ed75",
+          "Value": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Prossimi eventi del caso" />
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+			<Item Name="Stages.Stage3.Caption" Value="In data odierna" />
+			<Item Name="Stages.Stage4.Caption" Value="Sono passati 3 giorni" />
+			<Item Name="Stages.Stage6.Caption" Value="Chiuso" />
+		</Items>
+	</Group>
+</Resources>

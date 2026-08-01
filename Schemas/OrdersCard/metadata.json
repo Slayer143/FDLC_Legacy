@@ -1,0 +1,100 @@
+= MetaData.Schema.UId "136a0042-833f-4b3e-9ed8-5ded6f936f87"
+= MetaData.Schema.A2 "OrdersCard"
+= MetaData.Schema.A5 "d7fc07a9-cd3a-4584-b1ba-d425169e0db2"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.4.1870"
+= MetaData.Schema.EG1.UId "cd135a7b-42ad-402b-8723-3290b275d1ce"
+= MetaData.Schema.EG1.A2 "OrdersCardEventsProcess"
+= MetaData.Schema.EG1.A5 "d7fc07a9-cd3a-4584-b1ba-d425169e0db2"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.4.1870"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D4 "cb9d7287-3725-41f5-90c5-fe9a76f7f7e5"
++ MetaData.Schema.D2 {
+  "UId": "cb9d7287-3725-41f5-90c5-fe9a76f7f7e5",
+  "A2": "Name",
+  "A3": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A4": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "d82a99a2-00f0-42d9-bd43-77697e0e84ac",
+  "A2": "LoyaltyCard",
+  "A3": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A4": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "5e8c48b1-69b5-4002-925a-f1dbf7ef05ab",
+  "E2": 1,
+  "E5": false,
+  "E9": true,
+  "E17": "LoyaltyCardId",
+  "E18": "LoyaltyCardName"
+}
++ MetaData.Schema.D2 {
+  "UId": "bde2c7d1-2cb1-42cf-b8d2-1e1f4b27c2ef",
+  "A2": "Client",
+  "A3": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A4": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "17e77b14-0f41-4c9c-aa93-d3e14e3c5c28",
+  "E6": true,
+  "E17": "ClientId",
+  "E18": "ClientName"
+}
++ MetaData.Schema.D2 {
+  "UId": "c20f2b07-be4b-4442-b7e3-df079e9e3649",
+  "A2": "Price",
+  "A3": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A4": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "991cbaf9-4ec6-4f08-b7e1-59debc59eea4",
+  "A2": "Product",
+  "A3": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A4": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "89110a37-bc8a-4561-b937-88d21a4d177e",
+  "E6": true,
+  "E17": "ProductId",
+  "E18": "ProductName"
+}
++ MetaData.Schema.D2 {
+  "UId": "cb82a7e0-bcb4-4bed-b4b6-d152eaaa5a16",
+  "A2": "Order",
+  "A3": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A4": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+  "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "ac4505de-3d62-45bc-a420-e4f6a79299cf",
+  "E6": true,
+  "E17": "OrderId",
+  "E18": "OrderName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","cb9d7287-3725-41f5-90c5-fe9a76f7f7e5","d82a99a2-00f0-42d9-bd43-77697e0e84ac","bde2c7d1-2cb1-42cf-b8d2-1e1f4b27c2ef","c20f2b07-be4b-4442-b7e3-df079e9e3649","991cbaf9-4ec6-4f08-b7e1-59debc59eea4","cb82a7e0-bcb4-4bed-b4b6-d152eaaa5a16"]
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

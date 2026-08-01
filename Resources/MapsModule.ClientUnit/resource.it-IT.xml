@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Images.0054553d-b80b-e63e-71dc-2957ebe0d505.Caption" Value="MarkerIcon2x" />
+			<Item Name="Images.0b903512-94ae-58a8-ee30-73c93feaf830.Caption" Value="MarkerShadow" />
+			<Item Name="Images.0c52d02c-950a-af2f-35e5-e0ab183c5534.Caption" Value="Icona dell'indicatore rosso" />
+			<Item Name="Images.0f988b82-f89d-3332-1993-2e2109665925.Caption" Value="Immagine 1" />
+			<Item Name="Images.10e49925-9563-3efa-b625-bc59a19df7c8.Caption" Value="Chiudere" />
+			<Item Name="Images.11c096bb-244c-d9fb-28d4-049a71ad9630.Caption" Value="Icona pennarello blu" />
+			<Item Name="Images.13df3c31-2fb5-33f1-9284-0ffbf0217895.Caption" Value="Immagine 1" />
+			<Item Name="Images.187947a7-7703-f164-7d57-adee3361f942.Caption" Value="BlueMarkerIconShadow" />
+			<Item Name="Images.296ec1d4-9985-2444-91a5-e3e28fbe39c0.Caption" Value="Immagine 1" />
+			<Item Name="Images.4306857a-ac8b-9b6b-78b2-e69a0096d71b.Caption" Value="Immagine 1" />
+			<Item Name="Images.57a315e3-0783-3f76-4312-4c525986a942.Caption" Value="Immagine 1" />
+			<Item Name="Images.606638f5-c102-be2f-7297-420f51d807b9.Caption" Value="Immagine 1" />
+			<Item Name="Images.63e18910-0ada-f4e1-9028-ee6592dfd382.Caption" Value="Immagine 1" />
+			<Item Name="Images.75b39687-0b31-c3fd-0acc-9398ea1976aa.Caption" Value="Immagine 1" />
+			<Item Name="Images.7f207306-0752-5827-221e-47895bf7eafc.Caption" Value="Immagine 1" />
+			<Item Name="Images.943296c1-e95b-0212-5b7a-353b6e86088e.Caption" Value="Immagine 1" />
+			<Item Name="Images.beda8ca8-c023-4f6e-df79-210b7c39a367.Caption" Value="Immagine 1" />
+			<Item Name="Images.c697e238-73f4-c20f-e4c6-43a16ea21025.Caption" Value="Immagine 1" />
+			<Item Name="Images.caa4daef-f567-4850-73dd-e14197f64413.Caption" Value="Immagine 1" />
+			<Item Name="Images.e7663264-185e-b4e1-519e-d891cb590380.Caption" Value="Immagine 1" />
+			<Item Name="Images.efff8324-918f-dc20-b33c-5353fb77d1de.Caption" Value="MarkerIcona" />
+			<Item Name="LocalizableStrings.AddressesFoundFull.Value" Value="Tutti gli indirizzi trovati" />
+			<Item Name="LocalizableStrings.AddressesNotFound.Value" Value="Impossibile trovare gli indirizzi selezionati a causa dell'errore del servizio di mappatura web" />
+			<Item Name="LocalizableStrings.CloseMapButtonHint.Value" Value="Chiudi mappa" />
+			<Item Name="LocalizableStrings.DataWithoutAddresses.Value" Value="Gli indirizzi non sono specificati per i record selezionati" />
+			<Item Name="LocalizableStrings.defaultPosition.Value" Value="Posizione attuale" />
+			<Item Name="LocalizableStrings.getRouteError.Value" Value="Impossibile stabilire il percorso." />
+			<Item Name="LocalizableStrings.GettingCoordinate.Value" Value="Si prega di attendere, le coordinate dell'Aziende sono in corso di ricezione" />
+		</Items>
+	</Group>
+</Resources>

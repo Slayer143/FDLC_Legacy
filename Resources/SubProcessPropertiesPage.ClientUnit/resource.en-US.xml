@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="This element executes a selected process as part of the current process and  inherits all parameters of the process that you select for it. Read more..." />
+		</Items>
+	</Group>
+</Resources>

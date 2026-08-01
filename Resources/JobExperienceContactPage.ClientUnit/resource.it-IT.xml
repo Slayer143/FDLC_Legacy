@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Job History&quot;" />
+			<Item Name="LocalizableStrings.ChangesHistoryTabCaption.Value" Value="Storia dei cambiamenti" />
+			<Item Name="LocalizableStrings.EmploymentInfoTabLabelTabCaption.Value" Value="Informazioni sull'occupazione" />
+		</Items>
+	</Group>
+</Resources>

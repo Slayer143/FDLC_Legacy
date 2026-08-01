@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Карточка схемы: &quot;Calculation Car in Contract&quot;" />
+			<Item Name="LocalizableStrings.TabGeneralTabComprehensivePartialLabelGroupGroupCaption.Value" Value="Comprehensive Partial" />
+			<Item Name="LocalizableStrings.TabGeneralTabComprehensiveTotalLabelGroupGroupCaption.Value" Value="Comprehensive Total" />
+			<Item Name="LocalizableStrings.TabGeneralTabLabelGroup41445772GroupCaption.Value" Value="CR" />
+			<Item Name="LocalizableStrings.TabGeneralTabLabelTabCaption.Value" Value="Main Information" />
+			<Item Name="LocalizableStrings.TabGeneralTabObjectDescriptionLabelGroupGroupCaption.Value" Value="Object Description" />
+			<Item Name="LocalizableStrings.TabGeneralTabOccupantsLabelGroupGroupCaption.Value" Value="Occupants" />
+		</Items>
+	</Group>
+</Resources>

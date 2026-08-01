@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Opportunities" />
+			<Item Name="Columns.Name.Caption" Value="Название" />
+			<Item Name="Columns.Notes.Caption" Value="Заметки" />
+			<Item Name="Columns.OurStrengths.Caption" Value="Our strengths" />
+			<Item Name="Columns.OurWeaknesses.Caption" Value="Our weaknesses" />
+			<Item Name="Columns.SalesTactics.Caption" Value="Sales tactics" />
+			<Item Name="Columns.VerifiedOn.Caption" Value="Verified on" />
+		</Items>
+	</Group>
+</Resources>

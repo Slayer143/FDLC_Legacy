@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "39a6527d-e337-4264-accd-a7c0a0c046cc",
+    "Name": "JobExperienceContactFile",
+    "ModifiedOnUtc": "\/Date(1665670265000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Job Experience attachment",
+    "DependsOn": []
+  }
+}

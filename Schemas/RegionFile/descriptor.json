@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bbb926c3-a736-4d65-805c-db2b013844bc",
+    "Name": "RegionFile",
+    "ModifiedOnUtc": "\/Date(1660742350000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Regions attachment",
+    "DependsOn": []
+  }
+}

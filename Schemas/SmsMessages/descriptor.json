@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d9b4d8b5-460c-4a5b-8242-1fff9c89c63c",
+    "Name": "SmsMessages",
+    "ModifiedOnUtc": "\/Date(1672070366000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "SMS Messages",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.GetContact.Caption" Value="Ottieni contatto" />
+			<Item Name="BaseElements.GetContact.Parameters.AggregationColumnName.Caption" Value="Nome della colonna funzione aggregata" />
+			<Item Name="BaseElements.GetContact.Parameters.CanReadUncommitedData.Caption" Value="Leggi dati non committati" />
+			<Item Name="BaseElements.GetContact.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.GetContact.Parameters.DataSourceFilters.Caption" Value="Origine dati dei filtri" />
+			<Item Name="BaseElements.GetContact.Parameters.EntityColumnMetaPathes.Caption" Value="Colonne da leggere" />
+			<Item Name="BaseElements.GetContact.Parameters.FunctionType.Caption" Value="Tipo di funzione aggregata" />
+			<Item Name="BaseElements.GetContact.Parameters.IgnoreDisplayValues.Caption" Value="Non leggere i valori mostrati delle colonne di lookup" />
+			<Item Name="BaseElements.GetContact.Parameters.NumberOfRecords.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.GetContact.Parameters.OrderInfo.Caption" Value="Ordine colonne" />
+			<Item Name="BaseElements.GetContact.Parameters.ReadSomeTopRecords.Caption" Value="Leggi per primo" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultCount.Caption" Value="Numero di record" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultDateTimeFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultEntity.Caption" Value="Primo elemento della raccolta risultante" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultEntityCollection.Caption" Value="Raccolta risultante" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultFloatFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultIntegerFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultRowsCount.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultType.Caption" Value="Tipo di risultato" />
+			<Item Name="BaseElements.GetContactPartner.Caption" Value="Ottieni un partner di contatto" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.AggregationColumnName.Caption" Value="Nome della colonna funzione aggregata" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.CanReadUncommitedData.Caption" Value="Leggi dati non committati" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.DataSourceFilters.Caption" Value="Origine dati dei filtri" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.EntityColumnMetaPathes.Caption" Value="Colonne da leggere" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.FunctionType.Caption" Value="Tipo di funzione aggregata" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.IgnoreDisplayValues.Caption" Value="Non leggere i valori mostrati delle colonne di lookup" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.NumberOfRecords.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.OrderInfo.Caption" Value="Ordine colonne" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ReadSomeTopRecords.Caption" Value="Leggi per primo" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultCount.Caption" Value="Numero di record" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultDateTimeFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultEntity.Caption" Value="Primo elemento della raccolta risultante" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultEntityCollection.Caption" Value="Raccolta risultante" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultFloatFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultIntegerFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultRowsCount.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultType.Caption" Value="Tipo di risultato" />
+			<Item Name="BaseElements.SetAccountIdFormula.Caption" Value="Imposta ID Aziende" />
+			<Item Name="BaseElements.SetAccountIdFormula2.Caption" Value="Imposta ID Aziende" />
+			<Item Name="BaseElements.SetPartnerPartner.Caption" Value="Imposta partner partner" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.DataSourceFilters.Caption" Value="Filtri origine dati" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.EntitySchemaUId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.IsMatchConditions.Caption" Value="Se l'oggetto soddisfa le seguenti condizioni" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.IsMatchConditions.DisplayValue" Value="vero" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.RecordColumnValues.Caption" Value="Imposta valori colonna" />
+			<Item Name="BaseElements.StartCreateSignal.Caption" Value="Crea segnale" />
+			<Item Name="BaseElements.StartEditSignal.Caption" Value="Modifica segnale" />
+			<Item Name="Parameters.AccountIdParameter.Caption" Value="Aziende ID" />
+		</Items>
+	</Group>
+</Resources>

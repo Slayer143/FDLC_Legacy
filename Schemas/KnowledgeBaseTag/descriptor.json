@@ -1,0 +1,15 @@
+﻿{
+  "Descriptor": {
+    "UId": "047a0d70-82b4-4fab-b3e8-8682048e4a5d",
+    "Name": "KnowledgeBaseTag",
+    "ModifiedOnUtc": "\/Date(1668666217000)\/",
+    "Parent": {
+      "UId": "48c6d215-5f38-4967-8482-6b04ba8c0ede",
+      "Name": "KnowledgeBaseTag"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Knowledge base article tag",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.ArchiveStatus.Caption" Value="Stato dell'archivio" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunità" />
+			<Item Name="Columns.StatusKB.Caption" Value="Stato" />
+			<Item Name="Columns.TheLifetime.Caption" Value="La durata dell'articolo" />
+		</Items>
+	</Group>
+</Resources>

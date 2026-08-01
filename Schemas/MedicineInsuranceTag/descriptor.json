@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "371bfb54-b575-4543-b5b7-cb30561c7485",
+    "Name": "MedicineInsuranceTag",
+    "ModifiedOnUtc": "\/Date(1660744787000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "MedicineInsurance section tag",
+    "DependsOn": []
+  }
+}

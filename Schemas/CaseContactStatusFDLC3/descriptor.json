@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "131d7e73-e158-44b2-b3a7-9faab52ebc27",
+    "Name": "CaseContactStatusFDLC3",
+    "ModifiedOnUtc": "\/Date(1664877573000)\/",
+    "Parent": {
+      "UId": "8bcec49e-3a6e-4996-a7c1-66f5a236f6d3",
+      "Name": "CaseContactStatus"
+    },
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Contact Status Case",
+    "DependsOn": []
+  }
+}

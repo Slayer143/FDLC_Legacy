@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Opportunità in fase (GKI)" />
+			<Item Name="Columns.Comments.Caption" Value="Appunti" />
+			<Item Name="Columns.DueDate.Caption" Value="Dovuto" />
+			<Item Name="Columns.Historical.Caption" Value="Storico" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunità" />
+			<Item Name="Columns.Owner.Caption" Value="Proprietario" />
+			<Item Name="Columns.Stage.Caption" Value="Proprietario" />
+			<Item Name="Columns.StartDate.Caption" Value="Inizio" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "be682738-7ad6-4932-b1be-9e3fbc14fb53",
+    "Name": "PaymentPeriodPage2",
+    "ModifiedOnUtc": "\/Date(1660565762000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Payment periods\""
+  }
+}

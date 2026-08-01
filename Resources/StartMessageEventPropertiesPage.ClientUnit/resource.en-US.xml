@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Marks the beginning of a process. Used primarily in event sub-processes that are run upon receiving a message signal from the parent process.   Read more..." />
+		</Items>
+	</Group>
+</Resources>

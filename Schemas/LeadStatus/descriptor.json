@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3fcbfcdb-cba9-4b54-ac7c-c68c94961cbf",
+    "Name": "LeadStatus",
+    "ModifiedOnUtc": "\/Date(1662376925000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Lead Status",
+    "DependsOn": []
+  }
+}

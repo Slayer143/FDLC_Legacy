@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Colonna dello schema di registrazione" />
+			<Item Name="Columns.SmrColumnCaption.Caption" Value="Didascalia della colonna" />
+			<Item Name="Columns.SmrColumnName.Caption" Value="Nome della colonna" />
+			<Item Name="Columns.SmrColumnUId.Caption" Value="ID colonna" />
+			<Item Name="Columns.SmrLoggingSchema.Caption" Value="Schema di registrazione" />
+		</Items>
+	</Group>
+</Resources>

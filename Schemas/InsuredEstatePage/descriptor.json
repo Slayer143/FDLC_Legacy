@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "c29edfba-fbc4-4b71-abe3-52d34d696bad",
+    "Name": "InsuredEstatePage",
+    "ModifiedOnUtc": "\/Date(1682053061000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Insured Estate\""
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "178e9ac9-e099-4417-acad-a44051b6f18e",
+    "Name": "MeetingQestionStatus",
+    "ModifiedOnUtc": "\/Date(1665564128000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meeting Question Status",
+    "DependsOn": []
+  }
+}

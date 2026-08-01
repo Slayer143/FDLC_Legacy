@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Claims" />
+			<Item Name="Columns.CreatedOn.Caption" Value="Date created" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.ClientName.Caption" Value="Client Name" />
+			<Item Name="Columns.ClientOwner.Caption" Value="Client Owner" />
+			<Item Name="Columns.ClientStatus.Caption" Value="Client Status" />
+			<Item Name="Columns.ClientType.Caption" Value="Client Type" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.ContactStatus.Caption" Value="Contact Status" />
+			<Item Name="Columns.ContactType.Caption" Value="Contact Type" />
+			<Item Name="Columns.DateHappening.Caption" Value="Occurence date" />
+			<Item Name="Columns.DescriptionResolution.Caption" Value="Description" />
+			<Item Name="Columns.DescriptionSituation.Caption" Value="Description" />
+			<Item Name="Columns.FullName.Caption" Value="Full Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Number.Caption" Value="Number" />
+			<Item Name="Columns.OldID.Caption" Value="Old ID" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Policy.Caption" Value="Contract" />
+			<Item Name="Columns.ResolutionDate.Caption" Value="Resolution date" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.TypeClaim.Caption" Value="Type of claim" />
+		</Items>
+	</Group>
+</Resources>

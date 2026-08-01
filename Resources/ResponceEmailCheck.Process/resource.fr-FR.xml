@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.GetResponce.Parameters.AggregationColumnName.Caption" Value="Nom de la colonne de fonction agrégée" />
+			<Item Name="BaseElements.GetResponce.Parameters.CanReadUncommitedData.Caption" Value="Lire les données non validées" />
+			<Item Name="BaseElements.GetResponce.Parameters.ConsiderTimeInFilter.Caption" Value="Considérez l'heure dans le filtre" />
+			<Item Name="BaseElements.GetResponce.Parameters.DataSourceFilters.Caption" Value="Sources de données des filtres" />
+			<Item Name="BaseElements.GetResponce.Parameters.EntityColumnMetaPathes.Caption" Value="Colonnes à lire" />
+			<Item Name="BaseElements.GetResponce.Parameters.FunctionType.Caption" Value="Type fonction Agrégat" />
+			<Item Name="BaseElements.GetResponce.Parameters.IgnoreDisplayValues.Caption" Value="Ne pas lire les valeurs affichées des colonnes de la table de référence" />
+			<Item Name="BaseElements.GetResponce.Parameters.NumberOfRecords.Caption" Value="Nombre d'enregistrements à lire" />
+			<Item Name="BaseElements.GetResponce.Parameters.OrderInfo.Caption" Value="Ordre des colonnes" />
+			<Item Name="BaseElements.GetResponce.Parameters.ReadSomeTopRecords.Caption" Value="Lire d'abord" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultCompositeObjectList.Caption" Value="Ensemble d'enregistrements" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultCount.Caption" Value="Nombre d'enregistrements" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultDateTimeFunction.Caption" Value="Résultat de la fonction" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultEntity.Caption" Value="Premier élément de la collection résultante" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultEntityCollection.Caption" Value="Collection résultante" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultFloatFunction.Caption" Value="Résultat de la fonction" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultIntegerFunction.Caption" Value="Résultat de la fonction" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultRowsCount.Caption" Value="Nombre d'enregistrements lus" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultType.Caption" Value="Type de résultat" />
+		</Items>
+	</Group>
+</Resources>

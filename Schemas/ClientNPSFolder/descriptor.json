@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "62f710f0-1298-4b9a-aabe-1fac05032483",
+    "Name": "ClientNPSFolder",
+    "ModifiedOnUtc": "\/Date(1673424862000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client NPS folder",
+    "DependsOn": []
+  }
+}

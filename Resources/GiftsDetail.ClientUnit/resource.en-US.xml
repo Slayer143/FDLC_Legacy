@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Gift in Gift List" />
+			<Item Name="LocalizableStrings.AccountCaption.Value" Value="Add Account" />
+			<Item Name="LocalizableStrings.AccountFolderCaption.Value" Value="Account Folder" />
+			<Item Name="LocalizableStrings.ClientCaption.Value" Value="Add Client" />
+			<Item Name="LocalizableStrings.ClientFolderCaption.Value" Value="Client Folder" />
+			<Item Name="LocalizableStrings.ContactCaption.Value" Value="Add Contact" />
+			<Item Name="LocalizableStrings.ContactFolderCaption.Value" Value="Contact Folder" />
+		</Items>
+	</Group>
+</Resources>

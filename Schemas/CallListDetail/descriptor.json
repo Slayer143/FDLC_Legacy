@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "8e48efb6-7af8-46bc-baa0-27f472bc936f",
+    "Name": "CallListDetail",
+    "ModifiedOnUtc": "\/Date(1683726946000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Call List"
+  }
+}

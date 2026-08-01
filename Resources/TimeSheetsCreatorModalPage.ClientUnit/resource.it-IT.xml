@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Pagina modale del creatore di fogli presenze" />
+			<Item Name="LocalizableStrings.CaptionModulePageCaption.Value" Value="Tieni traccia del tuo lavoro" />
+			<Item Name="LocalizableStrings.MinutesValidatorMessage.Value" Value="Il valore dei minuti deve essere compreso tra 0 e 60" />
+			<Item Name="LocalizableStrings.TimeValidatorMessage.Value" Value="Si prega di impostare l'ora nel formato corretto" />
+		</Items>
+	</Group>
+</Resources>

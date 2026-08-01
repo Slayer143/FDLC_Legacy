@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ef5c67d4-8b05-4c13-897e-048601efaf4f",
+    "Name": "ExpensesDetail",
+    "ModifiedOnUtc": "\/Date(1666597188000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Expenses"
+  }
+}

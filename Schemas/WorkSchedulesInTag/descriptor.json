@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7e4e34b9-f2b2-460d-9d73-8acea8322d61",
+    "Name": "WorkSchedulesInTag",
+    "ModifiedOnUtc": "\/Date(1668678557000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Work Schedules section record tag",
+    "DependsOn": []
+  }
+}

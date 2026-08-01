@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.RemoveOldJobScriptTask.Caption" Value="Удалить неактуальную задачу по актуализации возраста" />
+			<Item Name="BaseElements.ScheduleNewJobScriptTask.Caption" Value="Запланировать новую задачу по актуализации возраста" />
+			<Item Name="Caption" Value="Перепланировка старта задач по обновлению возраста" />
+		</Items>
+	</Group>
+</Resources>

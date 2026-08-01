@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ef5ef289-a8e2-4b69-bcd9-4c2fe78a3195",
+    "Name": "Completeness",
+    "ModifiedOnUtc": "\/Date(1656573668000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Completeness",
+    "DependsOn": []
+  }
+}

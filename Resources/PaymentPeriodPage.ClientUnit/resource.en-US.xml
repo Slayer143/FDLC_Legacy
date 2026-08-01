@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Payment Periods&quot;" />
+			<Item Name="LocalizableStrings.CashFlowInformationTabLabelTabCaption.Value" Value="Cash Flow Information" />
+			<Item Name="LocalizableStrings.ContractCashFlowDetailDetailCaptionOnPage.Value" Value="Payment`s Period Cash Flow" />
+			<Item Name="LocalizableStrings.Tab95eafc33TabLabelTabCaption.Value" Value="Main Information" />
+		</Items>
+	</Group>
+</Resources>

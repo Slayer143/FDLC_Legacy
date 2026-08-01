@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8c024440-eab1-4a72-bd35-a0e80cc15f0c",
+    "Name": "ProposalInTag",
+    "ModifiedOnUtc": "\/Date(1656407621000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Proposals section record tag",
+    "DependsOn": []
+  }
+}

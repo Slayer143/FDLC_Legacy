@@ -1,0 +1,156 @@
+= MetaData.Schema.UId "91df86d4-2b6b-4972-b334-5839a3d4f238"
+= MetaData.Schema.A2 "LiabilitiesMortgages"
+= MetaData.Schema.A5 "ea0bb694-d49a-480b-bcc0-284c5050539b"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.1.1990"
+= MetaData.Schema.EG1.UId "2f162258-a944-40dc-acf9-24f48cf0bc76"
+= MetaData.Schema.EG1.A2 "LiabilitiesMortgagesEventsProcess"
+= MetaData.Schema.EG1.A5 "ea0bb694-d49a-480b-bcc0-284c5050539b"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.1.1990"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D4 "6337e0ce-703c-462a-b96c-e58ce1d25055"
++ MetaData.Schema.D2 {
+  "UId": "6337e0ce-703c-462a-b96c-e58ce1d25055",
+  "A2": "Name",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "24f82390-b78f-45e3-9ace-03f1ef749a1f",
+  "A2": "Contact",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E5": false,
+  "E6": true,
+  "E9": true,
+  "E17": "ContactId",
+  "E18": "ContactName"
+}
++ MetaData.Schema.D2 {
+  "UId": "407239b4-5c5c-49e3-931f-3959a33d58d2",
+  "A2": "Owner",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "OwnerId",
+  "E18": "OwnerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "a986849d-8210-457d-9af2-e4366206040f",
+  "A2": "PropertyValue",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "152681bf-b4d7-4a08-8fc7-0a8bc075a549",
+  "A2": "Outstanding",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "29d979ae-81cd-4927-a557-d2fe2c72865f",
+  "A2": "DateStarted",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "cff28fa0-8d0d-45de-8a4d-fffde02e6e12",
+  "A2": "TermMortgageyears",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "3e26c01c-4d7a-4457-93c5-ace59ca7ef61",
+  "A2": "Purpose",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+}
++ MetaData.Schema.D2 {
+  "UId": "42e365df-1676-4a92-9bc8-5b3ef62929e1",
+  "A2": "PropertyLocation",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "a0f57d20-1818-4795-b618-1edd2e0399b2",
+  "A2": "MonthlyPayment",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "2466dfcf-3859-494f-8fe5-7dafbe34cd76",
+  "A2": "RentalIncome",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "2c962c43-0c97-49ee-8a6c-0e610375ae5e",
+  "A2": "InterestRate",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "c0363472-4879-4780-859c-72858b856f3b",
+  "A2": "RedemptionPenalty",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "939b359f-07c5-4362-8824-8e65d219525d",
+  "A2": "RepaymentMethod",
+  "A3": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A4": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","6337e0ce-703c-462a-b96c-e58ce1d25055","24f82390-b78f-45e3-9ace-03f1ef749a1f","407239b4-5c5c-49e3-931f-3959a33d58d2","a986849d-8210-457d-9af2-e4366206040f","152681bf-b4d7-4a08-8fc7-0a8bc075a549","29d979ae-81cd-4927-a557-d2fe2c72865f","cff28fa0-8d0d-45de-8a4d-fffde02e6e12","3e26c01c-4d7a-4457-93c5-ace59ca7ef61","42e365df-1676-4a92-9bc8-5b3ef62929e1","a0f57d20-1818-4795-b618-1edd2e0399b2","2466dfcf-3859-494f-8fe5-7dafbe34cd76","2c962c43-0c97-49ee-8a6c-0e610375ae5e","c0363472-4879-4780-859c-72858b856f3b","939b359f-07c5-4362-8824-8e65d219525d"]
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

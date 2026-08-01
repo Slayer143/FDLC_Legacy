@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d12fe2cd-bf5d-49d0-9b8a-0f94b4ae1c45",
+    "Name": "JobTitles",
+    "ModifiedOnUtc": "\/Date(1671026809000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Job Titles",
+    "DependsOn": []
+  }
+}

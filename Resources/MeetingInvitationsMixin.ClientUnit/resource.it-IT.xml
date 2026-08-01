@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.DeleteMeetingWithInvitationsConfirmationMessage.Value" Value="Sei sicuro di voler eliminare il record selezionato? Tutti i partecipanti riceveranno un aggiornamento sulla riunione. Si prega di confermare che si desidera procedere." />
+			<Item Name="LocalizableStrings.MultiDeleteMeetingWithInvitationsConfirmationMessage.Value" Value="Sei sicuro di voler eliminare i record selezionati? Tutti i partecipanti riceveranno un aggiornamento della riunione. Si prega di confermare che si desidera procedere." />
+		</Items>
+	</Group>
+</Resources>

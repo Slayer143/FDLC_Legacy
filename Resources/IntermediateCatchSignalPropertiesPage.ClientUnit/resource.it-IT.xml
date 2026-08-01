@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="All'attivazione, attende che venga generato il segnale specifico all'interno del processo corrente o da un diverso processo (attivazione del corrispondente elemento [Throw signal]), oppure attende finché un record specifico non sia stato aggiunto, modificato o eliminato. Quando riceve il segnale attiva il flusso in uscita. Read more..." />
+		</Items>
+	</Group>
+</Resources>

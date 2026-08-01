@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a13b0b73-f142-4cfa-b0a3-7fa06768da8b",
+    "Name": "LoyaltyCardInTag",
+    "ModifiedOnUtc": "\/Date(1671883007000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Loyalty Cards section record tag",
+    "DependsOn": []
+  }
+}

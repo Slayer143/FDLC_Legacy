@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Time Sheets section record tag" />
+			<Item Name="Columns.Entity.Caption" Value="Time Sheets" />
+			<Item Name="Columns.Tag.Caption" Value="Time Sheets section tag" />
+		</Items>
+	</Group>
+</Resources>

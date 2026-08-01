@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "cb731305-b17a-435c-ac9b-2bbf620acb79",
+    "Name": "ScheduleWorkingDays",
+    "ModifiedOnUtc": "\/Date(1668678809000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Schedule Working Days",
+    "DependsOn": []
+  }
+}

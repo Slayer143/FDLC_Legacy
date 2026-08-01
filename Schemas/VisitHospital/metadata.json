@@ -1,0 +1,92 @@
+= MetaData.Schema.UId "61c6199a-6a85-4a79-ac18-eca04023e7d1"
+= MetaData.Schema.A2 "VisitHospital"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.UId "503c3641-6624-4550-a8ee-49c9ee67b215"
+= MetaData.Schema.EG1.A2 "VisitHospitalEventsProcess"
+= MetaData.Schema.EG1.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D4 "9e359251-7684-4f7f-9af3-4d48fbf9445b"
++ MetaData.Schema.D2 {
+  "UId": "9e359251-7684-4f7f-9af3-4d48fbf9445b",
+  "A2": "Name",
+  "A3": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A4": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "50899549-3bc1-456e-b111-0cc6f8a886e3",
+  "A2": "Contact",
+  "A3": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A4": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E5": false,
+  "E6": true,
+  "E9": true,
+  "E17": "ContactId",
+  "E18": "ContactName"
+}
++ MetaData.Schema.D2 {
+  "UId": "17df7d75-1d02-49a3-84c4-9fdc3296b71d",
+  "A2": "Hospital",
+  "A3": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A4": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "4f11d7e8-7aa3-4be8-9bb2-ebe650ad90f7",
+  "A2": "Date",
+  "A3": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A4": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "946e5ee7-91fc-4d13-96a8-a533429c6a2a",
+  "A2": "Description",
+  "A3": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A4": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "59b91672-ad87-4414-9211-216041a3176b",
+  "A2": "Policy",
+  "A3": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A4": "61c6199a-6a85-4a79-ac18-eca04023e7d1",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "2a051e99-9afd-400d-8de0-c4cea27e4d8a",
+  "E6": true,
+  "E17": "PolicyId",
+  "E18": "PolicyName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","9e359251-7684-4f7f-9af3-4d48fbf9445b","50899549-3bc1-456e-b111-0cc6f8a886e3","17df7d75-1d02-49a3-84c4-9fdc3296b71d","4f11d7e8-7aa3-4be8-9bb2-ebe650ad90f7","946e5ee7-91fc-4d13-96a8-a533429c6a2a","59b91672-ad87-4414-9211-216041a3176b"]
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

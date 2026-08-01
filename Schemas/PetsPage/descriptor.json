@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "83951252-c5be-4430-8c97-36349c90736b",
+    "Name": "PetsPage",
+    "ModifiedOnUtc": "\/Date(1681718875000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Pets\""
+  }
+}

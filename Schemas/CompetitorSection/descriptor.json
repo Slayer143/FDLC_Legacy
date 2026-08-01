@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "dac77ee1-a365-4ef1-8f16-1b68b16fd13c",
+    "Name": "CompetitorSection",
+    "ModifiedOnUtc": "\/Date(1668165377000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Competitors\""
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "cb7abf87-deba-4036-94a1-1959118ee44e",
+    "Name": "CallsPlansFolder",
+    "ModifiedOnUtc": "\/Date(1683725593000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Calls Plan folder",
+    "DependsOn": []
+  }
+}

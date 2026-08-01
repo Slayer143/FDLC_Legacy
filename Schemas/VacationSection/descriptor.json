@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "68bd005b-88e1-4689-a6a9-9cc7d9f22826",
+    "Name": "VacationSection",
+    "ModifiedOnUtc": "\/Date(1677492950000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Vacations\""
+  }
+}

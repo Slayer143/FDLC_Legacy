@@ -1,0 +1,35 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "0b1fc2b9-c689-47ef-a99a-0e5977fe7fb2",
+      "A2": "GalleriaClassicTheme",
+      "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [
+        {
+          "UId": "e4b3e276-a42a-bfd7-3f69-e23dc6de1153",
+          "A2": "ClassicMap",
+          "A3": "0b1fc2b9-c689-47ef-a99a-0e5977fe7fb2",
+          "A4": "0b1fc2b9-c689-47ef-a99a-0e5977fe7fb2"
+        },
+        {
+          "UId": "3c852ff9-b7bc-fab7-8737-13c219fff6f9",
+          "A2": "ClassicLoader",
+          "A3": "0b1fc2b9-c689-47ef-a99a-0e5977fe7fb2",
+          "A4": "0b1fc2b9-c689-47ef-a99a-0e5977fe7fb2"
+        }
+      ],
+      "HD11": []
+    }
+  }
+}

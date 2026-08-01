@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Partecipante alla riunione Zoom" />
+			<Item Name="Columns.Activity.Caption" Value="Attività" />
+			<Item Name="Columns.Attentiveness.Caption" Value="Attenzione" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.Duration.Caption" Value="Durata" />
+			<Item Name="Columns.JoinTime.Caption" Value="Tempo congiunto" />
+			<Item Name="Columns.LeaveTime.Caption" Value="Lascia il tempo" />
+			<Item Name="Columns.ParticipantEmail.Caption" Value="E-mail del partecipante" />
+			<Item Name="Columns.ParticipantName.Caption" Value="Nome del partecipante" />
+			<Item Name="Columns.ParticipantUserId.Caption" Value="ID utente partecipante" />
+			<Item Name="Columns.RecordHash.Caption" Value="RecordHash" />
+		</Items>
+	</Group>
+</Resources>

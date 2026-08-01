@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7504e128-98a9-493c-abe3-a8cc49e98c48",
+    "Name": "GiftListInTag",
+    "ModifiedOnUtc": "\/Date(1664463532000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gifts List section record tag",
+    "DependsOn": []
+  }
+}

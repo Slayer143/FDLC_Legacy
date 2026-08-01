@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "9be66ec7-15a7-4f8c-b56e-5ad8a2a54859",
+    "Name": "ContactAnniversaryCaseActual",
+    "ModifiedOnUtc": "\/Date(1665140915000)\/",
+    "Parent": {
+      "UId": "5c3da5eb-2648-416c-ad05-0aeba30138f3",
+      "Name": "ContactAnniversaryCase"
+    },
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Noteworthy event cases",
+    "DependsOn": []
+  }
+}

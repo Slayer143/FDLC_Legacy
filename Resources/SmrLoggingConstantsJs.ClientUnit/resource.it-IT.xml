@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Costanti di registrazione (Js)" />
+			<Item Name="LocalizableStrings.SmrLoggingCleaningStateComplete.Value" Value="Completato" />
+			<Item Name="LocalizableStrings.SmrLoggingCleaningStateError.Value" Value="Errore" />
+			<Item Name="LocalizableStrings.SmrLoggingCleaningStateInProgress.Value" Value="in lavorazione" />
+			<Item Name="LocalizableStrings.SmrLoggingCleaningStateNew.Value" Value="Nuovo" />
+		</Items>
+	</Group>
+</Resources>

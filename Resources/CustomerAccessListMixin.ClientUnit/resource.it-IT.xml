@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AccessTokenRequestError.Value" Value="Il token di accesso non è stato ricevuto. L'azione è annullata" />
+		</Items>
+	</Group>
+</Resources>

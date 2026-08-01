@@ -1,0 +1,332 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Hold a discussion on the topic Individual price" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Application.Caption" Value="Application" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Client.Caption" Value="Client" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Events.Caption" Value="Events" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Family.Caption" Value="Families" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Opportunities.Caption" Value="Opportunity (my)" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Opportunities.DisplayValue" Value="[#Read Opportunities.First item of resulting collection.Id#]" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Products.Caption" Value="Products" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.OwnerId.DisplayValue" Value="[#Read Opportunities.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Hold a discussion on the topic Individual price" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Hold a discussion on the topic Individual price" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Hold a discussion on the topic special materials" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Application.Caption" Value="Application" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Client.Caption" Value="Client" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Events.Caption" Value="Events" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Family.Caption" Value="Families" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Opportunities.Caption" Value="Opportunity (my)" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Opportunities.DisplayValue" Value="[#Read Opportunities.First item of resulting collection.Id#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Products.Caption" Value="Products" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.OwnerId.DisplayValue" Value="[#Read Opportunities.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Hold a discussion on the topic special materials" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Hold a discussion on the topic special materials" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="Hold a discussion on the topic special materials forming sales team" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Application.Caption" Value="Application" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Client.Caption" Value="Client" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Events.Caption" Value="Events" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Family.Caption" Value="Families" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Opportunities.Caption" Value="Opportunity (my)" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Opportunities.DisplayValue" Value="[#Read Opportunities.First item of resulting collection.Id#]" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Products.Caption" Value="Products" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.OwnerId.DisplayValue" Value="[#Read Opportunities.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="Hold a discussion on the topic special materials forming sales team" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="Hold a discussion on the topic special materials forming sales team" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Individual Price" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Forming Sales Team" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Special Materials" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read Opportunities" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Stage = Internal Discussion" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Unique identifier of record" />
+			<Item Name="Caption" Value="Creating Tasks in Opportunities by Internal Help" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f1119b9e-26d9-4f41-bc3c-c836f6300530",
+    "Name": "CompaniesBasketInFolder",
+    "ModifiedOnUtc": "\/Date(1676419374000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Companies Basket in Folder",
+    "DependsOn": []
+  }
+}

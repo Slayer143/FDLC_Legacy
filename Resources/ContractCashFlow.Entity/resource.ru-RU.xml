@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contract Cash Flow" />
+			<Item Name="Columns.CashFlowColumn.Caption" Value="Column" />
+			<Item Name="Columns.Contract.Caption" Value="Contract" />
+			<Item Name="Columns.Month.Caption" Value="Month" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.PaymentPeriod.Caption" Value="Payment Period" />
+			<Item Name="Columns.Value.Caption" Value="Value" />
+		</Items>
+	</Group>
+</Resources>

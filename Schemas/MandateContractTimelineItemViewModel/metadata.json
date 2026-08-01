@@ -1,0 +1,37 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "555e1c1f-c99c-4914-a690-c89724848227",
+      "A2": "MandateContractTimelineItemViewModel",
+      "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "dee0f380-ad31-37de-5078-57ad835e0549",
+          "A2": "OwnerCaption",
+          "A3": "555e1c1f-c99c-4914-a690-c89724848227",
+          "A4": "555e1c1f-c99c-4914-a690-c89724848227",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        },
+        {
+          "UId": "b46e1cb0-aa19-07e8-526b-6f5f96a25496",
+          "A2": "StatusCaption",
+          "A3": "555e1c1f-c99c-4914-a690-c89724848227",
+          "A4": "555e1c1f-c99c-4914-a690-c89724848227",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

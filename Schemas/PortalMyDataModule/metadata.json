@@ -1,0 +1,93 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+      "A2": "PortalMyDataModule",
+      "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "50add0c1-3996-00e4-3d22-515a3bc10c84",
+          "A2": "BirthDayCaption",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "1ea72365-b0a5-5c9e-a395-b80dbc0273b9",
+          "A2": "ModuleCaption",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "f697dace-4844-ecb5-d930-6f3e76c1f56a",
+          "A2": "CountryCaption",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "c5bb57ff-9f9e-5a85-3576-39925db57646",
+          "A2": "TypeCaption",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "886e2490-231d-70d7-9a03-d5c9c1a604ca",
+          "A2": "NameCaption",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "530959f2-f936-f704-1d98-c701965df9c6",
+          "A2": "Email",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        },
+        {
+          "UId": "1e00d62a-8506-ec31-232d-27e9986b2413",
+          "A2": "Address",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        },
+        {
+          "UId": "6bad13f8-fb5e-a47e-2cda-1a23aa3ae360",
+          "A2": "Instagram",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        },
+        {
+          "UId": "f370d0d8-c75d-32fc-8350-133abcf13616",
+          "A2": "Facebook",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        },
+        {
+          "UId": "a3fec3db-ecd6-2449-9f5a-6f7012927632",
+          "A2": "OldNumberClient",
+          "A3": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A4": "1292b6a1-fdcb-44e6-bca7-4227a3cab52f",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

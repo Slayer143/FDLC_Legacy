@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "56c85b19-2bfb-4762-9b0d-fad12087aaad",
+    "Name": "InsuredEstateTag",
+    "ModifiedOnUtc": "\/Date(1660744354000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insured Estate section tag",
+    "DependsOn": []
+  }
+}

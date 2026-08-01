@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6bff2e35-8a51-4091-b021-ea439b186a09",
+    "Name": "InternalHelp",
+    "ModifiedOnUtc": "\/Date(1666096124000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Internal Help",
+    "DependsOn": []
+  }
+}

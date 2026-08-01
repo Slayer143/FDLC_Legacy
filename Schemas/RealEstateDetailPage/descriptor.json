@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f563e788-250d-432b-ae5b-ab2d9a06e425",
+    "Name": "RealEstateDetailPage",
+    "ModifiedOnUtc": "\/Date(1664524796000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Real Estate"
+  }
+}

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="AziendeStatusCase" />
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+			<Item Name="Stages.Stage1.Caption" Value="Potenziale" />
+			<Item Name="Stages.Stage2.Caption" Value="Vendita" />
+			<Item Name="Stages.Stage3.Caption" Value="Espansione" />
+			<Item Name="Stages.Stage4.Caption" Value="Ritenzione" />
+			<Item Name="Stages.Stage5.Caption" Value="Perduto" />
+		</Items>
+	</Group>
+</Resources>

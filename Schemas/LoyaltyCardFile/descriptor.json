@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "58ebfc42-5037-4963-a23f-76e80f55c10f",
+    "Name": "LoyaltyCardFile",
+    "ModifiedOnUtc": "\/Date(1671882974000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Loyalty Cards attachment",
+    "DependsOn": []
+  }
+}

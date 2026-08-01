@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileClientRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.Schema7782245cDetailEmbeddedDetailClient_caption.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.Schema7782245cDetailStandardDetailClient_caption.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.Schemaaab41c34DetailEmbeddedDetailClient_caption.Value" Value="Mandate Contracts" />
+			<Item Name="LocalizableStrings.Schemaaab41c34DetailStandardDetailClient_caption.Value" Value="Mandate Contracts" />
+			<Item Name="LocalizableStrings.primaryColumnSetClient_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionClient_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1a42f8a5-1dc4-441d-81ae-793a31dc2725",
+    "Name": "PaymentStatus",
+    "ModifiedOnUtc": "\/Date(1656413729000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Payment Status",
+    "DependsOn": []
+  }
+}

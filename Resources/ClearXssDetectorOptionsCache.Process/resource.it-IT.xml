@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ClearCache.Caption" Value="Svuota la cache" />
+			<Item Name="BaseElements.InitializeOptions.Caption" Value="Inizializza il rilevatore XSS e RequestFilter" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Regola aggiunta" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Identificatore univoco del record" />
+			<Item Name="BaseElements.StartSignal2.Caption" Value="Regola modificata" />
+			<Item Name="BaseElements.StartSignal2.Parameters.RecordId.Caption" Value="Identificatore univoco del record" />
+			<Item Name="BaseElements.StartSignal3.Caption" Value="Regola cancellata" />
+			<Item Name="BaseElements.StartSignal3.Parameters.RecordId.Caption" Value="Identificatore univoco del record" />
+			<Item Name="BaseElements.StartSignal4.Caption" Value="Esclusione regola aggiunta" />
+			<Item Name="BaseElements.StartSignal4.Parameters.RecordId.Caption" Value="Identificatore univoco del record" />
+			<Item Name="BaseElements.StartSignal5.Caption" Value="Esclusione regola modificata" />
+			<Item Name="BaseElements.StartSignal5.Parameters.RecordId.Caption" Value="Identificatore univoco del record" />
+			<Item Name="BaseElements.StartSignal6.Caption" Value="Esclusione regola eliminata" />
+			<Item Name="BaseElements.StartSignal6.Parameters.RecordId.Caption" Value="Identificatore univoco del record" />
+			<Item Name="Caption" Value="Svuota la cache di XssDetectorOptions" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Set di corsie 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Corsia 1" />
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+		</Items>
+	</Group>
+</Resources>

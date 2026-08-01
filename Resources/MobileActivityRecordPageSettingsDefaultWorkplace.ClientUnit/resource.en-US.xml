@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActivityParticipantDetailV2EmbeddedDetailActivity_caption.Value" Value="Activity participants" />
+			<Item Name="LocalizableStrings.additionalColumnSetActivity_caption.Value" Value="Additional" />
+			<Item Name="LocalizableStrings.additionalColumnsetColumnSetActivity_caption.Value" Value="Additional" />
+			<Item Name="LocalizableStrings.primaryColumnSetActivity_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.relationsColumnSetActivity_caption.Value" Value="Connected to" />
+			<Item Name="LocalizableStrings.relationsColumnsetColumnSetActivity_caption.Value" Value="Connected to" />
+			<Item Name="LocalizableStrings.statusColumnSetActivity_caption.Value" Value="Status" />
+			<Item Name="LocalizableStrings.statusColumnsetColumnSetActivity_caption.Value" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

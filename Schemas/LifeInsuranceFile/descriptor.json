@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "44291db0-d1d2-4738-8e25-a67b3a7604d6",
+    "Name": "LifeInsuranceFile",
+    "ModifiedOnUtc": "\/Date(1665480349000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Life Insurance attachment",
+    "DependsOn": []
+  }
+}

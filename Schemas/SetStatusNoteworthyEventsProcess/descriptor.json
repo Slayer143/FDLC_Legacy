@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "b3e56449-e083-4e89-be81-40c6d78eb7f1",
+    "Name": "SetStatusNoteworthyEventsProcess",
+    "ModifiedOnUtc": "\/Date(1671024863000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Every day check status Noteworthy events",
+    "DependsOn": []
+  }
+}

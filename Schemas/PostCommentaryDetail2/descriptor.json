@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "36245b2b-a7a3-4c04-a23b-e91f4a8da0fe",
+    "Name": "PostCommentaryDetail2",
+    "ModifiedOnUtc": "\/Date(1678702521000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Post Commentary"
+  }
+}

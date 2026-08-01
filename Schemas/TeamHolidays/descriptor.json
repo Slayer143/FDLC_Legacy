@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b80de6c5-1f4d-48e2-9c90-d2a67f31b2d0",
+    "Name": "TeamHolidays",
+    "ModifiedOnUtc": "\/Date(1663809878000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Team Holidays",
+    "DependsOn": []
+  }
+}

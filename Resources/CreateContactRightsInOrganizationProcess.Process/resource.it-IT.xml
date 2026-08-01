@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Caption" Value="Aggiungi diritti a Contatto per tutti gli utenti dell'organizzazione" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Get organization by Aziende" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Get Aziende from contact" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.NumberOfRecords.Caption" Value="Numero di record letti" />
+		</Items>
+	</Group>
+</Resources>

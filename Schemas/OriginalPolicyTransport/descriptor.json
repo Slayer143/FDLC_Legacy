@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "328cd0ff-13f5-4c1a-93ef-5f441230fdf5",
+    "Name": "OriginalPolicyTransport",
+    "ModifiedOnUtc": "\/Date(1658127831000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Original Policy Transport",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c0008c40-e346-4f8d-af16-082ce826a464",
+    "Name": "ContractSection",
+    "ModifiedOnUtc": "\/Date(1656412158000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Contracts\"",
+    "DependsOn": []
+  }
+}

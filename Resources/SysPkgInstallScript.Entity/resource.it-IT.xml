@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Script di installazione del pacchetto" />
+			<Item Name="Columns.InstallType.Caption" Value="Tipo di installazione" />
+			<Item Name="Columns.Position.Caption" Value="Posizione" />
+			<Item Name="Columns.SysPackage.Caption" Value="Pacchetto" />
+			<Item Name="Columns.SysSchema.Caption" Value="Schema" />
+			<Item Name="Columns.TypeName.Caption" Value="Digita il nome" />
+		</Items>
+	</Group>
+</Resources>

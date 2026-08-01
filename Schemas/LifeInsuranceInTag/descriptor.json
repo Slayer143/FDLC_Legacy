@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f7a1500e-ff9b-4aa6-beea-848e742929eb",
+    "Name": "LifeInsuranceInTag",
+    "ModifiedOnUtc": "\/Date(1665480381000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Life Insurance section record tag",
+    "DependsOn": []
+  }
+}

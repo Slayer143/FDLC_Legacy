@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.MobileFeedListMessageDateFormat.Value" Value="{0} at {1}" />
+			<Item Name="LocalizableStrings.MobileFeedListMessageMinutesFormat.Value" Value="{0} min" />
+			<Item Name="LocalizableStrings.MobileFeedListMessageTodayFormat.Value" Value="{0} h" />
+		</Items>
+	</Group>
+</Resources>

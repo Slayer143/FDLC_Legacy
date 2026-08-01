@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Real Estate" />
+			<Item Name="Columns.AddressEstate.Caption" Value="Estate Address" />
+			<Item Name="Columns.AirConditioner.Caption" Value="Air conditioner" />
+			<Item Name="Columns.CeilingHeight.Caption" Value="Ceiling height" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.ContractType.Caption" Value="Contract type" />
+			<Item Name="Columns.CurrentEmploymentStatus.Caption" Value="Current employment status" />
+			<Item Name="Columns.Department.Caption" Value="Department" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.DescriptionEstate.Caption" Value="Description Estate" />
+			<Item Name="Columns.Elevator.Caption" Value="Elevator" />
+			<Item Name="Columns.EmployerAddress.Caption" Value="Employer address" />
+			<Item Name="Columns.EmployerName.Caption" Value="Employer name" />
+			<Item Name="Columns.EstateCategory.Caption" Value="Estate Category" />
+			<Item Name="Columns.EstateType.Caption" Value="Type of real estate" />
+			<Item Name="Columns.Floor.Caption" Value="Floor" />
+			<Item Name="Columns.FloorBuilding.Caption" Value="Floors in the building" />
+			<Item Name="Columns.FullJobTitle.Caption" Value="Full job title" />
+			<Item Name="Columns.JobTitle.Caption" Value="Job title" />
+			<Item Name="Columns.LivingArea.Caption" Value="Living area, sq.m" />
+			<Item Name="Columns.NameEstate.Caption" Value="Estate Name" />
+			<Item Name="Columns.NumberBathrooms.Caption" Value="Number of bathrooms" />
+			<Item Name="Columns.NumberRooms.Caption" Value="Number of rooms" />
+			<Item Name="Columns.Profession.Caption" Value="Profession" />
+			<Item Name="Columns.ReasonForJobChange.Caption" Value="Reason for job change" />
+			<Item Name="Columns.Specialization.Caption" Value="Specialization" />
+			<Item Name="Columns.TotalArea.Caption" Value="Total area, sq.m" />
+			<Item Name="Columns.YearConstruction.Caption" Value="Year of construction" />
+		</Items>
+	</Group>
+</Resources>

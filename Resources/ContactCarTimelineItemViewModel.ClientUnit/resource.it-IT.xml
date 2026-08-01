@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="ContactCar" />
+			<Item Name="LocalizableStrings.BrandCaption.Value" Value="Marca" />
+			<Item Name="LocalizableStrings.CarBodyCaption.Value" Value="Carrozzeria" />
+			<Item Name="LocalizableStrings.ModelCaption.Value" Value="Modello" />
+			<Item Name="LocalizableStrings.NameCaption.Value" Value="Nome" />
+		</Items>
+	</Group>
+</Resources>

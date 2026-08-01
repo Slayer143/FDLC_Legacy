@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b7049d22-52c4-4e91-9921-7afb5c8ec76b",
+    "Name": "ProposalPage",
+    "ModifiedOnUtc": "\/Date(1684366637000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Proposals\""
+  }
+}

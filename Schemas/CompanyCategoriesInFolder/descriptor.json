@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2169302c-93e6-4e0c-9eff-f4bfc3e8cb9f",
+    "Name": "CompanyCategoriesInFolder",
+    "ModifiedOnUtc": "\/Date(1676419172000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Company Categories in Folder",
+    "DependsOn": []
+  }
+}

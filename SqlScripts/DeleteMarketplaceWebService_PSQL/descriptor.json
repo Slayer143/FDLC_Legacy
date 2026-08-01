@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "1502b020-3272-5e17-88c8-c8aa2bf9a5e3",
+    "Name": "DeleteMarketplaceWebService_PSQL",
+    "DBEngineType": 2,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1670928846000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

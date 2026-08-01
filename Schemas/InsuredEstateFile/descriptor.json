@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6e9d525d-e4e1-47e7-984f-1bff5be07508",
+    "Name": "InsuredEstateFile",
+    "ModifiedOnUtc": "\/Date(1660744274000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insured Estate attachment",
+    "DependsOn": []
+  }
+}

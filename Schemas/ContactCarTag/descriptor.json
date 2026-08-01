@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "cdece526-2b3f-41ba-9e24-294977838624",
+    "Name": "ContactCarTag",
+    "ModifiedOnUtc": "\/Date(1669026157000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contact Car section tag",
+    "DependsOn": []
+  }
+}

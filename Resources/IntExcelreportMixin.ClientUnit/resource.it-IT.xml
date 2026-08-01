@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="IntExcelreportMixin" />
+			<Item Name="LocalizableStrings.FileNameErrorMessage.Value" Value="Nome non valido" />
+			<Item Name="LocalizableStrings.IntExcelReportsButtonCaption.Value" Value="Rapporti Excel" />
+			<Item Name="LocalizableStrings.MaskCaption.Value" Value="Generazione rapporto..." />
+			<Item Name="LocalizableStrings.SheetNameErrorMessage.Value" Value="Il nome del foglio deve essere univoco" />
+			<Item Name="LocalizableStrings.SheetNameInvalidValueMessage.Value" Value="valore non valido" />
+			<Item Name="LocalizableStrings.SqlExceptionHint.Value" Value="Si prega di controllare le impostazioni del filtro" />
+		</Items>
+	</Group>
+</Resources>

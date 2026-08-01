@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6447b84d-0cfd-44b9-889c-ad25d7904b96",
+    "Name": "BaseGridDetailV2",
+    "ModifiedOnUtc": "\/Date(1676350088000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Base schema - Detail with list"
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "fe5ed5cb-27ef-4955-a1f7-12a2090de6b5",
+    "Name": "RetentionPlanTag",
+    "ModifiedOnUtc": "\/Date(1675895146000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Retention Plan section tag",
+    "DependsOn": []
+  }
+}

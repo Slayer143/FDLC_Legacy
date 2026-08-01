@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Parameters.ActivityId.Caption" Value="ID attività" />
+			<Item Name="Parameters.ErrorDescription.Caption" Value="Descrizione dell'errore" />
+			<Item Name="Parameters.HostId.Caption" Value="ID host" />
+			<Item Name="Parameters.MeetingId.Caption" Value="MeetingId" />
+			<Item Name="Parameters.result.Caption" Value="Risultato" />
+		</Items>
+	</Group>
+</Resources>

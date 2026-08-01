@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.Detail.Value" Value="Dettaglio:" />
+			<Item Name="LocalizableStrings.UnregisteredDetail.Value" Value="Il dettaglio non è registrato:" />
+		</Items>
+	</Group>
+</Resources>

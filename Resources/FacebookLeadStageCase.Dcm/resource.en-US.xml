@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Facebook Lead Stage" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Stages.Stage1.Caption" Value="Not processed" />
+			<Item Name="Stages.Stage2.Caption" Value="In processing" />
+			<Item Name="Stages.Stage3.Caption" Value="Processed" />
+		</Items>
+	</Group>
+</Resources>

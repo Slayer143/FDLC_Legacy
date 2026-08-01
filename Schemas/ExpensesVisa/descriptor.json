@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "53343884-5b30-4919-af72-41145053ec8b",
+    "Name": "ExpensesVisa",
+    "ModifiedOnUtc": "\/Date(1681284303000)\/",
+    "Parent": {
+      "UId": "5fa90d0d-64eb-4f52-8d3d-c51fa6443b66",
+      "Name": "BaseVisa"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Approvals in section Expenses",
+    "DependsOn": []
+  }
+}

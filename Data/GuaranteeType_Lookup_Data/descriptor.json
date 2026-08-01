@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "fad6c75b-f4ea-f109-7d3d-fae659527e7c",
+    "Name": "GuaranteeType_Lookup_Data",
+    "ModifiedOnUtc": "\/Date(1657887319000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "2d810c6e-6508-437e-8bb9-5b6341d292b8",
+      "Name": "GuaranteeType"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8f8f0dc3-85a6-46aa-a2b4-d540bb6c9933",
+    "Name": "CompanyCategoriesFolder",
+    "ModifiedOnUtc": "\/Date(1676419168000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Company Categories folder",
+    "DependsOn": []
+  }
+}

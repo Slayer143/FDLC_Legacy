@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "8eedda35-32fd-448d-a9cc-2fe6bb9f5195",
+    "Name": "ContractCashFLowControlProcess",
+    "ModifiedOnUtc": "\/Date(1663678125000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Sync contract`s cash flow with contracts",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Business Trips" />
+			<Item Name="Columns.City.Caption" Value="City" />
+			<Item Name="Columns.Country.Caption" Value="Country" />
+			<Item Name="Columns.DatesUnknown.Caption" Value="Dates Unknown" />
+			<Item Name="Columns.FactBy.Caption" Value="Fact, by" />
+			<Item Name="Columns.FactDuration.Caption" Value="Fact duration, day" />
+			<Item Name="Columns.FactWith.Caption" Value="Fact, with" />
+			<Item Name="Columns.Initiator.Caption" Value="Owner" />
+			<Item Name="Columns.KindTransport.Caption" Value="Kind of Transport" />
+			<Item Name="Columns.MarketingActivities.Caption" Value="Marketing Activities" />
+			<Item Name="Columns.MarketingPlan.Caption" Value="Marketing Plan" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Other.Caption" Value="Other" />
+			<Item Name="Columns.ParentTrip.Caption" Value="Parent Trip" />
+			<Item Name="Columns.PlanBy.Caption" Value="Plan, by" />
+			<Item Name="Columns.PlannedDuration.Caption" Value="Planned duration, day" />
+			<Item Name="Columns.PlanWith.Caption" Value="Plan, with" />
+			<Item Name="Columns.Purpose.Caption" Value="Purpose of the visit" />
+			<Item Name="Columns.Seconded.Caption" Value="Traveler" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.ToEvent.Caption" Value="To the Event" />
+			<Item Name="Columns.ToOrganization.Caption" Value="To the Organization" />
+			<Item Name="Columns.ToPerson.Caption" Value="To the Person" />
+		</Items>
+	</Group>
+</Resources>

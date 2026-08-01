@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "cefdbaa6-338b-41a2-a125-8e801318a148",
+    "Name": "OpportunitiesFolder",
+    "ModifiedOnUtc": "\/Date(1656411542000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Opportunities folder",
+    "DependsOn": []
+  }
+}

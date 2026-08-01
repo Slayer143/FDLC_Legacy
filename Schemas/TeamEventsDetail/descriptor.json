@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "fe8264ed-f883-4ce6-aaea-f582abb4417e",
+    "Name": "TeamEventsDetail",
+    "ModifiedOnUtc": "\/Date(1663811302000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Team Events\""
+  }
+}

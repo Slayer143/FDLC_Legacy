@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Life Insurance&quot;" />
+			<Item Name="LocalizableStrings.BaseLAMalTabLabelGroupGroupCaption.Value" Value="Base LAMal" />
+			<Item Name="LocalizableStrings.MainInformationTabLabelTabCaption.Value" Value="Main Information" />
+			<Item Name="LocalizableStrings.SupplementaryTabLabelGroupGroupCaption.Value" Value="Supplementary" />
+		</Items>
+	</Group>
+</Resources>

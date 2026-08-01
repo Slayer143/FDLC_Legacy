@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "478e607d-4cb5-4d7a-9241-39b4409a244f",
+    "Name": "ProjectsInFolder",
+    "ModifiedOnUtc": "\/Date(1662461292000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Projects in Folder",
+    "DependsOn": []
+  }
+}

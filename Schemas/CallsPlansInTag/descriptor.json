@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5eec2a61-ecd0-48e6-ab4e-57c939818801",
+    "Name": "CallsPlansInTag",
+    "ModifiedOnUtc": "\/Date(1683725603000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Calls Plan section record tag",
+    "DependsOn": []
+  }
+}

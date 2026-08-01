@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Manager's mood" />
+			<Item Name="Columns.Image.Caption" Value="Image" />
+			<Item Name="Columns.Percent.Caption" Value="Percent" />
+			<Item Name="Columns.Position.Caption" Value="Position" />
+		</Items>
+	</Group>
+</Resources>

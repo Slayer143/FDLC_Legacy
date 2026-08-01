@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Registro di registrazione" />
+			<Item Name="Columns.SmrChangeType.Caption" Value="Cambia tipo" />
+			<Item Name="Columns.SmrColumnCaption.Caption" Value="Didascalia della colonna" />
+			<Item Name="Columns.SmrNewValue.Caption" Value="Nuovo valore" />
+			<Item Name="Columns.SmrOldValue.Caption" Value="Vecchio valore" />
+			<Item Name="Columns.SmrRecordId.Caption" Value="Disco" />
+		</Items>
+	</Group>
+</Resources>

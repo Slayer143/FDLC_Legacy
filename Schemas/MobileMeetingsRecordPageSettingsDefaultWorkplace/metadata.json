@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "0bbd3b41-1848-4da8-b01b-9261391d4171",
+      "A2": "MobileMeetingsRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "ca17749b-3e22-4c39-a275-1dfbdc1884fc",
+          "A2": "SocialMessageDetailCaptionMeetings_caption",
+          "A3": "0bbd3b41-1848-4da8-b01b-9261391d4171",
+          "A4": "0bbd3b41-1848-4da8-b01b-9261391d4171",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "726c307c-21ee-4eb1-b469-c07d236b01d9",
+          "A2": "primaryColumnSetMeetings_caption",
+          "A3": "0bbd3b41-1848-4da8-b01b-9261391d4171",
+          "A4": "0bbd3b41-1848-4da8-b01b-9261391d4171",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

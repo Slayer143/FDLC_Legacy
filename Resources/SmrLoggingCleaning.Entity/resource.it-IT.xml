@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Pulizia della registrazione" />
+			<Item Name="Columns.SmrFrom.Caption" Value="Da" />
+			<Item Name="Columns.SmrRecordCount.Caption" Value="Conteggio record" />
+			<Item Name="Columns.SmrState.Caption" Value="Stato" />
+			<Item Name="Columns.SmrTo.Caption" Value="Per" />
+		</Items>
+	</Group>
+</Resources>

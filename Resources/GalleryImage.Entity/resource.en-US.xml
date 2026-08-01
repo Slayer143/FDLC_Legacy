@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="GalleryImage" />
+			<Item Name="Columns.FileExtension.Caption" Value="File Extension" />
+			<Item Name="Columns.Link.Caption" Value="Link" />
+			<Item Name="Columns.Position.Caption" Value="Position" />
+			<Item Name="Columns.PreviewPicture.Caption" Value="Preview Picture" />
+			<Item Name="EventsProcessSchema.Caption" Value="Business process" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2391961e-56b0-49de-aaeb-3b8a170d85cf",
+    "Name": "Cantone",
+    "ModifiedOnUtc": "\/Date(1670835798000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Cantone",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8b25a14e-cdd6-41cf-a3ec-21600d5ebd3b",
+    "Name": "MarketingActivities",
+    "ModifiedOnUtc": "\/Date(1680619835000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Marketing activities",
+    "DependsOn": []
+  }
+}

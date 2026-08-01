@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ContactAnniversarySectionTitle.Value" Value="Noteworthy events" />
+			<Item Name="LocalizableStrings.DashboardSectionTitle.Value" Value="Tableaux de bord" />
+			<Item Name="LocalizableStrings.BrokerageRatesSectionTitle.Value" Value="Brokerage Rates" />
+			<Item Name="LocalizableStrings.ClaimSectionTitle.Value" Value="Claims" />
+			<Item Name="LocalizableStrings.ClientGiftsSectionTitle.Value" Value="Gifts" />
+			<Item Name="LocalizableStrings.ClientSectionTitle.Value" Value="Clients" />
+			<Item Name="LocalizableStrings.ContractSectionTitle.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.EventsSectionTitle.Value" Value="Events" />
+			<Item Name="LocalizableStrings.FacebookLeadSectionTitle.Value" Value="Facebook Leads" />
+			<Item Name="LocalizableStrings.MandateContractSectionTitle.Value" Value="Mandate Contracts" />
+			<Item Name="LocalizableStrings.MarketingActivitiesSectionTitle.Value" Value="Marketing activities" />
+			<Item Name="LocalizableStrings.MeetingsSectionTitle.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.OpportunitiesSectionTitle.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.ProductsSectionTitle.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProjectsSectionTitle.Value" Value="Projects" />
+			<Item Name="LocalizableStrings.ProposalSectionTitle.Value" Value="Proposals" />
+			<Item Name="LocalizableStrings.LeadSectionTitle.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.SocialMessageSectionTitle.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

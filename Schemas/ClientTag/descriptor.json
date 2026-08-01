@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "16c3dbdb-ce1f-4f04-bb05-1e9de59bc1af",
+    "Name": "ClientTag",
+    "ModifiedOnUtc": "\/Date(1658131394000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client section tag"
+  }
+}

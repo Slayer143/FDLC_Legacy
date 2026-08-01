@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CFInteractionValueColumnHint.Value" Value="Select a numeric column in the section, detail or lookup specified in the [Recommendation dependency] field. This column will be used to grade the “quality” of dependency between the recommendation subject and the recommended object. For example, the number of products ordered by a contact is a quality of dependency between the corresponding contact and different products. Read more..." />
+			<Item Name="LocalizableStrings.CFResultSchemaCaption.Value" Value="Oggetto" />
+			<Item Name="LocalizableStrings.CFRootSchemaHint.Value" Value="An AI-based recommendation considers the dependency between the recommendation entities: the subject and the recommended item. Select a section, detail or lookup that establishes connection between the “subject” (the entity that receives recommendation) and the recommended item. Read more..." />
+		</Items>
+	</Group>
+</Resources>

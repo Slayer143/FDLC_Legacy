@@ -1,0 +1,101 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "DcmSchemaManager",
+      "UId": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+      "A2": "GiftStorageStatusCase",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "FJ1": [],
+      "IJ1": true,
+      "BK8": "51b280eb-d8a3-4932-81b9-ef61a0877aab",
+      "IJ10": true,
+      "EntitySchemaUId": "f9d068dd-8639-4863-9975-b04c27096a6c",
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+        "A4": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "Stages": [
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "e6ad90dd-9e9c-4b80-8e87-bb413b546dfa",
+          "A2": "Stage1",
+          "A3": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+          "A4": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "Color": "#2378d8",
+          "StageRecordId": "e901deb1-2599-45b6-bbd1-7cc4cd2f2671",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "94a64d89-049a-4e10-9a85-a665f64c3e2b",
+          "A2": "Stage2",
+          "A3": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+          "A4": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "ParentStageUId": "e6ad90dd-9e9c-4b80-8e87-bb413b546dfa",
+          "Color": "#006fba",
+          "StageRecordId": "b038f54e-a01c-448a-87b4-1e910986c8f4",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "64ea0c3d-490b-4511-afb4-6c6016150f32",
+          "A2": "Stage3",
+          "A3": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+          "A4": "f23b152c-d6bd-487c-8ff7-9e78fa19e5f8",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "ParentStageUId": "e6ad90dd-9e9c-4b80-8e87-bb413b546dfa",
+          "Color": "#00569b",
+          "StageRecordId": "3529c946-1eae-49db-ace2-de9148ffd49d",
+          "Elements": []
+        }
+      ],
+      "Transitions": [],
+      "StageConnections": {
+        "Connections": [
+          {
+            "Source": "94a64d89-049a-4e10-9a85-a665f64c3e2b",
+            "Target": "e6ad90dd-9e9c-4b80-8e87-bb413b546dfa"
+          },
+          {
+            "Source": "e6ad90dd-9e9c-4b80-8e87-bb413b546dfa",
+            "Target": "94a64d89-049a-4e10-9a85-a665f64c3e2b"
+          },
+          {
+            "Source": "64ea0c3d-490b-4511-afb4-6c6016150f32",
+            "Target": "e6ad90dd-9e9c-4b80-8e87-bb413b546dfa"
+          },
+          {
+            "Source": "e6ad90dd-9e9c-4b80-8e87-bb413b546dfa",
+            "Target": "64ea0c3d-490b-4511-afb4-6c6016150f32"
+          },
+          {
+            "Source": "64ea0c3d-490b-4511-afb4-6c6016150f32",
+            "Target": "94a64d89-049a-4e10-9a85-a665f64c3e2b"
+          },
+          {
+            "Source": "94a64d89-049a-4e10-9a85-a665f64c3e2b",
+            "Target": "64ea0c3d-490b-4511-afb4-6c6016150f32"
+          }
+        ]
+      },
+      "StageColumnUId": "da9a9aab-75d6-6dd8-808f-20f0b0650175",
+      "SystemElements": []
+    }
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "041508c4-2374-414e-ad85-b5bcd39a5896",
+    "Name": "AccountDetail",
+    "ModifiedOnUtc": "\/Date(1670307772000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"AccountDetail\""
+  }
+}

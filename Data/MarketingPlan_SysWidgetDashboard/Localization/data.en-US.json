@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "ad12d0f7-ebf3-434c-974e-0363d5fe3607"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicator7eaef91f-5c42-453e-a170-3d68cc68e103\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Quantity of Mark. Activities\",\"sectionBindingColumn\":\"MarketingPlan\",\"sectionId\":\"65275455-ce40-43e6-b3be-5f2510cacb96\",\"entitySchemaName\":\"MarketingActivities\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"MarketingActivities\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator0001a422-6001-42f8-a3c7-22ff33cf2df1\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Planned Budget\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"65275455-ce40-43e6-b3be-5f2510cacb96\",\"entitySchemaName\":\"MarketingPlan\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"MarketingPlan\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":2,\"columnName\":\"PlannedBudgetByDown\",\"format\":{\"textDecorator\":\"{0} \",\"type\":6,\"decimalPrecision\":0,\"thousandSeparator\":\",\"},\"style\":\"widget-yellow\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator9f81eda3-a5b6-43a4-8780-169958de47fb\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Actual Budget\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"65275455-ce40-43e6-b3be-5f2510cacb96\",\"entitySchemaName\":\"MarketingPlan\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"MarketingPlan\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":2,\"columnName\":\"ActualBudget\",\"format\":{\"textDecorator\":\"{0} \",\"type\":6,\"decimalPrecision\":0,\"thousandSeparator\":\",\"},\"style\":\"widget-green\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator6a9d4f8f-c817-4168-9adc-c7e16a96b49f\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Planned amount of leads\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"65275455-ce40-43e6-b3be-5f2510cacb96\",\"entitySchemaName\":\"MarketingPlan\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"MarketingPlan\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":2,\"columnName\":\"PlannedAmountLeads\",\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":5,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicatora2adf2fe-7d98-48ab-8adb-edee306c81be\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Actual amount of leads\",\"sectionBindingColumn\":\"MarketingActivities.MarketingPlan\",\"sectionId\":\"65275455-ce40-43e6-b3be-5f2510cacb96\",\"entitySchemaName\":\"Leads\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Leads\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

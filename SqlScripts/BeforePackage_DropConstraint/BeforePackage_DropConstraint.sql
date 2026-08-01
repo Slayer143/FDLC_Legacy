@@ -1,0 +1,4 @@
+--ALTER TABLE "BrokerageRates" DROP constraint "FKlW40SiIDDLTc5g08sqWdQJsURs"
+--ALTER TABLE "JobExperienceContact" DROP constraint "FKMXAxJfDhbHqiYvXA1WpM1dFyw2s";
+--ALTER TABLE "Opportunities" DROP constraint "FKpJllsrQ1U3mufXS7HZ7HiJhDlE";
+--ALTER TABLE "AccountAssets" DROP constraint "FKcouScT9aiRx77C7ZEUqB6adoKsw";

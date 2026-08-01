@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Calculation Car in Contract" />
+			<Item Name="Columns.Allowanse.Caption" Value="Allowanse of hospi (CHF)" />
+			<Item Name="Columns.Assistance.Caption" Value="Assistance (Insurred Risk)" />
+			<Item Name="Columns.Bonus.Caption" Value="Bonus, %" />
+			<Item Name="Columns.BonusPotection.Caption" Value="Bonus protection" />
+			<Item Name="Columns.BonusProtectionText.Caption" Value="Bonus protection" />
+			<Item Name="Columns.BonusScale.Caption" Value="Bonus scale" />
+			<Item Name="Columns.BonusScale2.Caption" Value="Bonus scale" />
+			<Item Name="Columns.BrokenGlassExess.Caption" Value="Broken glass exess (CHF)" />
+			<Item Name="Columns.Car.Caption" Value="Car" />
+			<Item Name="Columns.Contract.Caption" Value="Contact" />
+			<Item Name="Columns.DailyAllowance.Caption" Value="Daily allowance (CHF)" />
+			<Item Name="Columns.DeathBenefit.Caption" Value="Death benefit (CHF)" />
+			<Item Name="Columns.Disability.Caption" Value="Disability (CHF)" />
+			<Item Name="Columns.Excess.Caption" Value="Excess (CHF)" />
+			<Item Name="Columns.ExcessCHF.Caption" Value="Excess (CHF)" />
+			<Item Name="Columns.LegalProtection.Caption" Value="Legal protection (Insurred Risk)" />
+			<Item Name="Columns.MedicalFees.Caption" Value="Medical fees" />
+			<Item Name="Columns.ObjectDescription.Caption" Value="Object description" />
+			<Item Name="Columns.Other.Caption" Value="Other" />
+			<Item Name="Columns.ParkingDamages.Caption" Value="Parking damages" />
+			<Item Name="Columns.PersonalEffects.Caption" Value="Personal effects (CHF)" />
+			<Item Name="Columns.PremiumDegree.Caption" Value="Premium degree, %" />
+			<Item Name="Columns.PremiumDegreee.Caption" Value="Premium degree, %" />
+			<Item Name="Columns.SeriousMisconduct.Caption" Value="Serious misconduct" />
+			<Item Name="Columns.SeriousMisconductText.Caption" Value="Serious misconduct" />
+			<Item Name="Columns.TheftExcess.Caption" Value="Theft excess (CHF)" />
+			<Item Name="EventsProcessSchema.Caption" Value="Бизнес-процесс" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,4 @@
+ define("StandartModuleForAttachments", [],
+		function() {
+			return {};
+		});

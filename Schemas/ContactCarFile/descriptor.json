@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a8b47efb-972e-43e7-b4ca-e5da30fe78cb",
+    "Name": "ContactCarFile",
+    "ModifiedOnUtc": "\/Date(1669025906000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contact Car attachment",
+    "DependsOn": []
+  }
+}

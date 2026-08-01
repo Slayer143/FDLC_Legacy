@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c1f131c3-684e-46b1-9761-e5d46d7e6b35",
+    "Name": "FacebookPageSection",
+    "ModifiedOnUtc": "\/Date(1663582189000)\/",
+    "Parent": {
+      "UId": "977ca981-d0db-4010-8041-4c9d1b135a72",
+      "Name": "FacebookPageSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Facebook Pages\""
+  }
+}

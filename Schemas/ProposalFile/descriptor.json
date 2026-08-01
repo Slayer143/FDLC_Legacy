@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "761f6222-c9fa-46cb-97e8-cad2ada9df3d",
+    "Name": "ProposalFile",
+    "ModifiedOnUtc": "\/Date(1656407589000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Proposals attachment",
+    "DependsOn": []
+  }
+}

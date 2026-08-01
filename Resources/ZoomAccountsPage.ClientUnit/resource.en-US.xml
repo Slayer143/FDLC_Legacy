@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ApiKeyTip.Value" Value="Generate API Key https://marketplace.zoom.us Please see the migration blog for more details. 1. Go to marketplace2. Click Manage 3. Select Migrated JWT App to access your API Key/Secret." />
+			<Item Name="LocalizableStrings.ApiSecretTip.Value" Value="Generate API Secret https://marketplace.zoom.us Please see the migration blog for more details. 1. Go to marketplace2. Click Manage 3. Select Migrated JWT App to access your API Key/Secret." />
+		</Items>
+	</Group>
+</Resources>

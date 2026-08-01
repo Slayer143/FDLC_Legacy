@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "cb747fca-dddf-4b35-a648-87aea9f9f14a",
+    "Name": "KnowledgeBaseArticleDetail",
+    "ModifiedOnUtc": "\/Date(1677407711000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Knowledge base article"
+  }
+}

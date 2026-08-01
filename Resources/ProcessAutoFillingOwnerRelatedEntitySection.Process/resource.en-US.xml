@@ -1,0 +1,823 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Send Notification" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Record adding mode" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Value.dbd28d40-8682-4374-91dc-fd2d869e20c4.displayValue" Value="Related records were successfully populated by the current responsible in the contact" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Value.dbd28d40-8682-4374-91dc-fd2d869e20c4.value" Value="Related records were successfully populated by the current responsible in the contact" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Created record Id" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="Change Owner in Client" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ChangeDataUserTask4.Caption" Value="Change Owner in Contracts" />
+			<Item Name="BaseElements.ChangeDataUserTask4.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ChangeDataUserTask4.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask4.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeDataUserTask4.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeDataUserTask4.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeDataUserTask4.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask4.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read Owner in Contact" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Address.Caption" Value="Address" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.AddressType.Caption" Value="Address type" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Age.Caption" Value="Age" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.BirthDate.Caption" Value="Birth date" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.City.Caption" Value="City" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Completeness.Caption" Value="Data entry compliance" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Confirmed.Caption" Value="Confirmed" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Country.Caption" Value="Country" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CreatedBy.Caption" Value="Created by" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CreatedOn.Caption" Value="Created on" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Dear.Caption" Value="Recipient's name" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DecisionRole.Caption" Value="Role" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Department.Caption" Value="Department" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DoNotUseCall.Caption" Value="Do not use phone" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DoNotUseEmail.Caption" Value="Do not use email" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DoNotUseFax.Caption" Value="Do not use fax" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DoNotUseMail.Caption" Value="Do not use mail" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DoNotUseSms.Caption" Value="Do not use SMS" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Email.Caption" Value="Email" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Facebook.Caption" Value="Facebook" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.FacebookAFDA.Caption" Value="Facebook Account for Data Access" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.FacebookId.Caption" Value="FacebookId" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Gender.Caption" Value="Gender" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.GivenName.Caption" Value="First name" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.AccountEmployees.Caption" Value="AccountEmployees" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.AgeCategory.Caption" Value="Age category" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.AmounDepts.Caption" Value="Amount Of Debts" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.AmountFund.Caption" Value="Amount Of Pension Fund" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.BasicSalary.Caption" Value="Basic Salary" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Blacklist.Caption" Value="In blacklist" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Cantone.Caption" Value="Cantone" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CarAllowance.Caption" Value="Car Allowance" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Client.Caption" Value="Client" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.ClientsFamilyMembers.Caption" Value="Clients family members" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.ClientsMonthlyBudget.Caption" Value="Clients monthly budget" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Company.Caption" Value="company" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Competitor.Caption" Value="Competitor" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.ContactStatus.Caption" Value="Contact Status" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Country.Caption" Value="country" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CountryFDL.Caption" Value="Country" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CreditCard.Caption" Value="Credit Card Payments" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CreditRating.Caption" Value="Credit Rating" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Current.Caption" Value="Current &amp; Savings Accounts" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CurrentBenefits.Caption" Value="Current Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CurrentPassport.Caption" Value="Current Passport No." />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CurrentValue.Caption" Value="Current Value" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.CurrentValueDol.Caption" Value="Current Value" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DateOfTheLastChecks.Caption" Value="Date of the last checks" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DatesPermit.Caption" Value="Dates Of Permit" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DeathBenefit.Caption" Value="Widow’s / Widower’s Death Benefit" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DeathService.Caption" Value="Death In Service" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Debts.Caption" Value="Debts" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DiscretionaryExpenditure.Caption" Value="Discretionary Expenditure" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DomesticHelp.Caption" Value="Domestic Help" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.DurationDebts.Caption" Value="Duration Of Debts" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.EmployerContribution.Caption" Value="Employer Contribution" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.EmploymentStatus.Caption" Value="Employment Status" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.ExtendedEntity.Caption" Value="Extended entity" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Facebook.Caption" Value="Facebook account" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Father.Caption" Value="Father" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.FixedAssets.Caption" Value="Fixed Assets" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Food.Caption" Value="Food" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.HealthStatus.Caption" Value="Health Status" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.HighEducation.Caption" Value="High Education" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Hobby.Caption" Value="Hobby" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Honors.Caption" Value="Honors" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.HousingAllowance.Caption" Value="Housing Allowance" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.IDCard.Caption" Value="ID Card No." />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.IdInCleverReach.Caption" Value="Id in Clever reach" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Instagram.Caption" Value="Instagram account" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Insurance.Caption" Value="Insurance (Critical Illness, Medical &amp; Home)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.InterestDebts.Caption" Value="Interest Rate Of Debts" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.InvestmentIncome.Caption" Value="Investment Income E.G. Dividends, Rental" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Investments.Caption" Value="Investments" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.LastEmailRead.Caption" Value="Last email read with" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.MartialStatus.Caption" Value="Martial status" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.MedicalData.Caption" Value="Medical Data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.MembershipsClubs.Caption" Value="Memberships In Clubs" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.MiddleEducation.Caption" Value="Middle Education" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Mortgage.Caption" Value="Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Mother.Caption" Value="Mother" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.NameCompany.Caption" Value="Name Of Insurance Company" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.NationalInsurance.Caption" Value="National Insurance No." />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Nationality.Caption" Value="Nationality" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.NumberOfClientsCars.Caption" Value="Number of clients cars" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.OldID.Caption" Value="Old ID" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.OtherEarnings.Caption" Value="Other Earnings E.G. Bonuses, Overtime" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.OtherInterests.Caption" Value="Other Interests" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.OtherLoans.Caption" Value="Other Loans" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Owner.Caption" Value="Owner - Financial Info" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Partner.Caption" Value="Partner" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.PensionContributions.Caption" Value="Pension Contributions" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.PensionIncome.Caption" Value="Pension Income E.G. Company/State" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Pensions.Caption" Value="Pensions" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.PersonalContribution.Caption" Value="Personal Contribution" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.PlaceBirth.Caption" Value="Place Of Birth" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.PlanRetirement.Caption" Value="Plan Retirement Age" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.PreferredLanguage.Caption" Value="Preferred language" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.RegularSavings.Caption" Value="Regular Savings" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Relationships.Caption" Value="Kind of Relationships" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Religion.Caption" Value="Religion" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Rent.Caption" Value="Rent" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.ResidentCountry.Caption" Value="Resident Country" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Salutation.Caption" Value="salutation" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Savings.Caption" Value="Savings" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.SchemeName.Caption" Value="Scheme Name" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.SchoolAllowance.Caption" Value="School Fee Allowance" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.SchoolFees.Caption" Value="School Fees" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Smoker.Caption" Value="Smoker (Last 12 Months)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Source.Caption" Value="Source" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.SpamAgreement.Caption" Value="Spam Agreement" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Status.Caption" Value="Status" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Street.Caption" Value="street" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TaxRevenue.Caption" Value="Tax Revenue (Amount Of Taxes)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TotalAssets.Caption" Value="Total Assets" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TotalExpenditure.Caption" Value="Total Expenditure" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TotalIncome.Caption" Value="Total Income" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Travel.Caption" Value="Travel" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TravelConcession.Caption" Value="Travel Concession" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TypeBusinessInterests.Caption" Value="Type Of Business Interests" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TypeCollections.Caption" Value="Type Of Collections" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TypeFund.Caption" Value="Type Of Pension Fund" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TypePermit.Caption" Value="Type Of Permit" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TypePlan.Caption" Value="Type Of Plan" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Utilities.Caption" Value="Utilities (E.G. Phone, Gas, Water Etc.)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.GPSE.Caption" Value="GPS E" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.GPSN.Caption" Value="GPS N" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.HomePhone.Caption" Value="Home phone" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Id.Caption" Value="Id" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.IsEmailConfirmed.Caption" Value="IsEmailConfirmed" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.IsNonActualEmail.Caption" Value="Invalid email" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Job.Caption" Value="Job title" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.JobTitle.Caption" Value="Full job title" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Language.Caption" Value="Preferred language" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.LinkedIn.Caption" Value="LinkedIn" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.LinkedInAFDA.Caption" Value="LinkedIn Account for Data Access" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.LinkedInId.Caption" Value="LinkedInId" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.MiddleName.Caption" Value="Middle name" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.MobilePhone.Caption" Value="Mobile phone" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.ModifiedBy.Caption" Value="Modified by" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.ModifiedOn.Caption" Value="Modified on" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Name.Caption" Value="Full name" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Notes.Caption" Value="Notes" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Owner.Caption" Value="Owner" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Phone.Caption" Value="Business phone" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Photo.Caption" Value="Photo" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.ProcessListeners.Caption" Value="Active processes" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Region.Caption" Value="State/province" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.SalutationType.Caption" Value="Title" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Skype.Caption" Value="Skype" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Surname.Caption" Value="Last name" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Twitter.Caption" Value="Twitter" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TwitterAFDA.Caption" Value="Twitter Account for Data Access" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.TwitterId.Caption" Value="TwitterId" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Type.Caption" Value="Type" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Zip.Caption" Value="ZIP/postal code" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask3.Caption" Value="Read Related Client" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask4.Caption" Value="Read Related Contracts" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CreatedBy.Caption" Value="Created by" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CreatedOn.Caption" Value="Created on" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AccidentHF.Caption" Value="Accident - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AccidentHF2.Caption" Value="Accident - Base LAMal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AccidentRT.Caption" Value="Accident - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AccountEmployees.Caption" Value="AccountEmployees" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ActualCommentary.Caption" Value="Actual Commentary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AddressActual.Caption" Value="Address" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Agency.Caption" Value="Agency" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Amounnt5.Caption" Value="Amount (CHF) - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Amount.Caption" Value="Amount (CHF) - Daily allowance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Amount19.Caption" Value="Amount (CHF) - Fire (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Amount2.Caption" Value="Amount (CHF) - Allowance for hospital" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Amount22.Caption" Value="Amount (CHF) - Insurance amount (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Amount31.Caption" Value="Amount (CHF) - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AmountCRB.Caption" Value="Amount (CHF) - Material damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AmountCRB2.Caption" Value="Amount (CHF) - Personal damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AmountGlobInsurMM.Caption" Value="Amount glob. insur. (CHF) - Machinery Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AmountHH3.Caption" Value="Amount (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AnnuallyTerminable.Caption" Value="Annually terminable" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AssistancePersonsTC.Caption" Value="Assistance to persons - Travel Insurance - Company" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AssistancePersonsTIF.Caption" Value="Assistance to persons - Travel Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSMen.Caption" Value="AVS Men (CHF) - Accident Insurance - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSMenad.Caption" Value="AVS Men (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSPercentCoverMenPers.Caption" Value="AVS salary's percent (%) - Coverage Men. Personal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSPercentCoverWomenPers.Caption" Value="AVS salary's percent (%) - Coverage Women." />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSPercentCovMen.Caption" Value="AVS salary's percent (%) - Men. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSPercentCovWoMen.Caption" Value="AVS salary's percent (%) - Women. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSSalaryPercentGG.Caption" Value="AVS salary's percent (%) - Coverage Men." />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSSalaryPercentGG2.Caption" Value="AVS salary's percent (%) - Supplementaries" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSWomen.Caption" Value="AVS Women (CHF) - Accident Insurance - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.AVSWomend.Caption" Value="AVS Women (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BaseVV.Caption" Value="Base - Disability pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BaseVV2.Caption" Value="Base - Surviving spouse's pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BaseVV3.Caption" Value="Base - Orphan's pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BenefitDuration.Caption" Value="Benefits duration (months) - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Benefits.Caption" Value="Benefits - Accident Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BenefitsDurationHA1.Caption" Value="Benefits duration (days) - Case of illness" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BenefitsDurationHA2.Caption" Value="Benefits duration (days) - Accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BenefitsDurationHD.Caption" Value="Benefits duration (days) - Daily Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BirthdayActual.Caption" Value="Birthday" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BreakdownServiceZX.Caption" Value="Breakdown recovery service" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BrokerageTarif.Caption" Value="Brokerage Tarif" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BrokerEmployee.Caption" Value="Broker" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BuildingDamages.Caption" Value="Building damages (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BuildingDamages11.Caption" Value="Building damages (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BusinessNamead.Caption" Value="Business name" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BussinessNameTC.Caption" Value="Bussiness name - Travel Insurance - Company" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BussinessNameVV.Caption" Value="Bussiness name - Occupational Pension Plans" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.BussinesTypeActual.Caption" Value="Bussines Type" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CancellationFeesZX.Caption" Value="Cancellation fees" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Cantone.Caption" Value="Cantone" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CapitalMR.Caption" Value="Capital (CHF) - Tranche 1" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CapitalRT2.Caption" Value="Capital (CHF) - Tranche 2" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CapitalRT3.Caption" Value="Capital (CHF) - Tranche 3" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CapitalType.Caption" Value="Type - Life Insurance - Capital" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CarAssistanceTC.Caption" Value="Car Assistance - Travel Insurance - Company" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CarAssistanceTIF.Caption" Value="Car Assistance - Travel Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CarModelDELETE.Caption" Value="Car model" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ChoixContratsZX.Caption" Value="Choix des contrats" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CirculationRT.Caption" Value="Circulation" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CityActual.Caption" Value="City" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Client.Caption" Value="Client" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ClientTpe.Caption" Value="Client Type" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CodeNogaActual.Caption" Value="Code Noga - Health Insurance - Collective" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CodeNogaTextActual.Caption" Value="Code Noga - Occupational Pension Plans" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CommissionedPolicy.Caption" Value="Commissioned policy" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CommissioningType.Caption" Value="Commissioning type" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CompanyName11.Caption" Value="Company name - Multirisk people" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CompanyNameActual.Caption" Value="Company Name" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CompanyNameTC.Caption" Value="Company name - Travel Insurance - Company" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CompanyNameVV.Caption" Value="Company name (Text)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Competitor.Caption" Value="Competitor" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ComplementaryPensionRT.Caption" Value="Complementary disability pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContactName1.Caption" Value="Contact Name - Life Insurance - Capital" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContactName2.Caption" Value="Contact Name - CR Directors" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContactNameCV.Caption" Value="Contact Name - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContactNameHA.Caption" Value="Contact Name -  Health Accident Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContactNameHF.Caption" Value="Contact - Health Insurance - Individual" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContactNameM.Caption" Value="Contact Name - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContactNameTIF.Caption" Value="Contact Name" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContributorAccountDELETE.Caption" Value="Contributor" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ContributorContact.Caption" Value="Contributor" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CoordinationM.Caption" Value="Coordination - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CoordinationVV.Caption" Value="Coordination - Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CoordinationVV3.Caption" Value="Coordination - LPP Supplementary Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CountryActual.Caption" Value="Country" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CouvertureAccidentRT.Caption" Value="Couverture en cas d'accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CoverageRateHA1.Caption" Value="Coverage rate (Value in %) - Case of illness" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CoverageRateHA2.Caption" Value="Coverage rate (Value in %) - Accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.CRtype.Caption" Value="Type - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Currency.Caption" Value="Currency" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DailyAllowance2.Caption" Value="Daily allowance (Salary % LAA) - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DailyAllowance4.Caption" Value="Daily allowance (Salary % EXC) - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DailyAlowance2.Caption" Value="Daily allowance (Salary % LAA) - Multirsk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DailyAmountAllowanceHA1.Caption" Value="Daily amount of allowance (CHF) - Case of illness" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DailyAmountAllowanceHA2.Caption" Value="Daily amount of allowance (CHF) - Accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DateEndRT.Caption" Value="End - Tranche 1" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DateEndRT3.Caption" Value="End - Tranche 3" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DateStartRT.Caption" Value="Start - Tranche 1" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DateStartRT3.Caption" Value="Start - Tranche 3" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DatetEndRT3.Caption" Value="End - Tranche 2" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DatetStartRT2.Caption" Value="Start - Tranche 2" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DaysCoverag.Caption" Value="First 2 days coverage - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DeathBenefit2.Caption" Value="Death benefit (CHF) - Accident Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DeathBenefit3.Caption" Value="Death benefit (X times) - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DeathBenefit4.Caption" Value="Death benefit (X times the salary LAA)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DeathBenefitd.Caption" Value="Death benefit (X times the salary LAA) - Multrisk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DeferredDurationRT.Caption" Value="Deferred duration (monthes, if deferred annuity)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DescManVV.Caption" Value="Desc man - Savings" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Description12.Caption" Value="Description - Sector Diverse" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DescriptionVV3.Caption" Value="Description - Occupational Pension Plans" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DescWomanVV.Caption" Value="Desc woman - Savings" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DisabilityCapital.Caption" Value="Disability capital (CHF) - Accident Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DisabilityCapital2.Caption" Value="Disability capital (X times the salary LAA)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DisabilityCapital4.Caption" Value="Disability capital (X times) - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DisabilityCapitalw.Caption" Value="Disability capital (X times) - Multrisk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DisabilityPension.Caption" Value="Disability pension - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DisabilityPensiond.Caption" Value="Disability pension (Salary % LAA) - Multrisk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DoublingAccidentRT.Caption" Value="Doubling in the event of an accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Duration2.Caption" Value="Duration (Months) - Operational Lost" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.DurationCBR.Caption" Value="Duration (monthes) - Operational interruption" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.EarningWaitingRT.Caption" Value="Earning incapacity pension waiting period (days)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.EndDate.Caption" Value="End Date" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.EvacuationCosts.Caption" Value="Evacuation costs (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.EvacuationCosts12.Caption" Value="Evacuation costs (CHF) - Fire (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.EvacuationCosts2.Caption" Value="Evacuation costs (CHF) - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.EvacuationCosts5.Caption" Value="Evacuation costs (CHF) - Water damage (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess10.Caption" Value="Excess (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess11.Caption" Value="Excess (CHF) - Fire (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess12.Caption" Value="Excess (CHF) - Glass breakage (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess13.Caption" Value="Excess (CHF) - Glass breakage (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess14.Caption" Value="Excess (CHF) - Glass breakage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess15.Caption" Value="Excess (CHF) - CR (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess16.Caption" Value="Excess (CHF) - Theft (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess169.Caption" Value="Excess (CHF) - Water damage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess17.Caption" Value="Excess (CHF) - Insurance amount (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess18.Caption" Value="Excess (CHF) - CR (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess22.Caption" Value="Excess (CHF) - Glass breakage - Commercial" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess27.Caption" Value="Excess (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess31.Caption" Value="Excess (CHF) - Water damage - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess32.Caption" Value="Excess (CHF) - Fire - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess51.Caption" Value="Excess (CHF) - CR - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess532.Caption" Value="Excess (CHF) - Base" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess6.Caption" Value="Excess (CHF) - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess7.Caption" Value="Excess (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess8.Caption" Value="Excess (CHF) - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Excess9.Caption" Value="Excess (CHF) - CR" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessActual.Caption" Value="Excess (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCR.Caption" Value="Excess (CHF) - CR Principal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCr124.Caption" Value="Excess (CHF) - Benefits 4" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCRa.Caption" Value="Excess (CHF) - Benefits 3" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCRB.Caption" Value="Excess - Material damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCRB2.Caption" Value="Excess - Personal damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCRD.Caption" Value="Excess - CR Directors" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCrmat.Caption" Value="Excess (CHF) - Benefits 2" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCYB.Caption" Value="Excess (CHF) - Own damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCYBER.Caption" Value="Excess (CHF) - Legal pretection" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCYBR.Caption" Value="Excess (CHF) - Crisis management" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCYR.Caption" Value="Excess (CHF) - CR - Cyber Risk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessCYYBR.Caption" Value="Excess (CHF) - Operational interruption" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessHH.Caption" Value="Excess (CHF) - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessHH2.Caption" Value="Excess (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessHH3.Caption" Value="Excess (CHF) - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessPers.Caption" Value="Excess (CHF) - Benefits 1" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessSup.Caption" Value="Excess (CHF) - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ExcessVOB.Caption" Value="Excess - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FamilyZX.Caption" Value="Family" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Fire2.Caption" Value="Fire - Insured risk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Fire21.Caption" Value="Fire - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FireExcess19.Caption" Value="Fire Excess (CHF) - Fire (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirsRisk2.Caption" Value="First risk (CHF) - Glass breakage - Commercial" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstCcoverage.Caption" Value="First 2 days coverage (Salary % LAA) - Multrisk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstCoverage.Caption" Value="First 2 days coverage - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRisk.Caption" Value="First risk (CHF) - Glass breakage - BPI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRisk11.Caption" Value="First risk (CHF) - Insurance amount (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRisk12.Caption" Value="First risk (CHF) - Glass breakage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRisk22.Caption" Value="First risk (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRisk5.Caption" Value="First risk (CHF) - Glass breakage (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRisk8.Caption" Value="First risk (CHF) - Water damage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRiskHH.Caption" Value="First risk (CHF) - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRiskHH2.Caption" Value="First risk (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FirstRiskHH3.Caption" Value="First risk (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FloorHeatingRR.Caption" Value="Floor heating - Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FoCommonUseOnly.Caption" Value="For common use only - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormeInsurer.Caption" Value="Former insurer - Taux accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormerInsurer.Caption" Value="Former insurer - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormerInsurer3.Caption" Value="Former insurer - Allowance for hospital" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormerInsurerActual.Caption" Value="Former Insurer" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormerInsurerCoverWomenpers.Caption" Value="Former insurer - Coverage Women." />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormerInsurerda.Caption" Value="Former insurer - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormerInsurerGG.Caption" Value="Former insurer - Coverage Women. Supplementaries" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormerInsurerHF.Caption" Value="Former insurer - Base LAMal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FormerIsurer.Caption" Value="Former insurer - Coverage Women. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ForOnly.Caption" Value="For common use only" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FrozenProducts.Caption" Value="Frozen products - Fire (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FrozenProducts2.Caption" Value="Frozen products - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FurnitureBuilding.Caption" Value="Furniture &amp; building - Glass breakage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FurnitureBuilding2.Caption" Value="Furniture &amp; building - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FurnitureBuildingHH.Caption" Value="Furniture &amp; building - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FurnitureOnly.Caption" Value="Furniture only - Glass breakage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FurnitureOnly2.Caption" Value="Furniture only - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FurnitureOnlyHH.Caption" Value="Furniture only - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.FurVOB.Caption" Value="Fur - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Global.Caption" Value="Global - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Global4.Caption" Value="Global" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GuaranteeAmount.Caption" Value="Guarantee amount - Construction Risk Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GuaranteeAmount66.Caption" Value="Guarantee amount (CHF) - Deposit" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GuaranteeAmountED.Caption" Value="Guarantee amount (CHF) - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GuaranteeAmountGT.Caption" Value="Guarantee amount (CHF) - GTEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GuaranteedSum.Caption" Value="Guaranteed sum (CHF) - Operational Lost" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GuaranteeDuration.Caption" Value="Guarantee duration - Construction Risk Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GuaranteeType.Caption" Value="Guarantee type - Construction Risk Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HardIDDDELETE.Caption" Value="Hard Id" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HardIDDELETE.Caption" Value="Hard ID" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HomeAssistanceZX.Caption" Value="Home assistance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Horses.Caption" Value="Horses - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Horses2.Caption" Value="Horses - Combi Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Horses21.Caption" Value="Horses - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Horses22.Caption" Value="Horses - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HorsesHH.Caption" Value="Horses - Properties - Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HospitalizationExcessHF.Caption" Value="Hospitalization excess (CHF) - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HospitalizationTypeHF.Caption" Value="Hospitalization type - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Hunt.Caption" Value="Hunt - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Hunt11.Caption" Value="Hunt - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Hunt2.Caption" Value="Hunt - Combi Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Hunt3.Caption" Value="Hunt - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HuntHH.Caption" Value="Hunt - Properties - Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Hydrant.Caption" Value="Hydrant - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Hydrant2.Caption" Value="Hydrant - Combi Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Hydrant3.Caption" Value="Hydrant - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Hydrant99.Caption" Value="Hydrant - Deposit" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HydrantHH.Caption" Value="Hydrant - Properties - Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.HydrantRR.Caption" Value="Hydrant - Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.IAmountCRD.Caption" Value="Amount (CHF) - CR Directors" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.IDHard.Caption" Value="ID Hard" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ILAASUVA.Caption" Value="LAA/SUVA Risk # - Accident Insurance - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InCaseLifeRT.Caption" Value="In case of life, (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InDeathRT.Caption" Value="In case of death, (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Index.Caption" Value="Index - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Index2.Caption" Value="Index - Combi Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Index5.Caption" Value="Index - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Index7.Caption" Value="Index - Deposit" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.IndexHH.Caption" Value="Index - Properties - Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Indexing.Caption" Value="Indexing - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Indexing2.Caption" Value="Indexing - Combi Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Indexing22.Caption" Value="Indexing - Deposit" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Indexing4.Caption" Value="Indexing - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.IndexingHH.Caption" Value="Indexing - Properties - Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.IndexingRRv.Caption" Value="Indexing - Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.IndexRR.Caption" Value="Index - Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.IndividualZX.Caption" Value="Individual" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InitialDate.Caption" Value="Initial Date" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmounFirstRisk4.Caption" Value="Insurance amount First risk (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount.Caption" Value="Insurance amount (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount11.Caption" Value="Insurance amount (CHF) - Fire (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount111.Caption" Value="Insurance amount (CHF) - Fire (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount112.Caption" Value="Insurance amount (CHF) - CR (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount12.Caption" Value="Insurance amount (CHF) - CR (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount15.Caption" Value="Insurance amount (CHF) - Base" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount31.Caption" Value="Insurance amount (CHF) - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount4.Caption" Value="Insurance amount (CHF) - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount41.Caption" Value="Insurance amount (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount411.Caption" Value="Insurance amount (CHF) - CR" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount5.Caption" Value="Insurance amount (CHF) - Water damage (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmount6.Caption" Value="Insurance amount (CHF) - CR" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountActual.Caption" Value="Insurance amount (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountCR.Caption" Value="Insurance amount (CHF) - CR Principal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountCYB.Caption" Value="Insurance amount (CHF) - Own damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountCYBER.Caption" Value="Insurance amount (CHF) - Legal protection" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountCYBR.Caption" Value="Insurance amount (CHF) - Crisis management" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountCYR.Caption" Value="Insurance amount (CHF) - CR" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountCYYR.Caption" Value="Insurance amount (CHF) - Operational interruption" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountFirstRisk.Caption" Value="Insurance amount (CHF) - Theft (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountHH2.Caption" Value="Insurance amount (CHF) - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountSup.Caption" Value="Insurance amount (CHF) - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceAmountwat.Caption" Value="Insurance amount (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuranceCompanyLookup.Caption" Value="Insurance company" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuredM.Caption" Value="Insured - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuredVV.Caption" Value="Insured - Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InsuredVV3.Caption" Value="Insured - LPP Supplementary Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.InternalRef.Caption" Value="Internal ref №" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.JewelryVOB.Caption" Value="Jewelry - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LAAMen.Caption" Value="LAA Men (CHF) - Accident Insurance - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LAAMenda.Caption" Value="LAA Men (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LAASalarMax2.Caption" Value="LAA Salary max - Multrisk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LAASalaryMax.Caption" Value="LAA Salary max - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LAASUVA.Caption" Value="LAA/SUVA risk № - Multirisk people" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LAAWomen.Caption" Value="LAA Women (CHF) - Accident Insurance - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LAAWomenda.Caption" Value="LAA Women (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LAMalExcessHF.Caption" Value="LAMal excess (CHF) - Base LAMal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LegalEntityZX.Caption" Value="Legal entity" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LegalProtection.Caption" Value="Legal protection (Insurred Risk)DELETE" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LimitationClaimVOB.Caption" Value="Limitation for claim - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LuggagesTC.Caption" Value="Luggages - Travel Insurance - Company" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.LuggagesTIF.Caption" Value="Luggages - Travel Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MachineDescriptionED.Caption" Value="Machine Description - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MachineDescriptionGT.Caption" Value="Machine Description - GTEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MachineDescriptionMM.Caption" Value="Machine Description - Machinery Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MachineNameED.Caption" Value="Machine name - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MachineNameGT.Caption" Value="Machine name - GTEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MachineNameMM.Caption" Value="Machine name - Machinery Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MainTerm.Caption" Value="Main deadline" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ManagedFDL.Caption" Value="Managed by FDL" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ManagerEmployee.Caption" Value="Manager" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MassiveConstruction.Caption" Value="Massive construction - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MassiveConstruction2.Caption" Value="Massive construction - Combi Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MassiveConstruction4.Caption" Value="Massive construction - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MassiveConstruction7.Caption" Value="Massive construction - Deposit" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MassiveConstructionHH.Caption" Value="Massive construction - Properties - Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MassiveConstructionRR.Caption" Value="Massive construction - Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MateriaDamagesEx.Caption" Value="Material damages  - CR Professional" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaxFemmesad.Caption" Value="Max Salary Femmes (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaximumCovMen.Caption" Value="Maximum insured salary (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaximumInsuredSalary.Caption" Value="Maximum insured salary (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaximumInsuredSalaryCoverWomenPers.Caption" Value="Maximum insured salary (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaximumM.Caption" Value="Maximum - Occupational mobility amount" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaximumSalaryd.Caption" Value="Maximum insured salary (CHF) - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaximumSalaryHD.Caption" Value="Maximum insured salary (CHF) - Daily Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaximumVV.Caption" Value="Maximum - Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaximumVV3.Caption" Value="Maximum - LPP Supplementary Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaxSalaryFemmes.Caption" Value="Max Salary (CHF) - Accident Insurance - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaxSalaryHommes.Caption" Value="Max Salary Hommes (CHF) - Accident Insurance - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaxSalaryHommesd.Caption" Value="Max Salary Hommes (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaxSalaryLAA.Caption" Value="Max salary LAA - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MaxSalaryPerson.Caption" Value="Max salary per person - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MedicaFees2.Caption" Value="Medical fees - Multrisk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MedicalFees2.Caption" Value="Medical Fees - Accident Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MedicalFees3.Caption" Value="Medical fees - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MinimumM.Caption" Value="Minimum - Occupational mobility amount" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MinimumVV.Caption" Value="Minimum - Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MinimumVV3.Caption" Value="Minimum - LPP Supplementary Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MinLPPM.Caption" Value="Min LPP? - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MinLPPVV.Caption" Value="Min LPP? - Occupational Pension Plans" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Misconduct.Caption" Value="Coverage of the serious misconduct" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Model2DELETE.Caption" Value="Model" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.MusicalInstrumentsVOB.Caption" Value="Musical instruments - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Name.Caption" Value="Contract number" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Name44DELETE.Caption" Value="Driver" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NameContact.Caption" Value="Name" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NameContactCR.Caption" Value="Name - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NameContactProfCR.Caption" Value="Name - CR Professional" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NaturalCoverageHF.Caption" Value="Natural medicines coverage - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NaturalDamageExcess.Caption" Value="Natural damage Excess (CHF) - Fire (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NaturalDamagesExcess.Caption" Value="Natural damages excess (CHF) - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NaturalDamagesExcess11.Caption" Value="Natural damages excess (CHF) - Fire (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NaturalDamagesExcess2.Caption" Value="Natural damages excess (CHF) - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NetworkText.Caption" Value="Network" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewBusinesHF.Caption" Value="New business - Base LAMal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewBusiness.Caption" Value="New business - Allowance for hospital" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewBusinessCovWomenPers.Caption" Value="New business - Coverage Women." />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewBusinessGG.Caption" Value="New business - Coverage Women. Supplementaries" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewBusinessHF.Caption" Value="New business - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewBussinesActual.Caption" Value="New Bussines" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewBussiness.Caption" Value="New bussiness - Taux accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewBussinessda.Caption" Value="New bussiness - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NewVusinessCovWomene.Caption" Value="New business - Coverage Women. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GKInoActivityInsuredZX.Caption" Value="noActivity insured" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NonAccident.Caption" Value="Non-professional accident (%) - Taux accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NonProfessionalAccident.Caption" Value="Non-professional accident (%) - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NonProfessionalAccident2.Caption" Value="Non-professional accident (%) - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Notes.Caption" Value="Main Notes" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Notes2.Caption" Value="Notes - Deposit" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesCoverPersWomen.Caption" Value="Notes - Coverage Women." />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesCoveWomen.Caption" Value="Notes - Women. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesCYB.Caption" Value="Notes - Own damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesCYBER.Caption" Value="Notes - Legal protection" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesCYBR.Caption" Value="Notes - Crisis management" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesCYBRS.Caption" Value="Notes - Operational interruption" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesD.Caption" Value="Notes - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesED.Caption" Value="Notes - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesGG2.Caption" Value="Notes - Coverage Women. Supplementaries" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesGT.Caption" Value="Notes - GTEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesHD.Caption" Value="Notes - Daily Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesHF.Caption" Value="Notes - Supplementary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesHF3.Caption" Value="Notes - Base LAMal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesM.Caption" Value="Notes - EDPEI" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesMM.Caption" Value="Notes - Machinery Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesRT.Caption" Value="Notes - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesRT2.Caption" Value="Notes" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesVV.Caption" Value="Notes - Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesVV3.Caption" Value="Notes - Orphan's pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesVV4.Caption" Value="Notes - LPP Supplementary Salary" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NotesVVV.Caption" Value="Notes - Surviving spouse's pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.NoticePeriod.Caption" Value="Notice period" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.GKInsuranceAmountVOB.Caption" Value="Insurance amount - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ObjectDescriptionActual.Caption" Value="Object Description" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ObjectName.Caption" Value="Object name - Annual Transport Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ObjectName2.Caption" Value="Object name - Sector Diverse" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ObjectNameFT.Caption" Value="Object name - Floating Transport" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ObjectNameST.Caption" Value="Object name - Single Transport Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ObjectNameVOB.Caption" Value="Object name - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ObjectsWorkedEntrustedCRB.Caption" Value="Objects worked and entrusted - CR Bussines" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ObjectZX.Caption" Value="Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OldID.Caption" Value="Old ID" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Options.Caption" Value="Options - CR Buildings" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OptionsCYR.Caption" Value="Options - CR" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OriginalTransport.Caption" Value="Original policy transport" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OtherActual.Caption" Value="Other" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Others.Caption" Value="Others - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Others2.Caption" Value="Others - Combi Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Others21.Caption" Value="Others - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Others24.Caption" Value="Others - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OthersCRB.Caption" Value="Others - CR Bussines" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OthersHF.Caption" Value="Others" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OthersHH.Caption" Value="Others - Properties - Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OutHome.Caption" Value="Out of home - Insurance amount (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OutHome1.Caption" Value="Out of home - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.OutHomeHH3.Caption" Value="Out-f-home - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Owner.Caption" Value="Owner" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrollCovMenPers.Caption" Value="Payroll (CHF) - Men. Personal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrollCovWomenPer.Caption" Value="Payroll (CHF) - Women. Personal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Payrolld.Caption" Value="Payroll (CHF) - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrollGG.Caption" Value="Payroll (CHF) - Men. Supplementaries" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrollGGB.Caption" Value="Payroll (CHF) - Women. Supplementaries" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrollHA1.Caption" Value="Payroll (CHF) - Case of illness" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrollHA2.Caption" Value="Payroll (CHF)  - Accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrollHD.Caption" Value="Payroll (CHF) - Daily Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrollMan.Caption" Value="Payroll (CHF) - Men. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PayrolWomen.Caption" Value="Payroll (CHF) - Women. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PecuniaryLossCRB.Caption" Value="Pecuniary loss - CR Bussines" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PecuniaryLss.Caption" Value="Pecuniary loss  - CR Professional" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PensionDRT.Caption" Value="Pension duration - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PensionRT.Caption" Value="Pension (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PensionValueRT.Caption" Value="Pension value - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Percent.Caption" Value="AVS salary's percent - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PercentageCRB.Caption" Value="Percentage (%) - Material damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PercentageCRB2.Caption" Value="Percentage (%) - Personal damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PercentageCRD.Caption" Value="Percentage (%) - CR Directors" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Periodicity.Caption" Value="Periodicity" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PeriodicityRT.Caption" Value="Periodicity - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PersonalDmages.Caption" Value="Personal damages  - CR Professional" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PipesUncorkingFees.Caption" Value="Pipes uncorking fees (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PipesUncorkingFees4.Caption" Value="Pipes uncorking fees (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PolicyStatusDELETE.Caption" Value="Policy status" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PostcodeActual.Caption" Value="Postcode" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Premium.Caption" Value="Premium" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumMan2.Caption" Value="Premium rate man (%) - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumRateCovMenPers.Caption" Value="Premium rate (%) - Men. Personal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumRateCovWomenPers.Caption" Value="Premium rate (%) - Women. Personal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumRateGG2.Caption" Value="Premium rate (%) - Women. Supplementaries" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumRateHD.Caption" Value="Premium rate man (%) - Daily Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumRateMan.Caption" Value="Premium rate (%) - Men. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumRateWomen.Caption" Value="Premium rate (%) - Women. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumReleasingVV.Caption" Value="Premiums releasing (months) - Disability pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumRG.Caption" Value="Premium rate (%) - Men. Supplementaries" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumsReleasingRT.Caption" Value="Premiums releasing - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumsReleasingRT2.Caption" Value="Premiums releasing" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PremiumWomanHD.Caption" Value="Premium rate woman (%) - Daily Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.PrivatePersonZX.Caption" Value="Private person" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Production.Caption" Value="Production - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ProductionAA.Caption" Value="Production - Life Insurance - Capital" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ProfessionaAccidentD.Caption" Value="Professional accident (%) - Taux accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ProfessionActual.Caption" Value="Profession" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ProfessionalAccident.Caption" Value="Professional accident (%) - LAA" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ProfessionalAccident2.Caption" Value="Professional accident (%) - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RankRT.Caption" Value="Rank - Tranche 1" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RankRT2.Caption" Value="Rank - Tranche 2" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RankRT3.Caption" Value="Rank - Tranche 3" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RatesTypeRT.Caption" Value="Rates type - Tranche 1" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RatesTypeRT2.Caption" Value="Rates type - Tranche 2" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RatesTypeRT3.Caption" Value="Rates type - Tranche 3" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ReceivedCompany.Caption" Value="Received from company, date" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Reference.Caption" Value="Reference - CR Directors" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ReferenceCRB.Caption" Value="Reference - Material damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ReferenceCRB2.Caption" Value="Reference - Personal damages" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RentalIncome.Caption" Value="Rental income (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RentalIncome11.Caption" Value="Rental income (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RentalIncome2.Caption" Value="Rental income (CHF) - Fire" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RentalIncome7.Caption" Value="Rental income (CHF) - Water damage (RealEst)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RentedPromisesCRB.Caption" Value="Rented promises - CR Bussines" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ReplacemenTravelZX.Caption" Value="Replacement travel" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RIGTimeoutRT.Caption" Value="RIG timeout (monthes) - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.RoofTypeRR.Caption" Value="Roof type - Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SalaryPercentHD.Caption" Value="AVS salary's percent (%) - Daily Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ScanArchived.Caption" Value="Scan of policy archived" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Sector.Caption" Value="Sector" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SentCompany.Caption" Value="Sent to company, date" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SignatureDate.Caption" Value="Signature Date" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SinceDay.Caption" Value="Since the X day - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SinceDay3.Caption" Value="Since the X day - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SinceTheD.Caption" Value="Since the X day - Multrisk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SinkB2.Caption" Value="Sink, bathtub, bidet - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SinkBathtubBidet.Caption" Value="Sink, bathtub, bidet - Glass breakage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SinkBidetHH.Caption" Value="Sink, bathtub, bidet - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.StartDate.Caption" Value="Start Date" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Status.Caption" Value="Status" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.StructuresDamages12.Caption" Value="Structures damages  - CR Professional" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.StructuresDamagesCRB.Caption" Value="Structures damages - CR Bussines" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SumVOB.Caption" Value="Sum - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SurvivorsPension.Caption" Value="Survivor's pension - Supp and surplus" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.SurvivorsPensiond.Caption" Value="Survivor's pension (Salary % LAA) - Multrisk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TacRen.Caption" Value="Tacit renewal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TaxSystem.Caption" Value="Tax system - Life Insurance - Capital" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TerritorialValidityActual.Caption" Value="Territorial Validity" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Theft1.Caption" Value="Theft - Insured risk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TheftExcessHH.Caption" Value="Theft Excess (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TheSeriousMisconduct.Caption" Value="Coverage of the serious misconduct" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ThirdPartyVehicle.Caption" Value="Third-party vehicle - Buildings Property" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ThirdPartyVehicle2.Caption" Value="Third-party vehicle - Combi Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ThirdVehicle21.Caption" Value="Third-party vehicle - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ThirdVehicle22.Caption" Value="Third-party vehicle - Commercial Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ThirdVehicleHH.Caption" Value="Third-party vehicle - Properties - Household" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TimeLimitCYBR.Caption" Value="Time-limit (hours) - Operational interruption" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TimeoutCompRT.Caption" Value="Timeout RI comp" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalDELETE.Caption" Value="Total" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalValue.Caption" Value="Total value (CHF) - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalValue12.Caption" Value="Total value (CHF) - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalValue14.Caption" Value="Total value (CHF) - Glass breakage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalValue2.Caption" Value="Total value (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalValue21.Caption" Value="Total value (CHF) - Insurance amount (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalValue4.Caption" Value="Total value (CHF)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalValueHH.Caption" Value="Total value (CHF) - Glass breakage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotalVlue16.Caption" Value="Total value (CHF) - Water damage (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotaValueFF.Caption" Value="Total value (CHF) - Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotaValueHH.Caption" Value="Total value (CHF) - Water damage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TotaValueHH3.Caption" Value="Total value (CHF) - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TraveCoverageZX.Caption" Value="Travel coverage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TravelCancellationTC.Caption" Value="Travel cancellation - Travel Insurance - Company" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TravelCancellationTIF.Caption" Value="Travel cancellation - Travel Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Type.Caption" Value="Type" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Type1.Caption" Value="Type - CR (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Type112.Caption" Value="Type - CR" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Type12.Caption" Value="Type - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Type2.Caption" Value="Type - Theft (Furnit)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Type22.Caption" Value="Type - Theft" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TypeActivityInsuredCRB.Caption" Value="Type of activity insured - CR Bussines" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TypeHH.Caption" Value="Type - CR Private" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TypeInsured.Caption" Value="Type of activity insured (CR Professional)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.TypeRT.Caption" Value="Type - Life Insurance - Pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ValeurRR.Caption" Value="Valeur (ECA) - Mortgage" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ValorInsuredFT.Caption" Value="Valor insured (CHF) - Floating Transport" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ValorInsuredST.Caption" Value="Valor insured (CHF)  - Single Transport Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ValorYnsured.Caption" Value="Valor insured (CHF) - Annual Transport Insurance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ValueRT.Caption" Value="Value in % - Tranche 1" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ValueRT2.Caption" Value="Value in % - Tranche 3" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ValueRT3.Caption" Value="Value in % - Tranche 2" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.VehicleZX.Caption" Value="Vehicle" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriod.Caption" Value="Waiting period (days) - Daily allowance" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriod2.Caption" Value="Waiting period (days) - Allowance for hospital" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodCoverMenPers.Caption" Value="Waiting period (days) - Coverage Men. Personal" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodCoverWomenPers.Caption" Value="Waiting period (days) - Coverage Women." />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodCovMen.Caption" Value="Waiting period (days) - Men. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodCovWomen.Caption" Value="Waiting period (days) - Women. Independent" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodd.Caption" Value="Waiting period (days) - Daily benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodGG.Caption" Value="Waiting period (days) - Coverage Men." />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodGG3.Caption" Value="Waiting period (days) - Coverage Women." />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodHA1.Caption" Value="Waiting period (days) - Case of illness" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodHA2.Caption" Value="Waiting period (days) - Accident" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodHD.Caption" Value="Waiting period (days) - Daily Benefits" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodRT.Caption" Value="Waiting period (monthes)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodRT2.Caption" Value="Waiting period (days)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WaitingPeriodVV.Caption" Value="Waiting period (months) - Disability pension" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Water2.Caption" Value="Water - Insured risk" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.WorkArtVOB.Caption" Value="Work of art - Value Object" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Id.Caption" Value="Id" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ModifiedBy.Caption" Value="Modified by" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ModifiedOn.Caption" Value="Modified on" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.ProcessListeners.Caption" Value="Active processes" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="Caption" Value="Automatic placement of owner in related entities from section" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Parameters.ProcessSchemaParameter1.Caption" Value="Contact Id" />
+		</Items>
+	</Group>
+</Resources>

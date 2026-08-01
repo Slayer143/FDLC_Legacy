@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Attività di marketing dello stato" />
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+			<Item Name="Stages.Stage1.Caption" Value="Pianificato" />
+			<Item Name="Stages.Stage2.Caption" Value="Brutta copia" />
+			<Item Name="Stages.Stage3.Caption" Value="Con approvazione" />
+			<Item Name="Stages.Stage4.Caption" Value="Approvato" />
+			<Item Name="Stages.Stage5.Caption" Value="In corso" />
+			<Item Name="Stages.Stage6.Caption" Value="Completato" />
+			<Item Name="Stages.Stage7.Caption" Value="Annullato" />
+		</Items>
+	</Group>
+</Resources>

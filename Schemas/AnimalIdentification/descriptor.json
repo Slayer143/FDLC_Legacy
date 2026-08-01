@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5638c5ea-5c2d-4675-ae3f-8165ec2ed2bf",
+    "Name": "AnimalIdentification",
+    "ModifiedOnUtc": "\/Date(1666717639000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Animal identification",
+    "DependsOn": []
+  }
+}

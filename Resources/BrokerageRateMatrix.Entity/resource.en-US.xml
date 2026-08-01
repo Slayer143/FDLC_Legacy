@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Brokerage Rate Matrix" />
+			<Item Name="Columns.BrokerageGroupFields.Caption" Value="Group of Fields" />
+			<Item Name="Columns.BrokerageRate.Caption" Value="Brokerage Rate Id" />
+			<Item Name="Columns.CommisionRate.Caption" Value="Commision Rate" />
+			<Item Name="Columns.InsuranceCompany.Caption" Value="Insurance Company" />
+			<Item Name="Columns.PeriodEnd.Caption" Value="End Period" />
+			<Item Name="Columns.PeriodStart.Caption" Value="Start Period" />
+			<Item Name="Columns.Sector.Caption" Value="Sector" />
+		</Items>
+	</Group>
+</Resources>

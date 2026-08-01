@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Backoffice homepage" />
+			<Item Name="LocalizableStrings.IndicatorWidget_0tylrfe_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_0tylrfe_title.Value" Value="New metric" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.accountsCaption.Value" Value="Aziende utente" />
+			<Item Name="LocalizableStrings.childAccountsCaption.Value" Value="Aziende utente" />
+			<Item Name="LocalizableStrings.childMailboxesCaption.Value" Value="Aziende email" />
+			<Item Name="LocalizableStrings.childPostBoxCaption.Value" Value="Aziende email" />
+			<Item Name="LocalizableStrings.childSocialNetworkAccountsCaption.Value" Value="Aziende in risorse esterne" />
+			<Item Name="LocalizableStrings.mailboxesCaption.Value" Value="Aziende email" />
+			<Item Name="LocalizableStrings.postBoxCaption.Value" Value="Aziende email" />
+			<Item Name="LocalizableStrings.socialNetworkAccountsCaption.Value" Value="Aziende in risorse esterne" />
+		</Items>
+	</Group>
+</Resources>

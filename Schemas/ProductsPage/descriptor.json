@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "65524efd-3a9e-4136-a125-83e098277a35",
+    "Name": "ProductsPage",
+    "ModifiedOnUtc": "\/Date(1681886709000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Products\""
+  }
+}

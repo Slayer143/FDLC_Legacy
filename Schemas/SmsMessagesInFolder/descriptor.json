@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "87cb8d7b-3697-4ce3-9322-f6ceccec07ff",
+    "Name": "SmsMessagesInFolder",
+    "ModifiedOnUtc": "\/Date(1672069826000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "SMS Messages in Folder",
+    "DependsOn": []
+  }
+}

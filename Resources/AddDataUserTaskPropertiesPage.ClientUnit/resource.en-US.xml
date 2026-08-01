@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Automatically adds records with the specified field values to the specified object.&#xA;&#xA;To have the user manually add records by filling out edit pages, use the [Open edit page] process element. Read more..." />
+		</Items>
+	</Group>
+</Resources>

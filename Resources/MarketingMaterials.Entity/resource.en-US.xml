@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Marketing Materials" />
+			<Item Name="Columns.AdditionalCosts.Caption" Value="Additional costs" />
+			<Item Name="Columns.AllocatedBudget.Caption" Value="Allocated Budget" />
+			<Item Name="Columns.Delete1.Caption" Value="Delete" />
+			<Item Name="Columns.ExpendedMaterial.Caption" Value="Expended for the creation of material" />
+			<Item Name="Columns.MaterialBrief.Caption" Value="Material Brief" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.SpentEdits.Caption" Value="Spent on edits" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.TypeMarketingMaterials.Caption" Value="Type Marketing Materials" />
+		</Items>
+	</Group>
+</Resources>

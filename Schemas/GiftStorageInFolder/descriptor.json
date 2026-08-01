@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6ad28a9d-7da0-44a1-b4c2-221106619df8",
+    "Name": "GiftStorageInFolder",
+    "ModifiedOnUtc": "\/Date(1664822250000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gift Storage in Folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Leggi dati non committati" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Leggi per primo" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Numero di record letti" />
+			<Item Name="Parameters.AndMoreEnd.DisplayValue" Value="licenses." />
+			<Item Name="Parameters.AndMoreEnd.Value" Value="licenses." />
+			<Item Name="Parameters.AndMoreStart.DisplayValue" Value="And more" />
+			<Item Name="Parameters.AndMoreStart.Value" Value="And more" />
+			<Item Name="Parameters.AvailableCount.DisplayValue" Value="; available for the new period:" />
+			<Item Name="Parameters.AvailableCount.Value" Value="; available for the new period:" />
+			<Item Name="Parameters.CaptionEnd.DisplayValue" Value="days:" />
+			<Item Name="Parameters.CaptionEnd.Value" Value="days:" />
+			<Item Name="Parameters.CaptionStart.DisplayValue" Value="The licenses will expire in" />
+			<Item Name="Parameters.CaptionStart.Value" Value="The licenses will expire in" />
+			<Item Name="Parameters.FooterEnd.DisplayValue" Value="to ensure the continuity of your business." />
+			<Item Name="Parameters.FooterEnd.Value" Value="to ensure the continuity of your business." />
+			<Item Name="Parameters.FooterStart.DisplayValue" Value="There are either no licenses are available for the new licensing period, or the number of licenses is less than the number of the distributed licenses. Please contact your Creatio manager before" />
+			<Item Name="Parameters.FooterStart.Value" Value="There are either no licenses are available for the new licensing period, or the number of licenses is less than the number of the distributed licenses. Please contact your Creatio manager before" />
+			<Item Name="Parameters.IssuedCount.DisplayValue" Value=". Issued to:" />
+			<Item Name="Parameters.IssuedCount.Value" Value=". Issued to:" />
+		</Items>
+	</Group>
+</Resources>

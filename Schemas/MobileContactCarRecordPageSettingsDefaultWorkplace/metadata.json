@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "26f82881-91eb-4249-8230-5d033b22f00d",
+      "A2": "MobileContactCarRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "0a3fb773-72ff-4b08-9d54-e2dfe388c679",
+          "A2": "SocialMessageDetailCaptionContactCar_caption",
+          "A3": "26f82881-91eb-4249-8230-5d033b22f00d",
+          "A4": "26f82881-91eb-4249-8230-5d033b22f00d",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "1e0958ff-bf6e-4b46-9258-aa11624456ca",
+          "A2": "primaryColumnSetContactCar_caption",
+          "A3": "26f82881-91eb-4249-8230-5d033b22f00d",
+          "A4": "26f82881-91eb-4249-8230-5d033b22f00d",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

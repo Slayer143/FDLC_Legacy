@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.IsRequiredHint.Value" Value="Select this checkbox to make this a required parameter in the Process Designer. The checkbox cannot be selected if the &quot;Default value&quot; field is filled in." />
+			<Item Name="LocalizableStrings.PathHintForBodyType.Value" Value="XPath-like path to element. If namespace is needed, it's declared as &quot;Namespace prefix&quot;:&quot;Parameter path&quot;, for example, nsprefix1:parameterName" />
+		</Items>
+	</Group>
+</Resources>

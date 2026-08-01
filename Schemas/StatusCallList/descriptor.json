@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "860d8cd3-66ac-4873-a9c5-651e8ac0e0e7",
+    "Name": "StatusCallList",
+    "ModifiedOnUtc": "\/Date(1664457462000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Status Call List",
+    "DependsOn": []
+  }
+}

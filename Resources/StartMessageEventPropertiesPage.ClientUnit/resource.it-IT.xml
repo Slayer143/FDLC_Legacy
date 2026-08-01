@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Contraddistingue l'inizio di un processo. Utilizzato principalmente in sotto-processi di un evento che vengono eseguiti a seguito della ricezione di un segnale dal processo padre. Scopri di più..." />
+		</Items>
+	</Group>
+</Resources>

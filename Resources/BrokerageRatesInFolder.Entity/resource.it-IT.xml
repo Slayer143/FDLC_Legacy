@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Tassi di intermediazione nella cartella" />
+			<Item Name="Columns.Folder.Caption" Value="Cartella Tassi di intermediazione" />
+			<Item Name="Columns.BrokerageRates.Caption" Value="Tassi di intermediazione" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Modulo Aziende Social" />
+			<Item Name="LocalizableStrings.ConfirmConvertToPrivate.Value" Value="L'Aziende non sarà accessibile a tutti gli utenti del sistema. Continuare?" />
+			<Item Name="LocalizableStrings.ConfirmConvertToPublic.Value" Value="L'Aziende condiviso sarà accessibile a tutti gli utenti del sistema. Continuare?" />
+			<Item Name="LocalizableStrings.OnlyOneGoogleAccountAllowedCaption.Value" Value="Solo un singolo Aziende Google può essere aggiunto al profilo" />
+			<Item Name="LocalizableStrings.OnlyOneSocialNetworkAllowedCaption.Value" Value="Solo un Aziende {0} può essere aggiunto al profilo." />
+			<Item Name="LocalizableStrings.QueryAdministartor.Value" Value="Contatta il tuo amministratore di sistema. L'applicazione andrebbe integrata con" />
+		</Items>
+	</Group>
+</Resources>

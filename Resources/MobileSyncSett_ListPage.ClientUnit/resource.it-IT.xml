@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Pagina elenco Impostazioni MobileSync" />
+			<Item Name="LocalizableStrings.Button_hebvlvt_caption.Value" Value="Azioni" />
+			<Item Name="LocalizableStrings.Button_kk2qf2e_caption.Value" Value="Ricaricare" />
+			<Item Name="LocalizableStrings.Button_scsl26d_caption.Value" Value="Chiudere" />
+			<Item Name="LocalizableStrings.DataTable_0fc193f2_Original.Value" Value="Didascalia" />
+			<Item Name="LocalizableStrings.DataTable_18ad664b_Original.Value" Value="Didascalia entità" />
+			<Item Name="LocalizableStrings.DataTable_409485af_Original.Value" Value="Conteggio record filtrati" />
+			<Item Name="LocalizableStrings.DataTable_83cbead7_Original.Value" Value="Abilitato" />
+			<Item Name="LocalizableStrings.DataTable_9afa2796_Original.Value" Value="Abilitato" />
+			<Item Name="LocalizableStrings.DataTable_9df5b8a9_Original.Value" Value="Nome dell'entità" />
+			<Item Name="LocalizableStrings.DataTable_c8689d78_Original.Value" Value="Creato" />
+			<Item Name="LocalizableStrings.DataTable_dfef3077_Original.Value" Value="Contare" />
+			<Item Name="LocalizableStrings.DataTable_f5147783_Original.Value" Value="Nome" />
+			<Item Name="LocalizableStrings.DataTable_fd4b3485_Original.Value" Value="Creato da" />
+			<Item Name="LocalizableStrings.Input_fky8uqg_label.Value" Value="Testo" />
+			<Item Name="LocalizableStrings.Label_0tmxnw5_caption.Value" Value="Codice posto di lavoro:" />
+			<Item Name="LocalizableStrings.MenuItem_8m672s8_caption.Value" Value="esportare in Excel" />
+			<Item Name="LocalizableStrings.MenuItem_sy8z6b6_caption.Value" Value="Importazione dati" />
+			<Item Name="LocalizableStrings.RefreshButtonCaption.Value" Value="Ricaricare" />
+		</Items>
+	</Group>
+</Resources>

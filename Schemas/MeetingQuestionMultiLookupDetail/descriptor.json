@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "3ea32dd3-b0fa-4c6e-8ef2-2de7faefdff8",
+    "Name": "MeetingQuestionMultiLookupDetail",
+    "ModifiedOnUtc": "\/Date(1665492503000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Meeting Questions\""
+  }
+}

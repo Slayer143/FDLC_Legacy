@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "13d44301-1c3d-4042-b1b7-fef56d974b62",
+    "Name": "MeetingsFolder",
+    "ModifiedOnUtc": "\/Date(1660746649000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meetings folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7213b215-9352-4c3e-bb19-23275be07993",
+    "Name": "EstateType",
+    "ModifiedOnUtc": "\/Date(1657100915000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Estate Type",
+    "DependsOn": []
+  }
+}

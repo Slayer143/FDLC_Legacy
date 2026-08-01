@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "6e7a743a-65ca-462c-8640-5c922fcfb667",
+    "Name": "ActionPlansPage",
+    "ModifiedOnUtc": "\/Date(1673936476000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Action Plans\""
+  }
+}

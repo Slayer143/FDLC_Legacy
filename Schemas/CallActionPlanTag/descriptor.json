@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2e66110c-3850-4337-8555-98f030f05884",
+    "Name": "CallActionPlanTag",
+    "ModifiedOnUtc": "\/Date(1683727424000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Call Action Plan section tag",
+    "DependsOn": []
+  }
+}

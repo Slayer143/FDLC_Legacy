@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "a74ea2b3-21d3-40ed-a628-31d5cf5c90c4",
+    "Name": "GiftList",
+    "ModifiedOnUtc": "\/Date(1668496868000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gifts List"
+  }
+}

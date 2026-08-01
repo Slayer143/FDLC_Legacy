@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bd374957-6dd0-4bcb-b488-85af9359dd9d",
+    "Name": "PartnerInFolder",
+    "ModifiedOnUtc": "\/Date(1660741662000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Partners in Folder",
+    "DependsOn": []
+  }
+}

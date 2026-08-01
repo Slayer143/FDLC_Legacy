@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AdvancedQuerySettingsGroupInfoButtonContent.Value" Value="Optional select query for columns to be included in prediction calculation. Read more..." />
+			<Item Name="LocalizableStrings.PredictionSettingsStepTipCaption.Value" Value="Visit our Academy to learn more about select expression for prediction" />
+		</Items>
+	</Group>
+</Resources>

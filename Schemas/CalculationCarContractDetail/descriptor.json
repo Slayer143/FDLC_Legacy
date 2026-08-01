@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "6959ed97-447e-4637-89f7-fcd85e4f6b49",
+    "Name": "CalculationCarContractDetail",
+    "ModifiedOnUtc": "\/Date(1660223180000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Calculation Car in Contract\""
+  }
+}

@@ -1,0 +1,42 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "163c793f-26c2-49cf-a988-8f1d02c193a3"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"NumberOfAllContractsIndicator\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Number of all contracts\",\"sectionBindingColumn\":\"Family\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"VwFamiliesContracts\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"VwFamiliesContracts\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-turquoise\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicatorc6518a99-aa7d-49f3-b3e0-b0133acdfd1f\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Number of all contracts\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator1f4e9154-fd28-4050-bad9-5994ecbbe8d2\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Sum of all active contracts\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-turquoise\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator417fd98a-d91b-4c02-b798-5e15da354f80\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Sum of all active contracts\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator0a63d384-6211-4bf2-9f74-38caf099657c\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Number of meetings held\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicatorb40b35e1-0c43-4e48-ab00-4a540ebbbd59\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Last activity date\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "d2d66537-e48e-4fa7-b896-2a5e1a14cab9"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"NumberOfAllActiveContractsIndicator\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Sum of all active contracts\",\"sectionBindingColumn\":\"Family\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"VwFamiliesContracts\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"23525c04-74ec-4607-bf2b-22240330c917\\\":{\\\"className\\\":\\\"Terrasoft.InFilter\\\",\\\"filterType\\\":4,\\\"comparisonType\\\":4,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Contract.Status\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"23525c04-74ec-4607-bf2b-22240330c917\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Contract.Status\\\",\\\"referenceSchemaName\\\":\\\"ContractStatus\\\",\\\"rightExpressions\\\":[{\\\"className\\\":\\\"Terrasoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"Terrasoft.Parameter\\\",\\\"dataValueType\\\":10,\\\"value\\\":{\\\"Name\\\":\\\"Lost\\\",\\\"Id\\\":\\\"717eeed8-074b-47bf-a998-566a4b5899d0\\\",\\\"value\\\":\\\"717eeed8-074b-47bf-a998-566a4b5899d0\\\",\\\"displayValue\\\":\\\"Lost\\\"}}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"VwFamiliesContracts\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

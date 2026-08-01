@@ -1,0 +1,86 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+      "A2": "ContactAddressModalPage",
+      "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "76fc5b88-6da7-e7f0-109f-7c782b9109c4",
+          "A2": "CancelButton",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "63598a52-db80-0bb6-716e-bfee04e4e652",
+          "A2": "CloseButton",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "186937ff-d178-55d7-a3ee-d83b1193f4b9",
+          "A2": "PrimaryCaption",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "4862f4b1-49dd-5bf4-a19b-56a1a4884ded",
+          "A2": "ZipCaption",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "13cb4465-37b9-99b2-a7af-218ab2861168",
+          "A2": "AddressTypeCaption",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "dd19b482-1513-1417-c0e5-918a15254faf",
+          "A2": "AddressCaption",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "c8201e29-adfd-c4ec-5a6d-7bd4c2e07967",
+          "A2": "CityCaption",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "730ccb92-95f2-8b25-d931-ffa315988556",
+          "A2": "RegionCaption",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "f19845b6-b5f9-23e7-f334-5ac8dea6e5e7",
+          "A2": "CountryCaption",
+          "A3": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A4": "cdbcdcef-2ed9-4caa-83a6-dca4e7c8a77a",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 2,
+      "HD6": "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.EDIT_VIEW_MODEL_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

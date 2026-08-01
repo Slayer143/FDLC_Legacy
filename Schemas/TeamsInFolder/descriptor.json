@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e3b92170-3815-4d29-8929-9885c37a2bb2",
+    "Name": "TeamsInFolder",
+    "ModifiedOnUtc": "\/Date(1663796848000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Teams in Folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "3dad7179-535d-4666-a5b6-e196d2c4c61e",
+    "Name": "OpportunityDelayedStatus",
+    "ModifiedOnUtc": "\/Date(1669802688000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Delayed Status"
+  }
+}

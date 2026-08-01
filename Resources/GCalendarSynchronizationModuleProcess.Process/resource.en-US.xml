@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Parameters.SynchronizationSummaryLS.DisplayValue" Value="Synchronization complete. In Creatio:  - {0} records added  - {1} records updated - {2} records deleted/marked for deletion  In Google Calendar: - {3} records added  - {4} records updated - {5} records deleted/marked for deletion" />
+			<Item Name="Parameters.SynchronizationSummaryLS.Value" Value="Synchronization complete. In Creatio:  - {0} records added  - {1} records updated - {2} records deleted/marked for deletion  In Google Calendar: - {3} records added  - {4} records updated - {5} records deleted/marked for deletion" />
+		</Items>
+	</Group>
+</Resources>

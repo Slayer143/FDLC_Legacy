@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contatta la proprietà" />
+			<Item Name="Columns.Collective.Caption" Value="Oggetti di possesso collettivo" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.OtherProperty.Caption" Value="Altra proprietà" />
+		</Items>
+	</Group>
+</Resources>

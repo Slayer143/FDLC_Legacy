@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "04fa33c5-075c-4e52-9734-0024e66a71a7"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicator8eefac80-1b68-4edd-89eb-239bed17b417\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Contacts in the Gift List\",\"sectionBindingColumn\":\"GiftList\",\"sectionId\":\"6cd005da-982d-4a6a-ad95-a07221de58cf\",\"entitySchemaName\":\"ClientGifts\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"ClientGifts\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"big-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "62164135-b6fe-4cfa-8b72-5ee1c564f72c",
+    "Name": "KnowledgeBaseSectionV2",
+    "ModifiedOnUtc": "\/Date(1657797962000)\/",
+    "Parent": {
+      "UId": "4d21db49-2ab4-4dff-8790-9b4741b7bf0f",
+      "Name": "KnowledgeBaseSectionV2"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Knowledge base\""
+  }
+}

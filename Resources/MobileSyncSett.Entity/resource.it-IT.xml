@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Impostazioni di MobileSync" />
+			<Item Name="Columns.Count.Caption" Value="Conteggio record filtrati" />
+			<Item Name="Columns.EntityCaption.Caption" Value="Didascalia entità" />
+			<Item Name="Columns.EntityName.Caption" Value="Nome dell'entità" />
+			<Item Name="Columns.IsEnabled.Caption" Value="Abilitato" />
+			<Item Name="Columns.ModifiedBy.Caption" Value="Modificato da" />
+			<Item Name="Columns.ModifiedOn.Caption" Value="Modificato il" />
+			<Item Name="Columns.TotalCount.Caption" Value="Conteggio totale dei record" />
+			<Item Name="Columns.WorkplaceCode.Caption" Value="Codice del posto di lavoro" />
+			<Item Name="EventsProcessSchema.Caption" Value="Processo di business" />
+		</Items>
+	</Group>
+</Resources>

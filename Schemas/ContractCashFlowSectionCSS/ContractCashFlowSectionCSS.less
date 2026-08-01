@@ -1,0 +1,371 @@
+@keyframes init-opacity {
+    from { 
+        opacity: 0;
+    }
+    to { 
+        opacity: 100;
+    }
+}
+
+.init-opacity-animation(@s) {
+    animation: init-opacity @s ease-out;
+}
+
+// @constants
+@brand-primary: #010732;
+@grey: #5d5e73;
+@grey-light: #e0e0e0;
+@blue: #006fba;
+@blue-light: #4a87d3;
+@nejniy: #f4f4f4;
+
+// @control
+@left-panel-width: 380px; // 240px;
+@value-width: 400px;
+@total-height: 33px;
+@month-height: 60px;
+@row-height: 30px;
+@cell-empty-width: 2.5px; // result *= 2
+@border: 1px solid @grey-light;
+@fat-border: 2px solid @grey; 
+
+.font-mixin(@font-size, @font-color, @font-family) {
+    .font-mixin(@font-size, @font-color);
+    font-family: @font-family;
+}
+
+.font-mixin(@font-size, @font-color) {
+    .font-mixin();
+    font-size: @font-size;
+    color: @font-color;
+}
+
+.font-mixin() {
+    text-align: center;
+    font-family: Bpmonline Open Sans;
+    height: 100%;
+    width: 100%;
+    border: none;
+    margin: 0;
+    padding: 0 @cell-empty-width 0 @cell-empty-width;
+}
+
+.font-flex-center-mixin() {
+    display: flex;
+    align-items: center; // y
+    justify-content: center; // x
+}
+
+#ContractCashFlowSectionContainer {
+    @media (prefers-reduced-motion: no-preference) {
+        html {
+            scroll-behavior: smooth;
+        }
+    }
+    /*#ColumnsPanelContainer,
+    #ValuesPanelContainer,
+    #TotalPanelContainer,
+    #HeadersPanelContainer,
+    #RowsCenterContainer,
+    #TotalBottomContainer,*/
+    .contract-input-class,
+    .column-name-label-class,
+    .month-label-class,
+    .contract-display-label-class,
+    .column-total-value-label-class,
+    #TotalBottomCaption {
+        .init-opacity-animation(2s);
+    }
+
+    #TopFilterContainer {
+        position: relative;
+        height: 100px;
+        width: calc(~'100vw - 56px - 210px'); // - communication panel
+        border-bottom: @border;
+    }
+
+    #TopFilterButtonContainer {
+        position: absolute;
+        display: flex;
+        bottom: 0;
+        padding-bottom: 20px;
+        width: 100%;
+        height: 100px;
+    }
+
+    #HeaderLabelContainer {
+        position: absolute;
+        width: 100%;
+        height: @month-height / 2 - 1;
+        bottom: 0;
+        display: flex;
+        background: none;
+    }
+
+    #HeadersPanelContainer {
+        position: sticky;
+        top: 0;
+        background-color: @blue;
+        height: @month-height;
+        /*&:after {
+            position: absolute;
+            content: "";
+            bottom: 0;
+            right: 0;
+            height: @month-height - 2px;
+            width: 2px;
+            background: @grey-light;
+        }*/
+    }
+
+    #LeftPanelContainer {
+        background: white;
+        z-index: 1;
+        position: sticky;
+        left: 0;
+        width: @left-panel-width;
+    }
+
+    .month-header-cell-class {
+        height: 100%;
+        width: @value-width;
+    }
+
+    .value-column-class {
+        width: calc(~'100% / 4');
+        border: none;
+    }
+
+    .contract-value-cell-class {
+        width: calc(~'100% / 4');
+        display: flex;
+        border-right: none;
+    }
+    // font
+    .contract-input-class {
+        &:focus {
+            outline-color: @blue;
+        }
+    }
+
+    .contract-input-class,
+    .contract-display-label-class,
+    .client-display-label-class {
+        .font-mixin(14px, black);
+        .font-flex-center-mixin();
+    }
+
+    .client-link-class,
+    .contract-link-class {
+        color: @blue-light;
+        text-decoration: none
+    }
+
+    #TotalBottomCaption,
+    .month-label-class {
+        .font-mixin(16px, rgba(white, .95));
+        .font-flex-center-mixin();
+    }
+
+    .column-total-value-label-class {
+        .font-mixin(14.5px, black);
+        .font-flex-center-mixin();
+    }
+
+    #HeaderContractLabel,
+    #HeaderClientLabel,
+    .column-name-label-class {
+        .font-mixin(13px, rgba(white, .9));
+        .font-flex-center-mixin();
+    }
+
+    #HeaderContractLabel {
+        width: 40%;
+    } #HeaderClientLabel {
+        width: 60%;
+    }
+
+    .month-label-container-class {
+        .font-flex-center-mixin();
+        height: 50%;
+    }
+
+    #ContractCashFlowSectionSectionWrapContainerContainer {
+        display: none;
+    }
+
+    #ContractCashFlowMainContainer {
+        height: 100%;
+        width: 100vw;
+    }
+
+    #TopPanelContainer {
+        height: calc(~'100% - 200px'); // ????????
+        width: calc(~'100% - 180px - 80px'); // - @left-panel-width - (? rand)
+        display: flex;
+        overflow: scroll;
+    }
+
+    #RightPanelContainer {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+
+    #TotalBottomContainer {
+        position: sticky;
+        bottom: 0;
+        height: @total-height;
+        width: 100%;
+        background-color: @blue;
+    }
+
+    #TotalPanelContainer {
+        position: sticky;
+        bottom: 0;
+        height: @total-height;
+        width: max-content;
+        display: flex;
+        background-color: @nejniy;
+    }
+
+    .total-month-column-class {
+        display: flex;
+        width: @value-width;
+        border-right: @border;
+    }
+
+    #RowsCenterContainer {
+        display: flex;
+        height: fit-content;
+        min-height: 80%;
+        background-color: @nejniy;
+    }
+
+    #ClientFixedContainer,
+    #RowsFixedContainer {
+        width: @left-panel-width / 2;
+        height: fit-content;
+    }
+
+    #RowsFixedContainer {
+        border-right: @border;
+    }
+
+    #ClientFixedContainer {
+        border-right: 2px solid @grey-light;
+    }
+
+    #ColumnsPanelContainer {
+        position: sticky;
+        top: 0;
+        background-color: @blue;
+        height: @month-height;
+        display: flex;
+        width: max-content;
+    }
+
+    #ValuesPanelContainer {
+        min-height: 80%;
+        display: flex;
+        width: max-content;
+        height: fit-content;
+        border: none;
+    }
+
+    .month-values-container-class {
+        height: fit-content;
+        width: @value-width;
+        border-right: @border;
+        background-color: @nejniy;
+    }
+
+    .month-content-class {
+        height: 50%;
+    }
+
+    .column-content-class {
+        display: flex;
+        height: 50%;
+    }
+
+    .client-display-class,
+    .contract-display-class {
+        width: 100%;
+        padding-left: 5px;
+        padding-right: 10px;
+        height: @row-height;
+        border-bottom: @border;
+    }
+
+    .contract-display-values-class {
+        width: 100%;
+        height: @row-height;
+        border-bottom: @border;
+        display: flex;
+    }
+
+    .contract-input-class::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    .contract-even-line {
+        // background-color: @nejniy;
+    }
+
+    #TopFilterButtonContainer {
+        margin: 0;
+
+        #OwnersFilterContainer,
+        #ClientsFilterContainer,
+        #ContractsFilterContainer {
+            padding: 0;
+            margin: 20px 40px 0 40px;
+            width: 300px;
+            //.font-flex-center-mixin();
+
+            .t-btn-wrapper {
+                width: 50%;
+                margin: 0 25% 0 25%;
+                height: 40%;
+                .font-flex-center-mixin();
+                text-transform: capitalize;
+                //.font-mixin(14px, black);
+            }
+
+            .t-label {
+                width: 100%;
+                height: 40%;
+                .font-flex-center-mixin();
+                border-bottom: 2px solid @grey-light;
+            }
+        }
+
+        .control-width-15 {
+            padding-top: 20px;
+            width: 280px;
+        }
+
+        .control-width-15 .label-wrap {
+            margin-left: 30px;
+            display: flex;
+
+            .t-label {
+                text-align: left;
+                color: @blue;
+            }
+        }
+
+        .control-width-15 .control-wrap {
+            max-width: 280px;
+            margin-left: -30px;
+            padding-left: 60px;
+        }
+
+        .t-btn-wrapper {
+            height: 33px;
+        }
+    }
+}

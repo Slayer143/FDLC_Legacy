@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Account Assets" />
+			<Item Name="LocalizableStrings.AssetComments.Value" Value="Asset Comments" />
+			<Item Name="LocalizableStrings.AssetDescription.Value" Value="Asset Description" />
+			<Item Name="LocalizableStrings.CancelButton.Value" Value="Cancel" />
+			<Item Name="LocalizableStrings.CloseButton.Value" Value="Save" />
+			<Item Name="LocalizableStrings.Name.Value" Value="Asset Name" />
+		</Items>
+	</Group>
+</Resources>

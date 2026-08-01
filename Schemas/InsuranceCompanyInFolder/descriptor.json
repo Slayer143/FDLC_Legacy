@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "73544cb8-f76c-4a11-8dab-b12e9e26c675",
+    "Name": "InsuranceCompanyInFolder",
+    "ModifiedOnUtc": "\/Date(1659647675000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insurance Companies in Folder",
+    "DependsOn": []
+  }
+}

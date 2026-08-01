@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "df217c36-95e9-4fb1-a759-6c5da80188b5",
+    "Name": "BusinessTripsVisa",
+    "ModifiedOnUtc": "\/Date(1667877516000)\/",
+    "Parent": {
+      "UId": "5fa90d0d-64eb-4f52-8d3d-c51fa6443b66",
+      "Name": "BaseVisa"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Approvals in section Business Trips",
+    "DependsOn": []
+  }
+}

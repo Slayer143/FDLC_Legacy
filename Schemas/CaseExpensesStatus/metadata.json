@@ -1,0 +1,178 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "DcmSchemaManager",
+      "UId": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+      "A2": "CaseExpensesStatus",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "FJ1": [],
+      "IJ1": true,
+      "BK8": "51b280eb-d8a3-4932-81b9-ef61a0877aab",
+      "IJ10": true,
+      "EntitySchemaUId": "519267be-5f75-4c2e-b1d7-3fd9b14fe573",
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+        "A4": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "Stages": [
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "e72bb3d3-543d-44d3-9cc9-438d4d032174",
+          "A2": "Stage1",
+          "A3": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A4": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "Color": "#ffb100",
+          "StageRecordId": "96d4ef12-1e03-4378-8ada-bb1ca4d9517a",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3",
+          "A2": "Stage2",
+          "A3": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A4": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "Color": "#46b145",
+          "StageRecordId": "c27770af-3d06-4d31-88d0-2510b0c0c432",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "f417a0d8-d508-4b1a-aaa9-02659a556b5b",
+          "A2": "Stage3",
+          "A3": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A4": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "Color": "#2378d8",
+          "StageRecordId": "e3fe4772-780f-4275-a88f-bf99e567f552",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "6d2900a8-9a68-4361-88a8-1fd226df1b29",
+          "A2": "Stage4",
+          "A3": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A4": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "Color": "#003d76",
+          "StageRecordId": "14b3eac9-ea27-4d9d-a0c5-f6e286e42180",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d",
+          "A2": "Stage5",
+          "A3": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A4": "73fc7b2a-f1a1-42e5-8df1-5447b29253ea",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "ParentStageUId": "6d2900a8-9a68-4361-88a8-1fd226df1b29",
+          "Color": "#d60100",
+          "StageRecordId": "7a116736-ee04-4021-b862-5c8bbdc98522",
+          "Elements": []
+        }
+      ],
+      "Transitions": [],
+      "StageConnections": {
+        "Connections": [
+          {
+            "Source": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3",
+            "Target": "e72bb3d3-543d-44d3-9cc9-438d4d032174"
+          },
+          {
+            "Source": "e72bb3d3-543d-44d3-9cc9-438d4d032174",
+            "Target": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3"
+          },
+          {
+            "Source": "f417a0d8-d508-4b1a-aaa9-02659a556b5b",
+            "Target": "e72bb3d3-543d-44d3-9cc9-438d4d032174"
+          },
+          {
+            "Source": "e72bb3d3-543d-44d3-9cc9-438d4d032174",
+            "Target": "f417a0d8-d508-4b1a-aaa9-02659a556b5b"
+          },
+          {
+            "Source": "f417a0d8-d508-4b1a-aaa9-02659a556b5b",
+            "Target": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3"
+          },
+          {
+            "Source": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3",
+            "Target": "f417a0d8-d508-4b1a-aaa9-02659a556b5b"
+          },
+          {
+            "Source": "6d2900a8-9a68-4361-88a8-1fd226df1b29",
+            "Target": "e72bb3d3-543d-44d3-9cc9-438d4d032174"
+          },
+          {
+            "Source": "e72bb3d3-543d-44d3-9cc9-438d4d032174",
+            "Target": "6d2900a8-9a68-4361-88a8-1fd226df1b29"
+          },
+          {
+            "Source": "6d2900a8-9a68-4361-88a8-1fd226df1b29",
+            "Target": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3"
+          },
+          {
+            "Source": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3",
+            "Target": "6d2900a8-9a68-4361-88a8-1fd226df1b29"
+          },
+          {
+            "Source": "6d2900a8-9a68-4361-88a8-1fd226df1b29",
+            "Target": "f417a0d8-d508-4b1a-aaa9-02659a556b5b"
+          },
+          {
+            "Source": "f417a0d8-d508-4b1a-aaa9-02659a556b5b",
+            "Target": "6d2900a8-9a68-4361-88a8-1fd226df1b29"
+          },
+          {
+            "Source": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d",
+            "Target": "e72bb3d3-543d-44d3-9cc9-438d4d032174"
+          },
+          {
+            "Source": "e72bb3d3-543d-44d3-9cc9-438d4d032174",
+            "Target": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d"
+          },
+          {
+            "Source": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d",
+            "Target": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3"
+          },
+          {
+            "Source": "05477f8f-d9f6-4f4b-8d95-417183c1d0d3",
+            "Target": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d"
+          },
+          {
+            "Source": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d",
+            "Target": "f417a0d8-d508-4b1a-aaa9-02659a556b5b"
+          },
+          {
+            "Source": "f417a0d8-d508-4b1a-aaa9-02659a556b5b",
+            "Target": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d"
+          },
+          {
+            "Source": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d",
+            "Target": "6d2900a8-9a68-4361-88a8-1fd226df1b29"
+          },
+          {
+            "Source": "6d2900a8-9a68-4361-88a8-1fd226df1b29",
+            "Target": "52bed0a7-49e2-4ed5-89e2-aa54ab78cd2d"
+          }
+        ]
+      },
+      "StageColumnUId": "a3b92cce-18e1-47f4-bf01-d6c21253386f",
+      "SystemElements": []
+    }
+  }
+}

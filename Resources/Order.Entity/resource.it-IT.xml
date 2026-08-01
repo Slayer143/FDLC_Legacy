@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Ordini" />
+			<Item Name="Columns.ActualEndDate.Caption" Value="Data di fine effettiva" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.Phone.Caption" Value="Telefono" />
+			<Item Name="Columns.PlannedEndDate.Caption" Value="Data di fine pianificata" />
+			<Item Name="Columns.RecipientName.Caption" Value="Nome destinatario" />
+		</Items>
+	</Group>
+</Resources>

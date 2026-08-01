@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Visit Hospital" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Date.Caption" Value="Date" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.Hospital.Caption" Value="Hospital" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Policy.Caption" Value="Policy" />
+		</Items>
+	</Group>
+</Resources>

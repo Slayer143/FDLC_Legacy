@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Opportunities&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV2ac395363DetailCaptionOnPage.Value" Value="Активности" />
+			<Item Name="LocalizableStrings.ActivityDetailV2eeb2d37dDetailCaptionOnPage.Value" Value="Активности" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailV2DetailCaptionOnPage.Value" Value="Noteworhy Events" />
+			<Item Name="LocalizableStrings.ContractDetailV2ef407373DetailCaptionOnPage.Value" Value="Договоры" />
+			<Item Name="LocalizableStrings.ContractDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.ContractDetailV1d2f8baa0DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.ContractDetailV1DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.MeetingsDetailbc3d946eDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.MeetingsDetaild26b3daaDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.OpportunitiesDetailDetailCaptionOnPage.Value" Value="Similar Cases" />
+			<Item Name="LocalizableStrings.ProductsDetail48b8b0abDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.KnowledgeBaseInCaseDetaild7eccbd8DetailCaptionOnPage.Value" Value="Статьи базы знаний" />
+			<Item Name="LocalizableStrings.OpportunityCompetitorDetailV20b1cd9fdDetailCaptionOnPage.Value" Value="Конкуренты" />
+			<Item Name="LocalizableStrings.Schema0e1d3129Detail54a8f158DetailCaptionOnPage.Value" Value="Action Plans" />
+			<Item Name="LocalizableStrings.Schema44d8356cDetail43b74e79DetailCaptionOnPage.Value" Value="Products" />
+		</Items>
+	</Group>
+</Resources>

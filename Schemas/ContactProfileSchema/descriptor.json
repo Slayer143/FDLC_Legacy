@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bf87cd76-2443-4fc7-a0e7-a2a4b8dd4c35",
+    "Name": "ContactProfileSchema",
+    "ModifiedOnUtc": "\/Date(1663157366000)\/",
+    "Parent": {
+      "UId": "f79ed96a-7483-4e04-8bce-4f763be2a520",
+      "Name": "ContactProfileSchema"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Contact profile"
+  }
+}

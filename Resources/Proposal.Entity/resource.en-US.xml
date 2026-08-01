@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Proposal" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.ActualDate.Caption" Value="Actual date" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Currency.Caption" Value="Currency" />
+			<Item Name="Columns.CurrencyPayment.Caption" Value="Currency payment" />
+			<Item Name="Columns.CurrencyTotal.Caption" Value="Currency total" />
+			<Item Name="Columns.Date.Caption" Value="Date" />
+			<Item Name="Columns.DeliveryAddress.Caption" Value="Delivery address" />
+			<Item Name="Columns.DeliveryStatus.Caption" Value="Delivery status" />
+			<Item Name="Columns.DeliveryType.Caption" Value="Delivery type" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.DescriptionComplex.Caption" Value="Description" />
+			<Item Name="Columns.ExchangeRate.Caption" Value="Exchange rate" />
+			<Item Name="Columns.ExpirationDate.Caption" Value="Expiration date" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Nubmer.Caption" Value="Nubmer" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PaymentAmount.Caption" Value="Payment amount" />
+			<Item Name="Columns.PaymentStatus.Caption" Value="Payment status" />
+			<Item Name="Columns.PaymentType.Caption" Value="Payment type" />
+			<Item Name="Columns.PlannedDate.Caption" Value="Planned date" />
+			<Item Name="Columns.ProposalLost.Caption" Value="Proposal Lost" />
+			<Item Name="Columns.ProposalType.Caption" Value="Proposal Type" />
+			<Item Name="Columns.ProposalWin.Caption" Value="Proposal Win" />
+			<Item Name="Columns.Sector.Caption" Value="Sector" />
+			<Item Name="Columns.SellerMemo.Caption" Value="Seller's memo" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.StatusPA.Caption" Value="Status" />
+			<Item Name="Columns.Total.Caption" Value="Total" />
+		</Items>
+	</Group>
+</Resources>

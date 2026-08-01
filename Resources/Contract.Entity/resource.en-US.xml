@@ -1,0 +1,346 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contracts" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.AccountEmployees.Caption" Value="AccountEmployees" />
+			<Item Name="Columns.Agency.Caption" Value="Agency" />
+			<Item Name="Columns.Amounnt5.Caption" Value="Amount (CHF) - Commercial Insurance" />
+			<Item Name="Columns.Amount.Caption" Value="Amount (CHF) - Daily allowance" />
+			<Item Name="Columns.Amount2.Caption" Value="Amount (CHF) - Allowance for hospital" />
+			<Item Name="Columns.Amount31.Caption" Value="Amount (CHF) - Fire" />
+			<Item Name="Columns.AmountCRB.Caption" Value="Amount (CHF) - Material damages" />
+			<Item Name="Columns.AmountCRB2.Caption" Value="Amount (CHF) - Personal damages" />
+			<Item Name="Columns.AmountGlobInsurMM.Caption" Value="Amount glob. insur. (CHF) - Machinery Insurance" />
+			<Item Name="Columns.AnnuallyTerminable.Caption" Value="Annually terminable" />
+			<Item Name="Columns.AssistancePersonsTC.Caption" Value="Assistance to persons - Travel Insurance - Company" />
+			<Item Name="Columns.AssistancePersonsTIF.Caption" Value="Assistance to persons - Travel Insurance" />
+			<Item Name="Columns.AVSMen.Caption" Value="AVS Men (CHF) - Accident Insurance - LAA" />
+			<Item Name="Columns.AVSMenad.Caption" Value="AVS Men (CHF)" />
+			<Item Name="Columns.AVSWomen.Caption" Value="AVS Women (CHF) - Accident Insurance - LAA" />
+			<Item Name="Columns.AVSWomend.Caption" Value="AVS Women (CHF)" />
+			<Item Name="Columns.BaseVV.Caption" Value="Base - Disability pension" />
+			<Item Name="Columns.BaseVV2.Caption" Value="Base - Surviving spouse's pension" />
+			<Item Name="Columns.BaseVV3.Caption" Value="Base - Orphan's pension" />
+			<Item Name="Columns.BenefitDuration.Caption" Value="Benefits duration (months) - Daily benefits" />
+			<Item Name="Columns.Benefits.Caption" Value="Benefits - Accident Insurance" />
+			<Item Name="Columns.BreakdownServiceZX.Caption" Value="Breakdown recovery service" />
+			<Item Name="Columns.BrokerageTarif.Caption" Value="Brokerage tarif" />
+			<Item Name="Columns.BrokerEmployee.Caption" Value="Broker" />
+			<Item Name="Columns.BuildingDamages11.Caption" Value="Building damages (CHF)" />
+			<Item Name="Columns.BusinessNamead.Caption" Value="Business name" />
+			<Item Name="Columns.BussinessNameTC.Caption" Value="Bussiness name - Travel Insurance - Company" />
+			<Item Name="Columns.BussinessNameVV.Caption" Value="Bussiness name - Occupational Pension Plans" />
+			<Item Name="Columns.CancellationFeesZX.Caption" Value="Cancellation fees" />
+			<Item Name="Columns.Cantone.Caption" Value="Cantone" />
+			<Item Name="Columns.CapitalMR.Caption" Value="Capital (CHF) - Tranche 1" />
+			<Item Name="Columns.CapitalRT2.Caption" Value="Capital (CHF) - Tranche 2" />
+			<Item Name="Columns.CapitalRT3.Caption" Value="Capital (CHF) - Tranche 3" />
+			<Item Name="Columns.CarAssistanceTC.Caption" Value="Car Assistance - Travel Insurance - Company" />
+			<Item Name="Columns.CarAssistanceTIF.Caption" Value="Car Assistance - Travel Insurance" />
+			<Item Name="Columns.CarModelDELETE.Caption" Value="Car model" />
+			<Item Name="Columns.ChoixContratsZX.Caption" Value="Choix des contrats" />
+			<Item Name="Columns.CirculationRT.Caption" Value="Circulation" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.ClientTpe.Caption" Value="Client Type" />
+			<Item Name="Columns.CommissionedPolicy.Caption" Value="Commissioned policy" />
+			<Item Name="Columns.CommissioningType.Caption" Value="Commissioning type" />
+			<Item Name="Columns.CompanyName11.Caption" Value="Company name - Multirisk people" />
+			<Item Name="Columns.CompanyNameTC.Caption" Value="Company name - Travel Insurance - Company" />
+			<Item Name="Columns.CompanyNameVV.Caption" Value="Company name (Text)" />
+			<Item Name="Columns.Competitor.Caption" Value="Competitor" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.ContactName2.Caption" Value="Contact Name - CR Directors" />
+			<Item Name="Columns.ContactNameM.Caption" Value="Contact Name - EDPEI" />
+			<Item Name="Columns.ContactNameTIF.Caption" Value="Contact Name" />
+			<Item Name="Columns.ContributorAccountDELETE.Caption" Value="Contributor" />
+			<Item Name="Columns.ContributorContact.Caption" Value="Contributor" />
+			<Item Name="Columns.CoordinationM.Caption" Value="Coordination - EDPEI" />
+			<Item Name="Columns.CoordinationVV.Caption" Value="Coordination - Salary" />
+			<Item Name="Columns.CoordinationVV3.Caption" Value="Coordination - LPP Supplementary Salary" />
+			<Item Name="Columns.Currency.Caption" Value="Currency" />
+			<Item Name="Columns.DailyAllowance2.Caption" Value="Daily allowance (Salary % LAA) - Supp and surplus" />
+			<Item Name="Columns.DailyAllowance4.Caption" Value="Daily allowance (Salary % EXC) - Supp and surplus" />
+			<Item Name="Columns.DailyAlowance2.Caption" Value="Daily allowance (Salary % LAA) - Multirsk" />
+			<Item Name="Columns.DateEndRT.Caption" Value="End - Tranche 1" />
+			<Item Name="Columns.DateEndRT3.Caption" Value="End - Tranche 3" />
+			<Item Name="Columns.DateStartRT.Caption" Value="Start - Tranche 1" />
+			<Item Name="Columns.DateStartRT3.Caption" Value="Start - Tranche 3" />
+			<Item Name="Columns.DatetEndRT3.Caption" Value="End - Tranche 2" />
+			<Item Name="Columns.DatetStartRT2.Caption" Value="Start - Tranche 2" />
+			<Item Name="Columns.DaysCoverag.Caption" Value="First 2 days coverage - Supplementary" />
+			<Item Name="Columns.DeathBenefit2.Caption" Value="Death benefit (CHF) - Accident Insurance" />
+			<Item Name="Columns.DeathBenefit3.Caption" Value="Death benefit (X times) - Supp and surplus" />
+			<Item Name="Columns.DeathBenefit4.Caption" Value="Death benefit (X times the salary LAA)" />
+			<Item Name="Columns.DeathBenefitd.Caption" Value="Death benefit (X times the salary LAA) - Multrisk" />
+			<Item Name="Columns.DescManVV.Caption" Value="Desc man - Savings" />
+			<Item Name="Columns.Description12.Caption" Value="Description - Sector Diverse" />
+			<Item Name="Columns.DescriptionVV3.Caption" Value="Description - Occupational Pension Plans" />
+			<Item Name="Columns.DescWomanVV.Caption" Value="Desc woman - Savings" />
+			<Item Name="Columns.DisabilityCapital.Caption" Value="Disability capital (CHF) - Accident Insurance" />
+			<Item Name="Columns.DisabilityCapital2.Caption" Value="Disability capital (X times the salary LAA)" />
+			<Item Name="Columns.DisabilityCapital4.Caption" Value="Disability capital (X times) - Supp and surplus" />
+			<Item Name="Columns.DisabilityCapitalw.Caption" Value="Disability capital (X times) - Multrisk" />
+			<Item Name="Columns.DisabilityPension.Caption" Value="Disability pension - Supp and surplus" />
+			<Item Name="Columns.DisabilityPensiond.Caption" Value="Disability pension (Salary % LAA) - Multrisk" />
+			<Item Name="Columns.Duration2.Caption" Value="Duration (Months) - Operational Lost" />
+			<Item Name="Columns.DurationCBR.Caption" Value="Duration (monthes) - Operational interruption" />
+			<Item Name="Columns.EndDate.Caption" Value="End date" />
+			<Item Name="Columns.Excess22.Caption" Value="Excess (CHF) - Glass breakage - Commercial" />
+			<Item Name="Columns.Excess27.Caption" Value="Excess (CHF) - Theft" />
+			<Item Name="Columns.Excess31.Caption" Value="Excess (CHF) - Water damage - Commercial Insurance" />
+			<Item Name="Columns.Excess32.Caption" Value="Excess (CHF) - Fire - Commercial Insurance" />
+			<Item Name="Columns.Excess51.Caption" Value="Excess (CHF) - CR - Commercial Insurance" />
+			<Item Name="Columns.Excess532.Caption" Value="Excess (CHF) - Base" />
+			<Item Name="Columns.ExcessCR.Caption" Value="Excess (CHF) - CR Principal" />
+			<Item Name="Columns.ExcessCr124.Caption" Value="Excess (CHF) - Benefits 4" />
+			<Item Name="Columns.ExcessCRa.Caption" Value="Excess (CHF) - Benefits 3" />
+			<Item Name="Columns.ExcessCRB.Caption" Value="Excess - Material damages" />
+			<Item Name="Columns.ExcessCRB2.Caption" Value="Excess - Personal damages" />
+			<Item Name="Columns.ExcessCRD.Caption" Value="Excess - CR Directors" />
+			<Item Name="Columns.ExcessCrmat.Caption" Value="Excess (CHF) - Benefits 2" />
+			<Item Name="Columns.ExcessCYB.Caption" Value="Excess (CHF) - Own damages" />
+			<Item Name="Columns.ExcessCYBER.Caption" Value="Excess (CHF) - Legal pretection" />
+			<Item Name="Columns.ExcessCYBR.Caption" Value="Excess (CHF) - Crisis management" />
+			<Item Name="Columns.ExcessCYR.Caption" Value="Excess (CHF) - CR - Cyber Risk" />
+			<Item Name="Columns.ExcessCYYBR.Caption" Value="Excess (CHF) - Operational interruption" />
+			<Item Name="Columns.ExcessPers.Caption" Value="Excess (CHF) - Benefits 1" />
+			<Item Name="Columns.ExcessSup.Caption" Value="Excess (CHF) - Supplementary" />
+			<Item Name="Columns.ExcessVOB.Caption" Value="Excess - Value Object" />
+			<Item Name="Columns.FamilyZX.Caption" Value="Family" />
+			<Item Name="Columns.Fire2.Caption" Value="Fire - Insured risk" />
+			<Item Name="Columns.Fire21.Caption" Value="Fire - Supplementary" />
+			<Item Name="Columns.FirsRisk2.Caption" Value="First risk (CHF) - Glass breakage - Commercial" />
+			<Item Name="Columns.FirstCcoverage.Caption" Value="First 2 days coverage (Salary % LAA) - Multrisk" />
+			<Item Name="Columns.FirstCoverage.Caption" Value="First 2 days coverage - Supp and surplus" />
+			<Item Name="Columns.FirstRisk22.Caption" Value="First risk (CHF) - Theft" />
+			<Item Name="Columns.FloorHeatingRR.Caption" Value="Floor heating - Mortgage" />
+			<Item Name="Columns.FormeInsurer.Caption" Value="Former insurer - Taux accident" />
+			<Item Name="Columns.FormerInsurer3.Caption" Value="Former insurer - Allowance for hospital" />
+			<Item Name="Columns.FormerInsurerda.Caption" Value="Former insurer - Daily benefits" />
+			<Item Name="Columns.FrozenProducts2.Caption" Value="Frozen products - Fire" />
+			<Item Name="Columns.FurnitureBuilding2.Caption" Value="Furniture &amp; building - Glass breakage" />
+			<Item Name="Columns.FurnitureOnly2.Caption" Value="Furniture only - Glass breakage" />
+			<Item Name="Columns.FurVOB.Caption" Value="Fur - Value Object" />
+			<Item Name="Columns.GuaranteeAmount.Caption" Value="Guarantee amount - Construction Risk Insurance" />
+			<Item Name="Columns.GuaranteeAmount66.Caption" Value="Guarantee amount (CHF) - Deposit" />
+			<Item Name="Columns.GuaranteeAmountED.Caption" Value="Guarantee amount (CHF) - EDPEI" />
+			<Item Name="Columns.GuaranteeAmountGT.Caption" Value="Guarantee amount (CHF) - GTEI" />
+			<Item Name="Columns.GuaranteedSum.Caption" Value="Guaranteed sum (CHF) - Operational Lost" />
+			<Item Name="Columns.GuaranteeDuration.Caption" Value="Guarantee duration - Construction Risk Insurance" />
+			<Item Name="Columns.GuaranteeType.Caption" Value="Guarantee type - Construction Risk Insurance" />
+			<Item Name="Columns.HardIDDDELETE.Caption" Value="Hard Id" />
+			<Item Name="Columns.HardIDDELETE.Caption" Value="Hard ID" />
+			<Item Name="Columns.HomeAssistanceZX.Caption" Value="Home assistance" />
+			<Item Name="Columns.Horses21.Caption" Value="Horses - Commercial Insurance" />
+			<Item Name="Columns.Horses22.Caption" Value="Horses - CR Private" />
+			<Item Name="Columns.Hunt11.Caption" Value="Hunt - Commercial Insurance" />
+			<Item Name="Columns.Hunt3.Caption" Value="Hunt - CR Private" />
+			<Item Name="Columns.Hydrant3.Caption" Value="Hydrant - Commercial Insurance" />
+			<Item Name="Columns.Hydrant99.Caption" Value="Hydrant - Deposit" />
+			<Item Name="Columns.HydrantRR.Caption" Value="Hydrant - Mortgage" />
+			<Item Name="Columns.IAmountCRD.Caption" Value="Amount (CHF) - CR Directors" />
+			<Item Name="Columns.IDHard.Caption" Value="ID Hard" />
+			<Item Name="Columns.ILAASUVA.Caption" Value="LAA/SUVA Risk # - Accident Insurance - LAA" />
+			<Item Name="Columns.Index5.Caption" Value="Index - Commercial Insurance" />
+			<Item Name="Columns.Index7.Caption" Value="Index - Deposit" />
+			<Item Name="Columns.Indexing22.Caption" Value="Indexing - Deposit" />
+			<Item Name="Columns.Indexing4.Caption" Value="Indexing - Commercial Insurance" />
+			<Item Name="Columns.IndexingRRv.Caption" Value="Indexing - Mortgage" />
+			<Item Name="Columns.IndexRR.Caption" Value="Index - Mortgage" />
+			<Item Name="Columns.IndividualZX.Caption" Value="Individual" />
+			<Item Name="Columns.InitialDate.Caption" Value="Initial date" />
+			<Item Name="Columns.InsuranceAmount15.Caption" Value="Insurance amount (CHF) - Base" />
+			<Item Name="Columns.InsuranceAmount31.Caption" Value="Insurance amount (CHF) - Fire" />
+			<Item Name="Columns.InsuranceAmount41.Caption" Value="Insurance amount (CHF) - Theft" />
+			<Item Name="Columns.InsuranceAmount411.Caption" Value="Insurance amount (CHF) - CR" />
+			<Item Name="Columns.InsuranceAmountCR.Caption" Value="Insurance amount (CHF) - CR Principal" />
+			<Item Name="Columns.InsuranceAmountCYB.Caption" Value="Insurance amount (CHF) - Own damages" />
+			<Item Name="Columns.InsuranceAmountCYBER.Caption" Value="Insurance amount (CHF) - Legal protection" />
+			<Item Name="Columns.InsuranceAmountCYBR.Caption" Value="Insurance amount (CHF) - Crisis management" />
+			<Item Name="Columns.InsuranceAmountCYR.Caption" Value="Insurance amount (CHF) - CR" />
+			<Item Name="Columns.InsuranceAmountCYYR.Caption" Value="Insurance amount (CHF) - Operational interruption" />
+			<Item Name="Columns.InsuranceAmountSup.Caption" Value="Insurance amount (CHF) - Supplementary" />
+			<Item Name="Columns.InsuranceAmountwat.Caption" Value="Insurance amount (CHF) - Water damage" />
+			<Item Name="Columns.InsuranceCompanyLookup.Caption" Value="Insurance company" />
+			<Item Name="Columns.InsuredM.Caption" Value="Insured - EDPEI" />
+			<Item Name="Columns.InsuredVV.Caption" Value="Insured - Salary" />
+			<Item Name="Columns.InsuredVV3.Caption" Value="Insured - LPP Supplementary Salary" />
+			<Item Name="Columns.InternalRef.Caption" Value="Internal ref №" />
+			<Item Name="Columns.JewelryVOB.Caption" Value="Jewelry - Value Object" />
+			<Item Name="Columns.LAAMen.Caption" Value="LAA Men (CHF) - Accident Insurance - LAA" />
+			<Item Name="Columns.LAAMenda.Caption" Value="LAA Men (CHF)" />
+			<Item Name="Columns.LAASalarMax2.Caption" Value="LAA Salary max - Multrisk" />
+			<Item Name="Columns.LAASalaryMax.Caption" Value="LAA Salary max - Supp and surplus" />
+			<Item Name="Columns.LAASUVA.Caption" Value="LAA/SUVA risk № - Multirisk people" />
+			<Item Name="Columns.LAAWomen.Caption" Value="LAA Women (CHF) - Accident Insurance - LAA" />
+			<Item Name="Columns.LAAWomenda.Caption" Value="LAA Women (CHF)" />
+			<Item Name="Columns.LegalEntityZX.Caption" Value="Legal entity" />
+			<Item Name="Columns.LegalProtection.Caption" Value="Legal protection (Insurred Risk)DELETE" />
+			<Item Name="Columns.LimitationClaimVOB.Caption" Value="Limitation for claim - Value Object" />
+			<Item Name="Columns.LuggagesTC.Caption" Value="Luggages - Travel Insurance - Company" />
+			<Item Name="Columns.LuggagesTIF.Caption" Value="Luggages - Travel Insurance" />
+			<Item Name="Columns.MachineDescriptionED.Caption" Value="Machine Description - EDPEI" />
+			<Item Name="Columns.MachineDescriptionGT.Caption" Value="Machine Description - GTEI" />
+			<Item Name="Columns.MachineDescriptionMM.Caption" Value="Machine Description - Machinery Insurance" />
+			<Item Name="Columns.MachineNameED.Caption" Value="Machine name - EDPEI" />
+			<Item Name="Columns.MachineNameGT.Caption" Value="Machine name - GTEI" />
+			<Item Name="Columns.MachineNameMM.Caption" Value="Machine name - Machinery Insurance" />
+			<Item Name="Columns.MainTerm.Caption" Value="Main deadline" />
+			<Item Name="Columns.ManagedFDL.Caption" Value="Managed by FDL" />
+			<Item Name="Columns.ManagerEmployee.Caption" Value="Manager" />
+			<Item Name="Columns.MassiveConstruction4.Caption" Value="Massive construction - Commercial Insurance" />
+			<Item Name="Columns.MassiveConstruction7.Caption" Value="Massive construction - Deposit" />
+			<Item Name="Columns.MassiveConstructionRR.Caption" Value="Massive construction - Mortgage" />
+			<Item Name="Columns.MateriaDamagesEx.Caption" Value="Material damages  - CR Professional" />
+			<Item Name="Columns.MaxFemmesad.Caption" Value="Max Salary Femmes (CHF)" />
+			<Item Name="Columns.MaximumM.Caption" Value="Maximum - Occupational mobility amount" />
+			<Item Name="Columns.MaximumSalaryd.Caption" Value="Maximum insured salary (CHF) - Daily benefits" />
+			<Item Name="Columns.MaximumVV.Caption" Value="Maximum - Salary" />
+			<Item Name="Columns.MaximumVV3.Caption" Value="Maximum - LPP Supplementary Salary" />
+			<Item Name="Columns.MaxSalaryFemmes.Caption" Value="Max Salary (CHF) - Accident Insurance - LAA" />
+			<Item Name="Columns.MaxSalaryHommes.Caption" Value="Max Salary Hommes (CHF) - Accident Insurance - LAA" />
+			<Item Name="Columns.MaxSalaryHommesd.Caption" Value="Max Salary Hommes (CHF)" />
+			<Item Name="Columns.MaxSalaryLAA.Caption" Value="Max salary LAA - Supp and surplus" />
+			<Item Name="Columns.MaxSalaryPerson.Caption" Value="Max salary per person - Supp and surplus" />
+			<Item Name="Columns.MedicaFees2.Caption" Value="Medical fees - Multrisk" />
+			<Item Name="Columns.MedicalFees2.Caption" Value="Medical Fees - Accident Insurance" />
+			<Item Name="Columns.MedicalFees3.Caption" Value="Medical fees - Supp and surplus" />
+			<Item Name="Columns.MinimumM.Caption" Value="Minimum - Occupational mobility amount" />
+			<Item Name="Columns.MinimumVV.Caption" Value="Minimum - Salary" />
+			<Item Name="Columns.MinimumVV3.Caption" Value="Minimum - LPP Supplementary Salary" />
+			<Item Name="Columns.MinLPPM.Caption" Value="Min LPP? - EDPEI" />
+			<Item Name="Columns.MinLPPVV.Caption" Value="Min LPP? - Occupational Pension Plans" />
+			<Item Name="Columns.Misconduct.Caption" Value="Coverage of the serious misconduct" />
+			<Item Name="Columns.Model2DELETE.Caption" Value="Model" />
+			<Item Name="Columns.MusicalInstrumentsVOB.Caption" Value="Musical instruments - Value Object" />
+			<Item Name="Columns.Name.Caption" Value="Contract number" />
+			<Item Name="Columns.Name44DELETE.Caption" Value="Driver" />
+			<Item Name="Columns.NameContact.Caption" Value="Name" />
+			<Item Name="Columns.NameContactCR.Caption" Value="Name - CR Private" />
+			<Item Name="Columns.NameContactProfCR.Caption" Value="Name - CR Professional" />
+			<Item Name="Columns.NaturalDamagesExcess2.Caption" Value="Natural damages excess (CHF) - Fire" />
+			<Item Name="Columns.NetworkText.Caption" Value="Network" />
+			<Item Name="Columns.NewBusiness.Caption" Value="New business - Allowance for hospital" />
+			<Item Name="Columns.NewBussiness.Caption" Value="New bussiness - Taux accident" />
+			<Item Name="Columns.NewBussinessda.Caption" Value="New bussiness - Daily benefits" />
+			<Item Name="Columns.GKInoActivityInsuredZX.Caption" Value="noActivity insured" />
+			<Item Name="Columns.NonAccident.Caption" Value="Non-professional accident (%) - Taux accident" />
+			<Item Name="Columns.NonProfessionalAccident.Caption" Value="Non-professional accident (%) - LAA" />
+			<Item Name="Columns.NonProfessionalAccident2.Caption" Value="Non-professional accident (%) - Supp and surplus" />
+			<Item Name="Columns.Notes.Caption" Value="Main notes" />
+			<Item Name="Columns.Notes2.Caption" Value="Notes - Deposit" />
+			<Item Name="Columns.NotesCYB.Caption" Value="Notes - Own damages" />
+			<Item Name="Columns.NotesCYBER.Caption" Value="Notes - Legal protection" />
+			<Item Name="Columns.NotesCYBR.Caption" Value="Notes - Crisis management" />
+			<Item Name="Columns.NotesCYBRS.Caption" Value="Notes - Operational interruption" />
+			<Item Name="Columns.NotesD.Caption" Value="Notes - Daily benefits" />
+			<Item Name="Columns.NotesED.Caption" Value="Notes - EDPEI" />
+			<Item Name="Columns.NotesGT.Caption" Value="Notes - GTEI" />
+			<Item Name="Columns.NotesM.Caption" Value="Notes - EDPEI" />
+			<Item Name="Columns.NotesMM.Caption" Value="Notes - Machinery Insurance" />
+			<Item Name="Columns.NotesVV.Caption" Value="Notes - Salary" />
+			<Item Name="Columns.NotesVV3.Caption" Value="Notes - Orphan's pension" />
+			<Item Name="Columns.NotesVV4.Caption" Value="Notes - LPP Supplementary Salary" />
+			<Item Name="Columns.NotesVVV.Caption" Value="Notes - Surviving spouse's pension" />
+			<Item Name="Columns.NoticePeriod.Caption" Value="Notice period" />
+			<Item Name="Columns.GKInsuranceAmountVOB.Caption" Value="Insurance amount - Value Object" />
+			<Item Name="Columns.ObjectName.Caption" Value="Object name - Annual Transport Insurance" />
+			<Item Name="Columns.ObjectName2.Caption" Value="Object name - Sector Diverse" />
+			<Item Name="Columns.ObjectNameFT.Caption" Value="Object name - Floating Transport" />
+			<Item Name="Columns.ObjectNameST.Caption" Value="Object name - Single Transport Insurance" />
+			<Item Name="Columns.ObjectNameVOB.Caption" Value="Object name - Value Object" />
+			<Item Name="Columns.ObjectsWorkedEntrustedCRB.Caption" Value="Objects worked and entrusted - CR Bussines" />
+			<Item Name="Columns.ObjectZX.Caption" Value="Object" />
+			<Item Name="Columns.OldID.Caption" Value="Old ID" />
+			<Item Name="Columns.OptionsCYR.Caption" Value="Options - CR" />
+			<Item Name="Columns.OriginalTransport.Caption" Value="Original policy transport" />
+			<Item Name="Columns.Others21.Caption" Value="Others - CR Private" />
+			<Item Name="Columns.Others24.Caption" Value="Others - Commercial Insurance" />
+			<Item Name="Columns.OthersCRB.Caption" Value="Others - CR Bussines" />
+			<Item Name="Columns.OutHome1.Caption" Value="Out of home - Theft" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Payrolld.Caption" Value="Payroll (CHF) - Daily benefits" />
+			<Item Name="Columns.PecuniaryLossCRB.Caption" Value="Pecuniary loss - CR Bussines" />
+			<Item Name="Columns.PecuniaryLss.Caption" Value="Pecuniary loss  - CR Professional" />
+			<Item Name="Columns.Percent.Caption" Value="AVS salary's percent - Daily benefits" />
+			<Item Name="Columns.PercentageCRB.Caption" Value="Percentage (%) - Material damages" />
+			<Item Name="Columns.PercentageCRB2.Caption" Value="Percentage (%) - Personal damages" />
+			<Item Name="Columns.PercentageCRD.Caption" Value="Percentage (%) - CR Directors" />
+			<Item Name="Columns.Periodicity.Caption" Value="Periodicity" />
+			<Item Name="Columns.PersonalDmages.Caption" Value="Personal damages  - CR Professional" />
+			<Item Name="Columns.PolicyStatusDELETE.Caption" Value="Policy status" />
+			<Item Name="Columns.Premium.Caption" Value="Premium" />
+			<Item Name="Columns.PremiumMan2.Caption" Value="Premium rate man (%) - Daily benefits" />
+			<Item Name="Columns.PremiumReleasingVV.Caption" Value="Premiums releasing (months) - Disability pension" />
+			<Item Name="Columns.PrivatePersonZX.Caption" Value="Private person" />
+			<Item Name="Columns.ProfessionaAccidentD.Caption" Value="Professional accident (%) - Taux accident" />
+			<Item Name="Columns.ProfessionalAccident.Caption" Value="Professional accident (%) - LAA" />
+			<Item Name="Columns.ProfessionalAccident2.Caption" Value="Professional accident (%) - Supp and surplus" />
+			<Item Name="Columns.Proposal.Caption" Value="Proposal" />
+			<Item Name="Columns.RankRT.Caption" Value="Rank - Tranche 1" />
+			<Item Name="Columns.RankRT2.Caption" Value="Rank - Tranche 2" />
+			<Item Name="Columns.RankRT3.Caption" Value="Rank - Tranche 3" />
+			<Item Name="Columns.RatesTypeRT.Caption" Value="Rates type - Tranche 1" />
+			<Item Name="Columns.RatesTypeRT2.Caption" Value="Rates type - Tranche 2" />
+			<Item Name="Columns.RatesTypeRT3.Caption" Value="Rates type - Tranche 3" />
+			<Item Name="Columns.ReceivedCompany.Caption" Value="Received from company, date" />
+			<Item Name="Columns.Reference.Caption" Value="Reference - CR Directors" />
+			<Item Name="Columns.ReferenceCRB.Caption" Value="Reference - Material damages" />
+			<Item Name="Columns.ReferenceCRB2.Caption" Value="Reference - Personal damages" />
+			<Item Name="Columns.RentedPromisesCRB.Caption" Value="Rented promises - CR Bussines" />
+			<Item Name="Columns.ReplacemenTravelZX.Caption" Value="Replacement travel" />
+			<Item Name="Columns.RoofTypeRR.Caption" Value="Roof type - Mortgage" />
+			<Item Name="Columns.ScanArchived.Caption" Value="Scan of policy archived" />
+			<Item Name="Columns.Sector.Caption" Value="Sector" />
+			<Item Name="Columns.SentCompany.Caption" Value="Sent to company, date" />
+			<Item Name="Columns.SignatureDate.Caption" Value="Signature date" />
+			<Item Name="Columns.SinceDay.Caption" Value="Since the X day - Supp and surplus" />
+			<Item Name="Columns.SinceDay3.Caption" Value="Since the X day - Supp and surplus" />
+			<Item Name="Columns.SinceTheD.Caption" Value="Since the X day - Multrisk" />
+			<Item Name="Columns.SinkB2.Caption" Value="Sink, bathtub, bidet - Glass breakage" />
+			<Item Name="Columns.SinkBathtubBidet.Caption" Value="Sink, bathtub, bidet - Glass breakage (Furnit)" />
+			<Item Name="Columns.StartDate.Caption" Value="Start date" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.StructuresDamages12.Caption" Value="Structures damages  - CR Professional" />
+			<Item Name="Columns.StructuresDamagesCRB.Caption" Value="Structures damages - CR Bussines" />
+			<Item Name="Columns.SumVOB.Caption" Value="Sum - Value Object" />
+			<Item Name="Columns.SurvivorsPension.Caption" Value="Survivor's pension - Supp and surplus" />
+			<Item Name="Columns.SurvivorsPensiond.Caption" Value="Survivor's pension (Salary % LAA) - Multrisk" />
+			<Item Name="Columns.TacRen.Caption" Value="Tacit renewal" />
+			<Item Name="Columns.TerritorialValidityActual.Caption" Value="Territorial Validity" />
+			<Item Name="Columns.Theft1.Caption" Value="Theft - Insured risk" />
+			<Item Name="Columns.TheSeriousMisconduct.Caption" Value="Coverage of the serious misconduct" />
+			<Item Name="Columns.ThirdVehicle21.Caption" Value="Third-party vehicle - CR Private" />
+			<Item Name="Columns.ThirdVehicle22.Caption" Value="Third-party vehicle - Commercial Insurance" />
+			<Item Name="Columns.TimeLimitCYBR.Caption" Value="Time-limit (hours) - Operational interruption" />
+			<Item Name="Columns.TotalDELETE.Caption" Value="Total" />
+			<Item Name="Columns.TotalValue12.Caption" Value="Total value (CHF) - Glass breakage" />
+			<Item Name="Columns.TotalValue4.Caption" Value="Total value (CHF)" />
+			<Item Name="Columns.TotaValueFF.Caption" Value="Total value (CHF) - Mortgage" />
+			<Item Name="Columns.TraveCoverageZX.Caption" Value="Travel coverage" />
+			<Item Name="Columns.TravelCancellationTC.Caption" Value="Travel cancellation - Travel Insurance - Company" />
+			<Item Name="Columns.TravelCancellationTIF.Caption" Value="Travel cancellation - Travel Insurance" />
+			<Item Name="Columns.Type112.Caption" Value="Type - CR" />
+			<Item Name="Columns.Type12.Caption" Value="Type - CR Private" />
+			<Item Name="Columns.Type22.Caption" Value="Type - Theft" />
+			<Item Name="Columns.TypeActivityInsuredCRB.Caption" Value="Type of activity insured - CR Bussines" />
+			<Item Name="Columns.TypeInsured.Caption" Value="Type of activity insured (CR Professional)" />
+			<Item Name="Columns.ValeurRR.Caption" Value="Valeur (ECA) - Mortgage" />
+			<Item Name="Columns.ValorInsuredFT.Caption" Value="Valor insured (CHF) - Floating Transport" />
+			<Item Name="Columns.ValorInsuredST.Caption" Value="Valor insured (CHF)  - Single Transport Insurance" />
+			<Item Name="Columns.ValorYnsured.Caption" Value="Valor insured (CHF) - Annual Transport Insurance" />
+			<Item Name="Columns.ValueRT.Caption" Value="Value in % - Tranche 1" />
+			<Item Name="Columns.ValueRT2.Caption" Value="Value in % - Tranche 3" />
+			<Item Name="Columns.ValueRT3.Caption" Value="Value in % - Tranche 2" />
+			<Item Name="Columns.VehicleZX.Caption" Value="Vehicle" />
+			<Item Name="Columns.WaitingPeriod.Caption" Value="Waiting period (days) - Daily allowance" />
+			<Item Name="Columns.WaitingPeriod2.Caption" Value="Waiting period (days) - Allowance for hospital" />
+			<Item Name="Columns.WaitingPeriodd.Caption" Value="Waiting period (days) - Daily benefits" />
+			<Item Name="Columns.WaitingPeriodVV.Caption" Value="Waiting period (months) - Disability pension" />
+			<Item Name="Columns.Water2.Caption" Value="Water - Insured risk" />
+			<Item Name="Columns.WorkArtVOB.Caption" Value="Work of art - Value Object" />
+		</Items>
+	</Group>
+</Resources>

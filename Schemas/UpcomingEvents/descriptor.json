@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4b77a8c4-6189-4496-87d6-4e616745e83c",
+    "Name": "UpcomingEvents",
+    "ModifiedOnUtc": "\/Date(1681719766000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Upcoming Events",
+    "DependsOn": []
+  }
+}

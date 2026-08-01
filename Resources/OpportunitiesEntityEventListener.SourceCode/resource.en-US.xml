@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Opportunities Entity Event Listener" />
+			<Item Name="LocalizableStrings.InvoicesTitleMask.Value" Value="Invoice: {0}" />
+			<Item Name="LocalizableStrings.OrdersTitleMask.Value" Value="Order: {0}" />
+			<Item Name="LocalizableStrings.ProposalTitleMask.Value" Value="Proposal: {0}" />
+		</Items>
+	</Group>
+</Resources>

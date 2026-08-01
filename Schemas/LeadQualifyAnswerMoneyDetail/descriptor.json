@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "9e977a56-50e0-4c29-9b26-5808edc1270a",
+    "Name": "LeadQualifyAnswerMoneyDetail",
+    "ModifiedOnUtc": "\/Date(1678430921000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Lead Qualify Answer Money"
+  }
+}

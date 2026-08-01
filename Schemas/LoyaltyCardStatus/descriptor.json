@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a98a8be9-93b4-48ac-a287-8105dc7c52ec",
+    "Name": "LoyaltyCardStatus",
+    "ModifiedOnUtc": "\/Date(1671883726000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Loyalty Card Status",
+    "DependsOn": []
+  }
+}

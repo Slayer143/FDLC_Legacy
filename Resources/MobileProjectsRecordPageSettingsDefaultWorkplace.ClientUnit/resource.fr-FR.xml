@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileProjectsRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.Connected_toProjects_caption.Value" Value="Connected to" />
+			<Item Name="LocalizableStrings.Financial_Project_InformationProjects_caption.Value" Value="Financial Project Information" />
+			<Item Name="LocalizableStrings.primaryColumnSetProjects_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionProjects_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

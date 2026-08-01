@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7ed97588-1da9-459f-92f7-6adcd0622c1b",
+    "Name": "SMSSource",
+    "ModifiedOnUtc": "\/Date(1672070349000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "SMS Source",
+    "DependsOn": []
+  }
+}

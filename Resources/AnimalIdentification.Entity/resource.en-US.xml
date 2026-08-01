@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Animal identification" />
+			<Item Name="Columns.DateHallmarking.Caption" Value="Date of hallmarking" />
+			<Item Name="Columns.DateOfHallmarkingdDelete.Caption" Value="Date of hallmarking (delete)" />
+			<Item Name="Columns.DateOfInsertionOfTheMicrochip.Caption" Value="Date of insertion of the microchip" />
+			<Item Name="Columns.InformationAboutReproduction.Caption" Value="Information about reproduction" />
+			<Item Name="Columns.LocationOfTheMicrochip.Caption" Value="Location of the microchip" />
+			<Item Name="Columns.MicrochipNumberDelete.Caption" Value="Microchip number (delete)" />
+			<Item Name="Columns.MicrochipNumberText.Caption" Value="Microchip number" />
+			<Item Name="Columns.Pet.Caption" Value="Pet" />
+			<Item Name="Columns.StampNumber.Caption" Value="Stamp number" />
+		</Items>
+	</Group>
+</Resources>

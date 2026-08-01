@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Loyalty Cards&quot;" />
+			<Item Name="LocalizableStrings.CreatedOn32b04d7180254fcd8c85e46e6e4a6ce9Tip.Value" Value="The field is filled after saving the record" />
+			<Item Name="LocalizableStrings.InvoicesDetail055f4d7fDetailCaptionOnPage.Value" Value="Invoices" />
+			<Item Name="LocalizableStrings.OrdersByCardDetail310b234eDetailCaptionOnPage.Value" Value="Orders by Card" />
+			<Item Name="LocalizableStrings.CardsTheConsignmentDetail36fb98beDetailCaptionOnPage.Value" Value="Cards the consignment" />
+			<Item Name="LocalizableStrings.Schema8f6a8fc6Detaile00a3e94DetailCaptionOnPage.Value" Value="Cards the Consignment" />
+			<Item Name="LocalizableStrings.ValidUntilf32b721ce72a44f28b85eed413fb3c42Tip.Value" Value="The value of the field is exactly +5 years to the value of the field &quot;Date of Issue&quot;" />
+			<Item Name="LocalizableStrings.Tab625f70c5TabLabelGroup8f03f9ccGroupCaption.Value" Value="Card Info" />
+			<Item Name="LocalizableStrings.Tab625f70c5TabLabelTabCaption.Value" Value="Main Information" />
+		</Items>
+	</Group>
+</Resources>

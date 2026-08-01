@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Immobiliare" />
+			<Item Name="Columns.AddressEstate.Caption" Value="Indirizzo immobiliare" />
+			<Item Name="Columns.AirConditioner.Caption" Value="Condizionatore" />
+			<Item Name="Columns.CeilingHeight.Caption" Value="Altezza del soffitto" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.ContractType.Caption" Value="Tipo di contratto" />
+			<Item Name="Columns.CurrentEmploymentStatus.Caption" Value="Stato occupazionale attuale" />
+			<Item Name="Columns.Department.Caption" Value="Dipartimento" />
+			<Item Name="Columns.Description.Caption" Value="Descrizione" />
+			<Item Name="Columns.DescriptionEstate.Caption" Value="Descrizione Tenuta" />
+			<Item Name="Columns.Elevator.Caption" Value="Ascensore" />
+			<Item Name="Columns.EmployerAddress.Caption" Value="datore di lavoro Indirizzo" />
+			<Item Name="Columns.EmployerName.Caption" Value="Nome del datore di lavoro" />
+			<Item Name="Columns.EstateCategory.Caption" Value="Categoria immobiliare" />
+			<Item Name="Columns.EstateType.Caption" Value="Tipo di immobile" />
+			<Item Name="Columns.Floor.Caption" Value="Pavimento" />
+			<Item Name="Columns.FloorBuilding.Caption" Value="Pavimenti nell'edificio" />
+			<Item Name="Columns.FullJobTitle.Caption" Value="Titolo di lavoro completo" />
+			<Item Name="Columns.JobTitle.Caption" Value="Titolo di lavoro" />
+			<Item Name="Columns.LivingArea.Caption" Value="Zona giorno, mq" />
+			<Item Name="Columns.NameEstate.Caption" Value="Nome della tenuta" />
+			<Item Name="Columns.NumberBathrooms.Caption" Value="Numero di bagni" />
+			<Item Name="Columns.NumberRooms.Caption" Value="Numero di stanze" />
+			<Item Name="Columns.Profession.Caption" Value="Professione" />
+			<Item Name="Columns.ReasonForJobChange.Caption" Value="Motivo del cambio di lavoro" />
+			<Item Name="Columns.Specialization.Caption" Value="Specializzazione" />
+			<Item Name="Columns.TotalArea.Caption" Value="Superficie totale, mq" />
+			<Item Name="Columns.YearConstruction.Caption" Value="Anno di costruzione" />
+		</Items>
+	</Group>
+</Resources>

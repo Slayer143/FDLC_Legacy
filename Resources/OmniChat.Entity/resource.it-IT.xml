@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.LastMessageDirection.Caption" Value="Ultima direzione del messaggio" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+		</Items>
+	</Group>
+</Resources>

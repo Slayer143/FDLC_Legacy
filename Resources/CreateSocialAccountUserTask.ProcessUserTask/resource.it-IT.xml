@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Nuovo Aziende su risorsa esterna" />
+			<Item Name="Parameters.FailedEventName.Caption" Value="SocialAziendeCreationFailedEvent" />
+			<Item Name="Parameters.FailedEventName.Value" Value="SocialAziendeCreationFailedEvent" />
+			<Item Name="Parameters.SuccessEventName.Caption" Value="SocialAziendeCreatedSuccessfullyEvent" />
+			<Item Name="Parameters.SuccessEventName.Value" Value="SocialAziendeCreatedSuccessfullyEvent" />
+		</Items>
+	</Group>
+</Resources>

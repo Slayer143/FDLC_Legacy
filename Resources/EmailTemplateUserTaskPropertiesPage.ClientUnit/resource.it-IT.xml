@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AddAttachmentCaption.Value" Value="Aggiungi allegati" />
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Utilizzare l'elemento per inviare le email basate su modelli o per inviare email personalizzatel. Queste email possono essere inviate in automatico o manualmente. Per saperne di più..." />
+		</Items>
+	</Group>
+</Resources>

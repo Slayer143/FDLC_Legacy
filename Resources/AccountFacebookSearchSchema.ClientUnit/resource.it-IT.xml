@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="AziendeFacebookSearchSchema" />
+			<Item Name="LocalizableStrings.SearchTooltip.Value" Value="Specify a link to the Aziende’s Facebook page." />
+		</Items>
+	</Group>
+</Resources>

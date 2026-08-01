@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Questo elemento connette un processo di business a un record del sistema. Di conseguenza l'elenco delle istanze di processo completate può essere visualizzato per ogni record, così come la lista dei record di sistema collegati, per ogni istanza di processo nella sezione [Process log]. Read more..." />
+		</Items>
+	</Group>
+</Resources>

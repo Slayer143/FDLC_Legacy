@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a461dc24-e59f-4b8d-9440-e143572fd6fb",
+    "Name": "TargetCampaignFolder",
+    "ModifiedOnUtc": "\/Date(1660743758000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Target Campaigns folder",
+    "DependsOn": []
+  }
+}

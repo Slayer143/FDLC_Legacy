@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1d5d1f98-a661-4f84-8fe2-ee893ffe7efb",
+    "Name": "ActionPlansInTag",
+    "ModifiedOnUtc": "\/Date(1666109287000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Action Plans section record tag",
+    "DependsOn": []
+  }
+}

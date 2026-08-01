@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="SMS Messages" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.ImageLink.Caption" Value="Image Link" />
+			<Item Name="Columns.MassMailing.Caption" Value="Mass Mailing" />
+			<Item Name="Columns.MessageTextemplate.Caption" Value="Message Text or Template" />
+			<Item Name="Columns.MessageType.Caption" Value="Message Type" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.PhoneRecipient.Caption" Value="Phone of Recipient" />
+			<Item Name="Columns.SendingDate.Caption" Value="Sending Date" />
+			<Item Name="Columns.Source.Caption" Value="Source" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

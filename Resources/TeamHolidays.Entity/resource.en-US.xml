@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Team Holidays" />
+			<Item Name="Columns.Agreed.Caption" Value="Agreed" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.Employee.Caption" Value="Employee" />
+			<Item Name="Columns.EndDate.Caption" Value="End Date" />
+			<Item Name="Columns.StartDate.Caption" Value="Start Date" />
+			<Item Name="Columns.TeamsId.Caption" Value="Teams Id" />
+		</Items>
+	</Group>
+</Resources>

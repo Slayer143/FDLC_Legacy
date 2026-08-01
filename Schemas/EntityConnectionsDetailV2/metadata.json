@@ -1,0 +1,76 @@
+= MetaData.Schema.UId "4c1b1c21-3bab-43c2-ba02-31048d5df49f"
+= MetaData.Schema.A5 "a7525e98-f081-4e4a-b577-416c48000ef2"
++ MetaData.Schema.B2 {
+  "UId": "154b2ed5-903c-3b9a-1216-6ee6bca145aa",
+  "A2": "PeopleGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
++ MetaData.Schema.B2 {
+  "UId": "0f78b7f6-af0d-5817-d7b1-e3cffe04b151",
+  "A2": "OpportunitiesGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
++ MetaData.Schema.B2 {
+  "UId": "b21fa74b-192f-5218-bd58-52337be81398",
+  "A2": "ClientsGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
++ MetaData.Schema.B2 {
+  "UId": "bfb76f35-7ef9-4fdb-1345-c24105572e2c",
+  "A2": "OperationsGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
++ MetaData.Schema.B2 {
+  "UId": "b5ddd51c-aaa7-5f70-6f24-ed2c9992002b",
+  "A2": "GiftsGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
++ MetaData.Schema.B2 {
+  "UId": "afe2770f-322a-1caf-9f9b-1eb496ef8ced",
+  "A2": "ManagementGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
++ MetaData.Schema.B2 {
+  "UId": "c2be00e3-c2d5-8cf9-c7fa-131d36378a5c",
+  "A2": "InsuranceGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
++ MetaData.Schema.B2 {
+  "UId": "38e6c46c-f16e-70b6-330d-a69244ec4fe9",
+  "A2": "RisksGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
++ MetaData.Schema.B2 {
+  "UId": "24560720-0744-3120-5cd2-a4df4b7b265e",
+  "A2": "SMSGroupCaption",
+  "A3": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A4": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+}
+= MetaData.Schema.B2.["8f7c31a4-b656-47c9-a503-a72d0b3dd077"].A4 "4c1b1c21-3bab-43c2-ba02-31048d5df49f"
+= MetaData.Schema.B2.["8f7c31a4-b656-47c9-a503-a72d0b3dd077"].A5 "a7525e98-f081-4e4a-b577-416c48000ef2"
+= MetaData.Schema.B2.["0cebe889-3591-4888-ba5d-cd61856f7e0f"].A4 "4c1b1c21-3bab-43c2-ba02-31048d5df49f"
+= MetaData.Schema.B2.["0cebe889-3591-4888-ba5d-cd61856f7e0f"].A5 "a7525e98-f081-4e4a-b577-416c48000ef2"
+~ MetaData.Schema.B2 ["154b2ed5-903c-3b9a-1216-6ee6bca145aa","0f78b7f6-af0d-5817-d7b1-e3cffe04b151","b21fa74b-192f-5218-bd58-52337be81398","bfb76f35-7ef9-4fdb-1345-c24105572e2c","b5ddd51c-aaa7-5f70-6f24-ed2c9992002b","afe2770f-322a-1caf-9f9b-1eb496ef8ced","c2be00e3-c2d5-8cf9-c7fa-131d36378a5c","38e6c46c-f16e-70b6-330d-a69244ec4fe9","24560720-0744-3120-5cd2-a4df4b7b265e","8f7c31a4-b656-47c9-a503-a72d0b3dd077","0cebe889-3591-4888-ba5d-cd61856f7e0f"]
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B7 true
++ MetaData.Schema.B8 "8.0.4.1870"
+= MetaData.Schema.HD1 "83e92bfd-9773-4516-a159-744723282dc4"
+- MetaData.Schema.HD12
++ MetaData.Schema.B7 true

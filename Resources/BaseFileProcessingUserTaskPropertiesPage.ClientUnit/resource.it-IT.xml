@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ChangeReferenceSchemaWarningMessage.Value" Value="Sei sicuro di voler cambiare questo oggetto? Tutti i valori dei campi e le impostazioni dei filtri andranno perduti." />
+			<Item Name="LocalizableStrings.ChangeResultActionTypeWarningMessage.Value" Value="Sei sicuro di voler cambiare l'azione? Le impostazioni di salvataggio selezionate andranno perse." />
+			<Item Name="LocalizableStrings.ChangeSourceActionTypeWarningMessage.Value" Value="Sei sicuro di voler cambiare la sorgente? Tutti i valori dei campi e le impostazioni dei filtri andranno perduti." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Specificare un processo di business che verrà eseguito per completare questo passo. E' possibile specificare anche i parametri con cui il processo dovrà essere eseguito.  Per saperne di più..." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "658974dd-8baa-4653-a404-e9d514fd8628",
+    "Name": "FacebookBusinessSection",
+    "ModifiedOnUtc": "\/Date(1663582138000)\/",
+    "Parent": {
+      "UId": "b3662201-68fc-4fd6-b534-ab4f18b65c63",
+      "Name": "FacebookBusinessSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Facebook Businesses\""
+  }
+}

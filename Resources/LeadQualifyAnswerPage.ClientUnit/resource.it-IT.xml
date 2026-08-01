@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Lead Qualify Answer&quot;" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerAuthorityDetailDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerMoneyDetailDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerNeedDetailDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerUrgencyDetailDetailCaptionOnPage.Value" Value="Oggetto base" />
+		</Items>
+	</Group>
+</Resources>

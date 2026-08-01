@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b874b8ff-12d4-41b6-8baf-0519c2eae455",
+    "Name": "CallActionPlanDetail",
+    "ModifiedOnUtc": "\/Date(1683728029000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Call Action Plan Detail",
+    "DependsOn": []
+  }
+}

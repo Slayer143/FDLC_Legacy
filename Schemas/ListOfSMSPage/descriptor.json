@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ca7c6b4b-325f-4565-91e2-1ed9714eb8fa",
+    "Name": "ListOfSMSPage",
+    "ModifiedOnUtc": "\/Date(1672071525000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "List of SMS"
+  }
+}

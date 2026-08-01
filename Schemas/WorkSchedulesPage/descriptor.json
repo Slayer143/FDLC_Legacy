@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2ed978ae-f3cf-48f5-beca-dde5a4256c5e",
+    "Name": "WorkSchedulesPage",
+    "ModifiedOnUtc": "\/Date(1668678793000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Work Schedules\""
+  }
+}

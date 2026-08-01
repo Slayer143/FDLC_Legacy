@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "aaeb482b-9c45-4661-9b7e-e22e5d20cf8a",
+    "Name": "InsuranceCompanyFile",
+    "ModifiedOnUtc": "\/Date(1659647652000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insurance Companies attachment",
+    "DependsOn": []
+  }
+}

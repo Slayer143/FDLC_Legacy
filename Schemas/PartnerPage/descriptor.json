@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "021853bd-a4c1-4a86-ad12-a20c7e8fcfa3",
+    "Name": "PartnerPage",
+    "ModifiedOnUtc": "\/Date(1675248008000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Partners\""
+  }
+}

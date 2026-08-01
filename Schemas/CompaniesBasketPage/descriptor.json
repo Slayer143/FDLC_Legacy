@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "d5efca34-c232-4ba0-aacc-fdf13275e1bf",
+    "Name": "CompaniesBasketPage",
+    "ModifiedOnUtc": "\/Date(1680445605000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Companies Basket\""
+  }
+}

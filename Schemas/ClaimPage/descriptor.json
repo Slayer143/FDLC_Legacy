@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "bece136b-4653-43a4-939f-18fd13a76ae0",
+    "Name": "ClaimPage",
+    "ModifiedOnUtc": "\/Date(1681718771000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Claims\""
+  }
+}

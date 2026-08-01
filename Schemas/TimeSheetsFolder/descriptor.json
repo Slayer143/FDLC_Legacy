@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "468ad095-de13-4c28-ba55-19d315875598",
+    "Name": "TimeSheetsFolder",
+    "ModifiedOnUtc": "\/Date(1666951639000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Time Sheets folder",
+    "DependsOn": []
+  }
+}

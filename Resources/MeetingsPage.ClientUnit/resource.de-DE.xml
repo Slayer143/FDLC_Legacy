@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Meetings&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV2b653a985DetailCaptionOnPage.Value" Value="Aktivitäten" />
+			<Item Name="LocalizableStrings.ActivityDetailV2c21fa4beDetailCaptionOnPage.Value" Value="Aktivitäten" />
+			<Item Name="LocalizableStrings.ContractDetailV1fd85ebbcDetailCaptionOnPage.Value" Value="Basisobjekt" />
+			<Item Name="LocalizableStrings.LeadsDetailcb684086DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.NotesAndFilesTabCaption.Value" Value="Anhänge und Notizen" />
+			<Item Name="LocalizableStrings.NotesGroupCaption.Value" Value="Notizen" />
+			<Item Name="LocalizableStrings.OpportunityHistoryActivityDetail4af2a316DetailCaptionOnPage.Value" Value="Aktivitäten" />
+		</Items>
+	</Group>
+</Resources>

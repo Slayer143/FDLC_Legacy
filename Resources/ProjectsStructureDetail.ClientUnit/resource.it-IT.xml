@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.RootProjectCaption.Value" Value="Aggiungi l'attività del progetto radice" />
+			<Item Name="LocalizableStrings.SubordinateProjectCaption.Value" Value="Nuova attività di progetto subordinato" />
+		</Items>
+	</Group>
+</Resources>

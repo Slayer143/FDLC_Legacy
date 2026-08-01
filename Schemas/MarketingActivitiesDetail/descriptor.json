@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b67da203-7809-4732-9714-8b863c4da5f4",
+    "Name": "MarketingActivitiesDetail",
+    "ModifiedOnUtc": "\/Date(1676436727000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Marketing activities"
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f458d1e0-437d-4fd5-906d-e0b8e4bec47d",
+    "Name": "EventsInTag",
+    "ModifiedOnUtc": "\/Date(1662459259000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Supervisor section record tag",
+    "DependsOn": []
+  }
+}

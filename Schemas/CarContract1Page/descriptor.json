@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b7b6b907-553c-4df2-a121-8b0ebf681770",
+    "Name": "CarContract1Page",
+    "ModifiedOnUtc": "\/Date(1665653537000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Insured Cars\""
+  }
+}

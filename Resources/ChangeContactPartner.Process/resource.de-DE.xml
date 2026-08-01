@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.GetContact.Parameters.AggregationColumnName.Caption" Value="Name der Aggregatsfunktionsspalte" />
+			<Item Name="BaseElements.GetContact.Parameters.CanReadUncommitedData.Caption" Value="Nicht committete Daten lesen" />
+			<Item Name="BaseElements.GetContact.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.GetContact.Parameters.DataSourceFilters.Caption" Value="Datenquelle der Filter" />
+			<Item Name="BaseElements.GetContact.Parameters.EntityColumnMetaPathes.Caption" Value="Zu lesende Spalten" />
+			<Item Name="BaseElements.GetContact.Parameters.FunctionType.Caption" Value="Aggregatesfunktionstyp" />
+			<Item Name="BaseElements.GetContact.Parameters.IgnoreDisplayValues.Caption" Value="Angezeigte Werte der Suchspalten nicht lesen" />
+			<Item Name="BaseElements.GetContact.Parameters.NumberOfRecords.Caption" Value="Anzahl zu lesender Sätze" />
+			<Item Name="BaseElements.GetContact.Parameters.OrderInfo.Caption" Value="Spaltensortiierung" />
+			<Item Name="BaseElements.GetContact.Parameters.ReadSomeTopRecords.Caption" Value="Zuerst lesen" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultCount.Caption" Value="Anzahl Sätze" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultDateTimeFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultEntity.Caption" Value="Erstes Item der Ergebniskollektion" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultEntityCollection.Caption" Value="Ergenissammlung" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultFloatFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultIntegerFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultRowsCount.Caption" Value="Anzahl gelesener Sätze" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultType.Caption" Value="Ergebnistyp" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.AggregationColumnName.Caption" Value="Name der Aggregatsfunktionsspalte" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.CanReadUncommitedData.Caption" Value="Nicht committete Daten lesen" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.DataSourceFilters.Caption" Value="Datenquelle der Filter" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.EntityColumnMetaPathes.Caption" Value="Zu lesende Spalten" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.FunctionType.Caption" Value="Aggregatesfunktionstyp" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.IgnoreDisplayValues.Caption" Value="Angezeigte Werte der Suchspalten nicht lesen" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.NumberOfRecords.Caption" Value="Anzahl zu lesender Sätze" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.OrderInfo.Caption" Value="Spaltensortiierung" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ReadSomeTopRecords.Caption" Value="Zuerst lesen" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultCount.Caption" Value="Anzahl Sätze" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultDateTimeFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultEntity.Caption" Value="Erstes Item der Ergebniskollektion" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultEntityCollection.Caption" Value="Ergenissammlung" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultFloatFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultIntegerFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultRowsCount.Caption" Value="Anzahl gelesener Sätze" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultType.Caption" Value="Ergebnistyp" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.DataSourceFilters.Caption" Value="Filter Datenquelle" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.IsMatchConditions.Caption" Value="Wenn das Objekt die folgenden Bedingungen erfüllt" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.IsMatchConditions.DisplayValue" Value="wahr" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.RecordColumnValues.Caption" Value="Spaltenwerte setzen" />
+		</Items>
+	</Group>
+</Resources>

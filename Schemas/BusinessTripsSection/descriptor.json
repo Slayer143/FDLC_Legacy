@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "9ea09b5c-1b36-4d8c-a54b-d6893a7db817",
+    "Name": "BusinessTripsSection",
+    "ModifiedOnUtc": "\/Date(1665663343000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Business Trips\""
+  }
+}

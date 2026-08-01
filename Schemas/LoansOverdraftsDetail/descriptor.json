@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "70994c0c-f297-4a95-b80e-652d1395d080",
+    "Name": "LoansOverdraftsDetail",
+    "ModifiedOnUtc": "\/Date(1656684023000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Loans Overdrafts\""
+  }
+}

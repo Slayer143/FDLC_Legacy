@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Regali del cliente nella cartella" />
+			<Item Name="Columns.Folder.Caption" Value="Cartella Regali per i clienti" />
+			<Item Name="Columns.ClientGifts.Caption" Value="Regali per i clienti" />
+		</Items>
+	</Group>
+</Resources>

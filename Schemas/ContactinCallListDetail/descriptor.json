@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2da1736c-c111-4a91-b256-0df0967b8219",
+    "Name": "ContactinCallListDetail",
+    "ModifiedOnUtc": "\/Date(1681105665000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Contact in Call List\""
+  }
+}

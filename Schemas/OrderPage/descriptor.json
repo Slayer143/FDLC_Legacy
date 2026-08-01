@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "79cb530b-bc66-4781-a913-3229ce5dffbc",
+    "Name": "OrderPage",
+    "ModifiedOnUtc": "\/Date(1682053443000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Orders\""
+  }
+}

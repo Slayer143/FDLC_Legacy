@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6ebb333d-f62b-46a3-a212-5ed1aec92f7d",
+    "Name": "CompetitorTag",
+    "ModifiedOnUtc": "\/Date(1660743335000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Competitors section tag",
+    "DependsOn": []
+  }
+}

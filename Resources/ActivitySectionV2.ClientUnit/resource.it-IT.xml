@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AddNewSynchronizationAccountCaption.Caption" Value="Aggiungi nuovo Aziende per la sincronizzazione" />
+			<Item Name="LocalizableStrings.AddNewSynchronizationAccountCaption.Value" Value="Aggiungi nuovo Aziende per la sincronizzazione" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.SettingsNotSet.Value" Value="Le impostazioni di sincronizzazione non sono state definite. Aggiungi un nuovo Aziende per la sincronizzazione?" />
+		</Items>
+	</Group>
+</Resources>

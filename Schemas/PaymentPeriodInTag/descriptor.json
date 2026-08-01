@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0b4719f3-581f-49ff-bbb1-6a949860ead6",
+    "Name": "PaymentPeriodInTag",
+    "ModifiedOnUtc": "\/Date(1660561819000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Payment Periods section record tag",
+    "DependsOn": []
+  }
+}

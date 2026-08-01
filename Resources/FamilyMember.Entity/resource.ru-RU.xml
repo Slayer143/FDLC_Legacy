@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Family Member" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.DateOfBirth.Caption" Value="Date of Birth" />
+			<Item Name="Columns.Family.Caption" Value="Family" />
+			<Item Name="Columns.FamilyMemberType.Caption" Value="Family Member Type" />
+			<Item Name="Columns.Name.Caption" Value="Comment" />
+		</Items>
+	</Group>
+</Resources>

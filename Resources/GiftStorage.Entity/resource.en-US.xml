@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Materials" />
+			<Item Name="Columns.Address.Caption" Value="Address" />
+			<Item Name="Columns.Currency.Caption" Value="Currency" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.EverythingLeft.Caption" Value="Everything Left" />
+			<Item Name="Columns.GiftCategory.Caption" Value="Gift Category" />
+			<Item Name="Columns.GiftRecipientType.Caption" Value="Gift Recipient Type" />
+			<Item Name="Columns.GiftStorageStatus.Caption" Value="Status" />
+			<Item Name="Columns.GiftVolume.Caption" Value="Gift Volume" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Price.Caption" Value="Price" />
+			<Item Name="Columns.TotakStok.Caption" Value="Total in Stok" />
+			<Item Name="Columns.TotalAwarded.Caption" Value="Total Awarded" />
+			<Item Name="Columns.TypeOfGiftDestination.Caption" Value="Type of Gift Destination" />
+		</Items>
+	</Group>
+</Resources>

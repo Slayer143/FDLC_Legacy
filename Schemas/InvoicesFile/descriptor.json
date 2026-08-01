@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "cc0a501c-f9b1-4420-9fe8-02a2c0f335ca",
+    "Name": "InvoicesFile",
+    "ModifiedOnUtc": "\/Date(1662448662000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Invoices attachment",
+    "DependsOn": []
+  }
+}

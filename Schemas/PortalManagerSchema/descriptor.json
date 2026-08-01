@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "41618682-748e-4cf7-a042-9738a5a62e8d",
+    "Name": "PortalManagerSchema",
+    "ModifiedOnUtc": "\/Date(1660124713000)\/",
+    "Parent": {
+      "UId": "81c2ebad-7f20-4e71-b0c6-941b1422ba62",
+      "Name": "BaseEntityPage"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "PortalManagerSchema"
+  }
+}

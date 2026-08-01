@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Zoom tag di registrazione della sezione Riunione" />
+			<Item Name="Columns.Entity.Caption" Value="appuntamento Zoom" />
+			<Item Name="Columns.Tag.Caption" Value="Tag di sezione Riunione Zoom" />
+		</Items>
+	</Group>
+</Resources>

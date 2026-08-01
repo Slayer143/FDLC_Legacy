@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Displays any existing page in the system to the user specified in the process element properties.Best used for displaying complex custom pages that were created in the [Configuration] section.We recommend using the [Open edit page] element to display standard edit pages. Read more..." />
+		</Items>
+	</Group>
+</Resources>

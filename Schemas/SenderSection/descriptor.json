@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e516ee3e-3beb-4c2a-931d-d36968b0dd2c",
+    "Name": "SenderSection",
+    "ModifiedOnUtc": "\/Date(1678708888000)\/",
+    "Parent": {
+      "UId": "18e80622-9c87-4c34-807f-e4e3ed3cd4b5",
+      "Name": "SenderSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Email Senders List\""
+  }
+}

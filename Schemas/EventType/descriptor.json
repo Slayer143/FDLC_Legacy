@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0297f535-a1d3-40e6-8325-95c10df2b599",
+    "Name": "EventType",
+    "ModifiedOnUtc": "\/Date(1662460185000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Event Type",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Proposals&quot;" />
+			<Item Name="Images.bb6cef4b-271a-5673-d639-2763bdbc510c.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALDAAACwwBP0AiyAAAAAd0SU1FB90FGhEkEROMlckAAAMhSURBVDhPnZNZSJRRFMfv9+lszYzf52huow0JaepDZiXlSuqDBIKESAY9tBEUEgQplaFGRQhpaS65YQ+5lZkLo+YypaWViVuY5bxkgk1I9eKDkJ7OmWZp0jYffjP33Hvu//7Pvedj8JLnEB5xRqSIAlEjIqJB3C3QmOZUCOVQrhNCezkAYAQJ0gQtUMIGxAVxQ7wRX0RngcZeCK3RgSQqQWgvmTKLWgVpQY6QGLnRIv7IViTYQiCyGfFBrKK0hyqzuSRBqzsl4oqQM/+ZnqiM150JTZMdsc0TyFh7VNNQnX/jk2qXTFwnp1Q+VWQt3SZIJ8gQuhs62c9k0EaM6vctmqby4GN/IMwbdGB8KIe6PHF2slEWsdhvLp/ulEzY73INQSp307h+b/3c+BUAYwqsvGAw2SCF8lzh66MSWepsGx+Cgn6YR4fTnlWCFNgcznRtS3zVFr+8slAHGIOxWQIVucJS/TV5+tNKPuJ9Gx/0N4cU0CTdhzjSntBjmi4EmIqElSEG+lLNcssNZXZPMR89Wc+Hfu4xP5YnIlj22F/aImjtQflYW0zqu8F0AFMRwHNsq2cMFjoVMHFfB/11O6G7Sgett1wHxxqUAZhPFVFlq17Z3IemXlHeV+X6prXYCwzV7jDXLgUYQNHHDOYfOIE+XwHFF1xqDbcl2oVuc3tRy1jdOQiavxR9kVKouayOPX1QuqU8W5020poAyx9KYPouPkiO+C3/rDr74lFOW3CGc+u4ydHdOYrZBPGHguPJnGRXMHMJD2EeA/fiuj69LYPh2gAoyRK/5JxUpqXEc76Hkzj3rCOcavjOamdWbAPc4JS4h5O1VESEjer3w1BTMhSeE4ynDigidwQxz6RoTkSH8r5Szn5nv4gRDkH2MY4faNhdMdpxCAoyhd64cKm/z0amidnOqaiChqvcj9f8jRjhEHTXhHp3lmmWCs8LhX5evJegYqLWgyliw8yu/ihkxSFoL9HkVF4STzDGXBE1IkXMDfuv2AeMcdczhCD8VyFKREJzPyf/C/YBOkHIkQxxRv5bjLAPUABxQkh4XWLEmpPrB9h3Ry5SZUGZEHsAAAAASUVORK5CYII=" />
+			<Item Name="LocalizableStrings.ActivityDetailV2cf55b2daDetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.CallDetailf260f83aDetailCaptionOnPage.Value" Value="Calls" />
+			<Item Name="LocalizableStrings.EmailDetailV29738814dDetailCaptionOnPage.Value" Value="Emails" />
+			<Item Name="LocalizableStrings.ContractDetailV1DetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.ContractsDetail1a66c692DetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.InvoicesDetailDetailCaptionOnPage.Value" Value="Invoices" />
+			<Item Name="LocalizableStrings.MailDetaila7b68a8bDetailCaptionOnPage.Value" Value="Emails" />
+			<Item Name="LocalizableStrings.MeetingsDetail689e7c4aDetailCaptionOnPage.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.OrdersDetailDetailCaptionOnPage.Value" Value="Orders" />
+			<Item Name="LocalizableStrings.ProductsDetail42565bbaDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProductsDetail5bff7c05DetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProductsDetail76b9fa12DetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelGroup1240285cGroupCaption.Value" Value="Payment Information" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelGroup62cdc2efGroupCaption.Value" Value="Seller's memo" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelGroup8053c3f7GroupCaption.Value" Value="Date Information" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelGroup8be79b44GroupCaption.Value" Value="Delivery Information" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelGroupac70ad49GroupCaption.Value" Value="Description " />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelTabCaption.Value" Value="Main Information" />
+			<Item Name="LocalizableStrings.Tab6db3ffc5TabLabelTabCaption.Value" Value="Supplier product" />
+			<Item Name="LocalizableStrings.Tab6e9a9892TabLabelTabCaption.Value" Value="Emails" />
+			<Item Name="LocalizableStrings.Tab9a191762TabLabelTabCaption.Value" Value="History" />
+			<Item Name="LocalizableStrings.Tabb74e85dfTabLabelTabCaption.Value" Value="System Information" />
+			<Item Name="LocalizableStrings.Tabc23f6c4aTabLabelTabCaption.Value" Value="Calls" />
+			<Item Name="LocalizableStrings.Tabf5892812TabLabelTabCaption.Value" Value="Comple Project" />
+		</Items>
+	</Group>
+</Resources>

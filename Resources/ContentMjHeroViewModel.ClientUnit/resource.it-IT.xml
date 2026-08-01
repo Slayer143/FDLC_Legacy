@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.PropertiesPageContextHelp.Value" Value="Display a section with a background image and some content inside (text, button, image ...). The height attribute is required for correct work in most clients. For better result we encourage you to use a background image width equal to the hero container width and always specify a fallback background color, in case the user email client does not support background images. Read more" />
+		</Items>
+	</Group>
+</Resources>

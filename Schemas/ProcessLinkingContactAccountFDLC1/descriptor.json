@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ef58f2f5-043b-4f2e-bac1-c2f65704cd59",
+    "Name": "ProcessLinkingContactAccountFDLC1",
+    "ModifiedOnUtc": "\/Date(1671639256000)\/",
+    "Parent": {
+      "UId": "ee4258bb-ebfc-4449-8e77-52c96157da8d",
+      "Name": "ProcessLinkingContactAccount"
+    },
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Linking Contact to a Account",
+    "DependsOn": []
+  }
+}

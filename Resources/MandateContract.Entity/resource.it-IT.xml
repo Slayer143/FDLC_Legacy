@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contratti di mandato" />
+			<Item Name="Columns.Account.Caption" Value="Azienda" />
+			<Item Name="Columns.Client.Caption" Value="Cliente" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.EndDate.Caption" Value="Data di fine" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.Number.Caption" Value="Numero" />
+			<Item Name="Columns.Owner.Caption" Value="Proprietario" />
+			<Item Name="Columns.ParentContract.Caption" Value="Contratto genitore" />
+			<Item Name="Columns.StartDate.Caption" Value="Data d'inizio" />
+			<Item Name="Columns.Status.Caption" Value="Stato" />
+			<Item Name="Columns.Type.Caption" Value="Tipo" />
+		</Items>
+	</Group>
+</Resources>

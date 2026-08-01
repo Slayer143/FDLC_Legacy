@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c9365efa-ece9-4546-a454-d18d65b5ca39",
+    "Name": "DiscountLoyaltyCard",
+    "ModifiedOnUtc": "\/Date(1671883733000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Discount Loyalty Card",
+    "DependsOn": []
+  }
+}

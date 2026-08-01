@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Marketing activities&quot;" />
+			<Item Name="Images.bb6cef4b-271a-5673-d639-2763bdbc510c.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALDAAACwwBP0AiyAAAAAd0SU1FB90FGhEkEROMlckAAAMhSURBVDhPnZNZSJRRFMfv9+lszYzf52huow0JaepDZiXlSuqDBIKESAY9tBEUEgQplaFGRQhpaS65YQ+5lZkLo+YypaWViVuY5bxkgk1I9eKDkJ7OmWZp0jYffjP33Hvu//7Pvedj8JLnEB5xRqSIAlEjIqJB3C3QmOZUCOVQrhNCezkAYAQJ0gQtUMIGxAVxQ7wRX0RngcZeCK3RgSQqQWgvmTKLWgVpQY6QGLnRIv7IViTYQiCyGfFBrKK0hyqzuSRBqzsl4oqQM/+ZnqiM150JTZMdsc0TyFh7VNNQnX/jk2qXTFwnp1Q+VWQt3SZIJ8gQuhs62c9k0EaM6vctmqby4GN/IMwbdGB8KIe6PHF2slEWsdhvLp/ulEzY73INQSp307h+b/3c+BUAYwqsvGAw2SCF8lzh66MSWepsGx+Cgn6YR4fTnlWCFNgcznRtS3zVFr+8slAHGIOxWQIVucJS/TV5+tNKPuJ9Gx/0N4cU0CTdhzjSntBjmi4EmIqElSEG+lLNcssNZXZPMR89Wc+Hfu4xP5YnIlj22F/aImjtQflYW0zqu8F0AFMRwHNsq2cMFjoVMHFfB/11O6G7Sgett1wHxxqUAZhPFVFlq17Z3IemXlHeV+X6prXYCwzV7jDXLgUYQNHHDOYfOIE+XwHFF1xqDbcl2oVuc3tRy1jdOQiavxR9kVKouayOPX1QuqU8W5020poAyx9KYPouPkiO+C3/rDr74lFOW3CGc+u4ydHdOYrZBPGHguPJnGRXMHMJD2EeA/fiuj69LYPh2gAoyRK/5JxUpqXEc76Hkzj3rCOcavjOamdWbAPc4JS4h5O1VESEjer3w1BTMhSeE4ynDigidwQxz6RoTkSH8r5Szn5nv4gRDkH2MY4faNhdMdpxCAoyhd64cKm/z0amidnOqaiChqvcj9f8jRjhEHTXhHp3lmmWCs8LhX5evJegYqLWgyliw8yu/ihkxSFoL9HkVF4STzDGXBE1IkXMDfuv2AeMcdczhCD8VyFKREJzPyf/C/YBOkHIkQxxRv5bjLAPUABxQkh4XWLEmpPrB9h3Ry5SZUGZEHsAAAAASUVORK5CYII=" />
+			<Item Name="LocalizableStrings.ActivityDetailV2884014d5DetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.EmailMarketingParametersTabLabelGroupCaption.Value" Value="Email Marketing Parameters" />
+			<Item Name="LocalizableStrings.EmailMarketingTabLabelTabCaption.Value" Value="Email Marketing" />
+			<Item Name="LocalizableStrings.EmailNewsletterStatisticsTabLabelGroupCaption.Value" Value="Email Newsletter Statistics" />
+			<Item Name="LocalizableStrings.ExpectedCostsTabLabelGroupCaption.Value" Value="Expected Costs" />
+			<Item Name="LocalizableStrings.FacebookAnalyticsTabLabelGroupCaption.Value" Value="Facebook Analytics" />
+			<Item Name="LocalizableStrings.FacebookParametersTabLabelGroupCaption.Value" Value="Facebook Parameters" />
+			<Item Name="LocalizableStrings.FacebookReelsAnalyticsTabLabelGroupGroupCaption.Value" Value="Facebook Reels Analytics" />
+			<Item Name="LocalizableStrings.FacebookTabLabelTabCaption.Value" Value="FB Forms" />
+			<Item Name="LocalizableStrings.GeneralInformationTabLabelTabCaption.Value" Value="General Information" />
+			<Item Name="LocalizableStrings.AddressBookEmailDetailf4416581DetailCaptionOnPage.Value" Value="Address Book Email" />
+			<Item Name="LocalizableStrings.BusinessTripsDetail6946a5a6DetailCaptionOnPage.Value" Value="Business Trips" />
+			<Item Name="LocalizableStrings.EventAudienceContactDetail350a1e4dDetailCaptionOnPage.Value" Value="Event Audience" />
+			<Item Name="LocalizableStrings.ExpensesDetail4ff55a4eDetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.FacebookLeadDetail715ea246DetailCaptionOnPage.Value" Value="Facebook Lead" />
+			<Item Name="LocalizableStrings.FacebookReelsCommentsCountVirtualCaption.Value" Value="Comments" />
+			<Item Name="LocalizableStrings.FacebookReelsLikesCountVirtualCaption.Value" Value="Likes" />
+			<Item Name="LocalizableStrings.FacebookReelsReactionsByTypeCountVirtualCaption.Value" Value="Reactions By Type" />
+			<Item Name="LocalizableStrings.FacebookReelsSharesCountVirtualCaption.Value" Value="Shares" />
+			<Item Name="LocalizableStrings.FacebookReelsUniqueClicksCountVirtualCaption.Value" Value="Unique Clicks" />
+			<Item Name="LocalizableStrings.InstagramReelsCommentsCountVirtualCaption.Value" Value="Comments" />
+			<Item Name="LocalizableStrings.InstagramReelsLikesCountVirtualCaption.Value" Value="Likes" />
+			<Item Name="LocalizableStrings.InstagramReelsPlaysCountVirtualCaption.Value" Value="Plays" />
+			<Item Name="LocalizableStrings.InstagramReelsReachCountVirtualCaption.Value" Value="Reaches" />
+			<Item Name="LocalizableStrings.InstagramReelsSavedCountVirtualCaption.Value" Value="Saved" />
+			<Item Name="LocalizableStrings.InstagramReelsSharesCountVirtualCaption.Value" Value="Shares" />
+			<Item Name="LocalizableStrings.InstagramReelsTotalInteractionsCountVirtualCaption.Value" Value="Interactions" />
+			<Item Name="LocalizableStrings.LeadsDetail04986d44DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetail761333f0DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetail97cf7286DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.MarketingActivitiesDetaildca571ffDetailCaptionOnPage.Value" Value="Marketing activities" />
+			<Item Name="LocalizableStrings.KnowledgeBaseArticleDetailce8ad916DetailCaptionOnPage.Value" Value="Knowledge base article" />
+			<Item Name="LocalizableStrings.InstagramAnalyticsTabLabelGroupCaption.Value" Value="Instagram Analytics" />
+			<Item Name="LocalizableStrings.LinkedInAnalyticsTabLabelGroupCaption.Value" Value="LinkedIn Analytics" />
+			<Item Name="LocalizableStrings.MarketingActivityParametersTabLabelGroupCaption.Value" Value="Marketing Activity Parameters" />
+			<Item Name="LocalizableStrings.PostParametersTabLabelGroupCaption.Value" Value="Post Parameters" />
+			<Item Name="LocalizableStrings.PostsTabLabelTabCaption.Value" Value="Posts" />
+			<Item Name="LocalizableStrings.ReelsAnalyticsTabLabelGroupGroupCaption.Value" Value="Instagram Reels Analytics" />
+			<Item Name="LocalizableStrings.ReelsParametersTabLabelGroupGroupCaption.Value" Value="Reels Parameters" />
+			<Item Name="LocalizableStrings.ReelsTabLabelTabCaption.Value" Value="Reels" />
+			<Item Name="LocalizableStrings.SMSAnalyticsTabLabelGroupCaption.Value" Value="SMS Analytics" />
+			<Item Name="LocalizableStrings.SMSParametersTabLabelGroupCaption.Value" Value="SMS Parameters" />
+			<Item Name="LocalizableStrings.SMSTabLabelTabCaption.Value" Value="SMS" />
+			<Item Name="LocalizableStrings.SurveyParametersTabLabelGroupCaption.Value" Value="Survey Parameters" />
+			<Item Name="LocalizableStrings.SurveyTabLabelTabCaption.Value" Value="Survey" />
+			<Item Name="LocalizableStrings.Tab2e3b2041TabLabelGroup840a7be5GroupCaption.Value" Value="Financial Indicators" />
+			<Item Name="LocalizableStrings.Tab2e3b2041TabLabelGroup9c9c8545GroupCaption.Value" Value="Support Activities" />
+			<Item Name="LocalizableStrings.Tab2e3b2041TabLabelTabCaption.Value" Value="Event" />
+			<Item Name="LocalizableStrings.Tabe9d24f49TabLabelTabCaption.Value" Value="Materials" />
+			<Item Name="LocalizableStrings.ToolsTabLabelGroupCaption.Value" Value="Support Activities" />
+			<Item Name="LocalizableStrings.TwitterAnalyticsTabLabelGroupCaption.Value" Value="Twitter Analytics" />
+			<Item Name="LocalizableStrings.YouTubeParametersTabLabelGroupCaption.Value" Value="YouTube Parameters" />
+			<Item Name="LocalizableStrings.YouTubeTabLabelGroupb86a02a5GroupCaption.Value" Value="Analytics" />
+			<Item Name="LocalizableStrings.YouTubeTabLabelTabCaption.Value" Value="YouTube" />
+		</Items>
+	</Group>
+</Resources>

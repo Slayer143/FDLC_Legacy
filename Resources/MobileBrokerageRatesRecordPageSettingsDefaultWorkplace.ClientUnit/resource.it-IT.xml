@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileBrokerageRatesRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.primaryColumnSetBrokerageRates_caption.Value" Value="Informazione Generale" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionBrokerageRates_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

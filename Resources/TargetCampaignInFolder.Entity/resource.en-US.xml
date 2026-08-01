@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Target Campaigns in Folder" />
+			<Item Name="Columns.Folder.Caption" Value="Target Campaigns folder" />
+			<Item Name="Columns.TargetCampaign.Caption" Value="Target Campaigns" />
+		</Items>
+	</Group>
+</Resources>

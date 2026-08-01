@@ -1,0 +1,10 @@
+﻿{
+  "SqlScript": {
+    "UId": "9a48b056-2d30-aba3-16c6-116822a228a9",
+    "Name": "BeforePackage_DeleteLookupDublicates",
+    "DBEngineType": 2,
+    "InstallType": 0,
+    "ModifiedOnUtc": "\/Date(1665058521000)\/",
+    "DependsOn": []
+  }
+}

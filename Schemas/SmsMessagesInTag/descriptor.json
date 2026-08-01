@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ccf96b2e-7ea6-4b8e-95e7-435718c07748",
+    "Name": "SmsMessagesInTag",
+    "ModifiedOnUtc": "\/Date(1672069844000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "SMS Messages section record tag",
+    "DependsOn": []
+  }
+}

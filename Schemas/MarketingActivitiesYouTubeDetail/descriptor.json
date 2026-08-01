@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "0d77cfdb-4e3c-4f5d-aae5-1f11ffb91ad1",
+    "Name": "MarketingActivitiesYouTubeDetail",
+    "ModifiedOnUtc": "\/Date(1679060019000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"YouTube\""
+  }
+}

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.EmptyResultCaption.Value" Value="Niente trovato dalla query di ricerca o non hai diritti di accesso ai record trovati" />
+			<Item Name="LocalizableStrings.ErrorEmptyResultCaption.Value" Value="Impossibile connettersi al server di ricerca. I parametri di connessione non sono stati impostati o il server di ricerca potrebbe non essere raggiungibile." />
+			<Item Name="LocalizableStrings.ErrorRecommendationTemplate.Value" Value="Scopri di più sull'impostazione della funzione di ricerca nell'Academy." />
+			<Item Name="LocalizableStrings.HeaderCaption.Value" Value="Risultati di ricerca" />
+			<Item Name="LocalizableStrings.RecommendationTemplate.Caption" Value="Modello di raccomandazione" />
+			<Item Name="LocalizableStrings.RecommendationTemplate.Value" Value="Modifica la query di ricerca o scopri di più sulla modifica dei diritti di accesso nell'Academy." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.DeleteConfirmationMessage.Value" Value="Sei sicuro di voler eliminare questa bozza?" />
+			<Item Name="LocalizableStrings.EmailFormatString.Value" Value="{0} ;" />
+			<Item Name="LocalizableStrings.NotesGroupCaption.Value" Value="Appunti" />
+			<Item Name="LocalizableStrings.ReplyBodyHtmlTemplate.Value" Value="{6}: {0}{7}: {1}{8}: {2}{9}: {3}{10}: {4}{5}" />
+			<Item Name="LocalizableStrings.ReplyBodyPlainTextTemplate.Value" Value="{6}: {0}&#xA;{7}: {1}&#xA;{8}: {2}&#xA;{9}: {3}&#xA;{10}: {4}&#xA;{5}" />
+			<Item Name="LocalizableStrings.ReplyBodyQuotesHtmlTemplate.Value" Value="{0}" />
+		</Items>
+	</Group>
+</Resources>

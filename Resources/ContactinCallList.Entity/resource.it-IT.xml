@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.NamesSecond.Caption" Value="Nome" />
+			<Item Name="Columns.PhoneNubmer.Caption" Value="Numero di telefono" />
+			<Item Name="Columns.ResultDetails.Caption" Value="Dettagli del risultato" />
+		</Items>
+	</Group>
+</Resources>

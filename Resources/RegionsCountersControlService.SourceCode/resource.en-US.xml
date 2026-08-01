@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Regions Counters Control Service" />
+			<Item Name="LocalizableStrings.RegionCounterSuccessResultMessage.Value" Value="Region`s counters are updated successfully&#xA;Clients: {0}&#xA;Accounts: {1}&#xA;Contacts: {2}&#xA;Opportunities: {3}&#xA;Insured Estate: {4}" />
+		</Items>
+	</Group>
+</Resources>

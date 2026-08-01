@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "16cb8d49-5a4f-438a-a69d-dd80ecef3b46",
+    "Name": "TaskModalPage",
+    "ModifiedOnUtc": "\/Date(1664540864000)\/",
+    "Parent": {
+      "UId": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+      "Name": "BaseModalBoxMiniPage"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "TaskModalPage"
+  }
+}

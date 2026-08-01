@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Family Member In Survey Response View" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Family.Caption" Value="Family" />
+			<Item Name="Columns.FamilyMember.Caption" Value="Family Member" />
+			<Item Name="Columns.Response.Caption" Value="Survey Response" />
+			<Item Name="Columns.Id.Caption" Value="Id" />
+			<Item Name="EventsProcessSchema.Caption" Value="Business process" />
+		</Items>
+	</Group>
+</Resources>

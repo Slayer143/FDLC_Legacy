@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Visto comune" />
+			<Item Name="Columns.EntityId.Caption" Value="Identificatore di entità" />
+			<Item Name="Columns.ReferenceSchemaName.Caption" Value="Nome dello schema di riferimento" />
+			<Item Name="EventsProcessSchema.Caption" Value="Visto comune" />
+		</Items>
+	</Group>
+</Resources>

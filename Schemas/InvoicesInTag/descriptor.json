@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5e52312c-76aa-4980-800c-92b45ad5e9d9",
+    "Name": "InvoicesInTag",
+    "ModifiedOnUtc": "\/Date(1662448709000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Invoices section record tag",
+    "DependsOn": []
+  }
+}

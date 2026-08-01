@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "77f2dc01-8ceb-4106-b526-3e174932b438",
+    "Name": "ProposalReadyDetail",
+    "ModifiedOnUtc": "\/Date(1682315434000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Proposal Ready\""
+  }
+}

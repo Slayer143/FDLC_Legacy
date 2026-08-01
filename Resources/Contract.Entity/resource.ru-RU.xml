@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.Name.Caption" Value="Contract number" />
+			<Item Name="Columns.Notes.Caption" Value="Заметки" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "80854c87-a1bf-4266-9ec8-5d239e2142f1",
+    "Name": "CompaniesBasketTag",
+    "ModifiedOnUtc": "\/Date(1676419377000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Companies Basket section tag",
+    "DependsOn": []
+  }
+}

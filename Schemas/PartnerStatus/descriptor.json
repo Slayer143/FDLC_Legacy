@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bac6c3d7-da65-4b7e-b72b-27767623a869",
+    "Name": "PartnerStatus",
+    "ModifiedOnUtc": "\/Date(1660820975000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Partner Status",
+    "DependsOn": []
+  }
+}

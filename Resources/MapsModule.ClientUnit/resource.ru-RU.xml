@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AddressesFoundFull.Value" Value="All addresses found" />
+			<Item Name="LocalizableStrings.AddressesFoundPartially.Value" Value="{0} out of {1} addresses found. Some addresses could be missing." />
+			<Item Name="LocalizableStrings.AddressesNotFound.Value" Value="Selected addresses cannot be found due to the web mapping service error" />
+			<Item Name="LocalizableStrings.CloseMapButtonHint.Value" Value="Close map" />
+			<Item Name="LocalizableStrings.DataWithoutAddresses.Value" Value="Addresses are not specified for the selected records" />
+			<Item Name="LocalizableStrings.defaultPosition.Value" Value="Current location" />
+			<Item Name="LocalizableStrings.getRouteError.Value" Value="Unable to establish route." />
+			<Item Name="LocalizableStrings.GettingCoordinate.Value" Value="Please wait, account coordinates are being received" />
+		</Items>
+	</Group>
+</Resources>

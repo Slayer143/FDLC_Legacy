@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.WrongItemNameMessage.Value" Value="Valore non valido. Usare i simboli: a-z, A-Z, 0-9.  Il simbolo: 0-9 non può essere primo." />
+		</Items>
+	</Group>
+</Resources>

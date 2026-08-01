@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Campaigns" />
+			<Item Name="Columns.EndDate.Caption" Value="End date" />
+			<Item Name="Columns.EndMode.Caption" Value="End Mode" />
+			<Item Name="Columns.NextRun.Caption" Value="Next Run" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.StartDate.Caption" Value="Start date" />
+			<Item Name="Columns.StartMode.Caption" Value="Start mode" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.UtmCampaign.Caption" Value="utm_campaign" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

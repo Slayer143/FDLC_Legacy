@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d252e4c0-98d9-48dc-b578-96c424ff415c",
+    "Name": "ResidentCountry",
+    "ModifiedOnUtc": "\/Date(1658226034000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Resident Country",
+    "DependsOn": []
+  }
+}

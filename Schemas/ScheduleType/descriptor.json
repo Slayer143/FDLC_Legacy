@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "36fb8ab5-2da6-40ba-965b-0ca160d3d1ae",
+    "Name": "ScheduleType",
+    "ModifiedOnUtc": "\/Date(1668678823000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Schedule Type",
+    "DependsOn": []
+  }
+}

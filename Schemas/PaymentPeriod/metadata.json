@@ -1,0 +1,324 @@
+= MetaData.Schema.UId "5f65a10d-ce06-463c-b1d0-0e66d78a5650"
+= MetaData.Schema.A2 "PaymentPeriod"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.UId "3185ffb1-ca05-45be-8ba3-f00c7f0bc2b6"
+= MetaData.Schema.EG1.A2 "PaymentPeriodEventsProcess"
+= MetaData.Schema.EG1.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D15 true
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "78884b58-6e68-4049-8c41-3dcae954fcd7"
++ MetaData.Schema.D2 {
+  "UId": "78884b58-6e68-4049-8c41-3dcae954fcd7",
+  "A2": "Name",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "317ef5dd-8892-4757-a778-d5f20a14f676",
+  "A2": "Notes",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "c96b63fb-4245-4f0e-928a-1025249900d7",
+  "A2": "Sector",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "610f4340-543b-4b61-aaca-0914c83394c7",
+  "E6": true,
+  "E17": "SectorId",
+  "E18": "SectorName"
+}
++ MetaData.Schema.D2 {
+  "UId": "06a63808-7ab6-44fe-a321-fec4fc275a6a",
+  "A2": "MainTerm",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "00859060-2272-4b60-9716-203d10c546e5",
+  "A2": "StartDate",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "fc163214-804e-4b77-a098-3b68cd004d1f",
+  "A2": "Periodicity",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "7325d108-6dc5-400a-a44f-5bc2acff41c3",
+  "E6": true,
+  "E17": "PeriodicityId",
+  "E18": "PeriodicityName"
+}
++ MetaData.Schema.D2 {
+  "UId": "2a310c12-b2e1-428e-b611-0b2528221dfc",
+  "A2": "Contract",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "2a051e99-9afd-400d-8de0-c4cea27e4d8a",
+  "E6": true,
+  "E17": "ContractId",
+  "E18": "ContractName"
+}
++ MetaData.Schema.D2 {
+  "UId": "90e84166-d877-b0ba-84a5-2fda63438fe8",
+  "A2": "NumberOfDays",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "78612f27-da6e-f492-b8b8-56193d5bd53c",
+  "A2": "InsuranceCompany",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "90f4611b-fecb-42c8-8def-e1a5fca07327",
+  "E6": true,
+  "E17": "InsuranceCompanyId",
+  "E18": "InsuranceCompanyName"
+}
++ MetaData.Schema.D2 {
+  "UId": "c27bc869-73af-a1d6-c9c8-98823da9be05",
+  "A2": "EndDate",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "21410210-9c41-4499-4c18-f2e21b788221",
+  "A2": "BrokerageTarif",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "9461f03a-df40-4b55-be63-7b42fd8ef613",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "dda4da55-bc41-4290-9124-fc210b0cf87c",
+  "A2": "Owner",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "OwnerId",
+  "E18": "OwnerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "1f358eee-f534-47a9-b4d7-c74daf5f9bb7",
+  "A2": "Manager",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fb1c2bed-91d4-4b06-a28c-621a3d187008",
+  "E6": true,
+  "E17": "ManagerId",
+  "E18": "ManagerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "0b73cc3b-783c-4ac1-9711-44ea527e4c97",
+  "A2": "Network",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "054fc54d-1d38-4767-bc26-b196121c70d8",
+  "A2": "Broker",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fb1c2bed-91d4-4b06-a28c-621a3d187008",
+  "E6": true,
+  "E17": "BrokerId",
+  "E18": "BrokerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "128b0935-411d-410b-99b7-eb19637fec1a",
+  "A2": "Contributor",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "ContributorId",
+  "E18": "ContributorName"
+}
++ MetaData.Schema.D2 {
+  "UId": "ca134715-ca7a-477c-aee7-6c7b2cbc3473",
+  "A2": "CommissioningType",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "496ce084-a22d-4290-8832-0fe104cdb41d",
+  "E6": true,
+  "E20": true,
+  "E17": "CommissioningTypeId",
+  "E18": "CommissioningTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "18907295-837d-486a-a36f-75ce279eac45",
+  "A2": "TacitRenewal",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "b374ac7b-65c7-46b2-844a-e0e46e16b16e",
+  "A2": "AnnuallyTerminable",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "8db522f0-2395-43c8-87a6-18eeed731587",
+  "A2": "CommissionedPolicy",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "1e1863fd-c46b-4aff-8227-edd50d03c372",
+  "A2": "Client",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "17e77b14-0f41-4c9c-aa93-d3e14e3c5c28",
+  "E6": true,
+  "E17": "ClientId",
+  "E18": "ClientName"
+}
++ MetaData.Schema.D2 {
+  "UId": "b5fc6ce4-86b4-4278-9d23-30adf76c92c0",
+  "A2": "ClientType",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "03c0fc4c-52be-4d32-a76f-23a2063af0a6",
+  "E6": true,
+  "E20": true,
+  "E17": "ClientTypeId",
+  "E18": "ClientTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "e0cbc608-9317-41eb-947b-4166a5b88513",
+  "A2": "ManagedFDL",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "68e120fd-00fa-42d7-a575-93f685905d67",
+  "A2": "Currency",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "2d36aca6-5b8c-4122-9648-baf3b7f8256d",
+  "E6": true,
+  "E20": true,
+  "E17": "CurrencyId",
+  "E18": "CurrencyName"
+}
++ MetaData.Schema.D2 {
+  "UId": "891b1551-4de5-430d-b245-9697b73dc5e2",
+  "A2": "Premium",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "3f62414e-6c25-4182-bcef-a73c9e396f31"
+}
++ MetaData.Schema.D2 {
+  "UId": "e674fb04-2fc5-4bc3-9da1-758211cd613a",
+  "A2": "Status",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "4ed61ca3-1a6d-415c-8ceb-31ca2eaf9511",
+  "E6": true,
+  "E20": true,
+  "E17": "StatusId",
+  "E18": "StatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "fb553b18-e42f-45e8-beec-d8cdaffb0fd3",
+  "A2": "PaymentPeriodType",
+  "A3": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A4": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "43c8f517-1bfc-414f-b41c-b7a67f807549",
+  "E6": true,
+  "E20": true,
+  "E17": "PaymentPeriodTypeId",
+  "E18": "PaymentPeriodTypeName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","78884b58-6e68-4049-8c41-3dcae954fcd7","317ef5dd-8892-4757-a778-d5f20a14f676","c96b63fb-4245-4f0e-928a-1025249900d7","06a63808-7ab6-44fe-a321-fec4fc275a6a","00859060-2272-4b60-9716-203d10c546e5","fc163214-804e-4b77-a098-3b68cd004d1f","2a310c12-b2e1-428e-b611-0b2528221dfc","90e84166-d877-b0ba-84a5-2fda63438fe8","78612f27-da6e-f492-b8b8-56193d5bd53c","c27bc869-73af-a1d6-c9c8-98823da9be05","21410210-9c41-4499-4c18-f2e21b788221","dda4da55-bc41-4290-9124-fc210b0cf87c","1f358eee-f534-47a9-b4d7-c74daf5f9bb7","0b73cc3b-783c-4ac1-9711-44ea527e4c97","054fc54d-1d38-4767-bc26-b196121c70d8","128b0935-411d-410b-99b7-eb19637fec1a","ca134715-ca7a-477c-aee7-6c7b2cbc3473","18907295-837d-486a-a36f-75ce279eac45","b374ac7b-65c7-46b2-844a-e0e46e16b16e","8db522f0-2395-43c8-87a6-18eeed731587","1e1863fd-c46b-4aff-8227-edd50d03c372","b5fc6ce4-86b4-4278-9d23-30adf76c92c0","e0cbc608-9317-41eb-947b-4166a5b88513","68e120fd-00fa-42d7-a575-93f685905d67","891b1551-4de5-430d-b245-9697b73dc5e2","e674fb04-2fc5-4bc3-9da1-758211cd613a","fb553b18-e42f-45e8-beec-d8cdaffb0fd3"]
+= MetaData.Schema.D20.A2 "PaymentPeriodEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

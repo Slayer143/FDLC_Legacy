@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6eba05c6-b86f-479c-a9ce-68f8e510775c",
+    "Name": "TeamsFolder",
+    "ModifiedOnUtc": "\/Date(1663796841000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Teams folder",
+    "DependsOn": []
+  }
+}

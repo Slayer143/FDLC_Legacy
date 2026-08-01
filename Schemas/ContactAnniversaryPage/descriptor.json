@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "53200e58-f611-41e8-8248-c569ba0773f7",
+    "Name": "ContactAnniversaryPage",
+    "ModifiedOnUtc": "\/Date(1681803825000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Noteworthy event of contact\""
+  }
+}

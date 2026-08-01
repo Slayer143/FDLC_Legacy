@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="In the properties of the “task” step, specify the activity that must be completed to complete the step. You can connect the task to other system records and specify other step properties. Read more..." />
+		</Items>
+	</Group>
+</Resources>

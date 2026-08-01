@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bf7ba260-bcef-4b6f-83fe-74d0fb84f498",
+    "Name": "ExpensesFile",
+    "ModifiedOnUtc": "\/Date(1666337597000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Expenses attachment",
+    "DependsOn": []
+  }
+}

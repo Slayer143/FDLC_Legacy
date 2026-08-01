@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3bb09c3d-c1df-447a-8ed3-85f9a0b6c782",
+    "Name": "OrderFile",
+    "ModifiedOnUtc": "\/Date(1662449727000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Orders attachment",
+    "DependsOn": []
+  }
+}

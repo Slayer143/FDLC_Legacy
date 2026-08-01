@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActivityDetailV2ac395363DetailCaptionOnPage.Value" Value="Aktivitäten" />
+			<Item Name="LocalizableStrings.ActivityDetailV2eeb2d37dDetailCaptionOnPage.Value" Value="Aktivitäten" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailV2DetailCaptionOnPage.Value" Value="Wichtige Ereignisse" />
+			<Item Name="LocalizableStrings.ContractDetailV2ef407373DetailCaptionOnPage.Value" Value="Verträge" />
+			<Item Name="LocalizableStrings.ContractDetailV1d2f8baa0DetailCaptionOnPage.Value" Value="Basisobjekt" />
+			<Item Name="LocalizableStrings.ContractDetailV1DetailCaptionOnPage.Value" Value="Basisobjekt" />
+			<Item Name="LocalizableStrings.MeetingsDetailbc3d946eDetailCaptionOnPage.Value" Value="Basisobjekt" />
+			<Item Name="LocalizableStrings.MeetingsDetaild26b3daaDetailCaptionOnPage.Value" Value="Basisobjekt" />
+			<Item Name="LocalizableStrings.ProductsDetail48b8b0abDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.KnowledgeBaseInCaseDetaild7eccbd8DetailCaptionOnPage.Value" Value="Wissensbasisartikel" />
+			<Item Name="LocalizableStrings.OpportunityCompetitorDetailV20b1cd9fdDetailCaptionOnPage.Value" Value="Wettbewerber" />
+			<Item Name="LocalizableStrings.Schema0e1d3129Detail54a8f158DetailCaptionOnPage.Value" Value="Action Plans" />
+			<Item Name="LocalizableStrings.Schema21a91c4dDetailcdce3ed3DetailCaptionOnPage.Value" Value="Basisobjekt" />
+			<Item Name="LocalizableStrings.Schema44d8356cDetail43b74e79DetailCaptionOnPage.Value" Value="Products" />
+		</Items>
+	</Group>
+</Resources>

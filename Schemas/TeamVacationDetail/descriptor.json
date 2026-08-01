@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "cd31c802-7b0a-4fb0-9812-10c5c28b8047",
+    "Name": "TeamVacationDetail",
+    "ModifiedOnUtc": "\/Date(1663802787000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Team Vacation\""
+  }
+}

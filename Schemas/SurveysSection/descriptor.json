@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "dae2c552-bc2f-463e-9b01-5bdadf8c8f59",
+    "Name": "SurveysSection",
+    "ModifiedOnUtc": "\/Date(1663579397000)\/",
+    "Parent": {
+      "UId": "4c5aa696-572b-4a96-8efb-bdc6ba9a150f",
+      "Name": "SurveysSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Surveys\""
+  }
+}

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;MarketingMaterials&quot;" />
+			<Item Name="LocalizableStrings.CarouselDetaile469155bDetailCaptionOnPage.Value" Value="Posts" />
+			<Item Name="LocalizableStrings.MarketingActivitiesPostsDetailc43431ffDetailCaptionOnPage.Value" Value="Posts" />
+			<Item Name="LocalizableStrings.MarketingActivitiesReelsDetail4a3c614dDetailCaptionOnPage.Value" Value="Reels" />
+			<Item Name="LocalizableStrings.MarketingActivitiesReelsDetailf3e1b48bDetailCaptionOnPage.Value" Value="Reels" />
+			<Item Name="LocalizableStrings.MarketingActivitiesYouTubeDetail03501b28DetailCaptionOnPage.Value" Value="YouTube" />
+			<Item Name="LocalizableStrings.MarketingActivitiesYouTubeDetail048aeaf8DetailCaptionOnPage.Value" Value="YouTube" />
+			<Item Name="LocalizableStrings.KnowledgeBaseArticleDetaild6370b2aDetailCaptionOnPage.Value" Value="Knowledge base article" />
+			<Item Name="LocalizableStrings.KnowledgeBaseArticleDetailf83570b8DetailCaptionOnPage.Value" Value="Knowledge base article" />
+			<Item Name="LocalizableStrings.SurveysDetail33a543c8DetailCaptionOnPage.Value" Value="Surveys" />
+			<Item Name="LocalizableStrings.Tab3374668bTabLabelTabCaption.Value" Value="Usage Channels" />
+			<Item Name="LocalizableStrings.Tab48b5a17eTabLabelGroupa87b8415GroupCaption.Value" Value="Marketing Material Budget" />
+			<Item Name="LocalizableStrings.Tab48b5a17eTabLabelTabCaption.Value" Value="General Information" />
+			<Item Name="LocalizableStrings.Tabcb65baf6TabLabelTabCaption.Value" Value="Marketing Materials" />
+		</Items>
+	</Group>
+</Resources>

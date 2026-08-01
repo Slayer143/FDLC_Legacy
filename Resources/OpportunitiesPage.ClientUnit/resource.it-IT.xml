@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActivityDetailV2ac395363DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ActivityDetailV2eeb2d37dDetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ConfidenceLevelCaption.Value" Value="Livello di confidenza" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailV2DetailCaptionOnPage.Value" Value="Eventi significativi" />
+			<Item Name="LocalizableStrings.ContractDetailV2ef407373DetailCaptionOnPage.Value" Value="Contratti" />
+			<Item Name="LocalizableStrings.ContractDetailV1d2f8baa0DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.ContractDetailV1DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.MeetingsDetailbc3d946eDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.MeetingsDetaild26b3daaDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.OpportunitiesDetaile7d530a5DetailCaptionOnPage.Value" Value="Opportunità per Cliente" />
+			<Item Name="LocalizableStrings.OpportunityInStageDetailCaptionOnPage.Value" Value="Palcoscenico" />
+			<Item Name="LocalizableStrings.ProductsDetail48b8b0abDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.KnowledgeBaseInCaseDetaild7eccbd8DetailCaptionOnPage.Value" Value="Articoli Knowledge Base" />
+			<Item Name="LocalizableStrings.MetricCaption0.Value" Value="Probabilità predittiva" />
+			<Item Name="LocalizableStrings.MetricCaption1.Value" Value="Giorni in imbuto" />
+			<Item Name="LocalizableStrings.OpportunityCompetitorDetailV20b1cd9fdDetailCaptionOnPage.Value" Value="Concorrenti" />
+			<Item Name="LocalizableStrings.ProbabilityCaption.Value" Value="probabilità" />
+			<Item Name="LocalizableStrings.ProbabilityMetricHint.Value" Value="Puoi modificare la probabilità nel campo \&quot;Probabilità, %\&quot; della scheda \&quot;Dettagli opportunità\&quot;" />
+			<Item Name="LocalizableStrings.Schema0e1d3129Detail54a8f158DetailCaptionOnPage.Value" Value="Piani di azione" />
+			<Item Name="LocalizableStrings.Schema21a91c4dDetailcdce3ed3DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.Schema44d8356cDetail43b74e79DetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.Tab80a72685TabLabelTabCaption.Value" Value="Tattiche e concorrenti" />
+			<Item Name="LocalizableStrings.Tabdbe06d62TabLabelTabCaption.Value" Value="Tattiche" />
+			<Item Name="LocalizableStrings.Tabf19ef915TabLabelGroupd095784cGroupCaption.Value" Value="Motivo" />
+			<Item Name="LocalizableStrings.Tabf19ef915TabLabelTabCaption.Value" Value="Dettagli opportunità" />
+		</Items>
+	</Group>
+</Resources>

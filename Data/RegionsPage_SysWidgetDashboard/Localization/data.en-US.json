@@ -1,0 +1,80 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "031aedc0-1c50-4a62-8aa3-ded1b08a6377"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"NumberOfContactsIndicator\":{\"parameters\":{\"caption\":\"Number of contacts\",\"sectionBindingColumn\":\"Region\",\"sectionId\":\"3c9301db-e2a1-412f-8258-24e6f5c54ce0\",\"entitySchemaName\":\"VwRegionsObjects\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"1400089e-fa31-4577-be9e-cb4b905d6474\\\":{\\\"className\\\":\\\"Terrasoft.IsNullFilter\\\",\\\"filterType\\\":2,\\\"comparisonType\\\":2,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Contact\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"1400089e-fa31-4577-be9e-cb4b905d6474\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Contact\\\",\\\"referenceSchemaName\\\":\\\"Contact\\\",\\\"isNull\\\":false}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"VwRegionsObjects\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-turquoise\",\"fontStyle\":\"default-indicator-font-size\"},\"widgetType\":\"Indicator\"}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "7ff235c4-49a4-4008-b4d8-18d3de8a8d95"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"NumberOfAccountsIndicator\":{\"parameters\":{\"caption\":\"Number of accounts\",\"sectionBindingColumn\":\"Region\",\"sectionId\":\"3c9301db-e2a1-412f-8258-24e6f5c54ce0\",\"entitySchemaName\":\"VwRegionsObjects\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"6a48faad-5aa9-4d27-a9e7-f501c9a451d6\\\":{\\\"className\\\":\\\"Terrasoft.IsNullFilter\\\",\\\"filterType\\\":2,\\\"comparisonType\\\":2,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Account\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"6a48faad-5aa9-4d27-a9e7-f501c9a451d6\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Account\\\",\\\"referenceSchemaName\\\":\\\"Account\\\",\\\"isNull\\\":false}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"VwRegionsObjects\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-navy-blue\",\"fontStyle\":\"default-indicator-font-size\"},\"widgetType\":\"Indicator\"}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "c2217730-fbfe-47a3-8730-44ef43d60abf"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"NumberOfClientsIndicator\":{\"parameters\":{\"caption\":\"Number of сlients\",\"sectionBindingColumn\":\"Region\",\"sectionId\":\"3c9301db-e2a1-412f-8258-24e6f5c54ce0\",\"entitySchemaName\":\"VwRegionsObjects\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"9e0b43ac-046e-4a4e-bceb-4f6c070ae45d\\\":{\\\"className\\\":\\\"Terrasoft.IsNullFilter\\\",\\\"filterType\\\":2,\\\"comparisonType\\\":2,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Client\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"9e0b43ac-046e-4a4e-bceb-4f6c070ae45d\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Client\\\",\\\"referenceSchemaName\\\":\\\"Client\\\",\\\"isNull\\\":false}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"VwRegionsObjects\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-twitter-color\",\"fontStyle\":\"default-indicator-font-size\"},\"widgetType\":\"Indicator\"}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "fc02991c-e354-467d-b827-bcd798fada70"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"NumberOfInsuredEstateInComuneIndicator\":{\"parameters\":{\"caption\":\"Number of Insured Estate In Comune\",\"sectionBindingColumn\":\"Region\",\"sectionId\":\"3c9301db-e2a1-412f-8258-24e6f5c54ce0\",\"entitySchemaName\":\"VwRegionsObjects\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"ae9b012a-37e1-4b18-91a9-16db2d033410\\\":{\\\"className\\\":\\\"Terrasoft.IsNullFilter\\\",\\\"filterType\\\":2,\\\"comparisonType\\\":2,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"InsuredEstate\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"ae9b012a-37e1-4b18-91a9-16db2d033410\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Insured Estate\\\",\\\"referenceSchemaName\\\":\\\"InsuredEstate\\\",\\\"isNull\\\":false}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"VwRegionsObjects\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-aqua\",\"fontStyle\":\"default-indicator-font-size\"},\"widgetType\":\"Indicator\"}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

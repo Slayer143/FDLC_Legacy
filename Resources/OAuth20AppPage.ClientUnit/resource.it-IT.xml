@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.RadioGroupCaption.Value" Value="Which Aziende to use" />
+			<Item Name="LocalizableStrings.RedirectUrlHelpLine1.Value" Value="Request will contain redirect URL =" />
+			<Item Name="LocalizableStrings.UsePersonalAccountsCaption.Value" Value="Use each user's personal Aziende" />
+		</Items>
+	</Group>
+</Resources>

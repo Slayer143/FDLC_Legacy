@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2d242d08-07b7-4934-8c10-0423ad1c1b8c",
+    "Name": "MeetingTemplatesFolder",
+    "ModifiedOnUtc": "\/Date(1676817544000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meeting Templates folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "29fe4e47-5235-418f-a9a1-121856707349",
+    "Name": "ContactAnniversaryDetailV2",
+    "ModifiedOnUtc": "\/Date(1659388138000)\/",
+    "Parent": {
+      "UId": "d4c3fe4b-d6db-411d-a4f0-1dbbe8c8d333",
+      "Name": "ContactAnniversaryDetailV2"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Noteworthy events of contact\""
+  }
+}

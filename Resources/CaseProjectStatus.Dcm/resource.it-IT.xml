@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+			<Item Name="Stages.Stage1.Caption" Value="Non iniziato" />
+			<Item Name="Stages.Stage2.Caption" Value="In opera" />
+			<Item Name="Stages.Stage3.Caption" Value="Completato" />
+			<Item Name="Stages.Stage4.Caption" Value="In attesa" />
+		</Items>
+	</Group>
+</Resources>

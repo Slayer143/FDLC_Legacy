@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d7148066-c620-49c8-b340-4d85a9e3d3aa",
+    "Name": "ContractStatus",
+    "ModifiedOnUtc": "\/Date(1656422060000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contract Status",
+    "DependsOn": []
+  }
+}

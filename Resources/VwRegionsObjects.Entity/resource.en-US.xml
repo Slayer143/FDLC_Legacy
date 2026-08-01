@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Regions Objects View" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="Columns.Region.Caption" Value="Region" />
+			<Item Name="Columns.Id.Caption" Value="Id" />
+			<Item Name="EventsProcessSchema.Caption" Value="Business process" />
+		</Items>
+	</Group>
+</Resources>

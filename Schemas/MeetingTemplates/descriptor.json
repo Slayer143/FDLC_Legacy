@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0b663ec0-7b0e-4609-824d-1a8771a90fa1",
+    "Name": "MeetingTemplates",
+    "ModifiedOnUtc": "\/Date(1676817702000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meeting Templates",
+    "DependsOn": []
+  }
+}

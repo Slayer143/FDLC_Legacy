@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Tag di registrazione della sezione del piano di marketing" />
+			<Item Name="Columns.Entity.Caption" Value="Piano di marketing" />
+			<Item Name="Columns.Tag.Caption" Value="Tag della sezione del piano di marketing" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Payment Periods" />
+			<Item Name="Columns.AnnuallyTerminable.Caption" Value="Annually terminable" />
+			<Item Name="Columns.Broker.Caption" Value="Broker" />
+			<Item Name="Columns.BrokerageTarif.Caption" Value="Brokerage Tarif" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.ClientType.Caption" Value="Client Type" />
+			<Item Name="Columns.CommissionedPolicy.Caption" Value="Commissioned policy" />
+			<Item Name="Columns.CommissioningType.Caption" Value="Commissioning type" />
+			<Item Name="Columns.Contract.Caption" Value="Contract" />
+			<Item Name="Columns.Contributor.Caption" Value="Contributor" />
+			<Item Name="Columns.Currency.Caption" Value="Currency" />
+			<Item Name="Columns.EndDate.Caption" Value="Period End Date" />
+			<Item Name="Columns.InsuranceCompany.Caption" Value="Insurance company" />
+			<Item Name="Columns.MainTerm.Caption" Value="Main deadline" />
+			<Item Name="Columns.ManagedFDL.Caption" Value="Managed by FDL" />
+			<Item Name="Columns.Manager.Caption" Value="Manager" />
+			<Item Name="Columns.Name.Caption" Value="ID Payment Period" />
+			<Item Name="Columns.Network.Caption" Value="Network" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.NumberOfDays.Caption" Value="Number of days" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PaymentPeriodType.Caption" Value="Payment Period Type" />
+			<Item Name="Columns.Periodicity.Caption" Value="Periodicity" />
+			<Item Name="Columns.Premium.Caption" Value="Premium" />
+			<Item Name="Columns.Sector.Caption" Value="Sector" />
+			<Item Name="Columns.StartDate.Caption" Value="Period Start Date" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.TacitRenewal.Caption" Value="Tacit renewal" />
+		</Items>
+	</Group>
+</Resources>

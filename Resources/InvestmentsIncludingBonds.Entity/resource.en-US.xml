@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Investments Including Bonds" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Contribution.Caption" Value="Contribution" />
+			<Item Name="Columns.Frequency.Caption" Value="Frequency" />
+			<Item Name="Columns.MaturityDate.Caption" Value="Maturity Date" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Provider.Caption" Value="Provider" />
+			<Item Name="Columns.StartDate.Caption" Value="Start Date" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+		</Items>
+	</Group>
+</Resources>

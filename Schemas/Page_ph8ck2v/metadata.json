@@ -1,0 +1,36 @@
+= MetaData.Schema.UId "51d69372-e480-4ea8-aac1-c3d1fec37556"
+= MetaData.Schema.A2 "Page_ph8ck2v"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
++ MetaData.Schema.B2 {
+  "UId": "a766f2c5-b8b1-b784-7822-1d3394b197cf",
+  "A2": "IndicatorWidget_y58cnez_template",
+  "A3": "51d69372-e480-4ea8-aac1-c3d1fec37556",
+  "A4": "51d69372-e480-4ea8-aac1-c3d1fec37556",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "de23e878-cb5a-8568-f97a-8dfa6d3e5f5f",
+  "A2": "IndicatorWidget_y58cnez_title",
+  "A3": "51d69372-e480-4ea8-aac1-c3d1fec37556",
+  "A4": "51d69372-e480-4ea8-aac1-c3d1fec37556",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "58c594dc-14e4-6364-277a-a151d81f6eef",
+  "A2": "IndicatorWidget_p44n4cr_template",
+  "A3": "51d69372-e480-4ea8-aac1-c3d1fec37556",
+  "A4": "51d69372-e480-4ea8-aac1-c3d1fec37556",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "bff4cb65-5eab-9ee9-1c4b-fdeef537e087",
+  "A2": "IndicatorWidget_p44n4cr_title",
+  "A3": "51d69372-e480-4ea8-aac1-c3d1fec37556",
+  "A4": "51d69372-e480-4ea8-aac1-c3d1fec37556",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
+~ MetaData.Schema.B2 ["a766f2c5-b8b1-b784-7822-1d3394b197cf","de23e878-cb5a-8568-f97a-8dfa6d3e5f5f","58c594dc-14e4-6364-277a-a151d81f6eef","bff4cb65-5eab-9ee9-1c4b-fdeef537e087"]
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.HD1 "0c5cfb7a-1ed9-41b8-905e-9a38c6915550"
++ MetaData.Schema.B7 false

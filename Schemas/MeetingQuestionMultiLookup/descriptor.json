@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a1338202-25e1-4374-a4a3-8b1b130a94f3",
+    "Name": "MeetingQuestionMultiLookup",
+    "ModifiedOnUtc": "\/Date(1676817819000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meeting Questions",
+    "DependsOn": []
+  }
+}

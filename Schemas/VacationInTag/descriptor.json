@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7d0da703-d579-470a-91c9-c64a3a9fd5aa",
+    "Name": "VacationInTag",
+    "ModifiedOnUtc": "\/Date(1677492977000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Vacations section record tag",
+    "DependsOn": []
+  }
+}

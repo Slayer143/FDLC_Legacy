@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ChangeExistingSettingsMessage.Value" Value="Le credenziali dell'Aziende email {0} sono state aggiornate con successo. Vuoi scaricare tutte le email dell'ultima settimana?" />
+			<Item Name="LocalizableStrings.ChangeSettingsMessage.Value" Value="L'Aziende email {0} è stato aggiunto con successo. Vuoi scaricare tutte le email della scorsa settimana?" />
+			<Item Name="LocalizableStrings.CheckGoogleSettingsMessage.Value" Value="Your email or password is incorrect. If you have 2-Step-Verification enabled - please use the app password." />
+			<Item Name="LocalizableStrings.CheckOfficeSettingsMessage.Value" Value="Your email or password is incorrect. If you have 2-Step-Verification enabled - please use the app password." />
+			<Item Name="LocalizableStrings.EnterEmail.Value" Value="Nuovo Aziende email" />
+			<Item Name="LocalizableStrings.ExchangeListenerNotDeployed.Value" Value="The ExchangeListener service is not deployed. Please contact your system administrator. The deployment instructions are available on Creatio Academy." />
+			<Item Name="LocalizableStrings.LoginError.Value" Value="Your email or password is incorrect. Please check the Email troubleshooting section on the Academy." />
+			<Item Name="LocalizableStrings.MailboxExist.Value" Value="This Aziende already created by user {0}. Change the email or request access to an existing Aziende." />
+			<Item Name="LocalizableStrings.Other.Value" Value="Impossibile aggiungere un'azienda. Contatta l'amministratore di sistema" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "8fac0412-522c-41dd-9f1f-f6bd707ba3e7"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicatorbe37a215-748c-478e-9b02-a0d7145eddb7\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Actual budget with VAT\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"be405280-2ff7-4404-b8b9-436cbd1088d5\",\"entitySchemaName\":\"MarketingActivities\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"MarketingActivities\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":2,\"columnName\":\"ActualBudgetWithsVAT\",\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":6,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicatora49298da-e417-44c7-bb3e-55089ccb7fad\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Planned budget with VAT\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"be405280-2ff7-4404-b8b9-436cbd1088d5\",\"entitySchemaName\":\"MarketingActivities\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"MarketingActivities\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":2,\"columnName\":\"PlannedBudgetWithVAT\",\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":6,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-yellow\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

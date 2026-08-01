@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AccountsChangedMessage.Value" Value="Aziende modificati: {0} su {1}" />
+			<Item Name="LocalizableStrings.GenerateReportWithoutFiltersConfirmationMessage.Value" Value="Il report verrà generato per tutti i record nella sezione, senza filtri. Vuoi procedere?" />
+			<Item Name="LocalizableStrings.SetPriceListActionCaption.Value" Value="Imposta listino prezzi" />
+		</Items>
+	</Group>
+</Resources>

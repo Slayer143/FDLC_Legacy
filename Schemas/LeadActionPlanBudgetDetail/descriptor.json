@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "9aecc9b3-4316-4c6f-9d8a-ed628aac197c",
+    "Name": "LeadActionPlanBudgetDetail",
+    "ModifiedOnUtc": "\/Date(1678436792000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Lead Action Plan Budget"
+  }
+}

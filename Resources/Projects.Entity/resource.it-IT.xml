@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Projects" />
+			<Item Name="Columns.Calculate.Caption" Value="Calcola automaticamente" />
+			<Item Name="Columns.Completion.Caption" Value="% di completamento" />
+			<Item Name="Columns.CostExternalWorks.Caption" Value="Costo dei lavori esterni" />
+			<Item Name="Columns.CostFixedAssets.Caption" Value="Costo delle immobilizzazioni" />
+			<Item Name="Columns.CostInternalWorks.Caption" Value="Costo dei lavori interni" />
+			<Item Name="Columns.CostProjectSupport.Caption" Value="Costo del progetto di supporto" />
+			<Item Name="Columns.CostSpecifics.Caption" Value="Costo delle specifiche" />
+			<Item Name="Columns.Deadline.Caption" Value="Scadenza" />
+			<Item Name="Columns.PaybackPeriodInvestment.Caption" Value="Periodo di ritorno dell'investimento" />
+			<Item Name="Columns.StructureIsRoot.Caption" Value="è radice" />
+			<Item Name="Columns.StructureIsSubordinate.Caption" Value="è subordinato" />
+			<Item Name="Columns.StructurePosition.Caption" Value="Posizione della struttura" />
+			<Item Name="Columns.TotalBudget.Caption" Value="Budget totale" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+		</Items>
+	</Group>
+</Resources>

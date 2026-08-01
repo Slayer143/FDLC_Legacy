@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Stato opportunità" />
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+			<Item Name="Stages.Stage1.Caption" Value="Necessità di contattare" />
+			<Item Name="Stages.Stage2.Caption" Value="Proposta attuale" />
+			<Item Name="Stages.Stage3.Caption" Value="Contratto emesso" />
+			<Item Name="Stages.Stage4.Caption" Value="Chiudi Vinto" />
+			<Item Name="Stages.Stage5.Caption" Value="Chiudi perso" />
+		</Items>
+	</Group>
+</Resources>

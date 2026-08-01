@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c91a35f5-04b4-4552-909b-d3b421b71c59",
+    "Name": "RelationshipDiagram",
+    "ModifiedOnUtc": "\/Date(1670412221000)\/",
+    "Parent": {
+      "UId": "76d539d4-1372-4065-8863-d63177e087b8",
+      "Name": "RelationshipDiagram"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Relationship diagram"
+  }
+}

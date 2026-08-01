@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.BusinessTrips.Caption" Value="Base objet" />
+			<Item Name="Columns.CallList.Caption" Value="Call List" />
+			<Item Name="Columns.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Columns.CarContract.Caption" Value="Objet" />
+			<Item Name="Columns.ClientGifts.Caption" Value="Base objet" />
+			<Item Name="Columns.Competitor.Caption" Value="Base objet" />
+			<Item Name="Columns.Employee.Caption" Value="Collaborateur" />
+			<Item Name="Columns.Events.Caption" Value="Events" />
+			<Item Name="Columns.Expenses.Caption" Value="Expenses" />
+			<Item Name="Columns.FacebookForm.Caption" Value="Objet" />
+			<Item Name="Columns.FacebookLead.Caption" Value="Objet" />
+			<Item Name="Columns.Family.Caption" Value="Base objet" />
+			<Item Name="Columns.GiftList.Caption" Value="Gift List" />
+			<Item Name="Columns.GiftStorage.Caption" Value="Gift Storage" />
+			<Item Name="Columns.InsuredEstate.Caption" Value="Base objet" />
+			<Item Name="Columns.Leads.Caption" Value="Leads" />
+			<Item Name="Columns.LifeInsurance.Caption" Value="Objet" />
+			<Item Name="Columns.MarketingActivities.Caption" Value="Base objet" />
+			<Item Name="Columns.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Columns.MedicineInsurance.Caption" Value="Base objet" />
+			<Item Name="Columns.Meetings.Caption" Value="Base objet" />
+			<Item Name="Columns.Partner.Caption" Value="Base objet" />
+			<Item Name="Columns.Pets.Caption" Value="Base objet" />
+			<Item Name="Columns.Region.Caption" Value="Base objet" />
+			<Item Name="Columns.TargetCampaign.Caption" Value="Base objet" />
+			<Item Name="Columns.UpcomingEvents.Caption" Value="Upcoming Events" />
+		</Items>
+	</Group>
+</Resources>

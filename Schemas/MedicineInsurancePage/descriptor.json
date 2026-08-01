@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "02872baf-4196-4de9-8d80-6820bd7c5e49",
+    "Name": "MedicineInsurancePage",
+    "ModifiedOnUtc": "\/Date(1665652825000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Medicine insurance\""
+  }
+}

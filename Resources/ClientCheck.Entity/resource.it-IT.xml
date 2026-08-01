@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Controllo del cliente" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.Date.Caption" Value="Data" />
+			<Item Name="Columns.Executive.Caption" Value="Esecutivo" />
+			<Item Name="Columns.Info.Caption" Value="Informazioni" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Plan.Caption" Value="Piano" />
+		</Items>
+	</Group>
+</Resources>

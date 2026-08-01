@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Il tab “Impostazioni” contiene proprietà generali del processo, come il nome, il codice e le opzioni di registrazione.Il tab “Parametri” contiene un elenco di parametri di processo utilizzati per scambiare informazioni tra processi diversi o tra elementi del medesimo processo.Nel tab “Metodi”, gli sviluppatori possono aggiungere metodi da utilizzare all'interno di un processo. Scopri di più..." />
+		</Items>
+	</Group>
+</Resources>

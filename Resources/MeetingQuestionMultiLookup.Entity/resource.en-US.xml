@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Meeting Questions" />
+			<Item Name="Columns.CreatedBy.Caption" Value="Author" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.Meeting.Caption" Value="Meeting" />
+			<Item Name="Columns.MeetingQuestAbout.Caption" Value="Question About" />
+			<Item Name="Columns.MeetingQuestOffers.Caption" Value="Question Offers" />
+			<Item Name="Columns.MeetingQuestOther.Caption" Value="Question Others" />
+			<Item Name="Columns.MeetingQuestProblems.Caption" Value="Question Problems" />
+			<Item Name="Columns.MeetingQuestProducts.Caption" Value="Question Products" />
+			<Item Name="Columns.MeetingQuestServices.Caption" Value="Question Services" />
+			<Item Name="Columns.MeetingTemplate.Caption" Value="Meeting Template" />
+			<Item Name="Columns.Result.Caption" Value="Result" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Title.Caption" Value="Title" />
+			<Item Name="Columns.Yes.Caption" Value="Yes" />
+		</Items>
+	</Group>
+</Resources>

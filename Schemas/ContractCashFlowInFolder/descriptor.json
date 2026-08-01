@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5505037d-a1fc-4a5a-bd27-1473ffc20a7a",
+    "Name": "ContractCashFlowInFolder",
+    "ModifiedOnUtc": "\/Date(1663248881000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contract Cash Flow in Folder",
+    "DependsOn": []
+  }
+}

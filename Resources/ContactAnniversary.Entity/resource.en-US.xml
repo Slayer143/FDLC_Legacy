@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Noteworthy events" />
+			<Item Name="Columns.AnniversaryType.Caption" Value="Type of Event" />
+			<Item Name="Columns.Date.Caption" Value="Date of Event" />
+			<Item Name="Columns.AnniversaryType.Caption" Value="Type of Contact" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.Day.Caption" Value="Day" />
+			<Item Name="Columns.EventResult.Caption" Value="Event result" />
+			<Item Name="Columns.Month.Caption" Value="Month" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.NoteworthyEventsStatus.Caption" Value="Status" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Relative.Caption" Value="Relative" />
+			<Item Name="Columns.Year.Caption" Value="Year" />
+		</Items>
+	</Group>
+</Resources>

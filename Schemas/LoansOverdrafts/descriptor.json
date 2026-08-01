@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d7706dbc-1acf-4136-a497-b8e2b1b8a7db",
+    "Name": "LoansOverdrafts",
+    "ModifiedOnUtc": "\/Date(1656593448000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Loans Overdrafts",
+    "DependsOn": []
+  }
+}

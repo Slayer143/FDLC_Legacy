@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "647c1470-39f9-4df1-898a-76f92afd5950",
+    "Name": "OpportunitiesSection",
+    "ModifiedOnUtc": "\/Date(1656411809000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Opportunities\"",
+    "DependsOn": []
+  }
+}

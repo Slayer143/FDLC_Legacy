@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "e5376b7f-36a3-49b5-b038-626b38f88df7",
+    "Name": "LoyaltyCardSection",
+    "ModifiedOnUtc": "\/Date(1671882945000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Loyalty Cards\""
+  }
+}

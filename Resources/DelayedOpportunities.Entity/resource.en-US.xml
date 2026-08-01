@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Delayed Opportunities" />
+			<Item Name="Columns.DateActivation.Caption" Value="Date of Activation" />
+			<Item Name="Columns.Opportunities.Caption" Value="Opportunities" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.SubjectOpportunities.Caption" Value="Subject of Opportunities" />
+			<Item Name="Columns.Tasks.Caption" Value="Tasks" />
+		</Items>
+	</Group>
+</Resources>

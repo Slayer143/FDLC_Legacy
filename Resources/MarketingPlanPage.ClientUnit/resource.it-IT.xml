@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Marketing plan&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV2567ce559DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ActivityDetailV2da942192DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ActivityDetailV2fbcdd1d0DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ExpensesDetail2409ead0DetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.LeadsDetail6ff59680DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.MarketingActivitiesDetail578ef835DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.Schema42836a61Detail5e219603DetailCaptionOnPage.Value" Value="Oggetto" />
+			<Item Name="LocalizableStrings.Schema67325ddeDetail7aa3013bDetailCaptionOnPage.Value" Value="Oggetto" />
+			<Item Name="LocalizableStrings.Schema8ac76ed6Detail6a929118DetailCaptionOnPage.Value" Value="E-mail" />
+			<Item Name="LocalizableStrings.Schema92355239Detailb8c0d35fDetailCaptionOnPage.Value" Value="Oggetto" />
+			<Item Name="LocalizableStrings.PostCommentaryDetail2b37f4af6DetailCaptionOnPage.Value" Value="Oggetto" />
+			<Item Name="LocalizableStrings.Schemab4fb6e0aDetaile6f0c194DetailCaptionOnPage.Value" Value="Oggetto" />
+			<Item Name="LocalizableStrings.Schemaffd403efDetail9bd29080DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.Schemaaa40307fDetailc3948af1DetailCaptionOnPage.Value" Value="Oggetto base" />
+		</Items>
+	</Group>
+</Resources>

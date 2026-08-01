@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "c45b9e63-a193-45ef-9cd3-0460f1e24f83"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicatore4969eac-a43b-4f0b-91b6-cc1e7eb2257e\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Number of Purchases\",\"sectionBindingColumn\":\"LoyaltyCard\",\"sectionId\":\"18b8431c-e34f-44fb-851c-2e90b84e52d0\",\"entitySchemaName\":\"OrdersCard\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"OrdersCard\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"format\":{\"textDecorator\":\"{0}\",\"type\":4,\"decimalPrecision\":0,\"thousandSeparator\":\",\"},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

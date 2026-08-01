@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Displays a custom page that is automatically generated based on the process element properties. You can specify which custom fields and buttons a custom page will contain. Perfect for creating custom step-by-step Wizards and forms. Read more..." />
+		</Items>
+	</Group>
+</Resources>

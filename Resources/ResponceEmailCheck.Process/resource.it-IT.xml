@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Imposta ID risposta" />
+			<Item Name="BaseElements.GetResponce.Caption" Value="Ottieni risposta" />
+			<Item Name="BaseElements.GetResponce.Parameters.AggregationColumnName.Caption" Value="Nome della colonna funzione aggregata" />
+			<Item Name="BaseElements.GetResponce.Parameters.CanReadUncommitedData.Caption" Value="Leggi dati non committati" />
+			<Item Name="BaseElements.GetResponce.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.GetResponce.Parameters.DataSourceFilters.Caption" Value="Origine dati dei filtri" />
+			<Item Name="BaseElements.GetResponce.Parameters.EntityColumnMetaPathes.Caption" Value="Colonne da leggere" />
+			<Item Name="BaseElements.GetResponce.Parameters.FunctionType.Caption" Value="Tipo di funzione aggregata" />
+			<Item Name="BaseElements.GetResponce.Parameters.IgnoreDisplayValues.Caption" Value="Non leggere i valori mostrati delle colonne di lookup" />
+			<Item Name="BaseElements.GetResponce.Parameters.NumberOfRecords.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.GetResponce.Parameters.OrderInfo.Caption" Value="Ordine colonne" />
+			<Item Name="BaseElements.GetResponce.Parameters.ReadSomeTopRecords.Caption" Value="Leggi per primo" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultCount.Caption" Value="Numero di record" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultDateTimeFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultEntity.Caption" Value="Primo elemento della raccolta risultante" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultEntityCollection.Caption" Value="Raccolta risultante" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultFloatFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultIntegerFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultRowsCount.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultType.Caption" Value="Tipo di risultato" />
+			<Item Name="Parameters.ResponceId.Caption" Value="ID risposta" />
+		</Items>
+	</Group>
+</Resources>

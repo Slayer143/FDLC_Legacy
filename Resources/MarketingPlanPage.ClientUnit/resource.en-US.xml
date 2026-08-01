@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Marketing plan&quot;" />
+			<Item Name="Images.bb6cef4b-271a-5673-d639-2763bdbc510c.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALDAAACwwBP0AiyAAAAAd0SU1FB90FGhEkEROMlckAAAMhSURBVDhPnZNZSJRRFMfv9+lszYzf52huow0JaepDZiXlSuqDBIKESAY9tBEUEgQplaFGRQhpaS65YQ+5lZkLo+YypaWViVuY5bxkgk1I9eKDkJ7OmWZp0jYffjP33Hvu//7Pvedj8JLnEB5xRqSIAlEjIqJB3C3QmOZUCOVQrhNCezkAYAQJ0gQtUMIGxAVxQ7wRX0RngcZeCK3RgSQqQWgvmTKLWgVpQY6QGLnRIv7IViTYQiCyGfFBrKK0hyqzuSRBqzsl4oqQM/+ZnqiM150JTZMdsc0TyFh7VNNQnX/jk2qXTFwnp1Q+VWQt3SZIJ8gQuhs62c9k0EaM6vctmqby4GN/IMwbdGB8KIe6PHF2slEWsdhvLp/ulEzY73INQSp307h+b/3c+BUAYwqsvGAw2SCF8lzh66MSWepsGx+Cgn6YR4fTnlWCFNgcznRtS3zVFr+8slAHGIOxWQIVucJS/TV5+tNKPuJ9Gx/0N4cU0CTdhzjSntBjmi4EmIqElSEG+lLNcssNZXZPMR89Wc+Hfu4xP5YnIlj22F/aImjtQflYW0zqu8F0AFMRwHNsq2cMFjoVMHFfB/11O6G7Sgett1wHxxqUAZhPFVFlq17Z3IemXlHeV+X6prXYCwzV7jDXLgUYQNHHDOYfOIE+XwHFF1xqDbcl2oVuc3tRy1jdOQiavxR9kVKouayOPX1QuqU8W5020poAyx9KYPouPkiO+C3/rDr74lFOW3CGc+u4ydHdOYrZBPGHguPJnGRXMHMJD2EeA/fiuj69LYPh2gAoyRK/5JxUpqXEc76Hkzj3rCOcavjOamdWbAPc4JS4h5O1VESEjer3w1BTMhSeE4ynDigidwQxz6RoTkSH8r5Szn5nv4gRDkH2MY4faNhdMdpxCAoyhd64cKm/z0amidnOqaiChqvcj9f8jRjhEHTXhHp3lmmWCs8LhX5evJegYqLWgyliw8yu/ihkxSFoL9HkVF4STzDGXBE1IkXMDfuv2AeMcdczhCD8VyFKREJzPyf/C/YBOkHIkQxxRv5bjLAPUABxQkh4XWLEmpPrB9h3Ry5SZUGZEHsAAAAASUVORK5CYII=" />
+			<Item Name="LocalizableStrings.ActivityDetailV2567ce559DetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.ActivityDetailV2da942192DetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.ActivityDetailV2fbcdd1d0DetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.BulkEmailsTabLabelTabCaption.Value" Value="Bulk Emails" />
+			<Item Name="LocalizableStrings.ExpensesDetail2409ead0DetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.FacebookFormDetail8bd76d02DetailCaptionOnPage.Value" Value="Facebook Forms" />
+			<Item Name="LocalizableStrings.FacebookPageDetail620d9a33DetailCaptionOnPage.Value" Value="Facebook Pages" />
+			<Item Name="LocalizableStrings.InstagramReelsDetail2efee7fcDetailCaptionOnPage.Value" Value="Instagram Reels" />
+			<Item Name="LocalizableStrings.LeadsDetail6ff59680DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.MarketingActivitiesDetail578ef835DetailCaptionOnPage.Value" Value="Marketing activities" />
+			<Item Name="LocalizableStrings.MarketingActivitiesEmailMarketingDetailDetailCaptionOnPage.Value" Value="Email Marketing" />
+			<Item Name="LocalizableStrings.MarketingActivitiesFacebookFormsDetailDetailCaptionOnPage.Value" Value="Facebook Forms" />
+			<Item Name="LocalizableStrings.MarketingActivitiesPostsDetail0324559fDetailCaptionOnPage.Value" Value="Posts Facebook" />
+			<Item Name="LocalizableStrings.MarketingActivitiesPostsDetail1fcb7920DetailCaptionOnPage.Value" Value="Posts Facebook" />
+			<Item Name="LocalizableStrings.MarketingActivitiesPostsDetailDetailCaptionOnPage.Value" Value="Posts Instagram" />
+			<Item Name="LocalizableStrings.MarketingActivitiesPostsDetailf27737fdDetailCaptionOnPage.Value" Value="Posts Linkedin" />
+			<Item Name="LocalizableStrings.MarketingActivitiesSMSDetailDetailCaptionOnPage.Value" Value="SMS Marketing" />
+			<Item Name="LocalizableStrings.Schema42836a61Detail5e219603DetailCaptionOnPage.Value" Value="Email Marketing" />
+			<Item Name="LocalizableStrings.Schema67325ddeDetail7aa3013bDetailCaptionOnPage.Value" Value="Facebook Groups" />
+			<Item Name="LocalizableStrings.Schema8ac76ed6Detail6a929118DetailCaptionOnPage.Value" Value="Email" />
+			<Item Name="LocalizableStrings.Schema92355239Detailb8c0d35fDetailCaptionOnPage.Value" Value="Posts" />
+			<Item Name="LocalizableStrings.PostCommentaryDetail2b37f4af6DetailCaptionOnPage.Value" Value="Post" />
+			<Item Name="LocalizableStrings.Schemab4fb6e0aDetaile6f0c194DetailCaptionOnPage.Value" Value="YouTube Channel" />
+			<Item Name="LocalizableStrings.Schemaffd403efDetail9bd29080DetailCaptionOnPage.Value" Value="Marketing activities" />
+			<Item Name="LocalizableStrings.TeamsDetail2d4f2134DetailCaptionOnPage.Value" Value="Teams" />
+			<Item Name="LocalizableStrings.TeamsDetail86890ed5DetailCaptionOnPage.Value" Value="Teams" />
+			<Item Name="LocalizableStrings.Schemaaa40307fDetailc3948af1DetailCaptionOnPage.Value" Value="Business Trips" />
+			<Item Name="LocalizableStrings.SocialSellingTabLabelTabCaption.Value" Value="Social Selling" />
+			<Item Name="LocalizableStrings.STRING011abb63c4d141c5b9a93b078bceb6f4LabelCaption.Value" Value="Info" />
+			<Item Name="LocalizableStrings.STRING03a8ad7ca3534eb193f47692cb0da993LabelCaption.Value" Value="Info" />
+			<Item Name="LocalizableStrings.STRING05f43a028f094e00b393ad4ca9864d69LabelCaption.Value" Value="Info" />
+			<Item Name="LocalizableStrings.STRING8a320c4a9cf94cb7a961880b2771dd3bLabelCaption.Value" Value="Info" />
+			<Item Name="LocalizableStrings.Tab0224ceb4TabLabelGroup43a9dadbGroupCaption.Value" Value="Survey Information" />
+			<Item Name="LocalizableStrings.Tab0224ceb4TabLabelTabCaption.Value" Value="Survey" />
+			<Item Name="LocalizableStrings.Tab0266399aTabLabelTabCaption.Value" Value="Social Media" />
+			<Item Name="LocalizableStrings.Tab23ab15aaTabLabelTabCaption.Value" Value="Events" />
+			<Item Name="LocalizableStrings.Tab3bf144a4TabLabelTabCaption.Value" Value="Survey" />
+			<Item Name="LocalizableStrings.Tab537cc10aTabLabelTabCaption.Value" Value="Website" />
+			<Item Name="LocalizableStrings.Tab5d2efc8bTabLabelTabCaption.Value" Value="Bulk SMS" />
+			<Item Name="LocalizableStrings.Tab7c3a77e9TabLabelGroup3ac7bcdcGroupCaption.Value" Value="Threats" />
+			<Item Name="LocalizableStrings.Tab7c3a77e9TabLabelGroup96760d85GroupCaption.Value" Value="Weaknesses" />
+			<Item Name="LocalizableStrings.Tab7c3a77e9TabLabelGroupc6c766baGroupCaption.Value" Value="Opportunities and Threats" />
+			<Item Name="LocalizableStrings.Tab7c3a77e9TabLabelGroupfc43ab34GroupCaption.Value" Value="Strenghts and Weaknesses" />
+			<Item Name="LocalizableStrings.Tab7c3a77e9TabLabelTabCaption.Value" Value="SWOT" />
+			<Item Name="LocalizableStrings.Tab8a23979eTabLabelTabCaption.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.Taba9a3eec1TabLabelTabCaption.Value" Value="Expences" />
+			<Item Name="LocalizableStrings.Tabb00c3866TabLabelTabCaption.Value" Value="Webforms" />
+			<Item Name="LocalizableStrings.Tabc765ccceTabLabelGroup38c45a32GroupCaption.Value" Value="Goals" />
+			<Item Name="LocalizableStrings.Tabc765ccceTabLabelGroup6558eee6GroupCaption.Value" Value="Budget" />
+			<Item Name="LocalizableStrings.Tabc765ccceTabLabelGroup71f2f07bGroupCaption.Value" Value="Customer Value" />
+			<Item Name="LocalizableStrings.Tabc765ccceTabLabelGroupb7280867GroupCaption.Value" Value="Target Client Demographics" />
+			<Item Name="LocalizableStrings.Tabc765ccceTabLabelGroupe19bb3e7GroupCaption.Value" Value="KPI" />
+			<Item Name="LocalizableStrings.Tabc765ccceTabLabelTabCaption.Value" Value="General Information" />
+			<Item Name="LocalizableStrings.Tabd5fa68a8TabLabelTabCaption.Value" Value="Tasks" />
+			<Item Name="LocalizableStrings.Tabdf0c32dcTabLabelTabCaption.Value" Value="Budget" />
+			<Item Name="LocalizableStrings.Tabfbf540f2TabLabelTabCaption.Value" Value="Execution" />
+		</Items>
+	</Group>
+</Resources>

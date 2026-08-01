@@ -1,0 +1,45 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+      "A2": "AddressBookGenerationService",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "0cb8b0c9-733b-bc8d-557d-7580ac7d02eb",
+          "A2": "AddressBookCreationSuccessMessage",
+          "A3": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+          "A4": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "13afb158-feef-7cac-2c02-05dc1c1430e0",
+          "A2": "EventNotFoundErrorMessage",
+          "A3": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+          "A4": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "54d9de4c-bb22-58d2-9f9a-04d27ddaa379",
+          "A2": "NewAddressBookCreationErrorMessage",
+          "A3": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+          "A4": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "0edfc87b-989c-fd23-7804-b004a55f1044",
+          "A2": "EventAudienceNotFoundErrorMessage",
+          "A3": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+          "A4": "6feb463f-e4aa-49bc-8b7f-441fccf03bb3",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

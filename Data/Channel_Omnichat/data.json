@@ -1,0 +1,82 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "c127b9cf-827d-b21c-b158-f5c4b89655cb"
+        },
+        {
+          "SchemaColumnUId": "1fc650ac-b636-403d-9490-ce6e1f934537",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "5e187c78-acfc-d6b6-5380-ea06ce35015f",
+          "Value": "6ebc31fa-ee6c-48e9-81bf-8003ac03b019",
+          "DisplayValue": "English (United States)"
+        },
+        {
+          "SchemaColumnUId": "ab862d6b-9ce2-4788-b9e1-4b6557ed612d",
+          "Value": "107875631980643"
+        },
+        {
+          "SchemaColumnUId": "b3e8f54d-e256-43f1-9941-697d03be1083",
+          "Value": "9c22f3df-06af-4f53-8401-b1a9012008e8"
+        },
+        {
+          "SchemaColumnUId": "c09c9229-998c-461f-bb1a-5719860fd701",
+          "Value": "e97d274d-554b-b47c-2782-d59489a0b34e",
+          "DisplayValue": "All agents"
+        },
+        {
+          "SchemaColumnUId": "dd72812f-a6da-48bb-b7bf-5b0b6ca1daff",
+          "Value": "50491c6c-d82b-4b86-b38c-99262d11a5ac",
+          "DisplayValue": "Facebook messenger"
+        },
+        {
+          "SchemaColumnUId": "e4f00381-8872-437f-97d4-7e0b9dc80d62",
+          "Value": true
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "d6c6ea01-efa4-de04-621a-bb5f32fe30f0"
+        },
+        {
+          "SchemaColumnUId": "1fc650ac-b636-403d-9490-ce6e1f934537",
+          "Value": " Notification"
+        },
+        {
+          "SchemaColumnUId": "5e187c78-acfc-d6b6-5380-ea06ce35015f",
+          "Value": "6ebc31fa-ee6c-48e9-81bf-8003ac03b019",
+          "DisplayValue": "English (United States)"
+        },
+        {
+          "SchemaColumnUId": "ab862d6b-9ce2-4788-b9e1-4b6557ed612d",
+          "Value": "5573262631"
+        },
+        {
+          "SchemaColumnUId": "b3e8f54d-e256-43f1-9941-697d03be1083",
+          "Value": "ef5183b0-95ae-4be4-853e-1bbc80f54a3a"
+        },
+        {
+          "SchemaColumnUId": "c09c9229-998c-461f-bb1a-5719860fd701",
+          "Value": "e97d274d-554b-b47c-2782-d59489a0b34e",
+          "DisplayValue": "All agents"
+        },
+        {
+          "SchemaColumnUId": "dd72812f-a6da-48bb-b7bf-5b0b6ca1daff",
+          "Value": "645170ab-c67a-4dcc-9def-c0e5236bdfe0",
+          "DisplayValue": "Telegram"
+        },
+        {
+          "SchemaColumnUId": "e4f00381-8872-437f-97d4-7e0b9dc80d62",
+          "Value": true
+        }
+      ]
+    }
+  ]
+}

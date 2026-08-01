@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "43b2ba99-6b55-48a6-83bd-d5d5909c9780",
+    "Name": "OpportunityMood",
+    "ModifiedOnUtc": "\/Date(1658135562000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Manager's mood",
+    "DependsOn": []
+  }
+}

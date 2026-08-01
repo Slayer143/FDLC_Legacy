@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Client.Caption" Value="Cliente" />
+			<Item Name="Columns.Municipality.Caption" Value="Comune" />
+			<Item Name="Columns.MunicipalityNo.Caption" Value="Comune n" />
+			<Item Name="Columns.OldId.Caption" Value="Vecchio documento d'identità" />
+			<Item Name="Columns.Status.Caption" Value="Stato" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.Parent.Caption" Value="Azienda padre" />
+		</Items>
+	</Group>
+</Resources>

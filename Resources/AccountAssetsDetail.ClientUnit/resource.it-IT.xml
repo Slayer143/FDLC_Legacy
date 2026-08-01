@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Schema di dettaglio: &quot;Attività conto&quot;" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Attività del conto" />
+			<Item Name="LocalizableStrings.SaveMessage_Success.Value" Value="Risorse dell'Aziende aggiunte correttamente" />
+		</Items>
+	</Group>
+</Resources>

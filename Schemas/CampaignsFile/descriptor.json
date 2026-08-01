@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "54ca1d75-012e-41d8-90f3-3926d7655069",
+    "Name": "CampaignsFile",
+    "ModifiedOnUtc": "\/Date(1662452080000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Campaigns attachment",
+    "DependsOn": []
+  }
+}

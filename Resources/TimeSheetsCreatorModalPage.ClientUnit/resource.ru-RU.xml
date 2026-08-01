@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CaptionModulePageCaption.Value" Value="Track your work" />
+			<Item Name="LocalizableStrings.MinutesValidatorMessage.Value" Value="Minutes value must be between 0 and 60" />
+			<Item Name="LocalizableStrings.TimeValidatorMessage.Value" Value="Please set time in correct format" />
+		</Items>
+	</Group>
+</Resources>

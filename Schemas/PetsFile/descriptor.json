@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "17d738ff-c589-43bc-bf95-66e40efdece0",
+    "Name": "PetsFile",
+    "ModifiedOnUtc": "\/Date(1663883800000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Pets attachment",
+    "DependsOn": []
+  }
+}

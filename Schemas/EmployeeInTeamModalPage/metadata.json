@@ -1,0 +1,14 @@
+= MetaData.Schema.UId "eed2b72e-3c5d-4d7d-bfdb-3bae1960d981"
+= MetaData.Schema.A2 "EmployeeInTeamModalPage"
++ MetaData.Schema.B2 {
+  "UId": "77c83bcc-2ccd-33f0-0317-c31b839100d3",
+  "A2": "HeaderCaption",
+  "A3": "eed2b72e-3c5d-4d7d-bfdb-3bae1960d981",
+  "A4": "eed2b72e-3c5d-4d7d-bfdb-3bae1960d981",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
+= MetaData.Schema.B2.["2fb58fbd-0567-0199-6ba3-90a028a48ccf"].A4 "eed2b72e-3c5d-4d7d-bfdb-3bae1960d981"
+= MetaData.Schema.B2.["a8378533-74c2-4aeb-8f9f-7ac63deac22a"].A4 "eed2b72e-3c5d-4d7d-bfdb-3bae1960d981"
+~ MetaData.Schema.B2 ["77c83bcc-2ccd-33f0-0317-c31b839100d3","2fb58fbd-0567-0199-6ba3-90a028a48ccf","a8378533-74c2-4aeb-8f9f-7ac63deac22a"]
+= MetaData.Schema.HD1 "06495adb-a4f4-46ea-a712-8c2b481b05e8"
++ MetaData.Schema.B7 false

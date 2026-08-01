@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ClearAllCaption.Value" Value="(Clear all)" />
+			<Item Name="LocalizableStrings.MergeAccountNotificationBodyTemplate.Caption" Value="MergeAziendeNotificationBodyTemplate" />
+			<Item Name="LocalizableStrings.MergeFinishedMessage.Value" Value="Unione iniziata con successo :)" />
+			<Item Name="LocalizableStrings.SelectAllCaption.Value" Value="(Select all)" />
+		</Items>
+	</Group>
+</Resources>

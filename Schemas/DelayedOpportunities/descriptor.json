@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d969ad05-89ad-42a9-b7eb-9f5fc4afd3dd",
+    "Name": "DelayedOpportunities",
+    "ModifiedOnUtc": "\/Date(1672922178000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Delayed Opportunities",
+    "DependsOn": []
+  }
+}

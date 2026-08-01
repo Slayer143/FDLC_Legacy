@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "9cc5c74a-2868-4fa4-9fa7-206b19c97f8e",
+    "Name": "ClientNPSPage",
+    "ModifiedOnUtc": "\/Date(1676419936000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"NPS\""
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "aa7cca40-165e-48cd-8bfc-d5f05f852c33",
+    "Name": "SalesPlanFile",
+    "ModifiedOnUtc": "\/Date(1675895634000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "SalesP lan attachment",
+    "DependsOn": []
+  }
+}

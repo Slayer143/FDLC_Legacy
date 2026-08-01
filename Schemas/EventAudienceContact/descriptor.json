@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2b81f048-5afd-4d68-be1f-9f880c8193e5",
+    "Name": "EventAudienceContact",
+    "ModifiedOnUtc": "\/Date(1678952941000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Event Audience Contact"
+  }
+}

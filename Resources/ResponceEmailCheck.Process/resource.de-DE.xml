@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.GetResponce.Parameters.AggregationColumnName.Caption" Value="Name der Aggregatsfunktionsspalte" />
+			<Item Name="BaseElements.GetResponce.Parameters.CanReadUncommitedData.Caption" Value="Nicht committete Daten lesen" />
+			<Item Name="BaseElements.GetResponce.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.GetResponce.Parameters.DataSourceFilters.Caption" Value="Datenquelle der Filter" />
+			<Item Name="BaseElements.GetResponce.Parameters.EntityColumnMetaPathes.Caption" Value="Zu lesende Spalten" />
+			<Item Name="BaseElements.GetResponce.Parameters.FunctionType.Caption" Value="Aggregatesfunktionstyp" />
+			<Item Name="BaseElements.GetResponce.Parameters.IgnoreDisplayValues.Caption" Value="Angezeigte Werte der Suchspalten nicht lesen" />
+			<Item Name="BaseElements.GetResponce.Parameters.NumberOfRecords.Caption" Value="Anzahl zu lesender Sätze" />
+			<Item Name="BaseElements.GetResponce.Parameters.OrderInfo.Caption" Value="Spaltensortiierung" />
+			<Item Name="BaseElements.GetResponce.Parameters.ReadSomeTopRecords.Caption" Value="Zuerst lesen" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultCount.Caption" Value="Anzahl Sätze" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultDateTimeFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultEntity.Caption" Value="Erstes Item der Ergebniskollektion" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultEntityCollection.Caption" Value="Ergenissammlung" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultFloatFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultIntegerFunction.Caption" Value="Funktionsergebnis" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultRowsCount.Caption" Value="Anzahl gelesener Sätze" />
+			<Item Name="BaseElements.GetResponce.Parameters.ResultType.Caption" Value="Ergebnistyp" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0c60177b-451d-478a-8994-3d89a4fb2f7a",
+    "Name": "Familyties",
+    "ModifiedOnUtc": "\/Date(1663886657000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Family ties",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ff0f10e9-4b2a-4046-86d7-a95122f10380",
+    "Name": "LeadActionPlanDetail2",
+    "ModifiedOnUtc": "\/Date(1678183416000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Lead Action Plan"
+  }
+}

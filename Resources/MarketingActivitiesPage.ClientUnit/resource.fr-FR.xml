@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Marketing activities&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV2884014d5DetailCaptionOnPage.Value" Value="Activités" />
+			<Item Name="LocalizableStrings.BusinessTripsDetail6946a5a6DetailCaptionOnPage.Value" Value="Base objet" />
+			<Item Name="LocalizableStrings.ExpensesDetail4ff55a4eDetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.LeadsDetail04986d44DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetail761333f0DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetail97cf7286DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.MarketingActivitiesDetaildca571ffDetailCaptionOnPage.Value" Value="Base objet" />
+			<Item Name="LocalizableStrings.KnowledgeBaseArticleDetailce8ad916DetailCaptionOnPage.Value" Value="Article de la base de connaissances" />
+		</Items>
+	</Group>
+</Resources>

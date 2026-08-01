@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.UseFlowEngineBodyHint.Value" Value="La logica di lavoro con i parametri di processo è stata cambiata per i processi interpretabili. Per lavorare con i parametri, usare i metodi “Set” e “Get”. Scopri di più..." />
+		</Items>
+	</Group>
+</Resources>

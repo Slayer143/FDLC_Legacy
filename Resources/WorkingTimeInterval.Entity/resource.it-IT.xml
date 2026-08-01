@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.DayInCalendar.Caption" Value="Giorno nel calendario" />
+			<Item Name="Columns.DayOff.Caption" Value="giorno libero" />
+		</Items>
+	</Group>
+</Resources>

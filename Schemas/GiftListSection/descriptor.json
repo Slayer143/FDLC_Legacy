@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ffb32d07-7284-4fda-abcd-242a5828f54b",
+    "Name": "GiftListSection",
+    "ModifiedOnUtc": "\/Date(1667992756000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Gifts List\""
+  }
+}

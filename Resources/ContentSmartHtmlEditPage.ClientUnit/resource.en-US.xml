@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AnnotationsTip.Value" Value="HTML couldn't be saved with errors (). Error details can be obtained by hovering over the error icon in the code editor.&#xA;Warnings () do not affect on save validation." />
+			<Item Name="LocalizableStrings.BlankSlateLabel.Value" Value="Macro fields were not set yet.This element allow to define fields for value insert into custom HTML code.Learn more on Academy" />
+		</Items>
+	</Group>
+</Resources>

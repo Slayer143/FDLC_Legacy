@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.FillingRequire.Value" Value="Compilazione dei campi obbligatori" />
+			<Item Name="LocalizableStrings.HeaderCaption.Value" Value="Compito" />
+		</Items>
+	</Group>
+</Resources>

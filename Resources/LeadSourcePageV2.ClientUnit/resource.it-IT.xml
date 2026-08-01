@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActionButtonCaption.Value" Value="Azioni" />
+			<Item Name="LocalizableStrings.CloseButtonCaption.Value" Value="Chiudere" />
+			<Item Name="LocalizableStrings.QuickAddButtonHint.Value" Value="Aggiungi attività correlata" />
+		</Items>
+	</Group>
+</Resources>

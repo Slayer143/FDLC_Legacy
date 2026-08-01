@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "721873fc-8aa8-4c80-8184-fd3c717e4a93",
+    "Name": "GiftCategory",
+    "ModifiedOnUtc": "\/Date(1665051312000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gift Category",
+    "DependsOn": []
+  }
+}

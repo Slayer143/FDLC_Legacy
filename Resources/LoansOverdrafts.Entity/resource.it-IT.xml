@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Prestiti scoperti" />
+			<Item Name="Columns.AmountOutstanding.Caption" Value="Importo premi di Salvini Marco" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.EndDate.Caption" Value="Data di fine" />
+			<Item Name="Columns.MonthlyPayment.Caption" Value="Pagamento mensile" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.OutstandingMortgages.Caption" Value="Mutui eccezionali" />
+			<Item Name="Columns.OutstandingOther.Caption" Value="Altro eccezionale" />
+			<Item Name="Columns.Provider.Caption" Value="Fornitore" />
+			<Item Name="Columns.StartDate.Caption" Value="Data d'inizio" />
+			<Item Name="Columns.Type.Caption" Value="Tipo" />
+		</Items>
+	</Group>
+</Resources>

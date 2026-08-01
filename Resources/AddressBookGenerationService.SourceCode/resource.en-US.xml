@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Address Book Generation Service" />
+			<Item Name="LocalizableStrings.AddressBookCreationSuccessMessage.Value" Value="Address book and it`s emails are created with success" />
+			<Item Name="LocalizableStrings.EventAudienceNotFoundErrorMessage.Value" Value="Event audience not found, address book is not created" />
+			<Item Name="LocalizableStrings.EventNotFoundErrorMessage.Value" Value="Specified event is not found" />
+			<Item Name="LocalizableStrings.NewAddressBookCreationErrorMessage.Value" Value="Address book creation error" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ddb8f827-03d0-48f8-b4df-d28d1ce145dd",
+    "Name": "Invoices",
+    "ModifiedOnUtc": "\/Date(1679493398000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Invoices",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Aziende in risorse esterne" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.DefNameColumnValue.Value" Value="{0} Aziende utente" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.WrongSocialNetworkTypeLS.Value" Value="Impossibile salvare l'oggetto SocialAziende. Tipo di social network specificato non valido." />
+		</Items>
+	</Group>
+</Resources>

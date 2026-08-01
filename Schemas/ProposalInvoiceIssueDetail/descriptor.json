@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "368cda9e-51e4-4e10-bc76-f6ba8f1519e6",
+    "Name": "ProposalInvoiceIssueDetail",
+    "ModifiedOnUtc": "\/Date(1682484613000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Proposal Invoice Issue\""
+  }
+}

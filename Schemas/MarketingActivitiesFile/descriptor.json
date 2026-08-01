@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7687936a-936f-4ec1-95d5-e015238aeb92",
+    "Name": "MarketingActivitiesFile",
+    "ModifiedOnUtc": "\/Date(1662382964000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Marketing activities attachment",
+    "DependsOn": []
+  }
+}

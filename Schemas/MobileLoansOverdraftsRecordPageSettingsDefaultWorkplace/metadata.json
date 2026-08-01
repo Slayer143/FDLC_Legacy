@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "997a6864-8699-4310-bce4-6467cf0cd5aa",
+      "A2": "MobileLoansOverdraftsRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "df1f4145-857a-41f6-a080-8094c94c50b5",
+          "A2": "SocialMessageDetailCaptionLoansOverdrafts_caption",
+          "A3": "997a6864-8699-4310-bce4-6467cf0cd5aa",
+          "A4": "997a6864-8699-4310-bce4-6467cf0cd5aa",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "e9ce684e-592b-45c9-9cdd-d854e0a870eb",
+          "A2": "primaryColumnSetLoansOverdrafts_caption",
+          "A3": "997a6864-8699-4310-bce4-6467cf0cd5aa",
+          "A4": "997a6864-8699-4310-bce4-6467cf0cd5aa",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

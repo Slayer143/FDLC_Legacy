@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.PrimaryAccountCaption.Caption" Value="PrimaryAziendeCaption" />
+			<Item Name="LocalizableStrings.RelatedAccountCaption.Caption" Value="RelatedAziendeCaption" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.SequenceElementNameTip.Value" Value="XML element name of every direct child element in array. For example, it will be &quot;title&quot; in &quot;Books&quot; array:&#xA;&#xA;    Book name 1&#xA;    Book name 2&#xA;    Book name 3" />
+			<Item Name="LocalizableStrings.SequenceObjectElementNameTip.Value" Value="XML element name of every direct child element in array. For example, it will be &quot;book&quot; in &quot;Books&quot; array:&#xA;&#xA;    &#xA;        Book name 1&#xA;        Author 1&#xA;    &#xA;    &#xA;        Book name 2&#xA;        Author 2&#xA;    &#xA;    &#xA;        Book name 3&#xA;        Author 3" />
+			<Item Name="LocalizableStrings.WrongNameMessage.Value" Value="Invalid value. Use symbols: a-z, A-Z, 0-9.  Symbol: 0-9 cannot be first." />
+		</Items>
+	</Group>
+</Resources>

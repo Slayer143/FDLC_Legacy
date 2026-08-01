@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f01b5b24-31dc-4d7d-bbec-86e943bb29fa",
+    "Name": "Feed",
+    "ModifiedOnUtc": "\/Date(1662541423000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Base lookup",
+    "DependsOn": []
+  }
+}

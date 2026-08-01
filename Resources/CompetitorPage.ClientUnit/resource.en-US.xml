@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Competitors&quot;" />
+			<Item Name="LocalizableStrings.ChangesHistoryTabCaption.Value" Value="History of changes" />
+			<Item Name="LocalizableStrings.ContactDetailDetailCaptionOnPage.Value" Value="Know Clients" />
+			<Item Name="LocalizableStrings.ContactsDetailDetailCaptionOnPage.Value" Value="Know Clients" />
+			<Item Name="LocalizableStrings.ContractsDetailDetailCaptionOnPage.Value" Value="Know Employees" />
+			<Item Name="LocalizableStrings.OpportunitiesDetailDetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.TabMainInformationTabLabelGroup2df3f660GroupCaption.Value" Value="Legal address" />
+			<Item Name="LocalizableStrings.TabMainInformationTabLabelGroupdffa34ddGroupCaption.Value" Value="General Information" />
+			<Item Name="LocalizableStrings.TabMainInformationTabLabelTabCaption.Value" Value="Main Information" />
+		</Items>
+	</Group>
+</Resources>

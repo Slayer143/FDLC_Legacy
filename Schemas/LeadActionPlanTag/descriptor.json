@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e4897e96-dee2-465b-9053-95b43a28fef0",
+    "Name": "LeadActionPlanTag",
+    "ModifiedOnUtc": "\/Date(1678179785000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Lead Action Plan section tag",
+    "DependsOn": []
+  }
+}

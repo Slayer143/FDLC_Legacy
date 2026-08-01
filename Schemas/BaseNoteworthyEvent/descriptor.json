@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ab695eee-9e34-4ca3-a73d-c52f197d121b",
+    "Name": "BaseNoteworthyEvent",
+    "ModifiedOnUtc": "\/Date(1656588157000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Base Noteworthy Event",
+    "DependsOn": []
+  }
+}

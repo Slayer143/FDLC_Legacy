@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "571c2b1a-d1fd-4a48-826d-1f76c57d5079",
+    "Name": "UpcomingEventsFolder",
+    "ModifiedOnUtc": "\/Date(1667546653000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Upcoming Events folder",
+    "DependsOn": []
+  }
+}

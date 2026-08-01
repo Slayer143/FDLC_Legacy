@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Address.Caption" Value="Street / No." />
+			<Item Name="Columns.AccountGroup.Caption" Value="Account group" />
+			<Item Name="Columns.AdditionalInfo1.Caption" Value="Additional info 1" />
+			<Item Name="Columns.AdditionalInfo2.Caption" Value="Additional info 2" />
+			<Item Name="Columns.AdditionalInfo3.Caption" Value="Additional info 3" />
+			<Item Name="Columns.AdditionalInfo4.Caption" Value="Additional info 4" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.LanguageCantone.Caption" Value="Language by Cantone" />
+			<Item Name="Columns.Municipality.Caption" Value="Municipality" />
+			<Item Name="Columns.MunicipalityNo.Caption" Value="Municipality no" />
+			<Item Name="Columns.OldId.Caption" Value="Old Id" />
+			<Item Name="Columns.ParentAccount.Caption" Value="Parent Account" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Tam.Caption" Value="TAM" />
+		</Items>
+	</Group>
+</Resources>

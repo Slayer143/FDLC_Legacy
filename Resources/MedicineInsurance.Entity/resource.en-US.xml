@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Health insurance" />
+			<Item Name="Columns.Accident.Caption" Value="Accident" />
+			<Item Name="Columns.Accident2.Caption" Value="Accident" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Contract.Caption" Value="Contract" />
+			<Item Name="Columns.DateBirthday.Caption" Value="Birthday" />
+			<Item Name="Columns.FormerIns.Caption" Value="Former Insurer" />
+			<Item Name="Columns.FormerInsurer.Caption" Value="Former Insurer" />
+			<Item Name="Columns.HospitalizationExcess.Caption" Value="Hospitalization excess (CHF)" />
+			<Item Name="Columns.HospitalizationType.Caption" Value="Hospitalization type" />
+			<Item Name="Columns.LAMalEx.Caption" Value="LAMal excess (CHF)" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.NaturalMed.Caption" Value="Natural medicines coverage" />
+			<Item Name="Columns.NewBusines.Caption" Value="New business" />
+			<Item Name="Columns.NewBusiness.Caption" Value="New business" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Notes2.Caption" Value="Notes" />
+			<Item Name="Columns.Others.Caption" Value="Others" />
+			<Item Name="Columns.Profession.Caption" Value="Profession" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.StatusHealth.Caption" Value="Status" />
+			<Item Name="Columns.StatusHealthInsurance.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

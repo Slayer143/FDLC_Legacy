@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActivityDetailV2cf55b2daDetailCaptionOnPage.Value" Value="Activités" />
+			<Item Name="LocalizableStrings.CallDetailf260f83aDetailCaptionOnPage.Value" Value="Appels" />
+			<Item Name="LocalizableStrings.EmailDetailV29738814dDetailCaptionOnPage.Value" Value="Email" />
+			<Item Name="LocalizableStrings.ContractDetailV1DetailCaptionOnPage.Value" Value="Base objet" />
+			<Item Name="LocalizableStrings.ContractsDetail1a66c692DetailCaptionOnPage.Value" Value="Base objet" />
+			<Item Name="LocalizableStrings.MailDetaila7b68a8bDetailCaptionOnPage.Value" Value="Base objet" />
+			<Item Name="LocalizableStrings.MeetingsDetail689e7c4aDetailCaptionOnPage.Value" Value="Base objet" />
+			<Item Name="LocalizableStrings.ProductsDetail42565bbaDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProductsDetail5bff7c05DetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProductsDetail76b9fa12DetailCaptionOnPage.Value" Value="Products" />
+		</Items>
+	</Group>
+</Resources>

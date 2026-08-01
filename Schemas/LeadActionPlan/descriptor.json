@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7b1e162e-fecc-416f-8cb1-0e8d628f506b",
+    "Name": "LeadActionPlan",
+    "ModifiedOnUtc": "\/Date(1680619071000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Lead Action Plan",
+    "DependsOn": []
+  }
+}

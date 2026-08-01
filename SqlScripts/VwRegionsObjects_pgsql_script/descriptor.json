@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "2f405991-e7a0-b5d1-39a9-1fe48f90db9c",
+    "Name": "VwRegionsObjects_pgsql_script",
+    "DBEngineType": 2,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1671120193000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

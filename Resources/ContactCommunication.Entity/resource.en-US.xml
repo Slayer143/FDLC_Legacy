@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Facebook.Caption" Value="Facebook Account" />
+			<Item Name="Columns.Instagram.Caption" Value="Instagram Account" />
+		</Items>
+	</Group>
+</Resources>

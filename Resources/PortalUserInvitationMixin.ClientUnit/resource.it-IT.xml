@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.OrganizationNotExistErrorMessage.Value" Value="An organization for this Aziende has not yet been registered on the portal" />
+			<Item Name="LocalizableStrings.PortalAccountNotExistErrorMessage.Value" Value="Organization wasn't created for this Aziende.&#xA;To create Organization please go to Organizational roles in System designer" />
+		</Items>
+	</Group>
+</Resources>

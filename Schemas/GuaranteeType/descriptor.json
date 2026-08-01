@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2d810c6e-6508-437e-8bb9-5b6341d292b8",
+    "Name": "GuaranteeType",
+    "ModifiedOnUtc": "\/Date(1657885101000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Guarantee type",
+    "DependsOn": []
+  }
+}

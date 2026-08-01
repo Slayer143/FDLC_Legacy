@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4cfcfc6a-8eea-4049-b567-1df664647864",
+    "Name": "OrderInTag",
+    "ModifiedOnUtc": "\/Date(1662449776000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Orders section record tag",
+    "DependsOn": []
+  }
+}

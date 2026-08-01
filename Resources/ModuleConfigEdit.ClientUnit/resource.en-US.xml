@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ModuleParametersValidationMessage.Caption" Value="Enter module parameters in the format: &quot;parameters&quot;: &quot;&quot;, &quot;configurationMessage&quot;: &quot;&quot;" />
+			<Item Name="LocalizableStrings.ModuleParametersValidationMessage.Value" Value="Enter module parameters in the format: &quot;parameters&quot;: &quot;&quot;, &quot;configurationMessage&quot;: &quot;&quot;" />
+		</Items>
+	</Group>
+</Resources>

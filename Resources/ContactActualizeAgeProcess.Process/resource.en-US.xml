@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Yes" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Yes" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="No" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="No" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Is need to notify user?" />
+			<Item Name="BaseElements.ExclusiveGateway2.Caption" Value="Is need to notify user?" />
+			<Item Name="BaseElements.ScriptTask1.Caption" Value="Send start process notification" />
+			<Item Name="BaseElements.ScriptTask2.Caption" Value="Send finish process notification" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Actualize contacts age user task" />
+			<Item Name="BaseElements.UserTask1.Parameters.ChunkProcessingDelay.Caption" Value="Chunk processing delay" />
+			<Item Name="BaseElements.UserTask1.Parameters.ChunkProcessingDelay.DisplayValue" Value="[#Chunk processing delay#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.ChunkSize.Caption" Value="Count item in chunk" />
+			<Item Name="BaseElements.UserTask1.Parameters.ChunkSize.DisplayValue" Value="[#Count item in chunk#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.DateFrom.Caption" Value="Start date" />
+			<Item Name="BaseElements.UserTask1.Parameters.DateFrom.DisplayValue" Value="[#Start date#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.DateTo.Caption" Value="End date" />
+			<Item Name="BaseElements.UserTask1.Parameters.DateTo.DisplayValue" Value="[#End date#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.IsActualizeAllRecord.Caption" Value="Actualize all records" />
+			<Item Name="BaseElements.UserTask1.Parameters.IsActualizeAllRecord.DisplayValue" Value="[#Actualize all records#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.MaxDegreeOfParallelism.Caption" Value="Max Degree Of Parallelism" />
+			<Item Name="BaseElements.UserTask1.Parameters.MaxDegreeOfParallelism.DisplayValue" Value="[#Max degree Of parallelism#]" />
+			<Item Name="Caption" Value="Actualize contact age process" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Parameters.ChunkProcessingDelay.Caption" Value="Chunk processing delay" />
+			<Item Name="Parameters.ChunkProcessingDelay.DisplayValue" Value="100" />
+			<Item Name="Parameters.ChunkSize.Caption" Value="Count item in chunk" />
+			<Item Name="Parameters.ChunkSize.DisplayValue" Value="1000" />
+			<Item Name="Parameters.DateFrom.Caption" Value="Start date" />
+			<Item Name="Parameters.DateTo.Caption" Value="End date" />
+			<Item Name="Parameters.FinishNotificationText.Caption" Value="Finish process notification message text" />
+			<Item Name="Parameters.FinishNotificationText.DisplayValue" Value="Finished updating contact data" />
+			<Item Name="Parameters.FinishNotificationText.Value" Value="Finished updating contact data" />
+			<Item Name="Parameters.IsActualizeAllRecord.Caption" Value="Actualize all records" />
+			<Item Name="Parameters.IsNeedToNotifyUser.Caption" Value="Notify about start and finish of actualization" />
+			<Item Name="Parameters.IsNeedToNotifyUser.DisplayValue" Value="[#Boolean value.False#]" />
+			<Item Name="Parameters.MaxDegreeOfParallelism.Caption" Value="Max degree Of parallelism" />
+			<Item Name="Parameters.MaxDegreeOfParallelism.DisplayValue" Value="11" />
+			<Item Name="Parameters.StartNotificationText.Caption" Value="Start process notification message text" />
+			<Item Name="Parameters.StartNotificationText.DisplayValue" Value="Started updating contact data" />
+			<Item Name="Parameters.StartNotificationText.Value" Value="Started updating contact data" />
+		</Items>
+	</Group>
+</Resources>

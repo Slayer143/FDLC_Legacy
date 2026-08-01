@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "05fe8b10-a220-4b51-aa32-b7ca3a30d285",
+    "Name": "LaborInputInFolder",
+    "ModifiedOnUtc": "\/Date(1681885701000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Labor Input in Folder",
+    "DependsOn": []
+  }
+}

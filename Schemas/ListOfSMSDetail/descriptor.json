@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "9b56c486-8e22-4fb7-a970-75b6adbc8a10",
+    "Name": "ListOfSMSDetail",
+    "ModifiedOnUtc": "\/Date(1672071069000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"List of SMS\""
+  }
+}

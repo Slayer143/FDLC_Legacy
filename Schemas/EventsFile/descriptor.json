@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a9f6823a-7ad6-44fc-88f9-5657e28cbda2",
+    "Name": "EventsFile",
+    "ModifiedOnUtc": "\/Date(1662459211000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Supervisor attachment",
+    "DependsOn": []
+  }
+}

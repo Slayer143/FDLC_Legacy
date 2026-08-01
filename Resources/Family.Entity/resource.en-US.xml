@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Families" />
+			<Item Name="Columns.ChildrenPresence.Caption" Value="The presence of children in the family" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.ElderlyPresence.Caption" Value="The presence of elderly people in the family" />
+			<Item Name="Columns.Email.Caption" Value="Family E-mail" />
+			<Item Name="Columns.FamilyAddress.Caption" Value="Family address" />
+			<Item Name="Columns.FamilyID.Caption" Value="Family ID" />
+			<Item Name="Columns.FamilyOwner.Caption" Value="Family Owner" />
+			<Item Name="Columns.Father.Caption" Value="Father" />
+			<Item Name="Columns.FullName.Caption" Value="Full Name" />
+			<Item Name="Columns.MailContact.Caption" Value="Main family contact" />
+			<Item Name="Columns.MartialStatus.Caption" Value="Martial status" />
+			<Item Name="Columns.MembersNum.Caption" Value="Number of family members" />
+			<Item Name="Columns.Mother.Caption" Value="Mother" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Partner.Caption" Value="Partner" />
+			<Item Name="Columns.Relative.Caption" Value="Relative" />
+			<Item Name="Columns.RelativeType.Caption" Value="Relative Type" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.StatusFamily.Caption" Value="Status" />
+			<Item Name="Columns.Title.Caption" Value="Family Name" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+		</Items>
+	</Group>
+</Resources>

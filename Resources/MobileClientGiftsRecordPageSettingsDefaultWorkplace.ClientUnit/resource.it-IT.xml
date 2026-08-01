@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileClientGiftsRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.Attachments_and_NotesClientGifts_caption.Value" Value="Attachments and Notes" />
+			<Item Name="LocalizableStrings.Gift_informationClientGifts_caption.Value" Value="Informazioni sui regali" />
+			<Item Name="LocalizableStrings.primaryColumnSetClientGifts_caption.Value" Value="Informazione Generale" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionClientGifts_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

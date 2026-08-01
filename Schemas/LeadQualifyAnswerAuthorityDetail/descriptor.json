@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "bccec294-9352-4e1b-8c6a-ca003caa4fad",
+    "Name": "LeadQualifyAnswerAuthorityDetail",
+    "ModifiedOnUtc": "\/Date(1678430938000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Lead Qualify Answer Authority"
+  }
+}

@@ -1,0 +1,51 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+      "A2": "ContactCarTimelineItemViewModel",
+      "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "9782d241-c77d-d14c-c064-51ef1ed20877",
+          "A2": "BrandCaption",
+          "A3": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+          "A4": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "b2227476-b4f3-38c7-b09d-f32e04b4f70e",
+          "A2": "NameCaption",
+          "A3": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+          "A4": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "0fce1a8c-faea-324f-b775-8f26c63687cf",
+          "A2": "ModelCaption",
+          "A3": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+          "A4": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "bb099463-92e0-cf50-2d6d-11e80e6059cf",
+          "A2": "CarBodyCaption",
+          "A3": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+          "A4": "fa6ae19c-5d97-498b-90ff-710f618620c3",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

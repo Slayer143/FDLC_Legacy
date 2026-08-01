@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Modifica lo schema della pagina - sezione &quot;Rapporto Excel&quot;." />
+			<Item Name="LocalizableStrings.DeleteTemplateButtonCaption.Value" Value="Elimina" />
+			<Item Name="LocalizableStrings.DeleteTemplateConfirmMessage.Value" Value="Sei un fumatore?" />
+			<Item Name="LocalizableStrings.DownloadTemplateButtonCaption.Value" Value="Scarica" />
+			<Item Name="LocalizableStrings.FileUploadedMessage.Value" Value="il file è stato caricato con successo" />
+			<Item Name="LocalizableStrings.GeneralInfoTabCaption.Value" Value="Impostazioni" />
+			<Item Name="LocalizableStrings.GenerateReportButtonCaption.Value" Value="Genera rapporto" />
+			<Item Name="LocalizableStrings.SaveRecordCaption.Value" Value="Salvataggio record..." />
+			<Item Name="LocalizableStrings.TemplateButtonCaption.Value" Value="Modello" />
+			<Item Name="LocalizableStrings.TemplateUploadedCaption.Value" Value="Modello caricato" />
+			<Item Name="LocalizableStrings.UploadTemplateButtonCaption.Value" Value="Caricamento" />
+		</Items>
+	</Group>
+</Resources>

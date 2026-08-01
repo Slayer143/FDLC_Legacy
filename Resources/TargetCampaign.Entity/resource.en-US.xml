@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Target Campaigns" />
+			<Item Name="Columns.CampaignDescription.Caption" Value="Campaign Description" />
+			<Item Name="Columns.CampaignOwner.Caption" Value="Campaign Owner" />
+			<Item Name="Columns.CampaignStartDate.Caption" Value="Campaign Start Date" />
+			<Item Name="Columns.ClientsAGroup.Caption" Value="Clients A Group" />
+			<Item Name="Columns.ClientsBGroup.Caption" Value="Clients B Group" />
+			<Item Name="Columns.ClientsCGroup.Caption" Value="Clients C Group" />
+			<Item Name="Columns.MainGoal.Caption" Value="Main Goal" />
+			<Item Name="Columns.ManagersParticipants.Caption" Value="Managers - Participants" />
+			<Item Name="Columns.Name.Caption" Value="Campaign Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.TargetNumber.Caption" Value="Target Number of Contracts" />
+		</Items>
+	</Group>
+</Resources>

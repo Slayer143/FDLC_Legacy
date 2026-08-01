@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contact in Call list" />
+			<Item Name="Columns.CallList.Caption" Value="Call List" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.DelayedCall.Caption" Value="Delayed call" />
+			<Item Name="Columns.Name.Caption" Value="Contact Name" />
+			<Item Name="Columns.NamesSecond.Caption" Value="Name" />
+			<Item Name="Columns.PhoneNubmer.Caption" Value="Phone Number" />
+			<Item Name="Columns.Result.Caption" Value="Result" />
+			<Item Name="Columns.ResultDetails.Caption" Value="Result Details" />
+			<Item Name="Columns.TypeofGroup.Caption" Value="Type of group" />
+		</Items>
+	</Group>
+</Resources>

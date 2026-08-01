@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Campaigns&quot;" />
+			<Item Name="LocalizableStrings.OpportunitiesDetailDetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.MainInformationTabLabelTabCaption.Value" Value="Main Information" />
+			<Item Name="LocalizableStrings.Tabb081ea1dTabLabelTabCaption.Value" Value="General information" />
+		</Items>
+	</Group>
+</Resources>

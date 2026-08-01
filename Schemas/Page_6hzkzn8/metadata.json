@@ -1,0 +1,22 @@
+= MetaData.Schema.UId "17c859d9-575a-49d2-8732-060ae79b5552"
+= MetaData.Schema.A2 "Page_6hzkzn8"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
++ MetaData.Schema.B2 {
+  "UId": "2a978466-bed2-bad8-b2b4-e8cf7d404930",
+  "A2": "IndicatorWidget_0tylrfe_template",
+  "A3": "17c859d9-575a-49d2-8732-060ae79b5552",
+  "A4": "17c859d9-575a-49d2-8732-060ae79b5552",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "add20780-b1ba-bbab-4cf3-884c76322d02",
+  "A2": "IndicatorWidget_0tylrfe_title",
+  "A3": "17c859d9-575a-49d2-8732-060ae79b5552",
+  "A4": "17c859d9-575a-49d2-8732-060ae79b5552",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
+~ MetaData.Schema.B2 ["2a978466-bed2-bad8-b2b4-e8cf7d404930","add20780-b1ba-bbab-4cf3-884c76322d02"]
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.HD1 "0c5cfb7a-1ed9-41b8-905e-9a38c6915550"
++ MetaData.Schema.B7 false

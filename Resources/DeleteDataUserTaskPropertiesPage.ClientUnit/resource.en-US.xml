@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Automatically deletes specified records. Specify the object (section or lookup) to delete records from and the records to delete.  Read more..." />
+		</Items>
+	</Group>
+</Resources>

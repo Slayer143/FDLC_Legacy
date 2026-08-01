@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "c52a3f64-f602-4034-acb1-d785a083b308",
+    "Name": "ProposalLostDetail",
+    "ModifiedOnUtc": "\/Date(1682315535000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Proposal Lost\""
+  }
+}

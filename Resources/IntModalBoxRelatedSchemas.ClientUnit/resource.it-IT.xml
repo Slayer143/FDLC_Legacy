@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Pagina della casella modale per &quot;Rapporti di Excel&quot;" />
+			<Item Name="LocalizableStrings.MasterEntitySchemaColumnCaption.Value" Value="Colonna principale" />
+			<Item Name="LocalizableStrings.MasterEntitySchemaColumnTip.Value" Value="Colonna nell'oggetto '{0}'" />
+			<Item Name="LocalizableStrings.ModalBoxHeader.Value" Value="Aggiungi schema correlato" />
+			<Item Name="LocalizableStrings.RelatedEntitySchemaCaption.Value" Value="Nome tabella" />
+			<Item Name="LocalizableStrings.RelatedEntitySchemaColumnCaption.Value" Value="Colonna dei dettagli" />
+			<Item Name="LocalizableStrings.SheetNameCaption.Value" Value="Nome foglio" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,323 @@
+= MetaData.Schema.UId "2c4e39d8-b3e9-4969-8cb8-f700370cb253"
+= MetaData.Schema.A2 "JobExperienceContact"
+= MetaData.Schema.A5 "ea0bb694-d49a-480b-bcc0-284c5050539b"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.1.1990"
+= MetaData.Schema.EG1.UId "9c3bfbd9-2513-4d08-863f-f81930229438"
+= MetaData.Schema.EG1.A2 "JobExperienceContactEventsProcess"
+= MetaData.Schema.EG1.A5 "ea0bb694-d49a-480b-bcc0-284c5050539b"
++ MetaData.Schema.EG1.B8 "8.0.1.1990"
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK4.["08594d74-60b0-45ce-bf17-bac1a8b127f7"].CK2.["496d4a3c-b644-4a65-b0ed-2534d9236da5"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["90027ac8-c9c3-4d21-a4f9-da1cde752cd1"].CK2.["d8b8410f-5c8a-4ddc-8fc2-353483452aed"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["5f3bfbbe-1820-44ca-92f1-6f993169b2dd"].CK2.["d7c806b7-a29b-4ce5-9167-b3319472e772"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["dbf48103-dcf6-4f53-a052-d727a95ea0b4"].CK2.["933bf2fc-d052-40c8-a3e0-bf60049da5d8"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["f0646c74-f291-474f-9a10-143ee868f1c9"].CK2.["b3d5b61f-7afe-48b5-a8cc-40317ea9c428"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["8140d7e7-fb91-4999-8347-543345440efb"].CK2.["c803a450-c8dc-47a4-b704-7125c23db317"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
++ MetaData.Schema.EG1.Labels []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "1d5a52ca-e14c-d37d-7a20-d9588ffa5cfd"
++ MetaData.Schema.D2 {
+  "UId": "be6029de-4b65-4d7f-a072-43ca12ea2f4a",
+  "A2": "Name",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "f1100f05-72d9-4278-b996-1b37689df1b3",
+  "A2": "Contact",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E5": false,
+  "E6": true,
+  "E9": true,
+  "E17": "ContactId",
+  "E18": "ContactName"
+}
++ MetaData.Schema.D2 {
+  "UId": "f7dd7aba-b921-40af-ac3f-f6bb5c2fd5bd",
+  "A2": "Department",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "7a269220-a657-4b5f-bfb4-ebe596e419d8",
+  "E6": true,
+  "E17": "DepartmentId",
+  "E18": "DepartmentName"
+}
++ MetaData.Schema.D2 {
+  "UId": "809112e1-51cf-40d8-a6ec-f29102ba8005",
+  "A2": "JobTitle",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "c82ab6f0-0e36-4376-9ab3-c583d714b7b6",
+  "E6": true,
+  "E17": "JobTitleId",
+  "E18": "JobTitleName"
+}
++ MetaData.Schema.D2 {
+  "UId": "ca858917-499c-4340-871b-1d485c221ce5",
+  "A2": "FullTitle",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+}
++ MetaData.Schema.D2 {
+  "UId": "b1fbd0bc-0611-42d0-8359-163df9855667",
+  "A2": "Primary",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "e5bfd2d5-adfe-4895-b2cc-9ed41180607e",
+  "A2": "Current",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "22fd10b1-72a5-48a3-aace-8482fec388af",
+  "A2": "StartDate",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "3ef0f609-9cb7-4bdf-8e20-3ea404db0ecd",
+  "A2": "EndDate",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "a99365c8-c6d7-40a3-98b8-1f6652b11394",
+  "A2": "Description",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+}
++ MetaData.Schema.D2 {
+  "UId": "34c9980d-2331-4df2-b335-651e5775ead2",
+  "A2": "ReasonChange",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "ea0bb694-d49a-480b-bcc0-284c5050539b",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "91d12da5-4a3b-4a57-ac8c-17abda1d115e",
+  "E6": true,
+  "E20": true,
+  "E17": "ReasonChangeId",
+  "E18": "ReasonChangeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "0cba2845-12c3-4c2e-8a3e-d6baf8f93c57",
+  "A2": "EmployerName",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "25d7c1ab-1de0-4501-b402-02e0e5a72d6e",
+  "E6": true,
+  "E17": "EmployerNameId",
+  "E18": "EmployerNameName"
+}
++ MetaData.Schema.D2 {
+  "UId": "386b56d6-3f21-4a16-9dfe-96f4c5e16725",
+  "A2": "EmployerAddress",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "9a8d9100-5925-4197-98f7-aa4bb0e80187",
+  "A2": "EmploymentStatusCurrent",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "d53d2ac3-ea08-4755-ae2a-e7ad53027736",
+  "E6": true,
+  "E17": "EmploymentStatusCurrentId",
+  "E18": "EmploymentStatusCurrentName"
+}
++ MetaData.Schema.D2 {
+  "UId": "e4a7e71d-aed1-4042-a345-68e402a5e8bc",
+  "A2": "Industry",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "bd0cc0f7-5210-421b-b6cb-1d84db53f5de",
+  "E6": true,
+  "E17": "IndustryId",
+  "E18": "IndustryName"
+}
++ MetaData.Schema.D2 {
+  "UId": "5e339a8b-79a9-4615-858e-76816d24bd9b",
+  "A2": "ContractType",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "0d31840a-a615-4574-aae7-f699fed787ed",
+  "E6": true,
+  "E17": "ContractTypeId",
+  "E18": "ContractTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "51c874e3-7eb4-4c6d-9782-33261333bf6c",
+  "A2": "Profession",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "aa151495-51fc-4ded-880f-9695762a13ed",
+  "A2": "Specialization",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "2aa3c915-b331-4c36-b5ca-6343c302b6e5",
+  "A2": "WorkingAbility",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "8911430d-039f-fb33-ce3c-b1d53f72f153",
+  "A2": "Industry",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "95de3d3b-b909-40d9-a3fa-e80d38ec208e",
+  "E6": true,
+  "E17": "IndustryId",
+  "E18": "IndustryName"
+}
++ MetaData.Schema.D2 {
+  "UId": "807f1f4b-3acd-c1dd-e440-f4b242f672f6",
+  "A2": "ContactStatus",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "5a114839-44b2-4299-b379-90df14af49b7",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "72a40cdd-803a-410a-8626-b71fab3d1237",
+  "E6": true,
+  "E17": "ContactStatusId",
+  "E18": "ContactStatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "e960732c-9a19-853d-01b4-621c48a39350",
+  "A2": "Owner",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "5a114839-44b2-4299-b379-90df14af49b7",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "OwnerId",
+  "E18": "OwnerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "4fdc2d2a-09ad-cdad-1fe6-637e50360209",
+  "A2": "Client",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "5a114839-44b2-4299-b379-90df14af49b7",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "17e77b14-0f41-4c9c-aa93-d3e14e3c5c28",
+  "E6": true,
+  "E17": "ClientId",
+  "E18": "ClientName"
+}
++ MetaData.Schema.D2 {
+  "UId": "05416744-de16-058b-2b63-34ae8b757331",
+  "A2": "Email",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "5a114839-44b2-4299-b379-90df14af49b7",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "c35968e2-f414-5d31-c540-89ed81af74da",
+  "A2": "MobilePhone",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "5a114839-44b2-4299-b379-90df14af49b7",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "46dca2de-e9f7-e732-1e3d-0f3e2c54ea06",
+  "A2": "Type",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "5a114839-44b2-4299-b379-90df14af49b7",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "0b5ff414-e00a-4115-af0c-fe872e826f07",
+  "E6": true,
+  "E17": "TypeId",
+  "E18": "TypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "1d5a52ca-e14c-d37d-7a20-d9588ffa5cfd",
+  "A2": "FullName",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "5a114839-44b2-4299-b379-90df14af49b7",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "99ce7d48-850b-dcc2-0072-d0b1f82be425",
+  "A2": "Account",
+  "A3": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A4": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+  "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "25d7c1ab-1de0-4501-b402-02e0e5a72d6e",
+  "E6": true,
+  "E17": "AccountId",
+  "E18": "AccountName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","be6029de-4b65-4d7f-a072-43ca12ea2f4a","f1100f05-72d9-4278-b996-1b37689df1b3","f7dd7aba-b921-40af-ac3f-f6bb5c2fd5bd","809112e1-51cf-40d8-a6ec-f29102ba8005","ca858917-499c-4340-871b-1d485c221ce5","b1fbd0bc-0611-42d0-8359-163df9855667","e5bfd2d5-adfe-4895-b2cc-9ed41180607e","22fd10b1-72a5-48a3-aace-8482fec388af","3ef0f609-9cb7-4bdf-8e20-3ea404db0ecd","a99365c8-c6d7-40a3-98b8-1f6652b11394","34c9980d-2331-4df2-b335-651e5775ead2","0cba2845-12c3-4c2e-8a3e-d6baf8f93c57","386b56d6-3f21-4a16-9dfe-96f4c5e16725","9a8d9100-5925-4197-98f7-aa4bb0e80187","e4a7e71d-aed1-4042-a345-68e402a5e8bc","5e339a8b-79a9-4615-858e-76816d24bd9b","51c874e3-7eb4-4c6d-9782-33261333bf6c","aa151495-51fc-4ded-880f-9695762a13ed","2aa3c915-b331-4c36-b5ca-6343c302b6e5","8911430d-039f-fb33-ce3c-b1d53f72f153","807f1f4b-3acd-c1dd-e440-f4b242f672f6","e960732c-9a19-853d-01b4-621c48a39350","4fdc2d2a-09ad-cdad-1fe6-637e50360209","05416744-de16-058b-2b63-34ae8b757331","c35968e2-f414-5d31-c540-89ed81af74da","46dca2de-e9f7-e732-1e3d-0f3e2c54ea06","1d5a52ca-e14c-d37d-7a20-d9588ffa5cfd","99ce7d48-850b-dcc2-0072-d0b1f82be425"]
+= MetaData.Schema.D20.A2 "JobExperienceContactEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA12
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

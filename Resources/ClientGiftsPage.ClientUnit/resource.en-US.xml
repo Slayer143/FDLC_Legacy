@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Gifts&quot;" />
+			<Item Name="LocalizableStrings.GiftListTabLabelTabCaption.Value" Value="Gift List" />
+			<Item Name="LocalizableStrings.GiftForCongratulationsDetailDetailCaptionOnPage.Value" Value="Gifts For Congratulations" />
+			<Item Name="LocalizableStrings.GiftInformationTabCaption.Value" Value="Gift Information" />
+			<Item Name="LocalizableStrings.GiftsDetail1DetailCaptionOnPage.Value" Value="Gift in Gift List" />
+			<Item Name="LocalizableStrings.GiftsDetailDetailCaptionOnPage.Value" Value="Gift in GiftList" />
+			<Item Name="LocalizableStrings.Tab1a81fa2fTabLabelGroupc0fb5d3fGroupCaption.Value" Value="Delivery Information" />
+			<Item Name="LocalizableStrings.Tab1a81fa2fTabLabelTabCaption.Value" Value="Congratulation" />
+		</Items>
+	</Group>
+</Resources>

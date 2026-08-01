@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bb1ba344-badd-4d1d-8300-86a09ff02251",
+    "Name": "FamilyFile",
+    "ModifiedOnUtc": "\/Date(1660822285000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Family attachment",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "706f3ddb-a6ad-4a77-a11e-bf5522d21255",
+    "Name": "LeadsFile",
+    "ModifiedOnUtc": "\/Date(1662376190000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Leads attachment",
+    "DependsOn": []
+  }
+}

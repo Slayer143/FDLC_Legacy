@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Section schema: &quot;Cash Flow&quot;" />
+			<Item Name="LocalizableStrings.OnlyFirstNItems.Value" Value="Troppi periodi per il calcolo. Verrà selezionato solo il primo {0}" />
+			<Item Name="LocalizableStrings.SetUpTimePeriods.Value" Value="Impostare i periodi di tempo" />
+			<Item Name="LocalizableStrings.ViewButtonCaption.Value" Value="Visualizzazione" />
+		</Items>
+	</Group>
+</Resources>

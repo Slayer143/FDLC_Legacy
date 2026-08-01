@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ErrorEmptyResultCaption.Value" Value="Unable to connect to the search server. Connection parameters have not been set up or the search server may be unreachable." />
+			<Item Name="LocalizableStrings.ErrorRecommendationTemplate.Value" Value="Find out more about setting up the search feature in the Academy." />
+			<Item Name="LocalizableStrings.RecommendationTemplate.Value" Value="Change the search query or learn more about changing access rights in the Academy." />
+		</Items>
+	</Group>
+</Resources>

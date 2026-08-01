@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Products" />
+			<Item Name="Columns.Brand.Caption" Value="Brand" />
+			<Item Name="Columns.Category.Caption" Value="Category" />
+			<Item Name="Columns.Code.Caption" Value="Code" />
+			<Item Name="Columns.GiftStatus.Caption" Value="Gift Status" />
+			<Item Name="Columns.Inactive.Caption" Value="Inactive" />
+			<Item Name="Columns.Link.Caption" Value="Link" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PlannedDateOfReceipt.Caption" Value="Planned date of receipt" />
+			<Item Name="Columns.Price.Caption" Value="Price" />
+			<Item Name="Columns.ProductType.Caption" Value="Product Type" />
+			<Item Name="Columns.SectorName.Caption" Value="Sector name" />
+			<Item Name="Columns.SectorNameShort.Caption" Value="Sector name short" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Tax.Caption" Value="Tax" />
+			<Item Name="Columns.ToWhomAccounts.Caption" Value="To whom (Accounts)" />
+			<Item Name="Columns.ToWhomClients.Caption" Value="To whom (Clients)" />
+			<Item Name="Columns.ToWhomContacts.Caption" Value="To whom (Contacts)" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+			<Item Name="Columns.UnitMeasure.Caption" Value="Unit of measure" />
+		</Items>
+	</Group>
+</Resources>

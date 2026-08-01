@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Meetings&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV2b653a985DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ActivityDetailV2c21fa4beDetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ContractDetailV1fd85ebbcDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.LeadsDetailcb684086DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.MeetingQuestionMultiLookupDetail079a8129DetailCaptionOnPage.Value" Value="Domande di appuntamento" />
+			<Item Name="LocalizableStrings.MeetingQuestionMultiLookupDetailDetailCaptionOnPage.Value" Value="Domande di appuntamento" />
+			<Item Name="LocalizableStrings.MeetingGoDiscussedButtonCaption.Value" Value="discusso" />
+			<Item Name="LocalizableStrings.MeetingGoTabLabelTabCaption.Value" Value="Appuntamento Vai" />
+			<Item Name="LocalizableStrings.MeetingQuestionsTabLabelTabCaption.Value" Value="Domande di appuntamento" />
+			<Item Name="LocalizableStrings.NotesAndFilesTabCaption.Value" Value="Allegati e note" />
+			<Item Name="LocalizableStrings.NotesGroupCaption.Value" Value="Note" />
+			<Item Name="LocalizableStrings.OpportunityHistoryActivityDetail4af2a316DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.QuestionsMeetingGoTabLabelGroupGroupCaption.Value" Value="Domande" />
+			<Item Name="LocalizableStrings.QuestionsMultiLookupSaveButtonCaption.Value" Value="Salva la domanda della riunione" />
+			<Item Name="LocalizableStrings.Tabf92e2980TabLabelGroupaba08822GroupCaption.Value" Value="Informazioni sulla riunione" />
+			<Item Name="LocalizableStrings.Tabf92e2980TabLabelGroupc1136ee4GroupCaption.Value" Value="Data dell'Appuntamento" />
+			<Item Name="LocalizableStrings.Tabf92e2980TabLabelGroupcb99cb74GroupCaption.Value" Value="Connessioni" />
+		</Items>
+	</Group>
+</Resources>

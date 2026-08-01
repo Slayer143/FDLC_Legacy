@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Executes calculations and writes results in the specified parameter. Can use parameters of other elements, systems settings and variables, lookup values, common mathematical functions, as well as date and time functions.Use formulas for a wide range of tasks, from common calculations and to generating personalized message texts. Read more..." />
+		</Items>
+	</Group>
+</Resources>

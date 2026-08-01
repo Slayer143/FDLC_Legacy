@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Streams" />
+			<Item Name="Columns.Curator.Caption" Value="Team Curator" />
+			<Item Name="Columns.EndDate.Caption" Value="Stream End Date" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Project.Caption" Value="Project" />
+			<Item Name="Columns.Responsible.Caption" Value="Stream Responsible" />
+			<Item Name="Columns.StartDate.Caption" Value="Stream Start Date" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

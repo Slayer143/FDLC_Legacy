@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Concorrenti nella cartella" />
+			<Item Name="Columns.Folder.Caption" Value="Cartella concorrenti" />
+			<Item Name="Columns.Competitor.Caption" Value="Concorrenti" />
+		</Items>
+	</Group>
+</Resources>

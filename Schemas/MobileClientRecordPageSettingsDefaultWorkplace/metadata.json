@@ -1,0 +1,64 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+      "A2": "MobileClientRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "7f64ce9f-2d7a-4b7b-a976-c0b364930fbe",
+          "A2": "SocialMessageDetailCaptionClient_caption",
+          "A3": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A4": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "78ab6d4f-9762-4c9c-a0e5-31882d2d9498",
+          "A2": "primaryColumnSetClient_caption",
+          "A3": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A4": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "307724d1-c928-44ab-8380-9a48a4d0290c",
+          "A2": "Schemaaab41c34DetailStandardDetailClient_caption",
+          "A3": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A4": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "d11970f7-7383-44ed-a038-d8f22e251bb5",
+          "A2": "Schema7782245cDetailStandardDetailClient_caption",
+          "A3": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A4": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "1031b2c2-0fb0-47bb-9664-97e6e97e3fe0",
+          "A2": "Schemaaab41c34DetailEmbeddedDetailClient_caption",
+          "A3": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A4": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "ed9144e6-4feb-41d9-a95f-15a3f8afda6c",
+          "A2": "Schema7782245cDetailEmbeddedDetailClient_caption",
+          "A3": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A4": "a268a74c-5467-4d0f-9c60-4a294e5c845a",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

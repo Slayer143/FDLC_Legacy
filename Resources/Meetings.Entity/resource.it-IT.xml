@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Ageenda.Caption" Value="Appuntamento Agenda" />
+			<Item Name="Columns.DateStartPlan.Caption" Value="Inizia pianificato" />
+			<Item Name="Columns.Duration.Caption" Value="Durata pianificata" />
+			<Item Name="Columns.DurationFact.Caption" Value="Fatto sulla durata" />
+			<Item Name="Columns.EndFact.Caption" Value="Fatto finale" />
+			<Item Name="Columns.EndPlanned.Caption" Value="Fine pianificata" />
+			<Item Name="Columns.MeetingPoint.Caption" Value="Punto d'Appuntamento" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.StartFact.Caption" Value="Inizia il fatto" />
+			<Item Name="Columns.Topic.Caption" Value="Argomento dell'Appuntamento" />
+			<Item Name="Columns.URLMeeting.Caption" Value="Riunione URL" />
+		</Items>
+	</Group>
+</Resources>

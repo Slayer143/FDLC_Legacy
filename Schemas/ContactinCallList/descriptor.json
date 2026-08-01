@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "46007025-8131-445f-ac77-8ec1da5a8573",
+    "Name": "ContactinCallList",
+    "ModifiedOnUtc": "\/Date(1683725541000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contact in Call list",
+    "DependsOn": []
+  }
+}

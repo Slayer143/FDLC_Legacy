@@ -1,0 +1,64 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+      "A2": "MobileContractRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "28febcdb-2084-4458-8cf1-71594dd9baec",
+          "A2": "SocialMessageDetailCaptionContract_caption",
+          "A3": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A4": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "54a1167e-f43e-4676-8cf5-d48393ef3f8f",
+          "A2": "primaryColumnSetContract_caption",
+          "A3": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A4": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "3f0004a4-f1a9-4c6a-8dc7-be76abff20d6",
+          "A2": "ContractProductDetailV2StandardDetailContract_caption",
+          "A3": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A4": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "b66a725f-975d-4ec6-99b2-8176dd8f5543",
+          "A2": "VisaDetailV2StandardDetailContract_caption",
+          "A3": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A4": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "11a3baf1-4138-4d10-9a57-56848a36cb92",
+          "A2": "StandardDetailContract_caption",
+          "A3": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A4": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "c2ba092f-6461-42ac-a0f1-6c495326e463",
+          "A2": "EmbeddedDetailContract_caption",
+          "A3": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A4": "15f7cce2-d29e-4528-9507-b5bcd12b05aa",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

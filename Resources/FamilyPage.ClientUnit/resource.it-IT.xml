@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Families&quot;" />
+			<Item Name="LocalizableStrings.ContactAddressDetailV2DetailCaptionOnPage.Value" Value="Indirizzi" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailV2DetailCaptionOnPage.Value" Value="Eventi significativi" />
+			<Item Name="LocalizableStrings.ContractDetailV2DetailCaptionOnPage.Value" Value="Contratti" />
+			<Item Name="LocalizableStrings.ClientDetailDetailCaptionOnPage.Value" Value="Clienti familiari" />
+			<Item Name="LocalizableStrings.ContactCarDetailDetailCaptionOnPage.Value" Value="Auto di famiglia" />
+			<Item Name="LocalizableStrings.PetDetailDetailCaptionOnPage.Value" Value="Animali in famiglia" />
+			<Item Name="LocalizableStrings.RealEstateDetailDetailCaptionOnPage.Value" Value="Proprietà di famiglia" />
+			<Item Name="LocalizableStrings.TabFamilyInfoTabLabelTabCaption.Value" Value="Informazioni sulla famiglia" />
+		</Items>
+	</Group>
+</Resources>

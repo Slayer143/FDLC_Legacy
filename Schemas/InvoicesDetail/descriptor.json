@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2ee348f6-6fac-4bf7-8ceb-48f4bcbd6f08",
+    "Name": "InvoicesDetail",
+    "ModifiedOnUtc": "\/Date(1663815430000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "InvoicesDetail"
+  }
+}

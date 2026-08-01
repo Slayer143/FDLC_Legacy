@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.InfoBlockStep1.Value" Value="Install the Microsoft Word plugin." />
+			<Item Name="LocalizableStrings.InfoBlockStep2.Value" Value="Aggiungi i campi del report e i componenti della tabella. Questa pagina contiene tutte le impostazioni necessarie." />
+			<Item Name="LocalizableStrings.MacrosListDetailInfoButtonText.Value" Value="Select the fields that contain the data to display in the report. You can also use additional features of basic macros" />
+		</Items>
+	</Group>
+</Resources>

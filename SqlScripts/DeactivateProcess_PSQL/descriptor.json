@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "07643ea3-5ab2-e173-a767-486270f6d202",
+    "Name": "DeactivateProcess_PSQL",
+    "DBEngineType": 2,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1670927585000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

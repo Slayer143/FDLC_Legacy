@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "30e23aea-2461-475e-88b5-4e2e0bffe291",
+    "Name": "ClientNPSDetail",
+    "ModifiedOnUtc": "\/Date(1673419061000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Client NPS\""
+  }
+}

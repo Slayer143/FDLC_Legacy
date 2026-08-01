@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5a2f9810-d37f-40ce-b7d9-96472851b4d0",
+    "Name": "Month",
+    "ModifiedOnUtc": "\/Date(1658213415000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Month",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "230aab3e-671b-49ac-9957-c4f6bad9ccd5",
+    "Name": "ContactCommunicationDetail",
+    "ModifiedOnUtc": "\/Date(1676615063000)\/",
+    "Parent": {
+      "UId": "244c946e-cd0c-4452-9858-bba3c04858d1",
+      "Name": "ContactCommunicationDetail"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Contact communication options (GKI)"
+  }
+}

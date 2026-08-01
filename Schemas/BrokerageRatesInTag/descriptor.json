@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "710a00b9-0b55-4ba0-8457-649649357ddf",
+    "Name": "BrokerageRatesInTag",
+    "ModifiedOnUtc": "\/Date(1658747628000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Brokerage Rates section record tag",
+    "DependsOn": []
+  }
+}

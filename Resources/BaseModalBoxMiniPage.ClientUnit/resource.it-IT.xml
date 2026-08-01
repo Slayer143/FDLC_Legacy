@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CancelButtonCaption.Value" Value="Annulla" />
+			<Item Name="LocalizableStrings.CurrentOwnerTip.Value" Value="Assegna proprietario come contatto corrente" />
+			<Item Name="LocalizableStrings.DueTodayTip.Value" Value="Assegna in scadenza oggi" />
+			<Item Name="LocalizableStrings.DueTommorowTip.Value" Value="Assegna in scadenza domani" />
+			<Item Name="LocalizableStrings.HeaderCaption.Value" Value="Intestazione" />
+			<Item Name="LocalizableStrings.SaveButtonCaption.Value" Value="Salva" />
+		</Items>
+	</Group>
+</Resources>

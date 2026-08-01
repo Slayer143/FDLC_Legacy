@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.DayTypeDayCaption.Value" Value="giorno" />
+			<Item Name="LocalizableStrings.DayTypeDayOffCaption.Value" Value="giorno libero" />
+			<Item Name="LocalizableStrings.DayTypeWorkDayCaption.Value" Value="Giornata lavorativa" />
+			<Item Name="LocalizableStrings.MonthSectionDaysCaption.Value" Value="giorno di inizio" />
+		</Items>
+	</Group>
+</Resources>

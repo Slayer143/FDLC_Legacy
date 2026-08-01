@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "012c829f-6359-4ea4-8bb1-22c06c1b61f4",
+    "Name": "LeadQualifyAnswer",
+    "ModifiedOnUtc": "\/Date(1680869774000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Lead Qualify Questions",
+    "DependsOn": []
+  }
+}

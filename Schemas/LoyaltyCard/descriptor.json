@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5e8c48b1-69b5-4002-925a-f1dbf7ef05ab",
+    "Name": "LoyaltyCard",
+    "ModifiedOnUtc": "\/Date(1679493672000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Loyalty Cards",
+    "DependsOn": []
+  }
+}

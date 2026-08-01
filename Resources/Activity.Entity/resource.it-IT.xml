@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.ActualTaskTime.Caption" Value="Tempo di attività effettivo" />
+			<Item Name="Columns.BusinessTrips.Caption" Value="Oggetto base" />
+			<Item Name="Columns.CallList.Caption" Value="Call List" />
+			<Item Name="Columns.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Columns.CarContract.Caption" Value="Oggetto" />
+			<Item Name="Columns.ClientGifts.Caption" Value="Oggetto base" />
+			<Item Name="Columns.Competitor.Caption" Value="Oggetto base" />
+			<Item Name="Columns.ContactAnniversary.Caption" Value="Evento significativo di contatto" />
+			<Item Name="Columns.Employee.Caption" Value="Dipendente" />
+			<Item Name="Columns.Events.Caption" Value="Events" />
+			<Item Name="Columns.Expenses.Caption" Value="Expenses" />
+			<Item Name="Columns.FacebookForm.Caption" Value="Oggetto" />
+			<Item Name="Columns.FacebookLead.Caption" Value="Oggetto" />
+			<Item Name="Columns.Family.Caption" Value="Oggetto base" />
+			<Item Name="Columns.GiftList.Caption" Value="Lista dei regali" />
+			<Item Name="Columns.GiftStorage.Caption" Value="Magazzino regalo" />
+			<Item Name="Columns.CallsPlans.Caption" Value="Calls Plan" />
+			<Item Name="Columns.LaborInput.Caption" Value="Labor Input" />
+			<Item Name="Columns.LoyaltyCard.Caption" Value="Loyalty Cards" />
+			<Item Name="Columns.MarketingMaterials.Caption" Value="MarketingMaterials" />
+			<Item Name="Columns.MeetingTemplates.Caption" Value="Meeting Templates" />
+			<Item Name="Columns.RetentionPlan.Caption" Value="Oggetto base" />
+			<Item Name="Columns.SalesPlan.Caption" Value="Oggetto base" />
+			<Item Name="Columns.SmsMessages.Caption" Value="SMS Messages" />
+			<Item Name="Columns.TimeSheets.Caption" Value="Time Sheets" />
+			<Item Name="Columns.InsuredEstate.Caption" Value="Oggetto base" />
+			<Item Name="Columns.Leads.Caption" Value="Leads" />
+			<Item Name="Columns.LifeInsurance.Caption" Value="Assicurazione sulla vita" />
+			<Item Name="Columns.MarketingActivities.Caption" Value="Oggetto base" />
+			<Item Name="Columns.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Columns.MedicineInsurance.Caption" Value="Oggetto base" />
+			<Item Name="Columns.Meetings.Caption" Value="Oggetto base" />
+			<Item Name="Columns.Partner.Caption" Value="Partners" />
+			<Item Name="Columns.Pets.Caption" Value="Oggetto base" />
+			<Item Name="Columns.Region.Caption" Value="Regioni" />
+			<Item Name="Columns.RemindDate.Caption" Value="Ricorda la data" />
+			<Item Name="Columns.ScheduledTaskTime.Caption" Value="Tempo di attività pianificato" />
+			<Item Name="Columns.TargetCampaign.Caption" Value="Oggetto base" />
+			<Item Name="Columns.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeSubjectRemindingAuthor.Parameters.IsSingleReminder.Caption" Value="Un unico promemoria" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeSubjectRemindingAuthor.Parameters.PopupTitle.Caption" Value="PopupTitle" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeSubjectRemindingOwner.Parameters.IsSingleReminder.Caption" Value="Un unico promemoria" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeSubjectRemindingOwner.Parameters.PopupTitle.Caption" Value="PopupTitle" />
+		</Items>
+	</Group>
+</Resources>

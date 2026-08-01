@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Creare un nuovo Aziende nella risorsa esterna?" />
+			<Item Name="LocalizableStrings.Message.Value" Value="Si possono ottenere più informazioni dal social network se si utilizza il proprio Aziende utente." />
+			<Item Name="Parameters.CreateNewSocialAccountEvent.Caption" Value="CreateNewSocialAziendeEvent" />
+		</Items>
+	</Group>
+</Resources>

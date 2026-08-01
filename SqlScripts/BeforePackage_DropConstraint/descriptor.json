@@ -1,0 +1,10 @@
+﻿{
+  "SqlScript": {
+    "UId": "e3df4cd3-b024-d4c8-8f43-0afd3c611735",
+    "Name": "BeforePackage_DropConstraint",
+    "DBEngineType": 2,
+    "InstallType": 0,
+    "ModifiedOnUtc": "\/Date(1662702501000)\/",
+    "DependsOn": []
+  }
+}

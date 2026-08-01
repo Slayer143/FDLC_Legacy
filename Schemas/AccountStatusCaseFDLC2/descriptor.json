@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "46cf5de9-16a1-4307-a4a0-7e95ccd38e80",
+    "Name": "AccountStatusCaseFDLC2",
+    "ModifiedOnUtc": "\/Date(1681394403000)\/",
+    "Parent": {
+      "UId": "0d6c6480-8a29-4ac5-9f8c-ec7ba120726c",
+      "Name": "AccountStatusCase"
+    },
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Case For Section Accounts",
+    "DependsOn": []
+  }
+}

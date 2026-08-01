@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "57b03b02-5187-4552-b9de-38aeee5947ba",
+    "Name": "ContactProperty",
+    "ModifiedOnUtc": "\/Date(1656591487000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contact Property",
+    "DependsOn": []
+  }
+}

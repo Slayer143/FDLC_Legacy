@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Sezione del registro di applicazione della regola di query" />
+			<Item Name="LocalizableStrings.ActiveViewCaption.Value" Value="Registro di applicazione della regola di query" />
+			<Item Name="LocalizableStrings.ShowSqlText.Value" Value="Mostra testo sql" />
+			<Item Name="LocalizableStrings.ShowStackTrace.Value" Value="Mostra traccia dello stack" />
+		</Items>
+	</Group>
+</Resources>

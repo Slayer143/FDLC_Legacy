@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "832798bf-1fc3-4548-b9e2-ce1d12dde275",
+    "Name": "TypeLeadActionPlan",
+    "ModifiedOnUtc": "\/Date(1678180855000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Type of Lead action plan",
+    "DependsOn": []
+  }
+}

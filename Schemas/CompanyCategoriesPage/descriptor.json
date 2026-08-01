@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "16b62eb1-c9b0-4bb8-b4d6-2864661c92dd",
+    "Name": "CompanyCategoriesPage",
+    "ModifiedOnUtc": "\/Date(1676545407000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Company Categories\"",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3b445af9-da77-4fea-8caf-18ca3f62cc14",
+    "Name": "AccountPageV2",
+    "ModifiedOnUtc": "\/Date(1677759450000)\/",
+    "Parent": {
+      "UId": "f5edc79d-8d39-4e51-a255-57ccf3f1349e",
+      "Name": "AccountPageV2"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Страница редактирования контрагента\t"
+  }
+}

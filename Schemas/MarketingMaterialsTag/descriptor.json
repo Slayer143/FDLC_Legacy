@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "24eac2a6-2f83-4f0d-b50d-cdaaba3c70fe",
+    "Name": "MarketingMaterialsTag",
+    "ModifiedOnUtc": "\/Date(1679597664000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "MarketingMaterials section tag",
+    "DependsOn": []
+  }
+}

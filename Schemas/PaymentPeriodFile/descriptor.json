@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "dfa7782d-ed67-4d74-807e-7f55b61d1e8e",
+    "Name": "PaymentPeriodFile",
+    "ModifiedOnUtc": "\/Date(1660561771000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Payment Periods attachment",
+    "DependsOn": []
+  }
+}

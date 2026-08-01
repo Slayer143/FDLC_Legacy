@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="NPS" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.NPSCheckType.Caption" Value="Type of NPS Check" />
+			<Item Name="Columns.NPSPointDecim.Caption" Value="NPS Point" />
+			<Item Name="Columns.NPSStatus.Caption" Value="Status" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+		</Items>
+	</Group>
+</Resources>

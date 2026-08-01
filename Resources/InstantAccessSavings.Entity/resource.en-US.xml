@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Instant Access Savings" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Currency.Caption" Value="Currency" />
+			<Item Name="Columns.InterestRate.Caption" Value="Interest Rate" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Provider.Caption" Value="Provider" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+		</Items>
+	</Group>
+</Resources>

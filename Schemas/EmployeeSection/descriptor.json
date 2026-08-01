@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d287cf9d-0957-4f68-ae8d-6deec5c07555",
+    "Name": "EmployeeSection",
+    "ModifiedOnUtc": "\/Date(1657799218000)\/",
+    "Parent": {
+      "UId": "e04ddbca-f9c0-4de2-8dd9-ad132caf24d5",
+      "Name": "EmployeeSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Employees\""
+  }
+}

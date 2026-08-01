@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.OauthErrorDescriptionTemplate.Value" Value="The email server returned the following error: {0}" />
+		</Items>
+	</Group>
+</Resources>

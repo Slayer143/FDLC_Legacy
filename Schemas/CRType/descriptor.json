@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3ec27238-4853-4177-813c-999bbb7da05e",
+    "Name": "CRType",
+    "ModifiedOnUtc": "\/Date(1657878907000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "CR Type",
+    "DependsOn": []
+  }
+}

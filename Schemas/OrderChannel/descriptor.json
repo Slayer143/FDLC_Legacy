@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "fc8d81cf-b54c-4e78-9a70-79a362d2db9b",
+    "Name": "OrderChannel",
+    "ModifiedOnUtc": "\/Date(1662450352000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Order Channel",
+    "DependsOn": []
+  }
+}

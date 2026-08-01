@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "bb05908d-08b3-4334-9a6a-17fcea055907",
+    "Name": "MandateContractPage",
+    "ModifiedOnUtc": "\/Date(1658131974000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Mandate Contracts\""
+  }
+}

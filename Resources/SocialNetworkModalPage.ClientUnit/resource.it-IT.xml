@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Rete sociale" />
+			<Item Name="LocalizableStrings.CancelButton.Value" Value="Annulla" />
+			<Item Name="LocalizableStrings.CloseButton.Value" Value="Salva" />
+			<Item Name="LocalizableStrings.LinkValidation.Value" Value="Inserisci un collegamento valido" />
+		</Items>
+	</Group>
+</Resources>

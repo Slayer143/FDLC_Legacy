@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bd023b99-f5bb-4032-9459-e048aee6e537",
+    "Name": "BroadcastSection",
+    "ModifiedOnUtc": "\/Date(1676892995000)\/",
+    "Parent": {
+      "UId": "8e6ea627-21a9-4b60-b2ef-74cae9678d7f",
+      "Name": "BroadcastSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"SMS Marketing\""
+  }
+}

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileContactAnniversaryRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.GiftsContactAnniversary_caption.Value" Value="Gifts" />
+			<Item Name="LocalizableStrings.primaryColumnSetContactAnniversary_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionContactAnniversary_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

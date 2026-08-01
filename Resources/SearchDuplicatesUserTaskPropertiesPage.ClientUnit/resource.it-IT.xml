@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.BlankSlateDescription.Value" Value="Set up global search and deduplication to work with this element. Learn more about setting up Creatio components on the Academy website." />
+			<Item Name="LocalizableStrings.DuplicateRule_AddRecordColumnValuesButtonCaption.Value" Value="Aggiungi una regola" />
+			<Item Name="LocalizableStrings.SourceObjectCaption.Value" Value="Oggetto" />
+		</Items>
+	</Group>
+</Resources>

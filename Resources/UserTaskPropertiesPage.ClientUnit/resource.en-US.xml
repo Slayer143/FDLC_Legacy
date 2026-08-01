@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Executes a custom user task. The function of this process element depends on the user task that you specify in its properties.&#xA;&#xA;Custom user tasks can be configured by developers using the User Task Designer. Read more..." />
+		</Items>
+	</Group>
+</Resources>

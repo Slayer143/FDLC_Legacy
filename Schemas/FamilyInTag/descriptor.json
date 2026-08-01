@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "82534cca-551c-4588-95f7-3f02d817d00c",
+    "Name": "FamilyInTag",
+    "ModifiedOnUtc": "\/Date(1660822356000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Family section record tag",
+    "DependsOn": []
+  }
+}

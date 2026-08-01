@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b68dfa03-1bcf-4907-b501-5e8fe9e9ebc3",
+    "Name": "ClientGiftsDetail",
+    "ModifiedOnUtc": "\/Date(1656685455000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Client Gifts\""
+  }
+}

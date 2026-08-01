@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1ea53ca2-310d-438b-b766-4a3d05920dca",
+    "Name": "MeetingsFile",
+    "ModifiedOnUtc": "\/Date(1660746626000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meetings attachment",
+    "DependsOn": []
+  }
+}

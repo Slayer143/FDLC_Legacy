@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "e00ff02e-066c-473d-8727-f1440638871f",
+    "Name": "RealEstateDetail",
+    "ModifiedOnUtc": "\/Date(1656685517000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Real Estate\""
+  }
+}

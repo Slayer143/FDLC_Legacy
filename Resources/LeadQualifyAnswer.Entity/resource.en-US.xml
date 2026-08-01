@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Lead Qualify Questions" />
+			<Item Name="Columns.Lead.Caption" Value="Lead" />
+			<Item Name="Columns.LeadActionPlan.Caption" Value="Lead Action Plan" />
+			<Item Name="Columns.LeadActionPlanType.Caption" Value="Type of Lead action plan" />
+			<Item Name="Columns.LeadStage.Caption" Value="Lead action plan stage" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.QuestionText.Caption" Value="Question text " />
+		</Items>
+	</Group>
+</Resources>

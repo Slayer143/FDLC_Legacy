@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.EmailSendUserTask.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.EmailSendUserTask.Parameters.RemindBefore.Caption" Value="Ricordare al proprietario in anticipo" />
+			<Item Name="Parameters.ServerErrorLS.DisplayValue" Value="Il server ha restituito un errore:" />
+			<Item Name="Parameters.ServerErrorLS.Value" Value="Il server ha restituito un errore:" />
+		</Items>
+	</Group>
+</Resources>

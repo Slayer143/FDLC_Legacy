@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "895e04e0-ef8b-4578-8cd3-851f7c2d4672",
+    "Name": "OpportunitiesDetail",
+    "ModifiedOnUtc": "\/Date(1661356185000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Opportunities\""
+  }
+}

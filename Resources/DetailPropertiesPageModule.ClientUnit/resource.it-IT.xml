@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CreateDetailTooltipCaption.Value" Value="Aggiungi un nuovo dettaglio" />
+			<Item Name="LocalizableStrings.CreateDetailUsingExistingObject.Value" Value="Aggiungi in base all'oggetto esistente" />
+			<Item Name="LocalizableStrings.CreateDetailUsingNewObject.Value" Value="Aggiungi utilizzando un nuovo oggetto" />
+			<Item Name="LocalizableStrings.EntitySchemaLabel.Value" Value="Oggetto" />
+			<Item Name="LocalizableStrings.ObjectCodeLabel.Value" Value="Сode" />
+		</Items>
+	</Group>
+</Resources>

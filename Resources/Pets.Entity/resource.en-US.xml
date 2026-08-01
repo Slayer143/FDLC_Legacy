@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Pets" />
+			<Item Name="Columns.Breed.Caption" Value="Breed" />
+			<Item Name="Columns.City.Caption" Value="City" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Country.Caption" Value="Country" />
+			<Item Name="Columns.DateBirth.Caption" Value="Date of birth" />
+			<Item Name="Columns.DateHallmarking.Caption" Value="Date of hallmarking" />
+			<Item Name="Columns.DateMicrochip.Caption" Value="Date of insertion of the microchip" />
+			<Item Name="Columns.DateOfRegistration.Caption" Value="Date of registration" />
+			<Item Name="Columns.DescriptionAnimal.Caption" Value="Description of the animal" />
+			<Item Name="Columns.Gender.Caption" Value="Gender" />
+			<Item Name="Columns.Hairline.Caption" Value="Fur color" />
+			<Item Name="Columns.InformationReproduction.Caption" Value="Information about reproduction" />
+			<Item Name="Columns.LocationMicrochip.Caption" Value="Location of the microchip" />
+			<Item Name="Columns.MicrochipNumber.Caption" Value="Microchip number" />
+			<Item Name="Columns.Nickname.Caption" Value="Nickname" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Pet.Caption" Value="Type" />
+			<Item Name="Columns.StampNumber.Caption" Value="Stamp number" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

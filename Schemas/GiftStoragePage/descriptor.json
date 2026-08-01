@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "662fa257-c140-4e20-98a9-836cce95e132",
+    "Name": "GiftStoragePage",
+    "ModifiedOnUtc": "\/Date(1678709112000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Gift Storage\""
+  }
+}

@@ -1,0 +1,54 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+      "A2": "LookupUtilitiesV2",
+      "A5": "5fe850f8-633f-4f49-b171-3760bb47e9da",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "46f8b7ec-1bfb-43de-b425-04b323257b34",
+          "A2": "NotFoundSandbox",
+          "A3": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+          "A4": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+          "A5": "ac576470-b831-4ad6-abf6-08aec7bdddb9"
+        },
+        {
+          "UId": "9080088d-f04e-4004-851a-571810cd8a99",
+          "A2": "CanNotUseKeepAlive",
+          "A3": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+          "A4": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+          "A5": "ac576470-b831-4ad6-abf6-08aec7bdddb9"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [
+        {
+          "UId": "99dbe945-126f-4fe8-9acf-2d2fc6519d34",
+          "A2": "ModalBox",
+          "A3": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+          "A4": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+          "HW1": "20f6a353-1601-42c9-9c60-f3463c8573c6",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "b6584d29-4d50-4711-8abe-83083e64a92e",
+          "A2": "MaskHelper",
+          "A3": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+          "A4": "50a1511a-4b67-4953-8ad2-b9067801b2f8",
+          "HW1": "31d9c29b-a4f8-45de-b0eb-19cb8f2ae7c7",
+          "HW2": "ClientUnitSchemaManager"
+        }
+      ],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

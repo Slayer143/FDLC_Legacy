@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Stages.Stage2.Elements.DcmElement1.ProcessFlowElement.Parameters.Meetings.Caption" Value="Base objet" />
+			<Item Name="Stages.Stage2.Elements.DcmElement1.ProcessFlowElement.Parameters.Partner.Caption" Value="Base objet" />
+			<Item Name="Stages.Stage3.Elements.DcmElement2.ProcessFlowElement.Parameters.Meetings.Caption" Value="Base objet" />
+			<Item Name="Stages.Stage3.Elements.DcmElement2.ProcessFlowElement.Parameters.Partner.Caption" Value="Base objet" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Meetings.Caption" Value="Base objet" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Partner.Caption" Value="Base objet" />
+			<Item Name="Stages.Stage7.Elements.DcmElement4.ProcessFlowElement.Parameters.Meetings.Caption" Value="Base objet" />
+			<Item Name="Stages.Stage7.Elements.DcmElement4.ProcessFlowElement.Parameters.Partner.Caption" Value="Base objet" />
+		</Items>
+	</Group>
+</Resources>

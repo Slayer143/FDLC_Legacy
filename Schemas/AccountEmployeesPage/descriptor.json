@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "e6031afd-5d67-455c-88b4-8f3717f2ba61",
+    "Name": "AccountEmployeesPage",
+    "ModifiedOnUtc": "\/Date(1663164918000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Account employees\""
+  }
+}

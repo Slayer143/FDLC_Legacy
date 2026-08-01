@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "604a4e2a-4d75-4e4c-bbd4-2d3e5811024b",
+    "Name": "DocumentsInTag",
+    "ModifiedOnUtc": "\/Date(1662388283000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Documents section record tag",
+    "DependsOn": []
+  }
+}

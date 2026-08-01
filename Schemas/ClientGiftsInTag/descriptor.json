@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "83d8fad0-5183-4f55-9249-6c0e87d58f96",
+    "Name": "ClientGiftsInTag",
+    "ModifiedOnUtc": "\/Date(1660745716000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client Gifts section record tag",
+    "DependsOn": []
+  }
+}

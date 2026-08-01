@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AcademyLinkTitle.Value" Value="Read more about formula" />
+			<Item Name="LocalizableStrings.DATEADDFunctionsMenuCaption.Value" Value="Aggiungi ad oggi" />
+			<Item Name="LocalizableStrings.FunctionDateAddDaysCaption.Value" Value="AggiungiGiorno" />
+			<Item Name="LocalizableStrings.FunctionDateAddHoursCaption.Value" Value="Aggiungi ora" />
+			<Item Name="LocalizableStrings.FunctionDateAddMinutesCaption.Value" Value="Aggiungi minuto" />
+			<Item Name="LocalizableStrings.FunctionDateAddMonthsCaption.Value" Value="Aggiungi mese" />
+		</Items>
+	</Group>
+</Resources>

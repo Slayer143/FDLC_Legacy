@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Companies Basket" />
+			<Item Name="Columns.CompanyCategories.Caption" Value="Company Categories" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

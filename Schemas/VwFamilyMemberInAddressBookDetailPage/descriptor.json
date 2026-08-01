@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "fc9e4a93-19d4-4b3a-9a03-e8db5d8eca5e",
+    "Name": "VwFamilyMemberInAddressBookDetailPage",
+    "ModifiedOnUtc": "\/Date(1676971751000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Card schema: \"Family Member In Address Book View\""
+  }
+}

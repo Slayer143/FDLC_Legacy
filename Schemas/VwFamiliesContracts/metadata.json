@@ -1,0 +1,120 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "EntitySchemaManager",
+      "UId": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+      "A2": "VwFamiliesContracts",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "EG1": {
+        "UId": "d15e32cb-372a-4052-ac25-b5f87b10af23",
+        "A2": "Entity_0adca61EventsProcess",
+        "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+        "B1": [],
+        "B2": [],
+        "B3": [],
+        "B8": "8.0.4.1870",
+        "FJ1": [],
+        "IJ3": false,
+        "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+        "BK15": [],
+        "BK37": {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+          "A2": "NotificationCaption",
+          "A3": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+          "A4": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+          "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+          "L8": {
+            "GS1": 3,
+            "GS2": "[#[PropertyValue:Caption]#]"
+          }
+        },
+        "BK1": "FFFFFFFF",
+        "BK2": "FFBBBBBB",
+        "BK3": [],
+        "BK5": [],
+        "BK4": [],
+        "BK9": [],
+        "BK10": true,
+        "BK34": "null",
+        "Labels": [],
+        "BK24": [],
+        "JC1": []
+      },
+      "D10": true,
+      "D8": "1b56b061-4e91-4974-9038-df8340e534f2",
+      "D29": "null",
+      "D30": "null",
+      "D31": "null",
+      "D3": "bd98e409-9b25-2796-c5a6-8c26f37586b9",
+      "D2": [
+        {
+          "UId": "75eca9ae-f291-9342-7612-58a3a2395210",
+          "A2": "Family",
+          "A3": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A4": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "f91c97da-76d7-49ab-bf1c-aaa6b4584747",
+          "E6": true,
+          "E17": "FamilyId",
+          "E18": "FamilyFullName"
+        },
+        {
+          "UId": "e57f28ef-5cf1-4962-e622-cceff6459076",
+          "A2": "FamilyMember",
+          "A3": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A4": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "34e8c3c5-3eb3-4cef-b386-b7dc032dea44",
+          "E6": true,
+          "E17": "FamilyMemberId",
+          "E18": "FamilyMemberName"
+        },
+        {
+          "UId": "b6ef2068-5c2a-20ea-39bd-c8397701c300",
+          "A2": "ContactId",
+          "A3": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A4": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+          "E6": true,
+          "E17": "ContactIdId",
+          "E18": "ContactIdName"
+        },
+        {
+          "UId": "4d2a2645-819a-669f-d069-d6b61feb0599",
+          "A2": "Contract",
+          "A3": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A4": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "2a051e99-9afd-400d-8de0-c4cea27e4d8a",
+          "E6": true,
+          "E17": "ContractId",
+          "E18": "ContractName"
+        },
+        {
+          "UId": "bd98e409-9b25-2796-c5a6-8c26f37586b9",
+          "A2": "Id",
+          "A3": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A4": "685ef244-3a42-41f4-9bc2-0343a77e6de0",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "23018567-a13c-4320-8687-fd6f9e3699bd"
+        }
+      ],
+      "D6": [],
+      "D20": {
+        "A2": "VwFamiliesContractsEvents"
+      },
+      "D35": {}
+    }
+  }
+}

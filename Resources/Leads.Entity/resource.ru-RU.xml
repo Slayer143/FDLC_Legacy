@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Leads" />
+			<Item Name="Columns.LeadAccountName.Caption" Value="Account Name" />
+			<Item Name="Columns.LeadContactName.Caption" Value="Contact Name" />
+			<Item Name="Columns.Name.Caption" Value="Название" />
+			<Item Name="Columns.Notes.Caption" Value="Заметки" />
+		</Items>
+	</Group>
+</Resources>

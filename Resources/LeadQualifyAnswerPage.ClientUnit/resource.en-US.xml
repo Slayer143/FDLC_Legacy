@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Lead Qualify Answer&quot;" />
+			<Item Name="LocalizableStrings.ANUMTabLabelTabCaption.Value" Value="ANUM" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerAuthorityDetailDetailCaptionOnPage.Value" Value="Lead Qualify Answer Authority" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerMoneyDetailDetailCaptionOnPage.Value" Value="Lead Qualify Answer Money" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerNeedDetailDetailCaptionOnPage.Value" Value="Lead Qualify Answer Need" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerUrgencyDetailDetailCaptionOnPage.Value" Value="Lead Qualify Answer Urgency" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2e53db1d-a0fd-4d05-a865-107db0eca26a",
+    "Name": "MarketingPlanType",
+    "ModifiedOnUtc": "\/Date(1662379272000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Marketing Plan Type",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Gift For Congratulations" />
+			<Item Name="Columns.GiftList.Caption" Value="Gift List" />
+			<Item Name="Columns.GiftStorage.Caption" Value="Gift Storage" />
+			<Item Name="Columns.UpcomingEvents.Caption" Value="Upcoming Events" />
+		</Items>
+	</Group>
+</Resources>

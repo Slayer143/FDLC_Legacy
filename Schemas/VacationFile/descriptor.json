@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "975c83a9-9310-46c3-8a7e-7bd93808ac00",
+    "Name": "VacationFile",
+    "ModifiedOnUtc": "\/Date(1677492963000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Vacations attachment",
+    "DependsOn": []
+  }
+}

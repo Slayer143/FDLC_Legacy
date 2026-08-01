@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Regions&quot;" />
+			<Item Name="LocalizableStrings.AccountDetailDetailCaptionOnPage.Value" Value="Conti in Comune" />
+			<Item Name="LocalizableStrings.AccountDetailGeneralDetailCaptionOnPage.Value" Value="AziendeDetail" />
+			<Item Name="LocalizableStrings.AccountsInTheRegionDetailDetailCaptionOnPage.Value" Value="Conti nella regione" />
+			<Item Name="LocalizableStrings.ClientDetailDetailCaptionOnPage.Value" Value="Clienti in Comune" />
+			<Item Name="LocalizableStrings.ClientsInTheRegionDetailDetailCaptionOnPage.Value" Value="Clienti nella regione" />
+			<Item Name="LocalizableStrings.ContactDetailDetailCaptionOnPage.Value" Value="Contatti in Comune" />
+			<Item Name="LocalizableStrings.ContactsInTheRegionDetailDetailCaptionOnPage.Value" Value="Contatti nella regione" />
+			<Item Name="LocalizableStrings.ContractsInTheRegionDetailDetailCaptionOnPage.Value" Value="Contratti nella regione" />
+			<Item Name="LocalizableStrings.InsuredEstateDetailGeneralDetailCaptionOnPage.Value" Value="Tenuta Assicurata In Comune" />
+			<Item Name="LocalizableStrings.ObjectsOfInsuranceInTheRegionDetailDetailCaptionOnPage.Value" Value="Oggetti di assicurazione nella regione" />
+		</Items>
+	</Group>
+</Resources>

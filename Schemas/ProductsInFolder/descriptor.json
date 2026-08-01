@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0ed6964b-2780-4fac-8fb7-f2ded9f445b3",
+    "Name": "ProductsInFolder",
+    "ModifiedOnUtc": "\/Date(1662387165000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Products in Folder",
+    "DependsOn": []
+  }
+}

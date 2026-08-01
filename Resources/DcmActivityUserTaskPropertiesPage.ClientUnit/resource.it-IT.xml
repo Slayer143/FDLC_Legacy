@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Nelle proprietà del passo &quot;'attività&quot;, specificare l'attività che deve essere completata per completare il passo. Puoi collegare l'attività ad altri record del sistema e specificare altre proprietà del passo. Read more..." />
+		</Items>
+	</Group>
+</Resources>

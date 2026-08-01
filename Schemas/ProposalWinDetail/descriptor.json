@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "81af057d-2f4f-479c-a26d-8189be900fa2",
+    "Name": "ProposalWinDetail",
+    "ModifiedOnUtc": "\/Date(1682315341000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Proposal Win\""
+  }
+}

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Meeting Templates section record tag" />
+			<Item Name="Columns.Entity.Caption" Value="Meeting Templates" />
+			<Item Name="Columns.Tag.Caption" Value="Meeting Templates section tag" />
+		</Items>
+	</Group>
+</Resources>

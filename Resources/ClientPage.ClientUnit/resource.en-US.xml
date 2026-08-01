@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Client&quot;" />
+			<Item Name="Images.bb6cef4b-271a-5673-d639-2763bdbc510c.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALDAAACwwBP0AiyAAAAAd0SU1FB90FGhEkEROMlckAAAMhSURBVDhPnZNZSJRRFMfv9+lszYzf52huow0JaepDZiXlSuqDBIKESAY9tBEUEgQplaFGRQhpaS65YQ+5lZkLo+YypaWViVuY5bxkgk1I9eKDkJ7OmWZp0jYffjP33Hvu//7Pvedj8JLnEB5xRqSIAlEjIqJB3C3QmOZUCOVQrhNCezkAYAQJ0gQtUMIGxAVxQ7wRX0RngcZeCK3RgSQqQWgvmTKLWgVpQY6QGLnRIv7IViTYQiCyGfFBrKK0hyqzuSRBqzsl4oqQM/+ZnqiM150JTZMdsc0TyFh7VNNQnX/jk2qXTFwnp1Q+VWQt3SZIJ8gQuhs62c9k0EaM6vctmqby4GN/IMwbdGB8KIe6PHF2slEWsdhvLp/ulEzY73INQSp307h+b/3c+BUAYwqsvGAw2SCF8lzh66MSWepsGx+Cgn6YR4fTnlWCFNgcznRtS3zVFr+8slAHGIOxWQIVucJS/TV5+tNKPuJ9Gx/0N4cU0CTdhzjSntBjmi4EmIqElSEG+lLNcssNZXZPMR89Wc+Hfu4xP5YnIlj22F/aImjtQflYW0zqu8F0AFMRwHNsq2cMFjoVMHFfB/11O6G7Sgett1wHxxqUAZhPFVFlq17Z3IemXlHeV+X6prXYCwzV7jDXLgUYQNHHDOYfOIE+XwHFF1xqDbcl2oVuc3tRy1jdOQiavxR9kVKouayOPX1QuqU8W5020poAyx9KYPouPkiO+C3/rDr74lFOW3CGc+u4ydHdOYrZBPGHguPJnGRXMHMJD2EeA/fiuj69LYPh2gAoyRK/5JxUpqXEc76Hkzj3rCOcavjOamdWbAPc4JS4h5O1VESEjer3w1BTMhSeE4ynDigidwQxz6RoTkSH8r5Szn5nv4gRDkH2MY4faNhdMdpxCAoyhd64cKm/z0amidnOqaiChqvcj9f8jRjhEHTXhHp3lmmWCs8LhX5evJegYqLWgyliw8yu/ihkxSFoL9HkVF4STzDGXBE1IkXMDfuv2AeMcdczhCD8VyFKREJzPyf/C/YBOkHIkQxxRv5bjLAPUABxQkh4XWLEmpPrB9h3Ry5SZUGZEHsAAAAASUVORK5CYII=" />
+			<Item Name="LocalizableStrings.AddressBookDetail936ff66cDetailCaptionOnPage.Value" Value="Address Books" />
+			<Item Name="LocalizableStrings.AddressBookDetailDetailCaptionOnPage.Value" Value="Address Books" />
+			<Item Name="LocalizableStrings.ClaimsDetail322fb581DetailCaptionOnPage.Value" Value="Claims" />
+			<Item Name="LocalizableStrings.ClaimsDetailDetailCaptionOnPage.Value" Value="Claims" />
+			<Item Name="LocalizableStrings.ClientCheckDetailDetailCaptionOnPage.Value" Value="Client Check" />
+			<Item Name="LocalizableStrings.ClientNPSDetailDetailCaptionOnPage.Value" Value="Client NPS Check" />
+			<Item Name="LocalizableStrings.ContractDetailV1e26652ceDetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.CreateOpportunityButton.Value" Value="Create Opportunity" />
+			<Item Name="LocalizableStrings.DetailContractDetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.ExpensesDetail0ceeb654DetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.MeetingsDetail88e9d9d9DetailCaptionOnPage.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.MeetingsDetaileb812fd8DetailCaptionOnPage.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.NPSOwnerCaption.Value" Value="Owner" />
+			<Item Name="LocalizableStrings.NPSParametersTabLabelGroupGroupCaption.Value" Value="NPS Parameters" />
+			<Item Name="LocalizableStrings.NPSPointCaption.Value" Value="NPS Point" />
+			<Item Name="LocalizableStrings.NPSPublishButtonCaption.Value" Value="Publish" />
+			<Item Name="LocalizableStrings.NPSTitleCaption.Value" Value="Title" />
+			<Item Name="LocalizableStrings.OpportunitiesDetailDetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.ProposalsDetailDetailCaptionOnPage.Value" Value="Proposals" />
+			<Item Name="LocalizableStrings.RecipientListDetail314fc449DetailCaptionOnPage.Value" Value="Phone Books" />
+			<Item Name="LocalizableStrings.RecipientListDetailDetailCaptionOnPage.Value" Value="Phone Books" />
+			<Item Name="LocalizableStrings.Schemac561c24aDetail4050e9caDetailCaptionOnPage.Value" Value="Client NPS" />
+			<Item Name="LocalizableStrings.SchemaDetailDetailCaptionOnPage.Value" Value="Mandate Contracts" />
+			<Item Name="LocalizableStrings.Schemaf0e10503Detail795ce5e7DetailCaptionOnPage.Value" Value="Mandate Contracts" />
+			<Item Name="LocalizableStrings.onPublishButtonMessage_Fail.Value" Value="Bad request" />
+			<Item Name="LocalizableStrings.onPublishButtonMessage_Success.Value" Value="Record successfully updated" />
+			<Item Name="LocalizableStrings.Tab1334216aTabLabelTabCaption.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.Tab28f6e65eTabLabelTabCaption.Value" Value="Books" />
+			<Item Name="LocalizableStrings.Tab34f945a2TabLabelTabCaption.Value" Value="NPS" />
+			<Item Name="LocalizableStrings.Tab8cc3dcf6TabLabelGroup98c5e2d4GroupCaption.Value" Value="Clients Discounts" />
+			<Item Name="LocalizableStrings.Tab8cc3dcf6TabLabelGroupbf8e5a11GroupCaption.Value" Value="Contracts Info" />
+			<Item Name="LocalizableStrings.Tab8cc3dcf6TabLabelTabCaption.Value" Value="General Info" />
+			<Item Name="LocalizableStrings.TabClientCheckTabLabelTabCaption.Value" Value="Client Check" />
+			<Item Name="LocalizableStrings.Tabdca301b7TabLabelGroupb8ab2779GroupCaption.Value" Value="Clients Discounts" />
+			<Item Name="LocalizableStrings.Tabdca301b7TabLabelTabCaption.Value" Value="Retention" />
+		</Items>
+	</Group>
+</Resources>

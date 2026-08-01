@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Mutui passivi" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.DateStarted.Caption" Value="Data di inizio" />
+			<Item Name="Columns.InterestRate.Caption" Value="Tasso d'interesse" />
+			<Item Name="Columns.MonthlyPayment.Caption" Value="Pagamento mensile" />
+			<Item Name="Columns.Name.Caption" Value="Nome del prestatore" />
+			<Item Name="Columns.Outstanding.Caption" Value="Mutuo eccezionale" />
+			<Item Name="Columns.Owner.Caption" Value="Proprietario" />
+			<Item Name="Columns.PropertyLocation.Caption" Value="Posizione della struttura" />
+			<Item Name="Columns.PropertyValue.Caption" Value="Valore della proprietà" />
+			<Item Name="Columns.Purpose.Caption" Value="Scopo" />
+			<Item Name="Columns.RedemptionPenalty.Caption" Value="Pena di riscatto" />
+			<Item Name="Columns.RentalIncome.Caption" Value="Entrata da affitto" />
+			<Item Name="Columns.RepaymentMethod.Caption" Value="Metodo di rimborso" />
+			<Item Name="Columns.TermMortgageyears.Caption" Value="Durata del mutuo, anni" />
+		</Items>
+	</Group>
+</Resources>

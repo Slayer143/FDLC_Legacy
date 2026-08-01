@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.crtChartWidget778cabc9ca843bd6520dcb76ede8de60_series_1.Value" Value="Aziendes" />
+			<Item Name="LocalizableStrings.crtChartWidget778cabc9ca843bd6520dcb76ede8de60_series_2.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.crtChartWidgetc4975985fb18bfd8b567c6786ae46694_title.Value" Value="Utenti attivi, oggi" />
+			<Item Name="LocalizableStrings.crtIndicatorWidgetf02a4503289dce007c289c7a2aaa6ef1_title.Value" Value="Utenti attivi, ora" />
+		</Items>
+	</Group>
+</Resources>

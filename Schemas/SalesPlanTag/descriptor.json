@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0d9c7e99-41b1-4470-b441-c57684023f28",
+    "Name": "SalesPlanTag",
+    "ModifiedOnUtc": "\/Date(1675895645000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "SalesP lan section tag",
+    "DependsOn": []
+  }
+}

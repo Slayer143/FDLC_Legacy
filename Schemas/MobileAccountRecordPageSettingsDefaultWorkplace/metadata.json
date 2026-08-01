@@ -1,0 +1,106 @@
+= MetaData.Schema.UId "a52da0a1-30c1-4a21-8bc3-0f4afaf63550"
+= MetaData.Schema.B2.["bdf0d264-2c78-4ad2-8c3c-a79ea9be19d5"].A4 "a52da0a1-30c1-4a21-8bc3-0f4afaf63550"
+= MetaData.Schema.B2.["8bbff489-067b-406c-b34d-59c3cf8f6a8b"].A4 "a52da0a1-30c1-4a21-8bc3-0f4afaf63550"
+= MetaData.Schema.B2.["68ecb508-d738-4c4f-b2c5-bc1d17df9c55"].A4 "a52da0a1-30c1-4a21-8bc3-0f4afaf63550"
+= MetaData.Schema.B2.["fff415f1-a94c-49a0-bd07-ab0de1416d2d"].A4 "a52da0a1-30c1-4a21-8bc3-0f4afaf63550"
+= MetaData.Schema.B2.["5b83bbaa-159b-4511-985a-4ded74ba8259"].A4 "a52da0a1-30c1-4a21-8bc3-0f4afaf63550"
+= MetaData.Schema.B2.["92b82f18-e2bd-4c51-bb60-01ff3f85b2d6"].A4 "a52da0a1-30c1-4a21-8bc3-0f4afaf63550"
+= MetaData.Schema.B2.["7fd2b5f5-608a-41f4-93a7-330e96cd9880"].A4 "a52da0a1-30c1-4a21-8bc3-0f4afaf63550"
++ MetaData.Schema.B2 {
+  "UId": "dff9a192-f6f7-48dc-8688-8c9b14d8d452",
+  "A2": "AccountBillingInfoDetailV2StandardDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "a81fa802-9157-41d4-8d8e-9fe20b88c100",
+  "A2": "AccountAnniversaryDetailV2StandardDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "c50848ac-1d46-46fa-b62e-3dbd68a8abd8",
+  "A2": "ConfItemInAccountDetailStandardDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "5b33b479-ac08-4fa7-8de5-3f7c1524e303",
+  "A2": "AccountAssetsDetailStandardDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "c3c87e7b-a2e3-4301-94fc-c61180f3d348",
+  "A2": "AccountContactsDetailV2StandardDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "02aa1fd0-d641-413c-a11c-12cda3ce834a",
+  "A2": "AccountOrganizationChartDetailV2StandardDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "6929eb32-0a32-4cc4-af87-fd28f3da5369",
+  "A2": "AccountBillingInfoDetailV2EmbeddedDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "82e61bbf-8144-4062-b85c-9495afd296c2",
+  "A2": "ConfItemInAccountDetailEmbeddedDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "ccb02fea-7988-484c-86d0-bc0450cad84b",
+  "A2": "AccountAssetsDetailEmbeddedDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "d7a17a12-6066-42ac-ba94-a137dbca98f5",
+  "A2": "StandardDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "e1727b29-46a6-4e9c-a255-c26fa840b7eb",
+  "A2": "EmbeddedDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "97c3b113-c14f-4b45-bb24-aba5a532afb7",
+  "A2": "FileDetailV2StandardDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "e55426b4-baf6-4d95-9bf5-a2c8a63977ea",
+  "A2": "FileDetailV2EmbeddedDetailAccount_caption",
+  "A3": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A4": "a52da0a1-30c1-4a21-8bc3-0f4afaf63550",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
+~ MetaData.Schema.B2 ["bdf0d264-2c78-4ad2-8c3c-a79ea9be19d5","8bbff489-067b-406c-b34d-59c3cf8f6a8b","68ecb508-d738-4c4f-b2c5-bc1d17df9c55","fff415f1-a94c-49a0-bd07-ab0de1416d2d","5b83bbaa-159b-4511-985a-4ded74ba8259","92b82f18-e2bd-4c51-bb60-01ff3f85b2d6","7fd2b5f5-608a-41f4-93a7-330e96cd9880","dff9a192-f6f7-48dc-8688-8c9b14d8d452","a81fa802-9157-41d4-8d8e-9fe20b88c100","c50848ac-1d46-46fa-b62e-3dbd68a8abd8","5b33b479-ac08-4fa7-8de5-3f7c1524e303","c3c87e7b-a2e3-4301-94fc-c61180f3d348","02aa1fd0-d641-413c-a11c-12cda3ce834a","6929eb32-0a32-4cc4-af87-fd28f3da5369","82e61bbf-8144-4062-b85c-9495afd296c2","ccb02fea-7988-484c-86d0-bc0450cad84b","d7a17a12-6066-42ac-ba94-a137dbca98f5","e1727b29-46a6-4e9c-a255-c26fa840b7eb","97c3b113-c14f-4b45-bb24-aba5a532afb7","e55426b4-baf6-4d95-9bf5-a2c8a63977ea"]
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
++ MetaData.Schema.B7 true
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.HD1 "8a6b9658-78ef-4cc8-8201-3c2abe5de41a"
+- MetaData.Schema.HD4
++ MetaData.Schema.B7 true

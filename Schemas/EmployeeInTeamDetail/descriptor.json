@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "0a2d377f-8858-4a45-933c-ef504f757818",
+    "Name": "EmployeeInTeamDetail",
+    "ModifiedOnUtc": "\/Date(1663797918000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "EmployeeInTeamDetail"
+  }
+}

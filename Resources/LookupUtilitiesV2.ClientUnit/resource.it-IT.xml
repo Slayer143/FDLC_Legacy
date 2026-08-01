@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="LookupUtilitiesV2" />
+			<Item Name="LocalizableStrings.CanNotUseKeepAlive.Value" Value="Il lookup non può utilizzare keepAlive. Causerebbe un attivazione a catena in diversi container" />
+			<Item Name="LocalizableStrings.NotFoundSandbox.Value" Value="Non è possibile trovare la &quot;sandbox&quot; nella configurazione  e nello scopo" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e2e68be9-2f13-4764-bceb-0e3190f9fbdf",
+    "Name": "UpcomingEventsFile",
+    "ModifiedOnUtc": "\/Date(1667546639000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Upcoming Events attachment",
+    "DependsOn": []
+  }
+}

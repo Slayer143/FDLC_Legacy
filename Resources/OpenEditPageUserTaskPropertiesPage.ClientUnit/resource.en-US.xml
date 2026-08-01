@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Opens the selected edit for the user. You can choose to create a new record or open an existing one.Use this item to prompt the user to add and edit records in the system using edit pages.To add and edit records automatically, use the [Add data] and [Edit data] process elements. Read more..." />
+		</Items>
+	</Group>
+</Resources>

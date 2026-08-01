@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Rapporto Excel" />
+			<Item Name="Columns.IntAvailableForAttaching.Caption" Value="Disponibile per il fissaggio" />
+			<Item Name="Columns.IntEntitySchemaName.Caption" Value="Nome tabella" />
+			<Item Name="Columns.IntEsq.Caption" Value="ESQ" />
+			<Item Name="Columns.IntExcelReportType.Caption" Value="Tipo di rapporto" />
+			<Item Name="Columns.IntFile.Caption" Value="File modello" />
+			<Item Name="Columns.IntName.Caption" Value="Nome" />
+			<Item Name="Columns.IntReportArchived.Caption" Value="Archiviato" />
+			<Item Name="Columns.IntSheetName.Caption" Value="Nome foglio" />
+		</Items>
+	</Group>
+</Resources>

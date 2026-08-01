@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Projects&quot;" />
+			<Item Name="LocalizableStrings.ActivitiesTaskDetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ActivityDetailV2DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.BusinessPurposesDetailDetailCaptionOnPage.Value" Value="Scopo commerciale" />
+			<Item Name="LocalizableStrings.ResultsDetailDetailCaptionOnPage.Value" Value="Risultati" />
+			<Item Name="LocalizableStrings.Tab3a5b1895TabLabelGroup436a26b5GroupCaption.Value" Value="Informazioni sul progetto finanziario" />
+			<Item Name="LocalizableStrings.Tab3a5b1895TabLabelGroupaf9380d1GroupCaption.Value" Value="Scopo e risultati" />
+		</Items>
+	</Group>
+</Resources>

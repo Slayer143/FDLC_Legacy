@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "cad7be49-77f6-462e-a6b2-1901f7437aa5"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicatord334354d-df18-442f-8476-507925ef5605\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Quantity of Opportunities\",\"sectionBindingColumn\":\"SalesPlan\",\"sectionId\":\"bd33f549-7830-45b7-bfb8-63d97a4308bf\",\"entitySchemaName\":\"Opportunities\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Opportunities\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"n/j/Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicatore7f2343e-eca5-4b6e-9eda-7eed86177954\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Budget Opportunities\",\"sectionBindingColumn\":\"SalesPlan\",\"sectionId\":\"bd33f549-7830-45b7-bfb8-63d97a4308bf\",\"entitySchemaName\":\"Opportunities\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Opportunities\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":2,\"columnName\":\"Budget\",\"format\":{\"textDecorator\":\"{0} €\",\"type\":6,\"decimalPrecision\":0,\"thousandSeparator\":\",\"},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

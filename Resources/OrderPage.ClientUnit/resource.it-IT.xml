@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Orders&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV23a848e22DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.MailDetailc87228b5DetailCaptionOnPage.Value" Value="E-mail" />
+			<Item Name="LocalizableStrings.MeetingsDetailfd540755DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.OrderProductsDetailDetailCaptionOnPage.Value" Value="Prodotti" />
+			<Item Name="LocalizableStrings.Taba2aab198TabLabelGroupe387a07cGroupCaption.Value" Value="Informazioni sul destinatario" />
+		</Items>
+	</Group>
+</Resources>

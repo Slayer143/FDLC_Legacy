@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0a11fdee-d999-4219-95db-ff322b419554",
+    "Name": "SocialFeed",
+    "ModifiedOnUtc": "\/Date(1664984705000)\/",
+    "Parent": {
+      "UId": "162c1f6d-f269-41dc-8330-e137a115b840",
+      "Name": "SocialFeed"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "SocialFeed"
+  }
+}

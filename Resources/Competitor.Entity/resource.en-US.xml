@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Competitors" />
+			<Item Name="Columns.AccountContact.Caption" Value="Account Contact" />
+			<Item Name="Columns.AccountName.Caption" Value="Account Name" />
+			<Item Name="Columns.Also.Caption" Value="Also known as" />
+			<Item Name="Columns.Category.Caption" Value="Category" />
+			<Item Name="Columns.City.Caption" Value="City" />
+			<Item Name="Columns.Code.Caption" Value="Code" />
+			<Item Name="Columns.Country.Caption" Value="Country" />
+			<Item Name="Columns.Industry.Caption" Value="Industry" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PrimaryPhone.Caption" Value="Primary phone" />
+			<Item Name="Columns.Relation.Caption" Value="Relations" />
+			<Item Name="Columns.StateProvince.Caption" Value="State/province" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Street.Caption" Value="Street / No" />
+			<Item Name="Columns.Web.Caption" Value="Web" />
+			<Item Name="Columns.ZIP.Caption" Value="ZIP/postal code" />
+		</Items>
+	</Group>
+</Resources>

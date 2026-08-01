@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "5fd32805-d40e-441d-9afc-6ac2378baa21",
+    "Name": "ProductsTag",
+    "ModifiedOnUtc": "\/Date(1667470119000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Products section tag"
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "e4017a97-5992-4f57-996d-5b2bda9c3049",
+    "Name": "ContractsDetail",
+    "ModifiedOnUtc": "\/Date(1676436646000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Contracts"
+  }
+}

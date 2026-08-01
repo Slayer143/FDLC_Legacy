@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Страница редактирования контрагента	" />
+			<Item Name="Images.a4b11c18-9e35-4bfe-ba14-6a62a3d8b1f1.Caption" Value="EnrichmentDefaultIcon" />
+			<Item Name="Images.a4b11c18-9e35-4bfe-ba14-6a62a3d8b1f1.Image" Type="Image" ContentType="Data" FileExtension=".svg" Value="PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAxNiIgZW5hYmxlLWJhY2tncm91bmQ9Im5ldyAwIDAgMjQgMTYiPjxnIGZpbGw9IiM4ZWNiNjAiPjxjaXJjbGUgY3g9IjExLjUiIGN5PSI4LjUiIHI9IjEuOSIvPjxwYXRoIGQ9Ik0xOS40LDZjLTAuNy0zLjQtMy43LTYtNy4zLTZDOS4xLDAsNi42LDEuNiw1LjQsNEMyLjMsNC40LDAsNi45LDAsMTBjMCwzLjMsMi43LDYsNiw2aDEzDQoJCWMyLjgsMCw1LTIuMiw1LTVDMjQsOC40LDIyLDYuMiwxOS40LDZ6IE0xNiwxMy4ybC0yLjUtMS44Yy0wLjYsMC40LTEuMiwwLjYtMiwwLjZDOS42LDEyLDgsMTAuNCw4LDguNVM5LjYsNSwxMS41LDUNCgkJQzEzLjQsNSwxNSw2LjYsMTUsOC41YzAsMC41LTAuMSwxLjEtMC40LDEuNWwyLjQsMS44TDE2LDEzLjJ6Ii8+PC9nPjwvc3ZnPg==" />
+			<Item Name="Images.bb6cef4b-271a-5673-d639-2763bdbc510c.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALDAAACwwBP0AiyAAAAAd0SU1FB90FGhEkEROMlckAAAMhSURBVDhPnZNZSJRRFMfv9+lszYzf52huow0JaepDZiXlSuqDBIKESAY9tBEUEgQplaFGRQhpaS65YQ+5lZkLo+YypaWViVuY5bxkgk1I9eKDkJ7OmWZp0jYffjP33Hvu//7Pvedj8JLnEB5xRqSIAlEjIqJB3C3QmOZUCOVQrhNCezkAYAQJ0gQtUMIGxAVxQ7wRX0RngcZeCK3RgSQqQWgvmTKLWgVpQY6QGLnRIv7IViTYQiCyGfFBrKK0hyqzuSRBqzsl4oqQM/+ZnqiM150JTZMdsc0TyFh7VNNQnX/jk2qXTFwnp1Q+VWQt3SZIJ8gQuhs62c9k0EaM6vctmqby4GN/IMwbdGB8KIe6PHF2slEWsdhvLp/ulEzY73INQSp307h+b/3c+BUAYwqsvGAw2SCF8lzh66MSWepsGx+Cgn6YR4fTnlWCFNgcznRtS3zVFr+8slAHGIOxWQIVucJS/TV5+tNKPuJ9Gx/0N4cU0CTdhzjSntBjmi4EmIqElSEG+lLNcssNZXZPMR89Wc+Hfu4xP5YnIlj22F/aImjtQflYW0zqu8F0AFMRwHNsq2cMFjoVMHFfB/11O6G7Sgett1wHxxqUAZhPFVFlq17Z3IemXlHeV+X6prXYCwzV7jDXLgUYQNHHDOYfOIE+XwHFF1xqDbcl2oVuc3tRy1jdOQiavxR9kVKouayOPX1QuqU8W5020poAyx9KYPouPkiO+C3/rDr74lFOW3CGc+u4ydHdOYrZBPGHguPJnGRXMHMJD2EeA/fiuj69LYPh2gAoyRK/5JxUpqXEc76Hkzj3rCOcavjOamdWbAPc4JS4h5O1VESEjer3w1BTMhSeE4ynDigidwQxz6RoTkSH8r5Szn5nv4gRDkH2MY4faNhdMdpxCAoyhd64cKm/z0amidnOqaiChqvcj9f8jRjhEHTXhHp3lmmWCs8LhX5evJegYqLWgyliw8yu/ihkxSFoL9HkVF4STzDGXBE1IkXMDfuv2AeMcdczhCD8VyFKREJzPyf/C/YBOkHIkQxxRv5bjLAPUABxQkh4XWLEmpPrB9h3Ry5SZUGZEHsAAAAASUVORK5CYII=" />
+			<Item Name="Images.cd6fb42c-38cc-49a3-8395-f28de0d676b2.Caption" Value="EnrichedDefaultIcon" />
+			<Item Name="Images.cd6fb42c-38cc-49a3-8395-f28de0d676b2.Image" Type="Image" ContentType="Data" FileExtension=".svg" Value="PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAxNiIgZW5hYmxlLWJhY2tncm91bmQ9Im5ldyAwIDAgMjQgMTYiPjxwYXRoIGQ9Ik0xOS40LDZjLTAuNy0zLjQtMy43LTYtNy40LTZDOS4xLDAsNi42LDEuNiw1LjMsNEMyLjMsNC40LDAsNi45LDAsMTBjMCwzLjMsMi43LDYsNiw2aDEzDQoJYzIuOCwwLDUtMi4yLDUtNUMyNCw4LjQsMjIsNi4yLDE5LjQsNnogTTEwLDEzTDYuNSw5LjVsMS40LTEuNGwyLjEsMi4xTDE1LjIsNWwxLjQsMS40TDEwLDEzeiIgZmlsbD0iI2ZjYTc1NCIvPjwvc3ZnPg==" />
+			<Item Name="LocalizableStrings.AccountContactsDetailV2DetailCaptionOnPage.Value" Value="Contacts" />
+			<Item Name="LocalizableStrings.AccountPageGeneralTabContainerGroup2fbba8e8GroupCaption.Value" Value="Legal Address" />
+			<Item Name="LocalizableStrings.AccountPageGeneralTabContainerGroup472f68dcGroupCaption.Value" Value="Finance Information" />
+			<Item Name="LocalizableStrings.AccountPageGeneralTabContainerGroup618f8e0dGroupCaption.Value" Value="VAT Information" />
+			<Item Name="LocalizableStrings.CategoriesGroupCaption.Value" Value="Additional Information" />
+			<Item Name="LocalizableStrings.CommonControlGroupGroupCaption.Value" Value="General Information" />
+			<Item Name="LocalizableStrings.CompletenessCaption.Caption" Value="CompletenessCaption" />
+			<Item Name="LocalizableStrings.CompletenessCaption.Value" Value="Profile completion" />
+			<Item Name="LocalizableStrings.CompletenessHint.Caption" Value="Message to user 1" />
+			<Item Name="LocalizableStrings.CompletenessHint.Value" Value="Percentage of profile completion. Click on the indicator to view which data you need to complete the profile." />
+			<Item Name="LocalizableStrings.CompletenessLabel.Value" Value="Profile complete" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailCaptionOnPage.Value" Value="Noteworthy events" />
+			<Item Name="LocalizableStrings.ContactsDetailDetailCaptionOnPage.Value" Value="Contacts" />
+			<Item Name="LocalizableStrings.ContractDetailV2DetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.EnrichedDefaultButtonCaption.Caption" Value="EnrichedDefaultButtonCaption" />
+			<Item Name="LocalizableStrings.EnrichedDefaultButtonCaption.Value" Value="New data found ({0})" />
+			<Item Name="LocalizableStrings.EnrichedDefaultButtonHint.Caption" Value="EnrichedDefaultButtonHint" />
+			<Item Name="LocalizableStrings.EnrichedDefaultButtonHint.Value" Value="Show new data for account profile enrichment" />
+			<Item Name="LocalizableStrings.EnrichmentDefaultButtonCaption.Caption" Value="EnrichmentDefaultButtonCaption" />
+			<Item Name="LocalizableStrings.EnrichmentDefaultButtonCaption.Value" Value="Enrich data" />
+			<Item Name="LocalizableStrings.EnrichmentDefaultButtonHint.Caption" Value="EnrichmentDefaultButtonHint" />
+			<Item Name="LocalizableStrings.EnrichmentDefaultButtonHint.Value" Value="Search new data for account enrichment" />
+			<Item Name="LocalizableStrings.ESNTabCaption.Value" Value="Feed" />
+			<Item Name="LocalizableStrings.FillAccountQuestion.Value" Value="At least one social network profile must be specified for the account in order to run this action." />
+			<Item Name="LocalizableStrings.FillAccountWithSocialNetworksDataActionCaption.Value" Value="Update with social networks data" />
+			<Item Name="LocalizableStrings.AccountAssetsInAccountDetailCaptionOnPage.Value" Value="Company Assets" />
+			<Item Name="LocalizableStrings.AccountDetail54ee696cDetailCaptionOnPage.Value" Value="Connected Accounts" />
+			<Item Name="LocalizableStrings.ClientGiftsDetail3190344eDetailCaptionOnPage.Value" Value="Gifts Presenting" />
+			<Item Name="LocalizableStrings.LeadsDetailc672b1dfDetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.MeetingsDetail082e8837DetailCaptionOnPage.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.OpportunitiesDetail2cc2264eDetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.OpportunitiesDetail7bfcc548DetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.OrdersDetail3a1b7fadDetailCaptionOnPage.Value" Value="Orders" />
+			<Item Name="LocalizableStrings.ProductsDetail68e42d4dDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProposalDetailb6dff282DetailCaptionOnPage.Value" Value="Proposals" />
+			<Item Name="LocalizableStrings.AddressLabelCaption.Value" Value="Street / No." />
+			<Item Name="LocalizableStrings.CHIDLabelCaption.Value" Value="Reference number" />
+			<Item Name="LocalizableStrings.CompanyShareholdersDetailDetailCaptionOnPage.Value" Value="Company Shareholders" />
+			<Item Name="LocalizableStrings.ContactInSOGCPublicationDetailDetailCaptionOnPage.Value" Value="Contacts" />
+			<Item Name="LocalizableStrings.ContactInSOGCPublicationRightToSignDetailaDetailCaptionOnPage.Value" Value="Right To Sign" />
+			<Item Name="LocalizableStrings.ContactInSOGCPublicationRoleInCompanyDetailDetailCaptionOnPage.Value" Value="Role In The Company" />
+			<Item Name="LocalizableStrings.GetAccountDomainsButtonCaption.Value" Value="Get domains" />
+			<Item Name="LocalizableStrings.LegalForm49f4f4baa496479eb333851191c73b5bLabelCaption.Value" Value="Bussiness Entity" />
+			<Item Name="LocalizableStrings.LegalFormLabelCaption.Value" Value="Bussiness Entity" />
+			<Item Name="LocalizableStrings.SeatCaption.Value" Value="Municipality" />
+			<Item Name="LocalizableStrings.SetUIDManuallyButtonCaption.Value" Value="Set UID manually" />
+			<Item Name="LocalizableStrings.SOGCPublicationCompanyCapitaDetailDetailCaptionOnPage.Value" Value="Company Capital" />
+			<Item Name="LocalizableStrings.SOGCPublicationCompanyCapitalDetailDetailCaptionOnPage.Value" Value="Company Capital" />
+			<Item Name="LocalizableStrings.SOGCPublicationDetailDetailCaptionOnPage.Value" Value="SOGC publications" />
+			<Item Name="LocalizableStrings.SwissInformationStatusGroupGroupCaption.Value" Value="Status" />
+			<Item Name="LocalizableStrings.SwissInformationTabCompanyAddressGroupGroupCaption.Value" Value="Legal seat or company address" />
+			<Item Name="LocalizableStrings.SwissInformationTabFurtherAttributesGroupGroupCaption.Value" Value="Further attributes" />
+			<Item Name="LocalizableStrings.SwissInformationTabPOBoxGroupGroupCaption.Value" Value="PO Box" />
+			<Item Name="LocalizableStrings.SwissInformationTabRegisterOfCommerceDataGroupGroupCaption.Value" Value="Register of commerce data" />
+			<Item Name="LocalizableStrings.SwissInformationTabTabCaption.Value" Value="Swiss information" />
+			<Item Name="LocalizableStrings.SwissInformationVATDataTabGroupGroupCaption.Value" Value="VAT data" />
+			<Item Name="LocalizableStrings.LatitudeCaption.Value" Value="Latitude" />
+			<Item Name="LocalizableStrings.LongitudeCaption.Value" Value="Longitude" />
+			<Item Name="LocalizableStrings.MapsAddressesTabLabelGroupGroupCaption.Value" Value="Address" />
+			<Item Name="LocalizableStrings.MapsTabLabelTabCaption.Value" Value="Maps" />
+			<Item Name="LocalizableStrings.MapTabCaption.Value" Value="Map" />
+			<Item Name="LocalizableStrings.MapTabGroupCaption.Value" Value="Location" />
+			<Item Name="LocalizableStrings.OpenAccountCardQuestion.Value" Value="At least one social network profile must be specified for the account in order to run this action" />
+			<Item Name="LocalizableStrings.RightsErrorMessage.Caption" Value="RightsErrorMessage" />
+			<Item Name="LocalizableStrings.RightsErrorMessage.Value" Value="Insufficient rights to perform this action. Contact your system administrator." />
+			<Item Name="LocalizableStrings.SubscribeCaption.Value" Value="Follow the feed" />
+			<Item Name="LocalizableStrings.SubscribedInformationDialog.Value" Value="You are now following feed: {0}" />
+			<Item Name="LocalizableStrings.Tabaeb7ce28TabLabelTabCaption.Value" Value="Info" />
+			<Item Name="LocalizableStrings.Tabcadcf344TabLabelGroup59d04fb9GroupCaption.Value" Value="Information" />
+			<Item Name="LocalizableStrings.Tabcadcf344TabLabelTabCaption.Value" Value="Finance Information" />
+			<Item Name="LocalizableStrings.TabContractsTabLabelTabCaption.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.Tabd36f7fb2TabLabelTabCaption.Value" Value="Info" />
+			<Item Name="LocalizableStrings.TimelineTabCaption.Value" Value="Timeline" />
+			<Item Name="LocalizableStrings.UnsubscribeCaption.Value" Value="Unfollow the feed" />
+			<Item Name="LocalizableStrings.UnsubscribedInformationDialog.Value" Value="You have stopped following feed: {0}" />
+			<Item Name="LocalizableStrings.UpdateDataFromZefixButtonCaption.Value" Value="Update" />
+			<Item Name="LocalizableStrings.UpdateDataFromZefixErrorMessage.Value" Value="Data update error. Contact your system administrator" />
+			<Item Name="LocalizableStrings.UpdateDataFromZefixSuccessMessage.Value" Value="Account data updated successfully" />
+			<Item Name="LocalizableStrings.UpdatePublicationsDataFromZefixButtonCaption.Value" Value="Update Publications" />
+			<Item Name="LocalizableStrings.UpdatePublicationsDataFromZefixSuccessMessage.Value" Value="Account publications data updated successfully" />
+		</Items>
+	</Group>
+</Resources>

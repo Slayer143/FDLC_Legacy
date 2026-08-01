@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "76f816bf-b226-434b-9f5c-72875bc5f584",
+    "Name": "DocumentsFile",
+    "ModifiedOnUtc": "\/Date(1662388236000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Documents attachment",
+    "DependsOn": []
+  }
+}

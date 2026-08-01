@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Pets&quot;" />
+			<Item Name="LocalizableStrings.AnimalIdentificationDetailDetailCaptionOnPage.Value" Value="Animal identification" />
+			<Item Name="LocalizableStrings.AnimalPassportDetailDetailCaptionOnPage.Value" Value="Identificazione degli animali" />
+			<Item Name="LocalizableStrings.TabPetInfoTabLabelTabCaption.Value" Value="Informazioni sugli animali domestici" />
+		</Items>
+	</Group>
+</Resources>

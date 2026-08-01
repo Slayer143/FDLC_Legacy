@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Target Campaigns&quot;" />
+			<Item Name="LocalizableStrings.ClientAGroupDetailDetailCaptionOnPage.Value" Value="Cliente A Gruppo" />
+			<Item Name="LocalizableStrings.ClientBGroupDetailDetailCaptionOnPage.Value" Value="Cliente Gruppo B" />
+			<Item Name="LocalizableStrings.ClientCGroupDetailDetailCaptionOnPage.Value" Value="Cliente Gruppo C" />
+		</Items>
+	</Group>
+</Resources>

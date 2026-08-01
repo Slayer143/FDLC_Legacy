@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Zoom registrazioni video" />
+			<Item Name="Columns.Activity.Caption" Value="Attività" />
+			<Item Name="Columns.DownloadUrl.Caption" Value="Scarica URL" />
+			<Item Name="Columns.FileId.Caption" Value="ID file" />
+			<Item Name="Columns.FileSize.Caption" Value="Dimensione del file" />
+			<Item Name="Columns.FileType.Caption" Value="Tipo di file" />
+			<Item Name="Columns.MeetingId.Caption" Value="ID riunione" />
+			<Item Name="Columns.PlayUrl.Caption" Value="Riproduci URL" />
+			<Item Name="Columns.RecordHash.Caption" Value="Registra hash" />
+			<Item Name="Columns.RecordingEnd.Caption" Value="Fine della registrazione" />
+			<Item Name="Columns.RecordingStart.Caption" Value="Inizio registrazione" />
+			<Item Name="Columns.RecordingType.Caption" Value="Tipo di registrazione" />
+			<Item Name="Columns.Status.Caption" Value="Stato" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AttributeInformationText.Value" Value="Attributes of these deduplication rules are used for searching contacts and Aziendes that are similar to leads. These attributes cannot be modified" />
+		</Items>
+	</Group>
+</Resources>

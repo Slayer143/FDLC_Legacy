@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d1fddaa2-30f9-4268-bf35-3a98ba265042",
+    "Name": "MailFile",
+    "ModifiedOnUtc": "\/Date(1661764502000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Email attachment",
+    "DependsOn": []
+  }
+}

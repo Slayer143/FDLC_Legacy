@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d53d2ac3-ea08-4755-ae2a-e7ad53027736",
+    "Name": "EmploymentStatus",
+    "ModifiedOnUtc": "\/Date(1656924008000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Employment Status",
+    "DependsOn": []
+  }
+}

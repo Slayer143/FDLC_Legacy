@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Страница редактирования контрагента " />
+			<Item Name="Images.a4b11c18-9e35-4bfe-ba14-6a62a3d8b1f1.Caption" Value="EnrichmentDefaultIcon" />
+			<Item Name="Images.cd6fb42c-38cc-49a3-8395-f28de0d676b2.Caption" Value="EnrichedDefaultIcon" />
+			<Item Name="LocalizableStrings.AccountContactsDetailV2DetailCaptionOnPage.Value" Value="Kontakte" />
+			<Item Name="LocalizableStrings.CompletenessCaption.Caption" Value="CompletenessCaption" />
+			<Item Name="LocalizableStrings.CompletenessCaption.Value" Value="Profilfertigstellung" />
+			<Item Name="LocalizableStrings.CompletenessHint.Value" Value="Vollstädigkeit des Profils in Prozent. Kilcken Sie auf den Indikator, um zu sehen, welche Proofildaten fehlen." />
+			<Item Name="LocalizableStrings.CompletenessLabel.Value" Value="Profil fertiggestellt" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailCaptionOnPage.Value" Value="Wichtige Ereignisse" />
+			<Item Name="LocalizableStrings.ContactsDetailDetailCaptionOnPage.Value" Value="Kontakte" />
+			<Item Name="LocalizableStrings.ContractDetailV2DetailCaptionOnPage.Value" Value="Verträge" />
+			<Item Name="LocalizableStrings.EnrichedDefaultButtonCaption.Caption" Value="EnrichedDefaultButtonCaption" />
+			<Item Name="LocalizableStrings.EnrichedDefaultButtonCaption.Value" Value="New data found ({0})" />
+			<Item Name="LocalizableStrings.EnrichedDefaultButtonHint.Caption" Value="EnrichedDefaultButtonHint" />
+			<Item Name="LocalizableStrings.EnrichedDefaultButtonHint.Value" Value="Show new data for account profile enrichment" />
+			<Item Name="LocalizableStrings.EnrichmentDefaultButtonCaption.Caption" Value="EnrichmentDefaultButtonCaption" />
+			<Item Name="LocalizableStrings.EnrichmentDefaultButtonCaption.Value" Value="Enrich data" />
+			<Item Name="LocalizableStrings.EnrichmentDefaultButtonHint.Caption" Value="EnrichmentDefaultButtonHint" />
+			<Item Name="LocalizableStrings.EnrichmentDefaultButtonHint.Value" Value="Search new data for account enrichment" />
+			<Item Name="LocalizableStrings.ESNTabCaption.Value" Value="Feed" />
+			<Item Name="LocalizableStrings.FillAccountQuestion.Value" Value="At least one social network profile must be specified for the account in order to run this action." />
+			<Item Name="LocalizableStrings.FillAccountWithSocialNetworksDataActionCaption.Value" Value="Update with social networks data" />
+			<Item Name="LocalizableStrings.LeadsDetailc672b1dfDetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.MeetingsDetail082e8837DetailCaptionOnPage.Value" Value="Basisobjekt" />
+			<Item Name="LocalizableStrings.ProductsDetail68e42d4dDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.OpenAccountCardQuestion.Value" Value="At least one social network profile must be specified for the account in order to run this action" />
+			<Item Name="LocalizableStrings.RightsErrorMessage.Caption" Value="RightsErrorMessage" />
+			<Item Name="LocalizableStrings.RightsErrorMessage.Value" Value="Insufficient rights to perform this action. Contact your system administrator." />
+			<Item Name="LocalizableStrings.SubscribeCaption.Value" Value="Follow the feed" />
+			<Item Name="LocalizableStrings.SubscribedInformationDialog.Value" Value="You are now following feed: {0}" />
+			<Item Name="LocalizableStrings.TimelineTabCaption.Value" Value="Timeline" />
+			<Item Name="LocalizableStrings.UnsubscribeCaption.Value" Value="Unfollow the feed" />
+			<Item Name="LocalizableStrings.UnsubscribedInformationDialog.Value" Value="You have stopped following feed: {0}" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Sales Plan&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV28f350407DetailCaptionOnPage.Value" Value="Activités" />
+			<Item Name="LocalizableStrings.ExpensesDetail0d5e2435DetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.ExpensesDetail2c856cebDetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.LeadsDetail85439d79DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetail87233067DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetaila21d1262DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetailccb3675bDetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetaild6e72aeaDetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetaile8ec3ac4DetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.LeadsDetailf29bfedcDetailCaptionOnPage.Value" Value="Leads" />
+			<Item Name="LocalizableStrings.Schemaaa40307fDetail6b9a437aDetailCaptionOnPage.Value" Value="Base objet" />
+		</Items>
+	</Group>
+</Resources>

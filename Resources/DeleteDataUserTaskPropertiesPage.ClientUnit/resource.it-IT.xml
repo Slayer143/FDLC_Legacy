@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Elimina automaticamente i record specificati. Specificare l'oggetto (sezione o lookup) da cui eliminare i record ed i record da eliminare.  Read more..." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Opportunities Creator Service" />
+			<Item Name="LocalizableStrings.ClientNotFoundErrorMessage.Value" Value="Client with provided ID is not found" />
+			<Item Name="LocalizableStrings.NewOpportunityCreationErrorMessage.Value" Value="New opportunity is not created cause of an error" />
+			<Item Name="LocalizableStrings.NoNameProvidedErrorMessage.Value" Value="No client`s name provided" />
+			<Item Name="LocalizableStrings.OpportunityCreationSuccessMessage.Value" Value="Opportunity has been created with success" />
+			<Item Name="LocalizableStrings.OpportunityForClientNameMask.Value" Value="Client Check: {0}" />
+		</Items>
+	</Group>
+</Resources>

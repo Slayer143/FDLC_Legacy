@@ -1,0 +1,56 @@
+﻿{
+  "Descriptor": {
+    "UId": "feef9119-a42b-6fef-a29c-27d7c536aa1d",
+    "Name": "ChatQueue_Omnichat",
+    "ModifiedOnUtc": "\/Date(1660559189000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "607ebc03-4933-45ff-abe9-ba80df351a8c",
+      "Name": "ChatQueue"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "57e101aa-33fe-4f2f-a1af-a070d779a02b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "3eee9d1c-ac37-43ba-a21c-77280f41448a",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "OperatorRoutingRule",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "56ff7252-79d6-4dca-96c8-916bb85cc7f0",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SimultaneousChats",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "08c14b79-af5d-4551-8f59-a302bf604fa4",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ChatTimeout",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "05d56abf-277e-4ba7-adc5-cb92376b0dbe",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "TimeToWaitInQueue",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      }
+    ]
+  }
+}

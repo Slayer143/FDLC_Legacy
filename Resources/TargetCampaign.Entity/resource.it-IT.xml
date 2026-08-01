@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.CampaignDescription.Caption" Value="Descrizione della campagna" />
+			<Item Name="Columns.CampaignStartDate.Caption" Value="Data di inizio della campagna" />
+			<Item Name="Columns.MainGoal.Caption" Value="Obiettivo principale" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.TargetNumber.Caption" Value="Numero target di contratti" />
+		</Items>
+	</Group>
+</Resources>

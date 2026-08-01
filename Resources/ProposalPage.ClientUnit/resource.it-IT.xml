@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Modifica pagina: &quot;Proposte&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV2cf55b2daDetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.CallDetailf260f83aDetailCaptionOnPage.Value" Value="Chiamate" />
+			<Item Name="LocalizableStrings.EmailDetailV29738814dDetailCaptionOnPage.Value" Value="Email" />
+			<Item Name="LocalizableStrings.ContractDetailV1DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.ContractsDetail1a66c692DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.MailDetaila7b68a8bDetailCaptionOnPage.Value" Value="E-mail" />
+			<Item Name="LocalizableStrings.MeetingsDetail689e7c4aDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.ProductsDetail42565bbaDetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProductsDetail5bff7c05DetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.ProductsDetail76b9fa12DetailCaptionOnPage.Value" Value="Products" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelGroup1240285cGroupCaption.Value" Value="Informazioni sul pagamento" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelGroup8053c3f7GroupCaption.Value" Value="Informazioni sulla data" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelGroup8be79b44GroupCaption.Value" Value="Informazioni di consegna" />
+			<Item Name="LocalizableStrings.Tab00b3e688TabLabelTabCaption.Value" Value="Informazioni generali" />
+			<Item Name="LocalizableStrings.Tabb74e85dfTabLabelTabCaption.Value" Value="Informazioni di sistema" />
+		</Items>
+	</Group>
+</Resources>

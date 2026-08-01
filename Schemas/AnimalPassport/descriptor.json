@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e09a1a06-d40a-487e-90cc-258c006f49c2",
+    "Name": "AnimalPassport",
+    "ModifiedOnUtc": "\/Date(1663886357000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Animal passport",
+    "DependsOn": []
+  }
+}

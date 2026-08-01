@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Account.Caption" Value="Aziende" />
+			<Item Name="Columns.AccountNameText.Caption" Value="Aziende name" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+		</Items>
+	</Group>
+</Resources>

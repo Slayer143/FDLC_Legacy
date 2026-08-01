@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.MobileFeedCommentsListLikeOther.Value" Value="{0} likes it" />
+			<Item Name="LocalizableStrings.MobileFeedCommentsListLikeOthers.Value" Value="{0} like it" />
+		</Items>
+	</Group>
+</Resources>

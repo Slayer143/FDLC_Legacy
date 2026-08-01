@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.PropertiesPageContextHelp.Value" Value="Element used to insert custom html into template. In order to use your custom html template, please create single block with html element and paste all content. Read more" />
+		</Items>
+	</Group>
+</Resources>

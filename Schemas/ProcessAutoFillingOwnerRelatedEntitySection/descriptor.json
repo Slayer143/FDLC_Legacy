@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "c6b78dd3-031d-4f3b-90ad-7ea9545361c3",
+    "Name": "ProcessAutoFillingOwnerRelatedEntitySection",
+    "ModifiedOnUtc": "\/Date(1664956349000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Automatic placement of owner in related entities from section",
+    "DependsOn": []
+  }
+}

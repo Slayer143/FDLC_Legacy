@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "fe70d835-d4fc-4bb1-9346-a70d438b522b",
+    "Name": "CarContractInTag",
+    "ModifiedOnUtc": "\/Date(1660290012000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insured Cars section record tag",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ea9193fb-e9ef-4c74-aac6-528f458154f4",
+    "Name": "OrdersDeliveredDetail",
+    "ModifiedOnUtc": "\/Date(1682485335000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Orders Delivered\""
+  }
+}

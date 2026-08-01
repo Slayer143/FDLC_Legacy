@@ -1,0 +1,91 @@
+﻿{
+  "Descriptor": {
+    "UId": "a59c6c29-2dfb-582c-3f1d-d56f343aaa1e",
+    "Name": "OpportunityStage_Lookup_Data",
+    "ModifiedOnUtc": "\/Date(1682055358000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "20cf5bf0-c2f6-4bfc-9ec7-a13bea51cef3",
+      "Name": "OpportunityStage"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "c3885a37-3d7a-1520-a9aa-4d81d7469fc9",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Color",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      },
+      {
+        "ColumnUId": "d10b4567-c3e8-00c4-5c8d-35df88b0c85e",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "MaxProbability",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "8873f54b-d11b-7c50-c93f-2be31627cdf6",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "NextStepTerm",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "ebbf4d0a-31f7-8f8d-dbc2-f8c872140c96",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Number",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "bbf39c0f-bc48-615c-85f9-5ce9ffe8bc0b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "End",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "aece37bc-77f6-5710-c615-635f347c8ffe",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ShowInFunnel",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "d60b6e3a-c663-530c-9bb4-54950b1fb43a",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ShowInProgressBar",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "62365108-2e5c-91d3-6e31-cf8ea43363fe",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Successful",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      }
+    ]
+  }
+}

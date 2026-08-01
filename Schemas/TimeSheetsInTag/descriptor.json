@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "35b2c45b-5d9d-4f2f-bb78-29503137c9d5",
+    "Name": "TimeSheetsInTag",
+    "ModifiedOnUtc": "\/Date(1666951687000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Time Sheets section record tag",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Impostazione della ricerca globale" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.SearchEntity.Caption" Value="Entità di ricerca" />
+			<Item Name="Columns.Settings.Caption" Value="Cerca config" />
+		</Items>
+	</Group>
+</Resources>

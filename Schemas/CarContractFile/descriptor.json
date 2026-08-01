@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "95fce0b6-6622-47de-a292-fc6a32dacca1",
+    "Name": "CarContractFile",
+    "ModifiedOnUtc": "\/Date(1660289958000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insured Cars attachment",
+    "DependsOn": []
+  }
+}

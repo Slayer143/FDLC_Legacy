@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ea46da11-43ef-4bb1-b383-2878cabea643",
+    "Name": "CompaniesBasketDetail",
+    "ModifiedOnUtc": "\/Date(1676419712000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Companies Basket"
+  }
+}

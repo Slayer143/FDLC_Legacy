@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f50b619e-a12e-4a23-9589-c52f18a2f479",
+    "Name": "GalleryDetail",
+    "ModifiedOnUtc": "\/Date(1659102754000)\/",
+    "Parent": {
+      "UId": "3052ff9d-521d-4a6d-ba92-04a2261e1ea8",
+      "Name": "BaseDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Base Gallery"
+  }
+}

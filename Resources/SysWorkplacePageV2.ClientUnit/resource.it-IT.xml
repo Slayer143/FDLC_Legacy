@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AddNewHomePageButtonHintCaption.Value" Value="Aggiungi nuova home page" />
+			<Item Name="LocalizableStrings.NotesGroupCaption.Value" Value="Appunti" />
+		</Items>
+	</Group>
+</Resources>

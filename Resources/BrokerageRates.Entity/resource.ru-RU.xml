@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Brokerage Rates" />
+			<Item Name="Columns.AltroAIC.Caption" Value="Other" />
+			<Item Name="Columns.AltroAIG.Caption" Value="Other" />
+			<Item Name="Columns.AltroAII.Caption" Value="Other" />
+			<Item Name="Columns.AltroAVI.Caption" Value="Other" />
+			<Item Name="Columns.AltroAVZ.Caption" Value="Other" />
+			<Item Name="Columns.AltroCC.Caption" Value="Other" />
+			<Item Name="Columns.AltroCI.Caption" Value="Other" />
+			<Item Name="Columns.AltroCM.Caption" Value="Other" />
+			<Item Name="Columns.AltroCMD.Caption" Value="Other" />
+			<Item Name="Columns.AltroCO.Caption" Value="Other" />
+			<Item Name="Columns.AltroColl.Caption" Value="Other" />
+			<Item Name="Columns.AltroCR.Caption" Value="Other" />
+			<Item Name="Columns.AltroGA.Caption" Value="Other" />
+			<Item Name="Columns.AltroGD.Caption" Value="Other" />
+			<Item Name="Columns.AltroIETI.Caption" Value="Other" />
+			<Item Name="Columns.AltroIT.Caption" Value="Other" />
+			<Item Name="Columns.AltroLAINF.Caption" Value="Other" />
+			<Item Name="Columns.AltroLC.Caption" Value="Other" />
+			<Item Name="Columns.AltroPG.Caption" Value="Other" />
+			<Item Name="Columns.AltroRCA.Caption" Value="Other" />
+			<Item Name="Columns.AltroRCC.Caption" Value="Other" />
+			<Item Name="Columns.AltroRCD.Caption" Value="Other" />
+			<Item Name="Columns.AltroRCI.Caption" Value="Other" />
+			<Item Name="Columns.AltroRCP.Caption" Value="Other" />
+			<Item Name="Columns.AltroRCProf.Caption" Value="Other" />
+			<Item Name="Columns.AltroRD.Caption" Value="Other" />
+			<Item Name="Columns.AltroTA.Caption" Value="Other" />
+			<Item Name="Columns.AltroTF.Caption" Value="Other" />
+			<Item Name="Columns.AltroTM.Caption" Value="Other" />
+			<Item Name="Columns.AltroTU.Caption" Value="Other" />
+			<Item Name="Columns.AltroVF.Caption" Value="Other" />
+			<Item Name="Columns.AltroVM.Caption" Value="Other" />
+			<Item Name="Columns.AssistenzaPG.Caption" Value="Assistance" />
+			<Item Name="Columns.AssistenzaVF.Caption" Value="Assistance" />
+			<Item Name="Columns.AssistenzaVM.Caption" Value="Assistance" />
+			<Item Name="Columns.CascoParVF.Caption" Value="Comprehensive Partial" />
+			<Item Name="Columns.CascoParVM.Caption" Value="Comprehensive Partial" />
+			<Item Name="Columns.CascoVF.Caption" Value="Comprehensive Total" />
+			<Item Name="Columns.CascoVM.Caption" Value="Comprehensive Total" />
+			<Item Name="Columns.ComplementareLAINF.Caption" Value="Supplementary Accident (LAA)" />
+			<Item Name="Columns.ComplementareLC.Caption" Value="Supplementary" />
+			<Item Name="Columns.DanniCC.Caption" Value="Water damage" />
+			<Item Name="Columns.DanniCI.Caption" Value="Water damage" />
+			<Item Name="Columns.DanniCM.Caption" Value="Water damage (RealEst)" />
+			<Item Name="Columns.DanniCMD.Caption" Value="Water damage" />
+			<Item Name="Columns.DanniMobCM.Caption" Value="Water damage (Furn.)" />
+			<Item Name="Columns.EccendetarioLAINF.Caption" Value="Surplus Accident (LAA)" />
+			<Item Name="Columns.FurtoCC.Caption" Value="Theft" />
+			<Item Name="Columns.FurtoCI.Caption" Value="Theft" />
+			<Item Name="Columns.FurtoCM.Caption" Value="Theft (RealEst)" />
+			<Item Name="Columns.FurtoCMD.Caption" Value="Theft" />
+			<Item Name="Columns.FurtoMobMV.Caption" Value="Theft (Furn.)" />
+			<Item Name="Columns.GestioneCR.Caption" Value="Crisis management" />
+			<Item Name="Columns.IncendioCC.Caption" Value="Fire" />
+			<Item Name="Columns.IncendioCI.Caption" Value="Fire" />
+			<Item Name="Columns.IncendioCM.Caption" Value="Fire (Furn.)" />
+			<Item Name="Columns.IncendioCMD.Caption" Value="Fire" />
+			<Item Name="Columns.IncendioLC.Caption" Value="Fire" />
+			<Item Name="Columns.IncendioMobCM.Caption" Value="Fire (Furn.)" />
+			<Item Name="Columns.IndipendentiColl.Caption" Value="Independent" />
+			<Item Name="Columns.InterruzioneCR.Caption" Value="Operational interruption" />
+			<Item Name="Columns.Name.Caption" Value="Название" />
+			<Item Name="Columns.Notes.Caption" Value="Заметки" />
+			<Item Name="Columns.OccupantiVF.Caption" Value="Occupants" />
+			<Item Name="Columns.OccupantiVM.Caption" Value="Occupants" />
+			<Item Name="Columns.PerditaPerIterruzioneDesercizioCC.Caption" Value="Operational lost" />
+			<Item Name="Columns.PersonaleColl.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniAIG.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniAII.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniAVI.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniAVZ.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniCO.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniGA.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniGD.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniIETI.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniIT.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniLAINF.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniPG.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniRCA.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniRCC.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniRCD.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniRCI.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniRCP.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniRCProf.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniTA.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniTF.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniTM.Caption" Value="Benefits" />
+			<Item Name="Columns.PrestazioniTU.Caption" Value="Benefits" />
+			<Item Name="Columns.ProprioCR.Caption" Value="Own damages" />
+			<Item Name="Columns.ProtezioneCR.Caption" Value="Legal protection" />
+			<Item Name="Columns.ProtezioneVF.Caption" Value="Legal protection" />
+			<Item Name="Columns.ProtezioneVM.Caption" Value="Legal protection" />
+			<Item Name="Columns.QuadriColl.Caption" Value="Supplementaries" />
+			<Item Name="Columns.RCCC.Caption" Value="CR  " />
+			<Item Name="Columns.RCCI.Caption" Value="CR" />
+			<Item Name="Columns.RCCM.Caption" Value="CR (RealEst)" />
+			<Item Name="Columns.RCMaitreLC.Caption" Value="CR Principal" />
+			<Item Name="Columns.RCMovCM.Caption" Value="CR (Furn.)" />
+			<Item Name="Columns.RCPrivataCMD.Caption" Value="CR Private" />
+			<Item Name="Columns.ResponsabilitaCR.Caption" Value="CR" />
+			<Item Name="Columns.ResponsabilitaVF.Caption" Value="CR" />
+			<Item Name="Columns.ResponsabilitaVM.Caption" Value="CR" />
+			<Item Name="Columns.RotturaCM.Caption" Value="Glass breakage (Furn.)" />
+			<Item Name="Columns.RotturaMobCM.Caption" Value="Glass breakage (Furn.)" />
+			<Item Name="Columns.RotturaVetriCC.Caption" Value="Glass breakage" />
+			<Item Name="Columns.RotturaVetriCI.Caption" Value="Glass breakage" />
+			<Item Name="Columns.RotturaVetriCMD.Caption" Value="Glass breakage" />
+		</Items>
+	</Group>
+</Resources>

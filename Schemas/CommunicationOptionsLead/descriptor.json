@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "9669046e-8424-49bd-a75b-2d778c4f47b4",
+    "Name": "CommunicationOptionsLead",
+    "ModifiedOnUtc": "\/Date(1678178548000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Communication Options Lead",
+    "DependsOn": []
+  }
+}

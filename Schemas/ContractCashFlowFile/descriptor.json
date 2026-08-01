@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a5152df4-9a8e-45fc-a151-8a2cd56531b4",
+    "Name": "ContractCashFlowFile",
+    "ModifiedOnUtc": "\/Date(1663248866000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contract Cash Flow attachment",
+    "DependsOn": []
+  }
+}

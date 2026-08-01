@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "175958aa-31bd-488d-9022-758637861b97",
+    "Name": "CallMemoDetail",
+    "ModifiedOnUtc": "\/Date(1677840825000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Calls Memo\""
+  }
+}

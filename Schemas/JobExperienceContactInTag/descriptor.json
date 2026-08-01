@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "90e22ba6-5814-421b-998c-112552ecec92",
+    "Name": "JobExperienceContactInTag",
+    "ModifiedOnUtc": "\/Date(1665670296000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Job Experience section record tag",
+    "DependsOn": []
+  }
+}

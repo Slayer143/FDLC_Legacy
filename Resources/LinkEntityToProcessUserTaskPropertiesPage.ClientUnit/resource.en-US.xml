@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="This item connects a business process instance to a record in the system. As a result, the list of completed process instances can be viewed for each record, as well as the list of connected system records, for each process instance in the [Process log] section. Read more..." />
+		</Items>
+	</Group>
+</Resources>

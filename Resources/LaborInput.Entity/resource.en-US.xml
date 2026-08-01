@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Labor Input" />
+			<Item Name="Columns.Code.Caption" Value="Code" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.Inactive.Caption" Value="Inactive" />
+			<Item Name="Columns.Link.Caption" Value="Link" />
+			<Item Name="Columns.ManHour.Caption" Value="Man-hours" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.TeamMemberLevel.Caption" Value="Team Member Level" />
+		</Items>
+	</Group>
+</Resources>

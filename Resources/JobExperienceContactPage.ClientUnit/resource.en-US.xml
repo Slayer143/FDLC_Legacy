@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Job History&quot;" />
+			<Item Name="LocalizableStrings.AccountTypeCaption.Value" Value="Account Type" />
+			<Item Name="LocalizableStrings.ChangesHistoryTabCaption.Value" Value="History of changes" />
+			<Item Name="LocalizableStrings.EmploymentInfoTabLabelTabCaption.Value" Value="Employment info" />
+			<Item Name="LocalizableStrings.AccountStatusCaption.Value" Value="Account Status" />
+			<Item Name="LocalizableStrings.OldIdCaption.Value" Value="Old Id" />
+			<Item Name="LocalizableStrings.OpportunitiesDetail361b4e8dDetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.VirtualContractTypeCaption.Value" Value="Contract type" />
+			<Item Name="LocalizableStrings.VirtualCurrentEmploymentStatusCaption.Value" Value="Current employment status" />
+			<Item Name="LocalizableStrings.VirtualDepartmentCaption.Value" Value="Department" />
+			<Item Name="LocalizableStrings.VirtualDescriptionCaption.Value" Value="Description" />
+			<Item Name="LocalizableStrings.VirtualEmployerAddressCaption.Value" Value="Employer address" />
+			<Item Name="LocalizableStrings.VirtualEmployerNameCaption.Value" Value="Employer name" />
+			<Item Name="LocalizableStrings.VirtualFullJobTitleCaption.Value" Value="Full job title" />
+			<Item Name="LocalizableStrings.VirtualJobTitleCaption.Value" Value="Job title" />
+			<Item Name="LocalizableStrings.VirtualProfessionCaption.Value" Value="Profession" />
+			<Item Name="LocalizableStrings.VirtualReasonForJobChangeCaption.Value" Value="Reason for job change" />
+			<Item Name="LocalizableStrings.VirtualSpecializationCaption.Value" Value="Specialization" />
+			<Item Name="LocalizableStrings.JobExperienceEmploymentInfoTabLabelGroupGroupCaption.Value" Value="Job Experience" />
+			<Item Name="LocalizableStrings.OwnerContactCaption.Value" Value="Owner" />
+			<Item Name="LocalizableStrings.PrimaryContactCaption.Value" Value="Primary Contact" />
+		</Items>
+	</Group>
+</Resources>

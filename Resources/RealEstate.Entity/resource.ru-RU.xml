@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.ContractType.Caption" Value="Contract type" />
+			<Item Name="Columns.CurrentEmploymentStatus.Caption" Value="Current employment status" />
+			<Item Name="Columns.Department.Caption" Value="Department" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.EmployerAddress.Caption" Value="Employer address" />
+			<Item Name="Columns.EmployerName.Caption" Value="Employer name" />
+			<Item Name="Columns.FullJobTitle.Caption" Value="Full job title" />
+			<Item Name="Columns.JobTitle.Caption" Value="Job title" />
+			<Item Name="Columns.Profession.Caption" Value="Profession" />
+			<Item Name="Columns.ReasonForJobChange.Caption" Value="Reason for job change" />
+			<Item Name="Columns.Specialization.Caption" Value="Specialization" />
+		</Items>
+	</Group>
+</Resources>

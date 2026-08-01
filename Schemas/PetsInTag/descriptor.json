@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "09ea865b-a948-4dfc-9bb6-9058b4622b5b",
+    "Name": "PetsInTag",
+    "ModifiedOnUtc": "\/Date(1663883848000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Pets section record tag",
+    "DependsOn": []
+  }
+}

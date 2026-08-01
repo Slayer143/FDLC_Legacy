@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "a4958a50-28b2-4c3b-85f8-f7347bf26b1a",
+    "Name": "RetentionPaymentSection",
+    "ModifiedOnUtc": "\/Date(1660742730000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Retention payments\""
+  }
+}

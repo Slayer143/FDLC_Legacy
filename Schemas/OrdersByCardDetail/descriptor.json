@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "0dfd0aba-1b81-4ca6-ae52-c840988e62c0",
+    "Name": "OrdersByCardDetail",
+    "ModifiedOnUtc": "\/Date(1671884867000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Orders by Card\""
+  }
+}

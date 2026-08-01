@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4c1d645f-2690-4556-8174-99c8fa60460f",
+    "Name": "ClaimInFolder",
+    "ModifiedOnUtc": "\/Date(1656410243000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Claims in Folder",
+    "DependsOn": []
+  }
+}

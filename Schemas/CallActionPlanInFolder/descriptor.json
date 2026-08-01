@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "34d8001b-ddaf-45c0-b9c7-16cc2fc6e78f",
+    "Name": "CallActionPlanInFolder",
+    "ModifiedOnUtc": "\/Date(1683727421000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Call Action Plan in Folder",
+    "DependsOn": []
+  }
+}

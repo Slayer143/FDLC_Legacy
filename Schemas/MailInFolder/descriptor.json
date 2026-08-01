@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "13607147-4fcc-4cea-a56e-bd010dddbebb",
+    "Name": "MailInFolder",
+    "ModifiedOnUtc": "\/Date(1661764516000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Email in Folder",
+    "DependsOn": []
+  }
+}

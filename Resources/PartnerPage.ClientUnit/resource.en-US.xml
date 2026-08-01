@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Partners&quot;" />
+			<Item Name="LocalizableStrings.ClientsOfOurPartnersDetailCaptionOnPage.Value" Value="Clients Of Our Partners" />
+			<Item Name="LocalizableStrings.OpportunitiesDetailDetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.PartnerClientsDetailDetailCaptionOnPage.Value" Value="Partner Clients" />
+			<Item Name="LocalizableStrings.PartnerContactsDetailDetailCaptionOnPage.Value" Value="Partner Contacts" />
+			<Item Name="LocalizableStrings.TabMainInformationTabLabelTabCaption.Value" Value="Main Information" />
+		</Items>
+	</Group>
+</Resources>

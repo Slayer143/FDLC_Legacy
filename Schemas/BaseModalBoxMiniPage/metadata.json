@@ -1,0 +1,108 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+      "A2": "BaseModalBoxMiniPage",
+      "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "2fb58fbd-0567-0199-6ba3-90a028a48ccf",
+          "A2": "CancelButtonCaption",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+        },
+        {
+          "UId": "a8378533-74c2-4aeb-8f9f-7ac63deac22a",
+          "A2": "SaveButtonCaption",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+        },
+        {
+          "UId": "988a37b0-f360-17ab-0ff0-6c2181bd67d2",
+          "A2": "HeaderCaption",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+        },
+        {
+          "UId": "7a30138a-be7f-e85e-90e5-f20dee3473a1",
+          "A2": "DueTommorowTip",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+        },
+        {
+          "UId": "45093da0-f049-7414-b854-7956bef8baf8",
+          "A2": "DueTodayTip",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+        },
+        {
+          "UId": "d44bb708-a044-04c8-a2c2-f691b097ee2f",
+          "A2": "CurrentOwnerTip",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 2,
+      "HD6": "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.EDIT_VIEW_MODEL_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [
+        {
+          "UId": "1f02b814-9f30-7501-857a-4ef20e287f54",
+          "A2": "CloseButtonImage",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8"
+        },
+        {
+          "UId": "7ef2a080-d7ea-ba7d-5ea5-74c934a9f736",
+          "A2": "OpenCurrentEntityPageImage",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8"
+        },
+        {
+          "UId": "f037b6fb-c540-76be-8f60-0cdf8221426c",
+          "A2": "InstagramImage",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8"
+        },
+        {
+          "UId": "7191498e-3c78-4f0e-f157-2ce11b4fae61",
+          "A2": "FacebookImage",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8"
+        },
+        {
+          "UId": "2b8f4337-1bdc-8ddb-5146-5633f39f6699",
+          "A2": "DueTodayImage",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8"
+        },
+        {
+          "UId": "1809fd40-fdde-c35c-5e28-b2e8a3ae428c",
+          "A2": "DueTommorowImage",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8"
+        },
+        {
+          "UId": "7d7b8c16-c95b-4159-c683-f6df34166b88",
+          "A2": "CurrentOwnerImage",
+          "A3": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+          "A4": "06495adb-a4f4-46ea-a712-8c2b481b05e8"
+        }
+      ],
+      "HD11": []
+    }
+  }
+}

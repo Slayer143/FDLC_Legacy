@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Email" />
+			<Item Name="Columns.EmailLink.Caption" Value="Email Link" />
+			<Item Name="Columns.EmailTitle.Caption" Value="Email Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Proposta" />
+			<Item Name="Columns.Account.Caption" Value="Azienda" />
+			<Item Name="Columns.ActualDate.Caption" Value="Data effettiva" />
+			<Item Name="Columns.Client.Caption" Value="Cliente" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.Currency.Caption" Value="Moneta" />
+			<Item Name="Columns.CurrencyPayment.Caption" Value="Pagamento in valuta" />
+			<Item Name="Columns.CurrencyTotal.Caption" Value="Totale valuta" />
+			<Item Name="Columns.Date.Caption" Value="Data" />
+			<Item Name="Columns.DeliveryAddress.Caption" Value="Indirizzo di consegna" />
+			<Item Name="Columns.DeliveryStatus.Caption" Value="Stato della consegna" />
+			<Item Name="Columns.DeliveryType.Caption" Value="Tipo di consegna" />
+			<Item Name="Columns.ExchangeRate.Caption" Value="Tasso di cambio" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.Nubmer.Caption" Value="Num" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunità" />
+			<Item Name="Columns.Owner.Caption" Value="Proprietario" />
+			<Item Name="Columns.PaymentAmount.Caption" Value="Importo del pagamento" />
+			<Item Name="Columns.PaymentStatus.Caption" Value="Stato del pagamento" />
+			<Item Name="Columns.PaymentType.Caption" Value="Modalità di pagamento" />
+			<Item Name="Columns.PlannedDate.Caption" Value="Data prevista" />
+			<Item Name="Columns.Status.Caption" Value="Stato" />
+			<Item Name="Columns.Total.Caption" Value="Totale" />
+		</Items>
+	</Group>
+</Resources>

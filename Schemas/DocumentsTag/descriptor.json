@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "838da232-e18e-48fa-8768-7ea0e46e961f",
+    "Name": "DocumentsTag",
+    "ModifiedOnUtc": "\/Date(1662388271000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Documents section tag",
+    "DependsOn": []
+  }
+}

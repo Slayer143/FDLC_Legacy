@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "cd5521bb-3402-47a6-87f9-7712f4d470f5",
+    "Name": "SurveysPage",
+    "ModifiedOnUtc": "\/Date(1680619322000)\/",
+    "Parent": {
+      "UId": "22bdadf5-3ab0-4215-a59d-826b5a0913f6",
+      "Name": "SurveysPage"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Surveys\""
+  }
+}

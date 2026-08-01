@@ -1,0 +1,186 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ProcessSchemaManager",
+      "UId": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+      "A2": "CreateImageGalleryPreview",
+      "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+      "B1": [],
+      "B2": [],
+      "B3": [
+        {
+          "UId": "08aa74dd-a079-4af4-836e-6cd10ad7a559",
+          "A2": "System.IO",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+          "GF1": "null"
+        },
+        {
+          "UId": "f7653962-99be-4131-a6c4-16cc50d4c159",
+          "A2": "Terrasoft.Messaging.Common",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+          "GF1": "null"
+        }
+      ],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "FJ1": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "722d2e6f-3d02-4970-8032-f003b5def3dc",
+          "A2": "GetSysImageCountSQL",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "L1": "c0f04627-4620-4bc0-84e5-9419dc8516b1",
+          "L8": {
+            "GS1": 1,
+            "GS5": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0"
+          }
+        }
+      ],
+      "IJ1": true,
+      "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+      "IJ10": true,
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+        "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "BK1": "FFFFFFFF",
+      "BK2": "FFBBBBBB",
+      "BK3": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaLaneSet",
+          "UId": "55928e51-40fc-4def-b41b-6f3eb044cc1a",
+          "A2": "LaneSet1",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+          "BL8": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "BM4": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+              "UId": "bae0884c-fd3b-42ed-b3af-4978d5899e3e",
+              "A2": "Lane1",
+              "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+              "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+              "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+              "IL2": "55928e51-40fc-4def-b41b-6f3eb044cc1a",
+              "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+              "BL8": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+              "CD1": [],
+              "CD2": [],
+              "CD4": "55928e51-40fc-4def-b41b-6f3eb044cc1a",
+              "CD7": []
+            }
+          ]
+        }
+      ],
+      "BK5": [],
+      "BK4": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaStartEvent",
+          "UId": "8948ef80-58ed-4b8a-96f2-58421128f008",
+          "A2": "StartEvent1",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "IL2": "bae0884c-fd3b-42ed-b3af-4978d5899e3e",
+          "BL3": "50;184",
+          "BL7": "53818048-7868-48f6-ada0-0ebaa65af628",
+          "BL8": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaTerminateEvent",
+          "UId": "1328b5b9-9450-4e4f-b0f2-7407bbeedd6a",
+          "A2": "TerminateEvent1",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "IL2": "bae0884c-fd3b-42ed-b3af-4978d5899e3e",
+          "BL3": "600;184",
+          "BL7": "1bd93619-0574-454e-bb4e-cf53b9eb9470",
+          "BL8": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+          "UId": "9d6fec7f-ed68-4ac1-9326-f2c55a52239d",
+          "A2": "ScriptTask1",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "IL2": "bae0884c-fd3b-42ed-b3af-4978d5899e3e",
+          "BL3": "285;172",
+          "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+          "BL8": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "BN2": "69;55",
+          "BO3": true,
+          "BP2": [],
+          "CL2": "FFFFFFFF",
+          "CH1": "UserConnection userConnection = context.UserConnection;\r\n\r\nSystem.Int32 expectedCount = 0;\r\nFixListingMainImageFromGallerty(userConnection);\r\nint _size = 200;//Максимальный размер по горизонтали/вертикали\r\nobject maxSizeImage;\r\nif (Terrasoft.Core.Configuration.SysSettings.TryGetValue(userConnection, \"MaxSizeImage\", out maxSizeImage)) {\r\n\tif (!(maxSizeImage is bool && !((bool)maxSizeImage))) {\r\n\t\t_size = (int)maxSizeImage;//Размер длинной стороны по умолчанию\r\n\t}\r\n}\r\n\r\nstring entityName = \"ContactCarFile\";\r\nstring previewFieldName = \"PreviewPicture\";\r\n\r\nexpectedCount = CreateTempTable(userConnection, entityName, previewFieldName);\r\nUpdatePicturesSize(userConnection, entityName, _size, expectedCount, previewFieldName);\r\n\r\n// entityName = \"ListingGalleryImage\";\r\n// expectedCount = CreateTempTable(userConnection, entityName, previewFieldName);\r\n// UpdatePicturesSize(userConnection, entityName, _size, expectedCount, previewFieldName);\r\n\r\nint count = 0;\r\nint i = 1;\r\nstring sqlText = Get<string>(\"GetSysImageCountSQL\");\r\n\r\nvar resultQuery = new CustomQuery(userConnection, sqlText);\r\nSystem.Data.DataTable dataTable = new System.Data.DataTable();\r\nusing (DBExecutor dbExecutor = userConnection.EnsureDBConnection())\r\n{\r\n\tusing (var dataReader = resultQuery.ExecuteReader(dbExecutor))\r\n\t{\r\n\t\tdataTable.Load(dataReader);\r\n\t}\r\n}\r\nif (dataTable.Rows.Count > 0){\r\n\tcount = (int)dataTable.Rows[0][\"Count\"];\r\n}\r\nstring messageText = \"Ресайз изображений [SysImage]\";\r\nSendMessage(userConnection, messageText);\r\nif (count > 0){\r\n\twhile (CreateImagesPreview(userConnection, _size) != 0 && i <= count){\r\n\t\tmessageText = string.Format(\"Завершено {0}% запись {1} из {2}\", ((i * 100) / count), i, count);\r\n\t\tSendMessage(userConnection, messageText);\t\r\n\t\ti++;\r\n\t}\r\n}\r\nSendMessage(userConnection, \"Все записи обновлены\");\r\nreturn true;\r\n",
+          "CH2": true
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "2ddffa6c-f93c-4125-bdde-dfbac46bcda6",
+          "A2": "SequenceFlow1",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "CI1": "8948ef80-58ed-4b8a-96f2-58421128f008",
+          "CI2": "9d6fec7f-ed68-4ac1-9326-f2c55a52239d",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "81;200",
+          "CI12": "285;200"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "d9cbffcb-24a1-49f9-8d97-e87ce48cb191",
+          "A2": "SequenceFlow3",
+          "A3": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A4": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "3ad8b44b-708e-4f8b-92ed-b1b8ae93dce0",
+          "CI1": "9d6fec7f-ed68-4ac1-9326-f2c55a52239d",
+          "CI2": "1328b5b9-9450-4e4f-b0f2-7407bbeedd6a",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "354;200",
+          "CI12": "600;200"
+        }
+      ],
+      "BK9": [],
+      "BK18": "Business Process",
+      "BK29": true,
+      "BK30": true,
+      "BK32": "//Методы\r\nprivate void SendMessage(UserConnection userConnection, string message, string bodyTypeName = \"Info\") {\r\n\t//Посылает сообщение\r\n\tstring sender = \"SyncMsgLogger\";//Уже существующий слушатель сообщений\r\n\tGuid currentUserId = userConnection.CurrentUser.Id;\r\n\tIMsgChannel channel = MsgChannelManager.Instance.FindItemByUId(currentUserId);\r\n\tif (channel != null) {\r\n\t\tSimpleMessage simpleMessage = new SimpleMessage {\r\n\t\t\tId = currentUserId,\r\n\t\t\tBody = message\r\n\t\t};\r\n\t\tsimpleMessage.Header.Sender = sender;\r\n\t\tsimpleMessage.Header.BodyTypeName = bodyTypeName;\r\n\t\tchannel.PostMessage(simpleMessage);\t\r\n\t}\r\n}\r\n\r\nprivate void DropTempTable(UserConnection userConnection)\r\n{\r\n\tStringBuilder sql =  new StringBuilder(\"\");\r\n\tsql.AppendLine(\"IF OBJECT_ID('TempUpdateGallerySize') IS NOT NULL\");\t\r\n\tsql.AppendLine(\"BEGIN\");\r\n\tsql.AppendLine(\"\tDROP TABLE [TempUpdateGallerySize]\");\r\n\tsql.AppendLine(\"END\");\t\r\n\tnew CustomQuery(userConnection, sql.ToString()).Execute();\r\n}\r\n\r\nprivate System.Int32 CreateTempTable(UserConnection userConnection, string entityName, string previewFieldName)\r\n{\r\n\tSystem.Int32 result = 0;\r\n\t\r\n\tDropTempTable(userConnection);//Удаление временной таблицы\r\n\t\r\n\tStringBuilder sql =  new StringBuilder(\"\");\r\n\tsql.AppendLine(\"create table [TempUpdateGallerySize]\");\r\n\tsql.AppendLine(\"(\");\r\n\tsql.AppendLine(\"\t[Id] uniqueidentifier\");\r\n\tsql.AppendLine(\"\t, [Position] int\");\r\n\tsql.AppendLine(\")\");\r\n\r\n\tsql.AppendLine(\"CREATE NONCLUSTERED INDEX [I_TempUpdateGallerySize]\");\r\n\tsql.AppendLine(\"ON TempUpdateGallerySize([Position], [Id]);\");\r\n\r\n\tsql.AppendLine(\"insert into\");\r\n\tsql.AppendLine(\"\t[TempUpdateGallerySize]\");\r\n\tsql.AppendLine(\"(\");\r\n\tsql.AppendLine(\"\t[Id]\");\r\n\tsql.AppendLine(\"\t,[Position]\");\r\n\tsql.AppendLine(\")\");\r\n\tsql.AppendLine(\"select \");\r\n\tsql.AppendLine(\"\t\t[Id] as [Id]\");\r\n\tsql.AppendLine(\"\t\t, ROW_NUMBER() over(order by [Id] asc) as [Position]\");\r\n\tsql.AppendLine(\" from \");\r\n\tsql.AppendLine(\"\t\t[\" + entityName + \"] with (nolock)\");\r\n\tsql.AppendLine(\" where \");\r\n\tsql.AppendLine(\"( \");\r\n\tsql.AppendLine(\"\t\t\t[\" + previewFieldName + \"] is null\");\r\n\tsql.AppendLine(\"\t or \");\r\n\tsql.AppendLine(\"\t\t\tdatalength([\" + previewFieldName + \"]) = datalength([Data]) \");\r\n\tsql.AppendLine(\")\");\r\n\tsql.AppendLine(\"and \");\r\n\tsql.AppendLine(\"\t[Notes] = ''\");\r\n\tsql.AppendLine(\"and \");\r\n\tsql.AppendLine(\"\t[Data] != 0x\");\t\t\t\r\n\tnew CustomQuery(userConnection, sql.ToString()).Execute();\r\n\t\t\r\n\tsql.Clear();\r\n\tsql.AppendLine(\"SELECT count(*) as [RowsCount] FROM [TempUpdateGallerySize]\");\t\r\n\t\r\n\tvar resultQuery = new CustomQuery(userConnection, sql.ToString());\r\n\tSystem.Data.DataTable dataTable = new System.Data.DataTable();\r\n\ttry\r\n\t{\r\n\t\tusing (DBExecutor dbExecutor = userConnection.EnsureDBConnection())\r\n\t\t{\r\n\t\t\tusing (var dataReader = resultQuery.ExecuteReader(dbExecutor))\r\n\t\t\t{\r\n\t\t\t\tdataTable.Load(dataReader);\r\n\t\t\t}\r\n\t\t}\r\n\t\tif (dataTable.Rows.Count == 0)\r\n\t\t{\r\n\t\t\tSendMessage(userConnection, \"Все записи обновлены\");\r\n\t\t}\r\n\t\telse \r\n\t\t{\r\n\t\t\tresult = (int)dataTable.Rows[0][\"RowsCount\"];\r\n\t\t}\r\n\t}\r\n\tcatch (Exception exception)\t{\r\n\t\tSystem.Diagnostics.Debugger.Break();//<----------------------------------------------------Останов в отладчике\r\n\t}\t\r\n\treturn result;\r\n}\r\n\r\n/**\r\n* Обновление размера картинок\r\n*/\r\nprivate void UpdatePicturesSize(UserConnection userConnection, string entityName, int _size, int recordsCount, string previewFieldName)\r\n{\r\n\tstring messageText = \"Ресайз изображений [\" + entityName + \"]\";\r\n\tSendMessage(userConnection, messageText);\r\n\t\r\n\tStringBuilder sql =  new StringBuilder(\"\");\t\r\n\tfor (int i = 1; i <= recordsCount; i++)\r\n\t{\r\n\t\tsql.Clear();\r\n\t\tsql.AppendLine(\"SELECT top 1\");\r\n\t\tsql.AppendLine(\"\t[Id] as [Id]\");\r\n\t\tsql.AppendLine(\"\t,[Data] as [Data]\");\r\n\t\tsql.AppendLine(\"FROM\");\r\n\t\tsql.AppendLine(\"\t[\" + entityName + \"] as [Entity] with (nolock)\");\t\t\r\n\t\tsql.AppendLine(\"WHERE\");\r\n\t\tsql.AppendLine(\"\t[Entity].[Id] = (\");\r\n\t\tsql.AppendLine(\"\t\tSelect top 1 [Id]\");\r\n\t\tsql.AppendLine(\"\t\tfrom [TempUpdateGallerySize] with (nolock)\");\r\n\t\tsql.AppendLine(\"\t\twhere [Position] = \" + i.ToString());\r\n\t\tsql.AppendLine(\"\t)\");\r\n\t\tvar resultQuery = new CustomQuery(userConnection, sql.ToString());\r\n\t\tSystem.Data.DataTable dataTable = new System.Data.DataTable();\r\n\t\tusing (DBExecutor dbExecutor = userConnection.EnsureDBConnection())\r\n\t\t{\r\n\t\t\tusing (var dataReader = resultQuery.ExecuteReader(dbExecutor))\r\n\t\t\t{\r\n\t\t\t\tdataTable.Load(dataReader);\r\n\t\t\t}\r\n\t\t}\r\n\t\tint maxWidth = (int)_size;\r\n\t\tint maxHeight = (int)_size;\r\n\t\tbyte[] array;\r\n\t\tbyte[] result;\r\n\t\tforeach(System.Data.DataRow dataRow in dataTable.Rows)\r\n\t\t{\r\n\t\t\tarray = (byte[])dataRow[\"Data\"];\r\n\t\t\tif (array.Length == 0)\r\n\t\t\t{\r\n\t\t\t\tcontinue;\r\n\t\t\t}\r\n\t\t\ttry\r\n\t\t\t{\r\n\t\t\t\tusing (System.IO.MemoryStream memoryStream = new MemoryStream(array))\r\n\t\t\t\t{\r\n\t\t\t\t\tImage image = Image.FromStream(memoryStream);\r\n\t\t\t\t\tdouble val = (double)maxWidth / (double)image.Width;\r\n\t\t\t\t\tdouble val2 = (double)maxHeight / (double)image.Height;\r\n\t\t\t\t\tdouble num = Math.Min(val, val2);\r\n\t\t\t\t\tint width = (int)((double)image.Width * num);\r\n\t\t\t\t\tint height = (int)((double)image.Height * num);\r\n\t\t\t\t\tif (width < (double)image.Width && height < (double)image.Height)\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t//Установить новые размеры\r\n\t\t\t\t\t\tBitmap bitmap = new Bitmap(width, height);\r\n\t\t\t\t\t\tusing (Graphics graphics = Graphics.FromImage(bitmap))\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tgraphics.DrawImage(image, 0, 0, width, height);\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tusing (System.IO.MemoryStream memoryStream2 = new MemoryStream())\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tbitmap.Save(memoryStream2, System.Drawing.Imaging.ImageFormat.Jpeg);\r\n\t\t\t\t\t\t\tresult = memoryStream2.GetBuffer();\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t} else {\r\n\t\t\t\t\t\t//Не делать изменения размеров\r\n\t\t\t\t\t\tresult = array;\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t\tvar update = new Update(userConnection, entityName)\r\n\t\t\t\t\t.Set(previewFieldName, Column.Parameter(result))\t\t\t\t\t\r\n\t\t\t\t\t.Where(\"Id\").IsEqual(Column.Parameter(dataRow[\"Id\"]));\r\n\t\t\t\tupdate.Execute();\r\n\t\t\t\t// Публикация сообщения об успехе\t\t\t\t\r\n\t\t\t\tint currentPercent = ((recordsCount - i) * 100) / recordsCount;\r\n\t\t\t\tmessageText = \"Выполнено \" + currentPercent + \"%, осталось \" + (recordsCount - i) + \" записей, обновлена [\" + entityName + \"].[Id] = '\" + dataRow[\"Id\"] + \"'\";\t\r\n\t\t\t\tSendMessage(userConnection, messageText);\t\r\n\t\t\t}\r\n\t\t\tcatch (Exception exception)\r\n\t\t\t{\r\n\t\t\t\tSendMessage(userConnection, \"Ошибка при попытке обновить запись------------------------------\", \"Error\");\r\n\t\t\t\tSendMessage(userConnection, exception.ToString(), \"Error\");\r\n\t\t\t\tSendMessage(userConnection, \"SELECT * FROM [SysImage] WHERE [Id] = '\" + dataRow[\"Id\"] + \"'\", \"Error\");\t\t\t\r\n\t\t\t\tSendMessage(userConnection, \"----------------------------------------------------------------\", \"Error\");\r\n\t\t\t\tvar update = new Update(userConnection, \"SysImage\")\t\t\t\t\r\n\t\t\t\t\t.Set(\"PreviewData\", Column.Parameter(array))\r\n\t\t\t\t\t.Where(\"Id\").IsEqual(Column.Parameter(dataRow[\"Id\"]));\r\n\t\t\t\tupdate.Execute();\r\n\t\t\t}\r\n\t\t}\r\n\t}\r\n}\r\n\r\n\r\nprivate int CreateImagesPreview(UserConnection userConnection, int _size){\r\n//Создаёт превью изображения\r\n\tstring messageText = \"\";\r\n\t//Выборка объектов для ресайза\r\n\tString sql = \"select top 1\" + Environment.NewLine\r\n\t\t+ \"\t\t\t[SysImage].[Id] as [Id]\" + Environment.NewLine\r\n\t\t+ \"\t\t\t, [SysImage].[Data] as [Data]\" + Environment.NewLine\r\n\t\t+ \"\t\tfrom \" + Environment.NewLine\r\n\t\t+ \"\t\t\t[SysImage] with (nolock)\" + Environment.NewLine\r\n\t\t+ \"\t\twhere \" + Environment.NewLine\r\n\t\t+ \"\t\t\t[SysImage].[Id] in (\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\tselect \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t[PhotoId]\t\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\tfrom\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t[Property]\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\twhere \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\tNOT [Property].[PhotoId] is null\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\tunion \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\tselect \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t[PhotoId]\t\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\tfrom\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t[Listing]\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\twhere \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\tNOT [Listing].[PhotoId] is null\" + Environment.NewLine\r\n\t\t+ \"\t\t\t)\" + Environment.NewLine\r\n\t\t+ \"\t\tAND \" + Environment.NewLine\r\n\t\t+ \"\t\t\t[SysImage].[PreviewData] is null\" + Environment.NewLine\r\n\t\t+ \"\t\tAND \" + Environment.NewLine\r\n\t\t+ \"\t\t\t[SysImage].[Data] != 0x\";\r\n\tvar resultQuery = new CustomQuery(userConnection, sql);\r\n\tSystem.Data.DataTable dataTable = new System.Data.DataTable();\r\n\tusing (DBExecutor dbExecutor = userConnection.EnsureDBConnection())\r\n\t{\r\n\t\tusing (var dataReader = resultQuery.ExecuteReader(dbExecutor))\r\n\t\t{\r\n\t\t\tdataTable.Load(dataReader);\r\n\t\t}\r\n\t}\r\n\tint maxWidth = (int)_size;\r\n\tint maxHeight = (int)_size;\r\n\tbyte[] array;\r\n\tbyte[] result;\r\n\tforeach(System.Data.DataRow dataRow in dataTable.Rows)\r\n\t{\r\n\t\tarray = (byte[])dataRow[\"Data\"];\r\n\t\tif (array.Length == 0){\r\n\t\t\tcontinue;\r\n\t\t}\r\n\t\ttry\r\n\t\t{\r\n\t\t\tusing (System.IO.MemoryStream memoryStream = new MemoryStream(array))\r\n\t\t\t{\r\n\t\t\t\tImage image = Image.FromStream(memoryStream);\r\n\t\t\t\tdouble val = (double)maxWidth / (double)image.Width;\r\n\t\t\t\tdouble val2 = (double)maxHeight / (double)image.Height;\r\n\t\t\t\tdouble num = Math.Min(val, val2);\r\n\t\t\t\tint width = (int)((double)image.Width * num);\r\n\t\t\t\tint height = (int)((double)image.Height * num);\r\n\t\t\t\tif (width < (double)image.Width && height < (double)image.Height)\r\n\t\t\t\t{\r\n\t\t\t\t\t//Установить новые размеры\r\n\t\t\t\t\tBitmap bitmap = new Bitmap(width, height);\r\n\t\t\t\t\tusing (Graphics graphics = Graphics.FromImage(bitmap))\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tgraphics.DrawImage(image, 0, 0, width, height);\r\n\t\t\t\t\t}\r\n\t\t\t\t\tusing (System.IO.MemoryStream memoryStream2 = new MemoryStream())\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tbitmap.Save(memoryStream2, System.Drawing.Imaging.ImageFormat.Jpeg);\r\n\t\t\t\t\t\tresult = memoryStream2.GetBuffer();\r\n\t\t\t\t\t}\r\n\t\t\t\t} else {\r\n\t\t\t\t\t//Не делать изменения размеров\r\n\t\t\t\t\tresult = array;\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t\tvar update = new Update(userConnection, \"SysImage\")\r\n\t\t\t\t.Set(\"PreviewData\", Column.Parameter(result))\r\n\t\t\t\t.Set(\"Data\", Column.Parameter(result))\r\n\t\t\t\t.Where(\"Id\").IsEqual(Column.Parameter(dataRow[\"Id\"]));\r\n\t\t\tupdate.Execute();\r\n\t\t\t// Публикация сообщения по WebSocket.\r\n\t\t\tmessageText = \"Обновлена иллюстрация [SysImage].[Id] = '\" + dataRow[\"Id\"] + \"'\";\t\r\n\t\t\tSendMessage(userConnection, messageText);\r\n\t\t}\r\n\t\tcatch (Exception exception)\t\t{\r\n\t\t\t\r\n\t\t\tSendMessage(userConnection, \"Ошибка при попытке обновить запись------------------------------\", \"Error\");\r\n\t\t\tSendMessage(userConnection, exception.ToString(), \"Error\");\r\n\t\t\tSendMessage(userConnection, \"SELECT * FROM [SysImage] WHERE [Id] = '\" + dataRow[\"Id\"] + \"'\", \"Error\");\t\t\t\r\n\t\t\tSendMessage(userConnection, \"----------------------------------------------------------------\", \"Error\");\r\n\t\t\tvar update = new Update(userConnection, \"SysImage\")\t\t\t\t\r\n\t\t\t\t.Set(\"PreviewData\", Column.Parameter(array))\r\n\t\t\t\t.Where(\"Id\").IsEqual(Column.Parameter(dataRow[\"Id\"]));\r\n\t\t\tupdate.Execute();\r\n\t\t}\t\t\r\n\t}\r\n\treturn dataTable.Rows.Count;\r\n}\r\n\r\n\r\nprivate int CreateGalleryPreview(UserConnection userConnection, string entityName, int _size){\r\n//Создаёт превью изображения галереи\r\n\tstring messageText = \"\";\r\n\t//Выборка объектов для ресайза\r\n\tString sql = \"select top 1 \" + Environment.NewLine\r\n\t\t+ \"\t\t[Id] as [Id]\"  + Environment.NewLine\r\n\t\t+ \"\t\t, [Data] as [Data]\" + Environment.NewLine\r\n\t\t+ \"\t\t, (select count(*)\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\tfrom [\" + entityName + \"] with (nolock)\" + Environment.NewLine\r\n\t\t+ \" \t\t\twhere \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t( \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t\t[PreviewPicture] is null\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t or \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t\tdatalength([PreviewPicture]) = datalength([Data])\"\r\n\t\t+ \"\t\t\t\t\t) \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\tand \" + Environment.NewLine\r\n\t\t+ \"\t\t\t\t\t[Notes] = ''\" + Environment.NewLine\r\n\t\t+ \"\t\t\t) as [LeftCount]\" + Environment.NewLine\r\n\t\t+ \"\t\t, (select count(*)\" + Environment.NewLine\r\n\t\t+ \"\t\t\t\tfrom [\" + entityName + \"] with (nolock)\" + Environment.NewLine\r\n\t\t+ \"\t\t\t) as [AllCount]\" + Environment.NewLine\r\n\t\t+ \" from \" + Environment.NewLine\r\n\t\t+ \"\t\t[\" + entityName + \"] with (nolock)\" + Environment.NewLine\r\n\t\t+ \" where \" + Environment.NewLine\r\n\t\t+ \" ( \" + Environment.NewLine\r\n\t\t+ \"\t\t[PreviewPicture] is null\" + Environment.NewLine\r\n\t\t+ \" or \" + Environment.NewLine\r\n\t\t+ \"\t\tdatalength([PreviewPicture]) = datalength([Data])\"\r\n\t\t+ \" ) \" + Environment.NewLine\r\n\t\t+ \" and \" + Environment.NewLine\r\n\t\t+ \"\t\t[Notes] = ''\" + Environment.NewLine\r\n\t\t+ \" and \" + Environment.NewLine\r\n\t\t+ \"\t\t[Data] != 0x\";\r\n\tvar resultQuery = new CustomQuery(userConnection, sql);\r\n\tSystem.Data.DataTable dataTable = new System.Data.DataTable();\r\n\tusing (DBExecutor dbExecutor = userConnection.EnsureDBConnection())\r\n\t{\r\n\t\tusing (var dataReader = resultQuery.ExecuteReader(dbExecutor))\r\n\t\t{\r\n\t\t\tdataTable.Load(dataReader);\r\n\t\t}\r\n\t}\r\n\tint maxWidth = (int)_size;\r\n\tint maxHeight = (int)_size;\r\n\tbyte[] array;\r\n\tbyte[] result;\r\n\tforeach(System.Data.DataRow dataRow in dataTable.Rows)\r\n\t{\r\n\t\tarray = (byte[])dataRow[\"Data\"];\r\n\t\tif (array.Length == 0){\r\n\t\t\tvar update = new Update(userConnection, entityName)\t\t\t\t\r\n\t\t\t\t.Set(\"Notes\", Column.Parameter(\"Empty picture\"))\t\t\t\r\n\t\t\t\t.Where(\"Id\").IsEqual(Column.Parameter(dataRow[\"Id\"]));\r\n\t\t\tupdate.Execute();\r\n\t\t\tcontinue;\r\n\t\t}\r\n\t\ttry\r\n\t\t{\r\n\t\t\tusing (System.IO.MemoryStream memoryStream = new MemoryStream(array))\r\n\t\t\t{\r\n\t\t\t\tImage image = Image.FromStream(memoryStream);\r\n\t\t\t\tdouble val = (double)maxWidth / (double)image.Width;\r\n\t\t\t\tdouble val2 = (double)maxHeight / (double)image.Height;\r\n\t\t\t\tdouble num = Math.Min(val, val2);\r\n\t\t\t\tint width = (int)((double)image.Width * num);\r\n\t\t\t\tint height = (int)((double)image.Height * num);\r\n\t\t\t\tif (width < (double)image.Width && height < (double)image.Height)\r\n\t\t\t\t{\r\n\t\t\t\t\t//Установить новые размеры\r\n\t\t\t\t\tBitmap bitmap = new Bitmap(width, height);\r\n\t\t\t\t\tusing (Graphics graphics = Graphics.FromImage(bitmap))\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tgraphics.DrawImage(image, 0, 0, width, height);\r\n\t\t\t\t\t}\r\n\t\t\t\t\tusing (System.IO.MemoryStream memoryStream2 = new MemoryStream())\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tbitmap.Save(memoryStream2, System.Drawing.Imaging.ImageFormat.Jpeg);\r\n\t\t\t\t\t\tresult = memoryStream2.GetBuffer();\r\n\t\t\t\t\t}\r\n\t\t\t\t} else {\r\n\t\t\t\t\t//Не делать изменения размеров\r\n\t\t\t\t\tresult = array;\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t\tvar update = new Update(userConnection, entityName)\r\n\t\t\t\t.Set(\"PreviewPicture\", Column.Parameter(result))\r\n\t\t\t\t.Set(\"FullSizePicture\", Column.Parameter(array))\r\n\t\t\t\t.Set(\"Notes\", Column.Parameter(\"Preview created\"))\t\t\t\r\n\t\t\t\t.Where(\"Id\").IsEqual(Column.Parameter(dataRow[\"Id\"]));\r\n\t\t\tupdate.Execute();\r\n\t\t\t// Публикация сообщения об успехе\r\n\t\t\tint leftCount = (int)dataRow[\"LeftCount\"];\r\n\t\t\tint allCount = (int)dataRow[\"AllCount\"];\r\n\t\t\tint currentPercent = ((allCount - leftCount + 1) * 100) / allCount;\r\n\t\t\tmessageText = \"Выполнено \" + currentPercent + \"%, осталось \" + (leftCount - 1) + \" записей, обновлена [\" + entityName + \"].[Id] = '\" + dataRow[\"Id\"] + \"'\";\t\r\n\t\t\tSendMessage(userConnection, messageText);\r\n\t\t}\r\n\t\tcatch (Exception exception)\r\n\t\t{\r\n\t\t\tSendMessage(userConnection, \"Ошибка при попытке обновить запись------------------------------\", \"Error\");\r\n\t\t\tSendMessage(userConnection, exception.ToString(), \"Error\");\r\n\t\t\tSendMessage(userConnection, \"SELECT * FROM [\" + entityName + \"] WHERE [Id] = '\" + dataRow[\"Id\"] + \"'\", \"Error\");\t\t\t\r\n\t\t\tSendMessage(userConnection, \"----------------------------------------------------------------\", \"Error\");\r\n\t\t\tvar update = new Update(userConnection, entityName)\t\t\t\t\r\n\t\t\t\t.Set(\"Notes\", Column.Parameter(exception.ToString()))\t\t\t\r\n\t\t\t\t.Where(\"Id\").IsEqual(Column.Parameter(dataRow[\"Id\"]));\r\n\t\t\tupdate.Execute();\r\n\t\t}\r\n\t}\r\n\tif (dataTable.Rows.Count == 0)\r\n\t{\r\n\t\tSendMessage(userConnection, \"Все записи обновлены\");\r\n\t}\r\n\treturn dataTable.Rows.Count;\r\n}\r\n\r\nprivate void FixListingMainImageFromGallerty(UserConnection userConnection){\r\n\tvar sb = new StringBuilder();\r\n\tsb.Append(\"MERGE INTO\\n\");\r\n\tsb.Append(\"[SysImage] AS [SysImage]\\n\");\r\n\tsb.Append(\"USING\\n\");\r\n\tsb.Append(\"\t(\\n\");\r\n\tsb.Append(\"\t\tSELECT \\n\");\r\n\tsb.Append(\"\t\t\t  [Listing].Id AS [Id]\\n\");\r\n\tsb.Append(\"\t\t\t, [Listing].[PhotoId] AS [PhotoId]\\n\");\r\n\tsb.Append(\"\t\t\t, [ListingGalleryImage].[Data] AS [Data]\\n\");\r\n\tsb.Append(\"\t\tFROM\\n\");\r\n\tsb.Append(\"\t\t\t[Listing] AS [Listing]\\n\");\r\n\tsb.Append(\"\t\tLEFT JOIN \\n\");\r\n\tsb.Append(\"\t\t\t[ListingGalleryImage] AS [ListingGalleryImage]\\n\");\r\n\tsb.Append(\"\t\tON\\n\");\r\n\tsb.Append(\"\t\t\t[ListingGalleryImage].[ListingId] =  [Listing].[Id]\\n\");\r\n\tsb.Append(\"\t\tAND\\n\");\r\n\tsb.Append(\"\t\t\t[ListingGalleryImage].[Position] = 0\\n\");\r\n\tsb.Append(\"\t\tLEFT JOIN \\n\");\r\n\tsb.Append(\"\t\t\t[SysImage] AS [SysImage]\\n\");\r\n\tsb.Append(\"\t\tON\\n\");\r\n\tsb.Append(\"\t\t\t[Listing].[PhotoId] =  [SysImage].[Id]\\n\");\r\n\tsb.Append(\"\t\tWHERE\\n\");\r\n\tsb.Append(\"\t\t\t[SysImage].[Data] IS NULL\\n\");\r\n\tsb.Append(\"\t\tAND \\n\");\r\n\tsb.Append(\"\t\t\t[ListingGalleryImage].[Data] IS NOT NULL\\n\");\r\n\tsb.Append(\"\t) AS [Source]\\n\");\r\n\tsb.Append(\"ON \\n\");\r\n\tsb.Append(\"\t[SysImage].[Id] = [Source].[PhotoId]\\n\");\r\n\tsb.Append(\"AND\\n\");\r\n\tsb.Append(\"\t[SysImage].[Data] IS NULL\\n\");\r\n\tsb.Append(\"WHEN MATCHED THEN\\n\");\r\n\tsb.Append(\"\tUPDATE \\n\");\r\n\tsb.Append(\"\t\tSET [Data] = [Source].[Data];\");\r\n\tvar sqlText = sb.ToString();\r\n\tvar customQuery = new CustomQuery(userConnection, sqlText);\r\n\tcustomQuery.Execute();\r\n}",
+      "BK34": "null",
+      "Labels": [],
+      "BK24": []
+    }
+  }
+}

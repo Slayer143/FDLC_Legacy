@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "80023701-dcf1-4c51-9882-29873e414abe",
+    "Name": "MeetingQuestServices",
+    "ModifiedOnUtc": "\/Date(1669373262000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Services",
+    "DependsOn": []
+  }
+}

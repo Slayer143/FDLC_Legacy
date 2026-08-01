@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Oggetto" />
+			<Item Name="Columns.DateHallmarking.Caption" Value="Data di punzonatura" />
+			<Item Name="Columns.DateOfHallmarkingdDelete.Caption" Value="Data di punzonatura (elimina)" />
+			<Item Name="Columns.DateOfInsertionOfTheMicrochip.Caption" Value="Data di inserimento del microchip" />
+			<Item Name="Columns.InformationAboutReproduction.Caption" Value="Informazioni sulla riproduzione" />
+			<Item Name="Columns.LocationOfTheMicrochip.Caption" Value="Posizione del microchip" />
+			<Item Name="Columns.MicrochipNumberDelete.Caption" Value="Numero microchip (elimina)" />
+			<Item Name="Columns.MicrochipNumberText.Caption" Value="Numero di microchip" />
+			<Item Name="Columns.StampNumber.Caption" Value="Numero di francobollo" />
+		</Items>
+	</Group>
+</Resources>

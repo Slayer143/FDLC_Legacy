@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3f697c83-0e66-4c50-8278-c9a6b759ff4e",
+    "Name": "AccountEmployeesInFolder",
+    "ModifiedOnUtc": "\/Date(1660822895000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Account employees in Folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Insured Cars in Folder" />
+			<Item Name="Columns.Folder.Caption" Value="Insured Cars folder" />
+			<Item Name="Columns.CarContract.Caption" Value="Insured Cars" />
+		</Items>
+	</Group>
+</Resources>

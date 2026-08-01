@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5b2ce39f-8cec-4145-82d5-ba8735760d09",
+    "Name": "CalculationCarContract",
+    "ModifiedOnUtc": "\/Date(1666960865000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Calculation Car Contract",
+    "DependsOn": []
+  }
+}

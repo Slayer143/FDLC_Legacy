@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "725d8648-a911-4e14-a9cc-1fec49aaf7a8",
+    "Name": "LeadsPage",
+    "ModifiedOnUtc": "\/Date(1682320643000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Leads\""
+  }
+}

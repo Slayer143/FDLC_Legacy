@@ -1,0 +1,67 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "04f34100-e082-449c-94fb-10f75031fae6"
+        },
+        {
+          "SchemaColumnUId": "78ed4015-b81f-49fc-9d50-847cf8df5e6c",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "9eedf8ab-d02e-4a4a-9f9d-19ede1c873bc",
+          "Value": "005063c9-8180-e011-afbc-00155d04320c",
+          "DisplayValue": "Accounts"
+        },
+        {
+          "SchemaColumnUId": "fb750eb9-35b6-463e-b3b8-1a69ec871e43",
+          "Value": "[{\"layout\":{\"column\":0,\"row\":0,\"colSpan\":24,\"rowSpan\":4},\"name\":\"Chart\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":4,\"colSpan\":12,\"rowSpan\":4},\"name\":\"DashboardGrid1\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":4,\"colSpan\":12,\"rowSpan\":2},\"name\":\"Indicator\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":6,\"colSpan\":12,\"rowSpan\":6},\"name\":\"Chart2\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":8,\"colSpan\":12,\"rowSpan\":4},\"name\":\"DashboardGrid\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":12,\"colSpan\":12,\"rowSpan\":6},\"name\":\"Chart74f7edae00d1\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":18,\"colSpan\":12,\"rowSpan\":6},\"name\":\"Chart3fd6de447948\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":12,\"colSpan\":12,\"rowSpan\":6},\"name\":\"Indicatore228772df386\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":18,\"colSpan\":12,\"rowSpan\":6},\"name\":\"Indicatorc1ea774310d6\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":24,\"colSpan\":12,\"rowSpan\":6},\"name\":\"Chartc11d19ae5a6b\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":30,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator75c6414181ff\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":24,\"colSpan\":12,\"rowSpan\":6},\"name\":\"Chart665124bde880\",\"itemType\":4},{\"layout\":{\"column\":6,\"row\":30,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator6ae5e44b82cf\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":30,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicatora670f79dd195\",\"itemType\":4},{\"layout\":{\"column\":18,\"row\":30,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicatordd8993ae62f8\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":33,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicatorb75614a2b68d\",\"itemType\":4},{\"layout\":{\"column\":6,\"row\":33,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator3780a7065a93\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":33,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicatoradd01896750f\",\"itemType\":4},{\"layout\":{\"column\":18,\"row\":33,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator9ad3eef7503d\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":36,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicatorf0f76a285f50\",\"itemType\":4},{\"layout\":{\"column\":6,\"row\":36,\"colSpan\":6,\"rowSpan\":3},\"name\":\"Indicator3fc24ff16efe\",\"itemType\":4}]"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "a098e105-859d-4e6a-aa5b-a9ab8bfda94a"
+        },
+        {
+          "SchemaColumnUId": "78ed4015-b81f-49fc-9d50-847cf8df5e6c",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "9eedf8ab-d02e-4a4a-9f9d-19ede1c873bc",
+          "Value": "065063c9-8180-e011-afbc-00155d04320c",
+          "DisplayValue": "Contacts"
+        },
+        {
+          "SchemaColumnUId": "fb750eb9-35b6-463e-b3b8-1a69ec871e43",
+          "Value": "[{\"layout\":{\"column\":0,\"row\":0,\"colSpan\":12,\"rowSpan\":5},\"name\":\"Chart522f0fe93d62\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":0,\"colSpan\":12,\"rowSpan\":5},\"name\":\"Chartbaca210a0f60\",\"itemType\":4},{\"layout\":{\"column\":16,\"row\":5,\"colSpan\":8,\"rowSpan\":2},\"name\":\"Indicatord322af1b060f\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":5,\"colSpan\":8,\"rowSpan\":2},\"name\":\"Indicator71a5ff497648\",\"itemType\":4},{\"layout\":{\"column\":8,\"row\":5,\"colSpan\":8,\"rowSpan\":2},\"name\":\"Indicatorf4349baece08\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":7,\"colSpan\":8,\"rowSpan\":2},\"name\":\"Indicatorf24d2e1dd402\",\"itemType\":4},{\"layout\":{\"column\":8,\"row\":7,\"colSpan\":8,\"rowSpan\":2},\"name\":\"Indicatorf155deee3c58\",\"itemType\":4},{\"layout\":{\"column\":16,\"row\":7,\"colSpan\":8,\"rowSpan\":2},\"name\":\"Indicatorfce22ab41f30\",\"itemType\":4}]"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "c5bcb884-0543-4305-b394-730f0e88380d"
+        },
+        {
+          "SchemaColumnUId": "78ed4015-b81f-49fc-9d50-847cf8df5e6c",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "9eedf8ab-d02e-4a4a-9f9d-19ede1c873bc",
+          "Value": "065063c9-8180-e011-afbc-00155d04320c",
+          "DisplayValue": "Contacts"
+        },
+        {
+          "SchemaColumnUId": "fb750eb9-35b6-463e-b3b8-1a69ec871e43",
+          "Value": "[{\"layout\":{\"column\":0,\"row\":0,\"colSpan\":12,\"rowSpan\":12},\"name\":\"Chart2\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":8,\"colSpan\":12,\"rowSpan\":4},\"name\":\"DashboardGrid\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":2,\"colSpan\":12,\"rowSpan\":6},\"name\":\"Chart1\",\"itemType\":4},{\"layout\":{\"column\":12,\"row\":0,\"colSpan\":12,\"rowSpan\":2},\"name\":\"Indicator\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":12,\"colSpan\":8,\"rowSpan\":5},\"name\":\"Indicator5a3ea9d6b20d\",\"itemType\":4},{\"layout\":{\"column\":8,\"row\":12,\"colSpan\":8,\"rowSpan\":5},\"name\":\"Indicatoraed86592365c\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":17,\"colSpan\":8,\"rowSpan\":5},\"name\":\"Indicatord7a4c1bf8eee\",\"itemType\":4},{\"layout\":{\"column\":8,\"row\":17,\"colSpan\":8,\"rowSpan\":5},\"name\":\"Indicator84554696f272\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":22,\"colSpan\":8,\"rowSpan\":5},\"name\":\"Indicatorc80dbc538d6f\",\"itemType\":4},{\"layout\":{\"column\":8,\"row\":22,\"colSpan\":8,\"rowSpan\":5},\"name\":\"Indicator43a5e1824a47\",\"itemType\":4},{\"layout\":{\"column\":16,\"row\":12,\"colSpan\":8,\"rowSpan\":8},\"name\":\"Chartdf0393e0d4c5\",\"itemType\":4},{\"layout\":{\"column\":16,\"row\":20,\"colSpan\":8,\"rowSpan\":7},\"name\":\"Chart89ee375022ee\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":27,\"colSpan\":8,\"rowSpan\":6},\"name\":\"Indicator381a5328096c\",\"itemType\":4},{\"layout\":{\"column\":8,\"row\":27,\"colSpan\":8,\"rowSpan\":6},\"name\":\"Indicator1cb30162a458\",\"itemType\":4},{\"layout\":{\"column\":16,\"row\":27,\"colSpan\":8,\"rowSpan\":6},\"name\":\"Indicatorc1d30e9f80ce\",\"itemType\":4}]"
+        }
+      ]
+    }
+  ]
+}

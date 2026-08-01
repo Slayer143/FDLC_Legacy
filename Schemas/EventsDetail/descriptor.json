@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "539c0470-654f-438d-a6f5-303b71911a05",
+    "Name": "EventsDetail",
+    "ModifiedOnUtc": "\/Date(1663815519000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "EventsDetail"
+  }
+}

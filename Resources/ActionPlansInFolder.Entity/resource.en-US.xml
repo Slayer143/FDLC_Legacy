@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Action Plans in Folder" />
+			<Item Name="Columns.Folder.Caption" Value="Action Plans folder" />
+			<Item Name="Columns.ActionPlans.Caption" Value="Action Plans" />
+		</Items>
+	</Group>
+</Resources>

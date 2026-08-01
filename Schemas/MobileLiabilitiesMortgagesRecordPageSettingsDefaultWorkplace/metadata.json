@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "a61956dc-6e69-4356-8a47-d9e911b4417d",
+      "A2": "MobileLiabilitiesMortgagesRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "72b35aa7-5ea0-495f-9625-7dc557e0f09e",
+          "A2": "SocialMessageDetailCaptionLiabilitiesMortgages_caption",
+          "A3": "a61956dc-6e69-4356-8a47-d9e911b4417d",
+          "A4": "a61956dc-6e69-4356-8a47-d9e911b4417d",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "43179df4-a962-442b-ab82-1721a1825aed",
+          "A2": "primaryColumnSetLiabilitiesMortgages_caption",
+          "A3": "a61956dc-6e69-4356-8a47-d9e911b4417d",
+          "A4": "a61956dc-6e69-4356-8a47-d9e911b4417d",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

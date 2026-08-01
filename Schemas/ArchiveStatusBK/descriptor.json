@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1fdc4dfc-9191-4b08-8228-2300c2cb9e16",
+    "Name": "ArchiveStatusBK",
+    "ModifiedOnUtc": "\/Date(1667813063000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": " Archive status BK",
+    "DependsOn": []
+  }
+}

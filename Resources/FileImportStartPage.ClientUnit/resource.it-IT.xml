@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Images.2cbdafcf-eda6-43ec-a943-d9f8cd529109.Caption" Value="AziendeImage" />
+			<Item Name="Images.a86eb860-6688-45dd-bb95-85536c5a90b9.Caption" Value="AziendeImageSelected" />
+			<Item Name="LocalizableStrings.SelectedTemplateLabel.Value" Value="Selected template:" />
+		</Items>
+	</Group>
+</Resources>

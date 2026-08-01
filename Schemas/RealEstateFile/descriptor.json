@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "740e8a46-83c3-4356-8e4c-d23ea5b7ec4f",
+    "Name": "RealEstateFile",
+    "ModifiedOnUtc": "\/Date(1657275510000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Real Estate Files",
+    "DependsOn": []
+  }
+}

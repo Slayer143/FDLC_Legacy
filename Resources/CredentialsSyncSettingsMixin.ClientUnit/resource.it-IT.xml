@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.GeneralError.Value" Value="Impossibile aggiungere un Aziende. Contatta il tuo amministratore di sistema." />
+			<Item Name="LocalizableStrings.MailServerTemplateError.Value" Value="Unable to add an Aziende. Please contact your system administrator. {0}" />
+		</Items>
+	</Group>
+</Resources>

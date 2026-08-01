@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="ProjectsStructureDetail" />
+			<Item Name="Images.3cbe2af2-b210-416a-087d-d31354243435.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABAAAAAwCAYAAAAYX/pXAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOvAAADrwBlbxySQAAABl0RVh0U29mdHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAEMSURBVEhL7ZA9agNBDEZ9JB/EuPMtEnKAlPYJcoW4T5NqiyXtgqutDamyJMSNWWzv31jmk1GxjKQYgrt5MEga5nuImdA/MQX7uqXpbM3VQxV0feCwHMwWqgChp+XHqFpEAjxePLzT8dRzj4rZkkSCt2xL378H7iWEGfca5icCb3UhCZIAuIJbuJ+g6zrK85yrhyoIIXBYDmYLVYBQWZajahEJ8LgoChqGgXtUzJYkElRVRU3TcC8hzLjXMD8ReKsLSZAEwBXcwv0E9THQ/PmTq4cq6Iczh+VgtlAFCK1ef0bVIhLg8ePLF53a6xaomC1JJMg2Ne32PfcSwox7DfMTgbe6kARJAFzB3xBdAF/7lHoWaaPsAAAAAElFTkSuQmCC" />
+			<Item Name="Images.77942083-a3b6-9f06-4c4d-cfd193ec133a.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABAAAAAwCAYAAAAYX/pXAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOvAAADrwBlbxySQAAABl0RVh0U29mdHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAEQSURBVEhL7ZAxTgMxEEU5EgdBdNwiKAdICSfIFUJPkyrFKu1KVFtHomIVBAUQJXG8ayb6w7rY1R8nEkrnJ1nzx/K8tfdK/slJwfXNU5c4WZAFgAqeFytZf2w1RwF67A+hAgzdjeayd41mVPTsNuYTcHj8sOxVhinwTdChuNAzkj/x6+egw6gWScE5XF5QFEWXOFmQBYAK6roW55zmKECP/SFUgKGyLKVtW82o6NltzCfgcFVVvcowBSEEHYoLPSP5E733OoxqkRScw+UFt5PXLnGyIAsAFSxeNvL53WiOAvTYH0IFGLqfvonzv5pR0bPbmE/A4cfZe68yTEHT/n09LvSM5E/c7IIOo1okBacROQJIB5R+dVWJewAAAABJRU5ErkJggg==" />
+			<Item Name="LocalizableStrings.RootProjectCaption.Value" Value="Add root project task" />
+			<Item Name="LocalizableStrings.SubordinateProjectCaption.Value" Value="New subordinate project task" />
+		</Items>
+	</Group>
+</Resources>

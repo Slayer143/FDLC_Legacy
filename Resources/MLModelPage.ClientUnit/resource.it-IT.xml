@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AdvancedQuerySettingsGroupInfoButtonContent.Value" Value="Optional select query for columns to be included in prediction calculation. Read more..." />
+			<Item Name="LocalizableStrings.NotesGroupCaption.Value" Value="Appunti" />
+			<Item Name="LocalizableStrings.PredictionSettingsStepTipCaption.Value" Value="Visit our Academy to learn more about select expression for prediction" />
+			<Item Name="LocalizableStrings.TrainModelActionSucceedMessage.Value" Value="L'azione è riuscita. Stato sessione corrente: {0}" />
+		</Items>
+	</Group>
+</Resources>

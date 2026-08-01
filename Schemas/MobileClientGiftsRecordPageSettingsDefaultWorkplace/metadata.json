@@ -1,0 +1,50 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+      "A2": "MobileClientGiftsRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "d4255241-8750-4ebd-8464-0cdaae30545a",
+          "A2": "SocialMessageDetailCaptionClientGifts_caption",
+          "A3": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+          "A4": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "6f66f44b-1527-49ca-b716-a58132ae436c",
+          "A2": "primaryColumnSetClientGifts_caption",
+          "A3": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+          "A4": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "6a42cf4e-0507-4c75-bd06-6d6afa98c424",
+          "A2": "Attachments_and_NotesClientGifts_caption",
+          "A3": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+          "A4": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "fca210ac-0150-4399-8bf1-bc975b0ef4a3",
+          "A2": "Gift_informationClientGifts_caption",
+          "A3": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+          "A4": "8ef7d27a-57bf-4382-805a-4fdefc3a1bf2",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

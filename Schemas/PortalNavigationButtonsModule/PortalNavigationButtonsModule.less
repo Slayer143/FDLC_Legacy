@@ -1,0 +1,66 @@
+@gki-grey: #5d607b;
+@gki-blue: #71c4f0;
+@brand-primary: #010732;
+@gki-margin: 30px;
+
+.default-center-panel-content > .schema-wrap:not(.dashboard-container) .dashboard-el [data-item-marker*='PortalNavigationButtonsModule'].module-container {
+	padding: 0;
+}
+
+div[id*='DashboardItem21145e0f-9081-4e27-93df-bc92a876f883GridLayoutGridLayout-item-Moduleb9f3989f1d11'] {
+	height: 75px !important;
+}
+
+#PortalNavigationButtonsContainer .buttons-container {
+	margin-top: 10px;
+	width: 100%;
+	height: 100%;
+	position: relative;
+	display: flex;
+}
+
+#PortalNavigationButtonsContainer #PortalButtonContainer {
+	#ButtonMyProfile-textEl,
+	#ButtonMyContracts-textEl,
+	#ButtonMyClaims-textEl,
+	#ButtonGetConsultations-textEl,
+	#ButtonPulstantoWeb-textEl {
+		display: flex;
+		width: 90%;
+		height: 37px;
+		font-size: 1vw;
+		align-items: center;
+		justify-content: center;
+		vertical-align: middle;
+		text-transform: capitalize;
+		border-radius: 10px;
+		border-width: 0;
+		color: #ffffff;
+		background-color: @brand-primary;
+		box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+		transition: 0.25s;
+		will-change: transform; // помогает бороться с размыливанием текста при наведении
+
+		&:hover {
+			background-color: #010E56 !important;
+			transform: scale(1.05);
+		}
+	}
+
+	#ButtonMyProfile-textEl {
+		margin-left: 10px;
+		margin-right: @gki-margin;
+	}
+
+	#ButtonMyContracts-textEl,
+	#ButtonMyClaims-textEl,
+	#ButtonGetConsultations-textEl {
+		margin-left: @gki-margin;
+		margin-right: @gki-margin;
+	}
+
+	#ButtonPulstantoWeb-textEl {
+		margin-left: @gki-margin;
+		margin-right: 10px;
+	}
+}

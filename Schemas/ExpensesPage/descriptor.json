@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "fd6ba0e1-4d63-4303-9c75-d1105cd47ab1",
+    "Name": "ExpensesPage",
+    "ModifiedOnUtc": "\/Date(1681284299000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Expenses\""
+  }
+}

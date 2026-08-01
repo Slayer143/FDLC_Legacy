@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4296e575-c601-4de5-9573-94216c7c755c",
+    "Name": "MandateContract",
+    "ModifiedOnUtc": "\/Date(1679494465000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Mandate Contracts",
+    "DependsOn": []
+  }
+}

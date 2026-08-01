@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c017d52f-7d09-44e2-a0f8-c4019393160d",
+    "Name": "MarketingMaterialsInFolder",
+    "ModifiedOnUtc": "\/Date(1679597660000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "MarketingMaterials in Folder",
+    "DependsOn": []
+  }
+}

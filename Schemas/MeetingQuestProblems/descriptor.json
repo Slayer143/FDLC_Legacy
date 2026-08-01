@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1f99f9e2-16fc-4201-a6bf-7a56b8046a4d",
+    "Name": "MeetingQuestProblems",
+    "ModifiedOnUtc": "\/Date(1669373326000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Problems",
+    "DependsOn": []
+  }
+}

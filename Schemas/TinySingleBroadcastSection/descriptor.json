@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "441b40d0-8b08-45fa-900c-2955dfa74ffa",
+    "Name": "TinySingleBroadcastSection",
+    "ModifiedOnUtc": "\/Date(1678709055000)\/",
+    "Parent": {
+      "UId": "d863e6b3-6813-4335-97c8-728cf343ccee",
+      "Name": "TinySingleBroadcastSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Single SMS Log \""
+  }
+}

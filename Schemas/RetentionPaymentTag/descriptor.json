@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1322d7d6-03e7-454f-a38c-786f80396e4d",
+    "Name": "RetentionPaymentTag",
+    "ModifiedOnUtc": "\/Date(1660742853000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Retention payments section tag",
+    "DependsOn": []
+  }
+}

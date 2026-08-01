@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "0d588264-3646-4767-9df9-4ddb72931b87",
+    "Name": "YouTubeVideoDetail",
+    "ModifiedOnUtc": "\/Date(1679059730000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "YouTube Channel"
+  }
+}

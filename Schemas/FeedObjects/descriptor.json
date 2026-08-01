@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "d7d1292e-40be-4639-b25e-0c6b07c71bc7",
+    "Name": "FeedObjects",
+    "ModifiedOnUtc": "\/Date(1664977661000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Feed Objects"
+  }
+}

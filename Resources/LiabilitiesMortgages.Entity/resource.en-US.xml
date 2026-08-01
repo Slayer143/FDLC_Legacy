@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Liabilities Mortgages" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.DateStarted.Caption" Value="Date Started" />
+			<Item Name="Columns.InterestRate.Caption" Value="Interest Rate" />
+			<Item Name="Columns.MonthlyPayment.Caption" Value="Monthly Payment" />
+			<Item Name="Columns.Name.Caption" Value="Name Of Lender" />
+			<Item Name="Columns.Outstanding.Caption" Value="Outstanding Mortgage" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PropertyLocation.Caption" Value="Property Location" />
+			<Item Name="Columns.PropertyValue.Caption" Value="Property Value" />
+			<Item Name="Columns.Purpose.Caption" Value="Purpose" />
+			<Item Name="Columns.RedemptionPenalty.Caption" Value="Redemption Penalty" />
+			<Item Name="Columns.RentalIncome.Caption" Value="Rental Income" />
+			<Item Name="Columns.RepaymentMethod.Caption" Value="Repayment Method" />
+			<Item Name="Columns.TermMortgageyears.Caption" Value="Term Of Mortgage, years" />
+		</Items>
+	</Group>
+</Resources>

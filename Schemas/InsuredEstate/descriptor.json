@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a58d92f7-11d9-4d01-8126-bbee659ca22e",
+    "Name": "InsuredEstate",
+    "ModifiedOnUtc": "\/Date(1681719064000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Real Estate",
+    "DependsOn": []
+  }
+}

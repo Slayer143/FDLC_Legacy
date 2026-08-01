@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.StartEvent2.Caption" Value="punto di inizio del test" />
+			<Item Name="Caption" Value="Correttore di date di eventi degni di nota" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Set di corsie 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Corsia 1" />
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+		</Items>
+	</Group>
+</Resources>

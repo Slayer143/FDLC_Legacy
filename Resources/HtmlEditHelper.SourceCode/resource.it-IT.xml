@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.FileTypeError.Value" Value="Il formato selezionato non è supportato. Utilizzare i formati supportati: png, bmp, jpeg, gif" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Opportunities" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.ActionPlan.Caption" Value="Action Plan" />
+			<Item Name="Columns.Authority.Caption" Value="Authority" />
+			<Item Name="Columns.AuthorityANUM.Caption" Value="Authority" />
+			<Item Name="Columns.AuthorityBANT.Caption" Value="Authority" />
+			<Item Name="Columns.Budget.Caption" Value="Budget" />
+			<Item Name="Columns.BudgetA2ANUM.Caption" Value="Budget A2" />
+			<Item Name="Columns.BudgetANUM.Caption" Value="Budget" />
+			<Item Name="Columns.BudgetBANT.Caption" Value="Budget" />
+			<Item Name="Columns.BudgetGPCTBA.Caption" Value="Budget" />
+			<Item Name="Columns.Category.Caption" Value="Category" />
+			<Item Name="Columns.Challenges.Caption" Value="Challenges" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.ClientType.Caption" Value="Client Type" />
+			<Item Name="Columns.ClosedDate.Caption" Value="Closed date" />
+			<Item Name="Columns.Competitor.Caption" Value="Competitor" />
+			<Item Name="Columns.Completeness.Caption" Value="Completeness" />
+			<Item Name="Columns.Completeness2.Caption" Value="Completeness" />
+			<Item Name="Columns.Desc.Caption" Value="Desc" />
+			<Item Name="Columns.Division.Caption" Value="Organizational unit" />
+			<Item Name="Columns.Event.Caption" Value="Event" />
+			<Item Name="Columns.Goals.Caption" Value="Goals" />
+			<Item Name="Columns.Intermediateoutput.Caption" Value="Intermediate output" />
+			<Item Name="Columns.InternalHelp.Caption" Value="Internal Help" />
+			<Item Name="Columns.Lead.Caption" Value="Lead" />
+			<Item Name="Columns.Mood.Caption" Value="Mood" />
+			<Item Name="Columns.MoodValue.Caption" Value="Mood value" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.NeedContract.Caption" Value="Need contract" />
+			<Item Name="Columns.NeedInvoice.Caption" Value="Need invoice" />
+			<Item Name="Columns.NeedsANUM.Caption" Value="Needs" />
+			<Item Name="Columns.NeedsBANT.Caption" Value="Needs" />
+			<Item Name="Columns.NewCustomer.Caption" Value="Contact" />
+			<Item Name="Columns.OpportunityAmount.Caption" Value="Opportunity amount" />
+			<Item Name="Columns.OpportunityDelayedStatus.Caption" Value="Delayed Status" />
+			<Item Name="Columns.OpportunityModel.Caption" Value="Opportunity Model" />
+			<Item Name="Columns.OpportunityType.Caption" Value="Opportunity Type" />
+			<Item Name="Columns.OurStrengths.Caption" Value="Our strengths" />
+			<Item Name="Columns.OurWeaknesses.Caption" Value="Our weaknesses" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Plans.Caption" Value="Plans" />
+			<Item Name="Columns.Potential.Caption" Value="Potential commission, %" />
+			<Item Name="Columns.PotentiaPremium.Caption" Value="Potential Premium" />
+			<Item Name="Columns.PotentionalType.Caption" Value="Potentional Type" />
+			<Item Name="Columns.Probability.Caption" Value="Probability, %" />
+			<Item Name="Columns.ProposalType.Caption" Value="Proposal Type" />
+			<Item Name="Columns.Reason.Caption" Value="Reason won/lost" />
+			<Item Name="Columns.ReasonClose.Caption" Value="Reason for closing" />
+			<Item Name="Columns.Region.Caption" Value="Region" />
+			<Item Name="Columns.ReportTo.Caption" Value="Report To" />
+			<Item Name="Columns.Responsable.Caption" Value="Responsable" />
+			<Item Name="Columns.SalesChannel.Caption" Value="Sales channel" />
+			<Item Name="Columns.SalesPlan.Caption" Value="Sales Plan" />
+			<Item Name="Columns.SalesTactics.Caption" Value="Sales tactics" />
+			<Item Name="Columns.Sector.Caption" Value="Sector" />
+			<Item Name="Columns.SellerMemo.Caption" Value="Seller's memo" />
+			<Item Name="Columns.Source.Caption" Value="Source" />
+			<Item Name="Columns.Stage.Caption" Value="Opportunity Stage" />
+			<Item Name="Columns.StartDate.Caption" Value="Start Date" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Supervisor.Caption" Value="Supervisor" />
+			<Item Name="Columns.TheDateUntilWhichItIsDelayed.Caption" Value="The date until which it is delayed" />
+			<Item Name="Columns.Time.Caption" Value="Time" />
+			<Item Name="Columns.TimeA2ANUM.Caption" Value="Time A2" />
+			<Item Name="Columns.TimeANUM.Caption" Value="Time" />
+			<Item Name="Columns.TimeBANT.Caption" Value="Time" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+			<Item Name="Columns.VerifiedOn.Caption" Value="Verified on" />
+			<Item Name="Columns.Winner.Caption" Value="Winner" />
+		</Items>
+	</Group>
+</Resources>

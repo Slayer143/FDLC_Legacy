@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "c41d93e3-a9df-4ad0-86b9-94b3a15c8ed6",
+    "Name": "InstantAccessSavingsDetailPage",
+    "ModifiedOnUtc": "\/Date(1656685354000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Instant Access Savings"
+  }
+}

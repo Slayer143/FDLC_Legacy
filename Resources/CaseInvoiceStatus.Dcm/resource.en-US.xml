@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Case For Section Invoice " />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Stages.Stage1.Caption" Value="Fill out a report" />
+			<Item Name="Stages.Stage2.Caption" Value="Waiting for payment" />
+			<Item Name="Stages.Stage3.Caption" Value="The bill is paid" />
+			<Item Name="Stages.Stage4.Caption" Value="Invoice not paid" />
+		</Items>
+	</Group>
+</Resources>

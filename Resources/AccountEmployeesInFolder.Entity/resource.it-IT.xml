@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Aziende dipendenti nella cartella" />
+			<Item Name="Columns.Folder.Caption" Value="Cartella dipendenti dell'Aziende" />
+			<Item Name="Columns.AccountEmployees.Caption" Value="Dipendenti del conto" />
+		</Items>
+	</Group>
+</Resources>

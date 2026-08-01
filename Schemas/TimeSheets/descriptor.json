@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ef750980-6979-4f47-b11c-d475fb5291b3",
+    "Name": "TimeSheets",
+    "ModifiedOnUtc": "\/Date(1673232052000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Work Records",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "9dff6004-f156-4214-8be3-093896837d07",
+    "Name": "ContactAgeActualizationJobRestartProcess",
+    "ModifiedOnUtc": "\/Date(1665668714000)\/",
+    "Parent": {
+      "UId": "eef8c5e7-6f65-472e-9dff-b6f9abc54191",
+      "Name": "ContactAgeActualizationJobRestartProcess"
+    },
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Age actualization job restart",
+    "DependsOn": []
+  }
+}

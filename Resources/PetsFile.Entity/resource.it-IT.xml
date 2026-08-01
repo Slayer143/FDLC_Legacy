@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Attaccamento animali domestici" />
+			<Item Name="Columns.Pets.Caption" Value="Animali domestici" />
+			<Item Name="EventsProcessSchema.Caption" Value="Processo di business" />
+		</Items>
+	</Group>
+</Resources>

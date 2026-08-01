@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Modifica automaticamente record specificati. Specificare l'oggetto (sezione o lookup) di cui si devono modificare i record, i record e le colonne da modificare, nonché i nuovi valori. Per far modificare all'utente i record manualmente, usa l'elemento [Apri pagina di modifica] e seleziona la modalità &quot;Modifica record esistente&quot; nel campo [modalità di modifica]. Leggi di più..." />
+		</Items>
+	</Group>
+</Resources>

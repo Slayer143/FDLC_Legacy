@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "872cc652-e0a4-4f07-a1b3-51b3fffd9d15",
+      "A2": "MobileTouchRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "7cd52da2-69b6-4a43-9e42-282a99ec757f",
+          "A2": "SocialMessageDetailCaptionTouch_caption",
+          "A3": "872cc652-e0a4-4f07-a1b3-51b3fffd9d15",
+          "A4": "872cc652-e0a4-4f07-a1b3-51b3fffd9d15",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "338ff95f-7b3f-40ec-906a-5c77643135f1",
+          "A2": "primaryColumnSetTouch_caption",
+          "A3": "872cc652-e0a4-4f07-a1b3-51b3fffd9d15",
+          "A4": "872cc652-e0a4-4f07-a1b3-51b3fffd9d15",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

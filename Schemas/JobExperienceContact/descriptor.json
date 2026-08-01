@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2c4e39d8-b3e9-4969-8cb8-f700370cb253",
+    "Name": "JobExperienceContact",
+    "ModifiedOnUtc": "\/Date(1669198284000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Job Experience",
+    "DependsOn": []
+  }
+}

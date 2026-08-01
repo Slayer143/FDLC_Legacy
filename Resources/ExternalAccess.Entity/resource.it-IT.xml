@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.AccessReason.Caption" Value="Motivo per concedere l'accesso" />
+			<Item Name="Columns.DueDate.Caption" Value="Data di chiusura dell'accesso" />
+			<Item Name="Columns.ExternalAccessClient.Caption" Value="Cliente di accesso" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+		</Items>
+	</Group>
+</Resources>

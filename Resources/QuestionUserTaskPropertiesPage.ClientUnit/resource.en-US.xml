@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AnswerItemPlaceholder.Value" Value="Answer option" />
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Displays a dialog page with a question and a number of options. The options that the user selects determine the result of the process element and can be used to branch the process flow.  &#xA;&#xA;The user dialog process element enables the user to choose which way the process should go.  Read more..." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6cd7326c-56da-4f2f-a27b-4d2617a2a3ec",
+    "Name": "InstantAccessSavings",
+    "ModifiedOnUtc": "\/Date(1656591930000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Instant Access Savings",
+    "DependsOn": []
+  }
+}

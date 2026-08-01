@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a6d6c8a6-f240-455b-b07d-f68a03726a4b",
+    "Name": "ExpensesInFolder",
+    "ModifiedOnUtc": "\/Date(1666337635000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Expenses in Folder",
+    "DependsOn": []
+  }
+}

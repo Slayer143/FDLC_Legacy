@@ -1,0 +1,38 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "80c74ea4-ce2d-43e2-895c-4674208089d8",
+      "A2": "OpportunitiesEntityEventListener",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "35e8bb7a-09ae-98d0-2df4-b05bf5acf7a2",
+          "A2": "ProposalTitleMask",
+          "A3": "80c74ea4-ce2d-43e2-895c-4674208089d8",
+          "A4": "80c74ea4-ce2d-43e2-895c-4674208089d8",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "4542e4ee-69d0-d088-4a7b-4b4fe4785270",
+          "A2": "OrdersTitleMask",
+          "A3": "80c74ea4-ce2d-43e2-895c-4674208089d8",
+          "A4": "80c74ea4-ce2d-43e2-895c-4674208089d8",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "f46158da-854d-b9d0-d5a1-0b307e451104",
+          "A2": "InvoicesTitleMask",
+          "A3": "80c74ea4-ce2d-43e2-895c-4674208089d8",
+          "A4": "80c74ea4-ce2d-43e2-895c-4674208089d8",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

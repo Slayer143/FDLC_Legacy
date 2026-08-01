@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d2b92ee1-0d4c-4d87-b54f-6a0fc86fbf2b",
+    "Name": "DocumentStatus",
+    "ModifiedOnUtc": "\/Date(1662388491000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Document Status",
+    "DependsOn": []
+  }
+}

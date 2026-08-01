@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f169f368-9a05-41cb-9750-c246874a8609",
+    "Name": "MarketingPlanInFolder",
+    "ModifiedOnUtc": "\/Date(1662378424000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Marketing plan in Folder",
+    "DependsOn": []
+  }
+}

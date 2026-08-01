@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "779cec62-32e3-4f46-90ef-9ec8d808f19f",
+    "Name": "MedicineInsurance",
+    "ModifiedOnUtc": "\/Date(1665652840000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Health insurance",
+    "DependsOn": []
+  }
+}

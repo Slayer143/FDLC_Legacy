@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "dcc12457-3775-4e43-9fa5-971060645bf2",
+    "Name": "StatusCars",
+    "ModifiedOnUtc": "\/Date(1669022848000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "StatusCars",
+    "DependsOn": []
+  }
+}

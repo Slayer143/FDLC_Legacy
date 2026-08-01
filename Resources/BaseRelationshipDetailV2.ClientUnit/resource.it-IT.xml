@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AccountACaption.Caption" Value="AziendeACaption" />
+			<Item Name="LocalizableStrings.AccountBCaption.Caption" Value="AziendeBCaption" />
+			<Item Name="LocalizableStrings.AccountBCaption.Value" Value="Aziende connesso" />
+			<Item Name="LocalizableStrings.AddAccountRelationMenuCaption.Caption" Value="AddAziendeRelationMenuCaption" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4a348721-5fac-43b0-a82c-17accd1bea8d",
+    "Name": "Claim1MiniPage",
+    "ModifiedOnUtc": "\/Date(1662987425000)\/",
+    "Parent": {
+      "UId": "8e06a577-08e4-424e-bd89-798a34e1b928",
+      "Name": "BaseMiniPage"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Claim1MiniPage",
+    "DependsOn": []
+  }
+}

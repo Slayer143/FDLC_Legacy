@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "97c3b083-f001-4ca5-9e7f-c13b1d6b93d1",
+    "Name": "GiftForCongratulations",
+    "ModifiedOnUtc": "\/Date(1667992585000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gift For Congratulations",
+    "DependsOn": []
+  }
+}

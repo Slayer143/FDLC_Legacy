@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6e25f32c-2dc8-40fd-aad3-20c1d8eefdc1",
+    "Name": "CustomerNeed",
+    "ModifiedOnUtc": "\/Date(1662376989000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Customer Need",
+    "DependsOn": []
+  }
+}

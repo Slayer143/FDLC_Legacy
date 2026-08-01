@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.ChildrenPresence.Caption" Value="The presence of children in the family" />
+			<Item Name="Columns.ElderlyPresence.Caption" Value="The presence of elderly people in the family" />
+			<Item Name="Columns.Email.Caption" Value="Family E-mail" />
+			<Item Name="Columns.FamilyAddress.Caption" Value="Family address" />
+			<Item Name="Columns.FamilyID.Caption" Value="Family ID" />
+			<Item Name="Columns.MailContact.Caption" Value="Main Contact" />
+			<Item Name="Columns.MembersNum.Caption" Value="Number of family members" />
+		</Items>
+	</Group>
+</Resources>

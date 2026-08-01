@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "90b16900-3a14-4b9f-b51e-8c2a9ccb5eaf",
+    "Name": "LoyaltyCardInFolder",
+    "ModifiedOnUtc": "\/Date(1671882992000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Loyalty Cards in Folder",
+    "DependsOn": []
+  }
+}

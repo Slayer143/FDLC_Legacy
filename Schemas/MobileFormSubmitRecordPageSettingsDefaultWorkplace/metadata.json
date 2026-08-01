@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "be8e963c-8e99-42b3-aed3-5a38fae04cae",
+      "A2": "MobileFormSubmitRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "7f280051-02f0-4713-bc35-b793012e99a5",
+          "A2": "SocialMessageDetailCaptionFormSubmit_caption",
+          "A3": "be8e963c-8e99-42b3-aed3-5a38fae04cae",
+          "A4": "be8e963c-8e99-42b3-aed3-5a38fae04cae",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "331cda43-96ee-4d4d-89cb-502a50e9678c",
+          "A2": "primaryColumnSetFormSubmit_caption",
+          "A3": "be8e963c-8e99-42b3-aed3-5a38fae04cae",
+          "A4": "be8e963c-8e99-42b3-aed3-5a38fae04cae",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

@@ -1,0 +1,123 @@
+= MetaData.Schema.UId "36b4556c-ddee-47a9-a78e-3a892d6ccfc9"
+= MetaData.Schema.A2 "Partner"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.UId "1a1e2032-9c35-4c71-adde-cec8a28da304"
+= MetaData.Schema.EG1.A2 "PartnerEventsProcess"
+= MetaData.Schema.EG1.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D4 "49b9fc67-8e4c-45a6-a787-745a0e138626"
++ MetaData.Schema.D2 {
+  "UId": "49b9fc67-8e4c-45a6-a787-745a0e138626",
+  "A2": "Name",
+  "A3": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A4": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "038e5513-40a5-4c1b-8e8d-e87b621a7a51",
+  "A2": "Notes",
+  "A3": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A4": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "8d5c6ec5-8354-48fa-9034-a4514b864908",
+  "A2": "Relations",
+  "A3": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A4": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+}
++ MetaData.Schema.D2 {
+  "UId": "13bd37ed-00ee-4429-a4d7-22a7c78d7f0b",
+  "A2": "Plans",
+  "A3": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A4": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+}
++ MetaData.Schema.D2 {
+  "UId": "6e771a8f-7dba-4ab1-84b6-15f63c6fdedb",
+  "A2": "AccountName",
+  "A3": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A4": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "25d7c1ab-1de0-4501-b402-02e0e5a72d6e",
+  "E6": true,
+  "E17": "AccountNameId",
+  "E18": "AccountNameName"
+}
++ MetaData.Schema.D2 {
+  "UId": "48ea6651-7a4b-4bf7-9ba2-af40cf27ac65",
+  "A2": "AccountContacts",
+  "A3": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A4": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "AccountContactsId",
+  "E18": "AccountContactsName"
+}
++ MetaData.Schema.D2 {
+  "UId": "b0063d80-7d4c-47be-9c59-ad23dd06ec85",
+  "A2": "Status",
+  "A3": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A4": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "bac6c3d7-da65-4b7e-b72b-27767623a869",
+  "E6": true,
+  "E20": true,
+  "E17": "StatusId",
+  "E18": "StatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "dea267f7-f848-ca88-eb55-1d12f669e3ed",
+  "A2": "Owner",
+  "A3": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A4": "36b4556c-ddee-47a9-a78e-3a892d6ccfc9",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "OwnerId",
+  "E18": "OwnerName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","49b9fc67-8e4c-45a6-a787-745a0e138626","038e5513-40a5-4c1b-8e8d-e87b621a7a51","8d5c6ec5-8354-48fa-9034-a4514b864908","13bd37ed-00ee-4429-a4d7-22a7c78d7f0b","6e771a8f-7dba-4ab1-84b6-15f63c6fdedb","48ea6651-7a4b-4bf7-9ba2-af40cf27ac65","b0063d80-7d4c-47be-9c59-ad23dd06ec85","dea267f7-f848-ca88-eb55-1d12f669e3ed"]
+= MetaData.Schema.D20.A2 "PartnerEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

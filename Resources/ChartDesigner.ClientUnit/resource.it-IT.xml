@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.DateTimeFormatDay.Value" Value="giorno" />
+			<Item Name="LocalizableStrings.DateTimeFormatDayMonth.Value" Value="giorno mese" />
+			<Item Name="LocalizableStrings.DateTimeFormatDayMonthYear.Value" Value="Giorno, mese e anno" />
+		</Items>
+	</Group>
+</Resources>

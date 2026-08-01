@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.PropertiesPageContextHelp.Value" Value="Canvas editor allows to specify text styles, right sidebar controls styles for text container. If no properties set in canvas editor, content builder will use standards. Read more" />
+		</Items>
+	</Group>
+</Resources>

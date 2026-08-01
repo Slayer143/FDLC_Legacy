@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8f2a2c6f-fcf5-469c-b6c7-4b3df3e2e684",
+    "Name": "ContractFolder",
+    "ModifiedOnUtc": "\/Date(1656411951000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contracts folder",
+    "DependsOn": []
+  }
+}

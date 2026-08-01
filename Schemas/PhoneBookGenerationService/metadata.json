@@ -1,0 +1,45 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+      "A2": "PhoneBookGenerationService",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "84395e70-d9a3-3116-99d1-ac34504e6eef",
+          "A2": "PhoneBookCreationSuccessMessage",
+          "A3": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+          "A4": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "75bc84f9-cdd9-affe-56ac-1d7735dc9960",
+          "A2": "EventNotFoundErrorMessage",
+          "A3": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+          "A4": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "dcc5ba31-b739-1b46-fc7e-917aa9faf3e8",
+          "A2": "EventAudienceNotFoundErrorMessage",
+          "A3": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+          "A4": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "39e228b4-fadd-699b-7bd5-3d26d3ddb157",
+          "A2": "NewPhoneBookCreationErrorMessage",
+          "A3": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+          "A4": "c37e437d-8d6c-428d-9799-3687c4745c7e",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

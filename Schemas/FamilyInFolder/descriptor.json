@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e4479e20-b59f-4370-b03b-2de7d9cc9e41",
+    "Name": "FamilyInFolder",
+    "ModifiedOnUtc": "\/Date(1660822327000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Family in Folder",
+    "DependsOn": []
+  }
+}

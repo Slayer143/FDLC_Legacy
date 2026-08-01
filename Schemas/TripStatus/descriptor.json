@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "196aa4a7-d79d-4c43-8838-32f4786928a5",
+    "Name": "TripStatus",
+    "ModifiedOnUtc": "\/Date(1665674405000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Trip Status",
+    "DependsOn": []
+  }
+}

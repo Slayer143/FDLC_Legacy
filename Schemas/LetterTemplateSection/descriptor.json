@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c4f2eeba-dcc9-46b8-997e-3e65df8808f3",
+    "Name": "LetterTemplateSection",
+    "ModifiedOnUtc": "\/Date(1678708715000)\/",
+    "Parent": {
+      "UId": "c4324ebd-74f1-4c2a-8006-8dfd173a0d70",
+      "Name": "LetterTemplateSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Email Templates\""
+  }
+}

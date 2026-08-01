@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Section schema: &quot;Email&quot;" />
+			<Item Name="Images.7ea1831b-160c-a182-c483-0577f045a022.Image" Type="Image" ContentType="Data" FileExtension=".svg" Value="PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZW5hYmxlLWJhY2tncm91bmQ9Im5ldyAwIDAgMTYgMTYiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzYwNjA2MCIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNMyA4IDYuNSAxMS41IDEzIDUiLz48L3N2Zz4=" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Email" />
+			<Item Name="LocalizableStrings.AllMailboxesButtonCaption.Value" Value="All mailboxes" />
+			<Item Name="LocalizableStrings.DraftEmail.Value" Value="Draft" />
+			<Item Name="LocalizableStrings.IncomingEmail.Value" Value="Incoming" />
+			<Item Name="LocalizableStrings.MarkAsProcessedButtonCaption.Value" Value="Mark as processed" />
+			<Item Name="LocalizableStrings.NotProcessed.Value" Value="Not Processed" />
+			<Item Name="LocalizableStrings.OutgoingEmail.Value" Value="Outgoing" />
+			<Item Name="LocalizableStrings.Processed.Value" Value="Processed" />
+			<Item Name="LocalizableStrings.ReplyActionCaption.Value" Value="Reply" />
+			<Item Name="LocalizableStrings.ReplyAllActionCaption.Value" Value="Reply all" />
+			<Item Name="LocalizableStrings.SendEmailAction.Value" Value="Send" />
+		</Items>
+	</Group>
+</Resources>

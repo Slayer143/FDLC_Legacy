@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b5e96c29-6085-45cf-be7e-c6896789dce6",
+    "Name": "ActionPlansDetail",
+    "ModifiedOnUtc": "\/Date(1666597280000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Action Plans"
+  }
+}

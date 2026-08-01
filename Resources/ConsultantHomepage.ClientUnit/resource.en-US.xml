@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Consultant homepage" />
+			<Item Name="LocalizableStrings.Button_i2u3019_caption.Value" Value="New task" />
+			<Item Name="LocalizableStrings.Button_xta655h_caption.Value" Value="New contact" />
+			<Item Name="LocalizableStrings.DateTimePicker_qhgizjv_label.Value" Value="Date/Time" />
+			<Item Name="LocalizableStrings.ExpansionPanel_5ce6ky4_title.Value" Value="Expansion panel" />
+			<Item Name="LocalizableStrings.FunnelWidget_hwb1syp_title.Value" Value="New pipeline" />
+			<Item Name="LocalizableStrings.IndicatorWidget_9wcuzmb_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_9wcuzmb_title.Value" Value="Forcast portfolio" />
+			<Item Name="LocalizableStrings.IndicatorWidget_cdkpde6_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_cdkpde6_title.Value" Value="My claims" />
+			<Item Name="LocalizableStrings.IndicatorWidget_cr8pbil_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_cr8pbil_title.Value" Value="My contacts" />
+			<Item Name="LocalizableStrings.IndicatorWidget_kaxmi91_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_kaxmi91_title.Value" Value="Current opportunities" />
+			<Item Name="LocalizableStrings.IndicatorWidget_r4umitj_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_r4umitj_title.Value" Value="Target balance" />
+			<Item Name="LocalizableStrings.IndicatorWidget_rfe8axw_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_rfe8axw_title.Value" Value="Current portfolio" />
+			<Item Name="LocalizableStrings.IndicatorWidget_s0zr7ao_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_s0zr7ao_title.Value" Value="My contracts" />
+			<Item Name="LocalizableStrings.IndicatorWidget_urz1mu7_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_urz1mu7_title.Value" Value="My accounts" />
+			<Item Name="LocalizableStrings.Label_truvani_caption.Value" Value="Consultant day plan" />
+			<Item Name="LocalizableStrings.NumberInput_v3nyyxy_label.Value" Value="Number" />
+			<Item Name="LocalizableStrings.Slider_wv00vqm_label.Value" Value="Slider" />
+			<Item Name="LocalizableStrings.TabContainer_3k8vc3d_caption.Value" Value="Tab 2" />
+			<Item Name="LocalizableStrings.TabContainer_4l88hqj_caption.Value" Value="Noteworthy events" />
+			<Item Name="LocalizableStrings.TabContainer_7c3cdtc_caption.Value" Value="events this week" />
+			<Item Name="LocalizableStrings.TabContainer_9s3y72d_caption.Value" Value="Top contracts" />
+			<Item Name="LocalizableStrings.TabContainer_d8lumts_caption.Value" Value="Top clients" />
+			<Item Name="LocalizableStrings.TabContainer_e8unmui_caption.Value" Value="Tasks this week" />
+			<Item Name="LocalizableStrings.TabContainer_f2oxjiy_caption.Value" Value="Tab 1" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Oggetto" />
+			<Item Name="Columns.CatalogPrice.Caption" Value="Prezzo di catalogo (СHF)" />
+			<Item Name="Columns.CrashRecorded.Caption" Value="Crash registrato" />
+			<Item Name="Columns.Lesaing.Caption" Value="locazione" />
+			<Item Name="Columns.LicenceDate.Caption" Value="Data della patente di guida" />
+			<Item Name="Columns.LicencePlate.Caption" Value="targa №" />
+		</Items>
+	</Group>
+</Resources>

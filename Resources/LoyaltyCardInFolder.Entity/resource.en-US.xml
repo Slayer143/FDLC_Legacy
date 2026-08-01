@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Loyalty Cards in Folder" />
+			<Item Name="Columns.Folder.Caption" Value="Loyalty Cards folder" />
+			<Item Name="Columns.LoyaltyCard.Caption" Value="Loyalty Cards" />
+		</Items>
+	</Group>
+</Resources>

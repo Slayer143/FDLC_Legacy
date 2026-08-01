@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "53b70a6c-a832-4882-afd2-4bc72e36419e",
+    "Name": "LegalForm",
+    "ModifiedOnUtc": "\/Date(1656581333000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Legal Form",
+    "DependsOn": []
+  }
+}

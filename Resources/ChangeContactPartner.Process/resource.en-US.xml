@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.GetContact.Caption" Value="Get Contact" />
+			<Item Name="BaseElements.GetContact.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.GetContact.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.GetContact.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.GetContact.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.GetContact.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.GetContact.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.GetContact.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.GetContact.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.GetContact.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.GetContact.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.GetContact.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.GetContact.Parameters.NumberOfRecords.DisplayValue" Value="50" />
+			<Item Name="BaseElements.GetContact.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.GetContact.Parameters.OrderInfo.DisplayValue" Value="Name:1:1" />
+			<Item Name="BaseElements.GetContact.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.GetContact.Parameters.ReadSomeTopRecords.DisplayValue" Value="true" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.GetContact.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.GetContactPartner.Caption" Value="Get Contact Partner" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.NumberOfRecords.DisplayValue" Value="50" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.OrderInfo.DisplayValue" Value="Name:1:1" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ReadSomeTopRecords.DisplayValue" Value="true" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.GetContactPartner.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.SetAccountIdFormula.Caption" Value="Set Account Id" />
+			<Item Name="BaseElements.SetAccountIdFormula2.Caption" Value="Set Account Id" />
+			<Item Name="BaseElements.SetPartnerPartner.Caption" Value="Set Partner Partner" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.SetPartnerPartner.Parameters.RecordColumnValues.DisplayValue" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.LocalizableParameterValuesList, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;ItemUId&quot;:&quot;29aa388a-89a1-4c05-88fd-e7f78b309cb4&quot;,&quot;columnMetaPath&quot;:{&quot;value&quot;:&quot;7d2b3b8d-70a2-4cc2-845e-a0801b5427e8&quot;},&quot;schemaUId&quot;:{&quot;value&quot;:&quot;16be3651-8fe2-4159-8dd0-a803d4683dd3&quot;},&quot;value&quot;:{&quot;value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{20458700-f32d-42a6-8667-4f3d09834933}].[Parameter:{6bc3f65d-20d8-4b76-b3f1-1c62596cf6c7}].[EntityColumn:{ae0e45ca-c495-4fe7-a39d-3ab7278e1617}]#]&quot;},&quot;displayValue&quot;:{&quot;value&quot;:&quot;[#Get Contact.First item of resulting collection.Id#]&quot;},&quot;parameterValue&quot;:{&quot;value&quot;:&quot;{\&quot;$type\&quot;:\&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core\&quot;,\&quot;Source\&quot;:3,\&quot;DisplayValue\&quot;:\&quot;\&quot;,\&quot;Value\&quot;:\&quot;\&quot;,\&quot;MetaPath\&quot;:null,\&quot;MetaDataValue\&quot;:null,\&quot;ModifiedInSchemaUId\&quot;:\&quot;00000000-0000-0000-0000-000000000000\&quot;,\&quot;SchemaUId\&quot;:\&quot;00000000-0000-0000-0000-000000000000\&quot;,\&quot;SchemaManagerName\&quot;:\&quot;\&quot;,\&quot;DataValueTypeUId\&quot;:\&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2\&quot;,\&quot;ReferenceSchemaUId\&quot;:\&quot;16be3651-8fe2-4159-8dd0-a803d4683dd3\&quot;,\&quot;ResourceItemName\&quot;:null}&quot;}}]}" />
+			<Item Name="BaseElements.StartCreateSignal.Caption" Value="Create Signal" />
+			<Item Name="BaseElements.StartCreateSignal.Parameters.RecordId.Caption" Value="Unique identifier of record" />
+			<Item Name="BaseElements.StartEditSignal.Caption" Value="Edit Signal" />
+			<Item Name="BaseElements.StartEditSignal.Parameters.RecordId.Caption" Value="Unique identifier of record" />
+			<Item Name="Caption" Value="Change Contact Partner" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Parameters.AccountIdParameter.Caption" Value="Account Id" />
+		</Items>
+	</Group>
+</Resources>

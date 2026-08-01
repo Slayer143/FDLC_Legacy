@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Vacations section record tag" />
+			<Item Name="Columns.Entity.Caption" Value="Vacations" />
+			<Item Name="Columns.Tag.Caption" Value="Vacations section tag" />
+		</Items>
+	</Group>
+</Resources>

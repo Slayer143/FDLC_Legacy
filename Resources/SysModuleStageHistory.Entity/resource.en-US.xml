@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.StageHistoryDueDateColUId.Caption" Value="Column identifier of transition end to the stage" />
+			<Item Name="Columns.StageHistoryHistoricalColUId.Caption" Value="Column identifier of sign historical stage" />
+			<Item Name="Columns.StageHistoryOwnerColUId.Caption" Value="Column identifier of transition owner to the stage" />
+			<Item Name="Columns.StageHistoryStartDateColUId.Caption" Value="Column identifier of transition start to the stage" />
+		</Items>
+	</Group>
+</Resources>

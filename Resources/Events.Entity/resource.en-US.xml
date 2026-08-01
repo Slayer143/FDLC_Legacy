@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Events" />
+			<Item Name="Columns.ActBaseCurr.Caption" Value="Actual revenue, base currency" />
+			<Item Name="Columns.ActualCost.Caption" Value="Actual cost, base currency" />
+			<Item Name="Columns.ActualResponse.Caption" Value="Actual response" />
+			<Item Name="Columns.BaseCur.Caption" Value="Expected budget, base currency" />
+			<Item Name="Columns.Contractor.Caption" Value="Contractor" />
+			<Item Name="Columns.EndDate.Caption" Value="End Date" />
+			<Item Name="Columns.EndDatePreparation.Caption" Value="End Date of Preparation" />
+			<Item Name="Columns.EventManual.Caption" Value="Event Manual" />
+			<Item Name="Columns.ExbaseCur.Caption" Value="Expected revenue, base currency" />
+			<Item Name="Columns.Goal.Caption" Value="Goal" />
+			<Item Name="Columns.Industry.Caption" Value="Industry" />
+			<Item Name="Columns.KeyObservations.Caption" Value="Key observations" />
+			<Item Name="Columns.LoginDataExhibitorsArea.Caption" Value="Login Data for Exhibitors Area" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PossibleImprovements.Caption" Value="Possible Improvements" />
+			<Item Name="Columns.Projects.Caption" Value="Project" />
+			<Item Name="Columns.StartDate.Caption" Value="Start Date" />
+			<Item Name="Columns.StartDatePreparation.Caption" Value="Start Date of Preparation" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Survey.Caption" Value="Survey" />
+			<Item Name="Columns.Territory.Caption" Value="Territory" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+			<Item Name="Columns.UtilityExpenses.Caption" Value="Utility Expenses" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="SocialAziendeAuthUtilities" />
+			<Item Name="LocalizableStrings.NewReturnUrlNotify.Value" Value="In new Creatio version changed Google request handler url. You need to change settings in GSuite Aziende for Creatio application. Read more in Academy." />
+			<Item Name="LocalizableStrings.QueryAdministartor.Value" Value="Contatta il tuo amministratore di sistema. L'applicazione andrebbe integrata con" />
+			<Item Name="LocalizableStrings.QueryAdministrator.Value" Value="Contatta il tuo amministratore di sistema. L'applicazione andrebbe integrata con" />
+			<Item Name="LocalizableStrings.SetIsPublisSocialAccount.Caption" Value="SetIsPublisSocialAziende" />
+			<Item Name="LocalizableStrings.SetIsPublisSocialAccount.Value" Value="Concedere ad altri utenti il permesso di navigare i dati social utilizzando questo Aziende?" />
+		</Items>
+	</Group>
+</Resources>

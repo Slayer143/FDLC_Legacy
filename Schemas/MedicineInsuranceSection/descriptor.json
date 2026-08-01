@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "d1ff99fb-02b5-41c1-a559-607a4c30d78f",
+    "Name": "MedicineInsuranceSection",
+    "ModifiedOnUtc": "\/Date(1665483773000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Health insurance\""
+  }
+}

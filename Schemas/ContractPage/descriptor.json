@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "3b3acacc-8158-4648-9bd6-9b28c6479b78",
+    "Name": "ContractPage",
+    "ModifiedOnUtc": "\/Date(1682053163000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Contracts\""
+  }
+}

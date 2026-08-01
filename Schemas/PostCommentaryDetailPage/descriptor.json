@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "299c6c6a-7df0-43df-8d7d-563ef71eea64",
+    "Name": "PostCommentaryDetailPage",
+    "ModifiedOnUtc": "\/Date(1678090841000)\/",
+    "Parent": {
+      "UId": "51fa52dd-2b5f-45a4-bf88-f72ac850a618",
+      "Name": "PostCommentaryDetailPage"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Card schema: \"Post Commentary\""
+  }
+}

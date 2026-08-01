@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e31a47e9-78b3-446b-a03f-3d182ad50697",
+    "Name": "PetsFolder",
+    "ModifiedOnUtc": "\/Date(1663883814000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Pets folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ExchangeAutoSynchronizationLabel.Value" Value="Sincronizza contatti e attività ogni" />
+			<Item Name="LocalizableStrings.ExportAppointmentsCaption.Value" Value="Appuntamenti" />
+			<Item Name="LocalizableStrings.IsAnonymousAuthenticationCaption.Value" Value="Autenticazione anonima" />
+			<Item Name="LocalizableStrings.PublicMailboxCaption.Value" Value="Aziende email condiviso" />
+			<Item Name="LocalizableStrings.PublicMailboxCaptionEx.Value" Value="Aziende email condiviso" />
+		</Items>
+	</Group>
+</Resources>

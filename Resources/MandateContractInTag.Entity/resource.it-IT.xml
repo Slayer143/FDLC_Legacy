@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Tag record della sezione Contratti di mandato" />
+			<Item Name="Columns.Entity.Caption" Value="Contratti di mandato" />
+			<Item Name="Columns.Tag.Caption" Value="Tag della sezione Contratti di mandato" />
+		</Items>
+	</Group>
+</Resources>

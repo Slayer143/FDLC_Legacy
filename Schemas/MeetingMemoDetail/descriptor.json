@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "e18138b9-af8c-4c8f-b3c8-4a04f70e4d59",
+    "Name": "MeetingMemoDetail",
+    "ModifiedOnUtc": "\/Date(1669974847000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Meeting Memo"
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a9669fe9-8b9c-46c1-a260-270b7aba5fb3",
+    "Name": "InsuredEstateInFolder",
+    "ModifiedOnUtc": "\/Date(1660744332000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insured Estate in Folder",
+    "DependsOn": []
+  }
+}

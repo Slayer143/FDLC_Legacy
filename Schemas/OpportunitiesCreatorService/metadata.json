@@ -1,0 +1,94 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+      "A2": "OpportunitiesCreatorService",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "3d549ab2-bdd0-7a16-03b0-051cf30ca325",
+          "A2": "OpportunityCreationSuccessMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "064028fa-6683-43bd-2631-7255e276c14a",
+          "A2": "ClientNotFoundErrorMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "3954c2c0-936c-82c6-053a-5b5e967cd2d8",
+          "A2": "NewOpportunityCreationErrorMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "8b0abdd8-b0ce-e145-e60f-2b0744cfc269",
+          "A2": "OpportunityForClientNameMask",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "5f4c1627-2253-495a-629b-9363c62d021a",
+          "A2": "NoNameProvidedErrorMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "97d8eeb4-e7fb-cb0a-c9ce-af91b40fb282",
+          "A2": "ContactInCallListNotFoundErrorMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "bcde3caa-d888-24c7-3a87-6d5e967b4694",
+          "A2": "ContactNotFoundErrorMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "36f3470f-82ee-5326-d180-291c4a8ac3ce",
+          "A2": "NoContactInCallListIdProvidedErrorMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "c1be902d-68f9-97c5-88c8-170485174fb5",
+          "A2": "NoContactInCallListIdsProvidedErrorMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "54b1aa5e-7025-6dc1-88cd-2a0f8f330c1b",
+          "A2": "OpportunityForContactInCallListNameMask",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "d6631d2a-5731-db11-1877-1cc2ddc5d530",
+          "A2": "OpportunitiesCreationSuccessMessage",
+          "A3": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A4": "6ce00e2a-5864-474f-a724-0c4a7827f202",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

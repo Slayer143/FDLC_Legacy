@@ -1,0 +1,95 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "05852950-9a73-422f-9349-bb1d16980af1"
+        },
+        {
+          "SchemaColumnUId": "766fc60b-e614-2a83-51c2-2e7a6cc6bb1e",
+          "Value": "d392d181-fb3c-4a0c-9ae5-93be80dfee49",
+          "DisplayValue": "Authority question"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "06e0df5a-32d9-432f-84e6-fddd567cac8c"
+        },
+        {
+          "SchemaColumnUId": "766fc60b-e614-2a83-51c2-2e7a6cc6bb1e",
+          "Value": "5b29752b-deec-4a14-872b-9da453138d21",
+          "DisplayValue": "Time A2 question"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "292e230b-8a64-419a-8e95-1011bcf95daa"
+        },
+        {
+          "SchemaColumnUId": "766fc60b-e614-2a83-51c2-2e7a6cc6bb1e",
+          "Value": "9785519c-11ce-417a-8f3f-f422adc108b4",
+          "DisplayValue": "Budget A2 question"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "552a48d8-f61f-4a63-8520-0b3a3202f896"
+        },
+        {
+          "SchemaColumnUId": "766fc60b-e614-2a83-51c2-2e7a6cc6bb1e",
+          "Value": "d31f5299-e30f-4150-b562-b90b26abe627",
+          "DisplayValue": "Budget question"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "72ca23ff-9382-459a-bf59-3fcbb2ca0c8f"
+        },
+        {
+          "SchemaColumnUId": "766fc60b-e614-2a83-51c2-2e7a6cc6bb1e",
+          "Value": "3ede1557-c6c7-432f-af22-dd05efc53ef8",
+          "DisplayValue": "Email question"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "aa07c553-7652-4378-8487-0dde0e1b9a91"
+        },
+        {
+          "SchemaColumnUId": "766fc60b-e614-2a83-51c2-2e7a6cc6bb1e",
+          "Value": "8a705027-62da-4c88-9674-97230ed83792",
+          "DisplayValue": "Time question"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "b687af09-6350-4c36-9924-f1fac3a69d55"
+        },
+        {
+          "SchemaColumnUId": "766fc60b-e614-2a83-51c2-2e7a6cc6bb1e",
+          "Value": "2df3d163-1f8e-4fb5-9dc4-a7c03bbd6082",
+          "DisplayValue": "Needs question"
+        }
+      ]
+    }
+  ]
+}

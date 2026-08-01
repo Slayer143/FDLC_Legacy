@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7f12a3d8-2828-4802-9c47-b8d02bdcacb8",
+    "Name": "Gearbox",
+    "ModifiedOnUtc": "\/Date(1657104808000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gearbox",
+    "DependsOn": []
+  }
+}

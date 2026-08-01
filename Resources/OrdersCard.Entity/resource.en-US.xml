@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Orders by Card" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.LoyaltyCard.Caption" Value="Loyalty Cards" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Order.Caption" Value="Order" />
+			<Item Name="Columns.Price.Caption" Value="Price" />
+			<Item Name="Columns.Product.Caption" Value="Product" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b44a4483-57c1-4bbe-9af3-01d6f46455ef",
+    "Name": "ExpensesPaymentType",
+    "ModifiedOnUtc": "\/Date(1666338617000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Expenses Payment Type",
+    "DependsOn": []
+  }
+}

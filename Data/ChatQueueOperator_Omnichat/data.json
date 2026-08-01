@@ -1,0 +1,22 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "c6689ff2-b3ca-789d-e9a1-8597a6e2c9e9"
+        },
+        {
+          "SchemaColumnUId": "cf5ad38b-7988-4406-9dd5-b82ae5c97a7b",
+          "Value": "e97d274d-554b-b47c-2782-d59489a0b34e",
+          "DisplayValue": "All agents"
+        },
+        {
+          "SchemaColumnUId": "e226146a-5168-4bb4-bfdf-e81e9869c778",
+          "Value": "7f3b869f-34f3-4f20-ab4d-7480a5fdf647",
+          "DisplayValue": "Supervisor"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Structure" />
+			<Item Name="Columns.End.Caption" Value="End" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.PercentComplete.Caption" Value="Percent complete" />
+			<Item Name="Columns.Project.Caption" Value="Project" />
+			<Item Name="Columns.Start.Caption" Value="Start" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Invoices" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Amount.Caption" Value="Amount" />
+			<Item Name="Columns.BilledTo.Caption" Value="Billed to" />
+			<Item Name="Columns.City.Caption" Value="City" />
+			<Item Name="Columns.CityFor.Caption" Value="City" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.Code.Caption" Value="Code" />
+			<Item Name="Columns.CodeFor.Caption" Value="Code" />
+			<Item Name="Columns.Contract.Caption" Value="Contract" />
+			<Item Name="Columns.ContractStatus.Caption" Value="Contract Status" />
+			<Item Name="Columns.Country.Caption" Value="Country" />
+			<Item Name="Columns.CountryFor.Caption" Value="Country" />
+			<Item Name="Columns.Currency.Caption" Value="Currency" />
+			<Item Name="Columns.Customer.Caption" Value="Customer" />
+			<Item Name="Columns.CustomerDetail.Caption" Value="Customer details" />
+			<Item Name="Columns.Date.Caption" Value="Date" />
+			<Item Name="Columns.DateBilInv.Caption" Value="Date" />
+			<Item Name="Columns.Discount.Caption" Value="Discount %" />
+			<Item Name="Columns.For.Caption" Value="For" />
+			<Item Name="Columns.From.Caption" Value="From" />
+			<Item Name="Columns.InvoiceNr.Caption" Value="Invoice Nr." />
+			<Item Name="Columns.KVK.Caption" Value="KVK" />
+			<Item Name="Columns.LoyaltyCard.Caption" Value="Loyalty Card" />
+			<Item Name="Columns.Name.Caption" Value="Number" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PaidOn.Caption" Value="Paid On" />
+			<Item Name="Columns.PaymentAmount.Caption" Value="Payment amount" />
+			<Item Name="Columns.PaymentStatus.Caption" Value="Payment status" />
+			<Item Name="Columns.PaymentTerms.Caption" Value="Payment Terms" />
+			<Item Name="Columns.PrimaryContact.Caption" Value="Primary Contact" />
+			<Item Name="Columns.Projects.Caption" Value="Project" />
+			<Item Name="Columns.Region.Caption" Value="State/province" />
+			<Item Name="Columns.RemindOn.Caption" Value="Remind On" />
+			<Item Name="Columns.RemindOwner.Caption" Value="Remind Owner" />
+			<Item Name="Columns.ReverseCharge.Caption" Value="Reverse Charge" />
+			<Item Name="Columns.StateProvince.Caption" Value="State/province" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Street.Caption" Value="Street / No" />
+			<Item Name="Columns.StreetFor.Caption" Value="Street / No" />
+			<Item Name="Columns.Subtotal.Caption" Value="Subtotal, €" />
+			<Item Name="Columns.Supplier.Caption" Value="Supplier" />
+			<Item Name="Columns.SupplierDetails.Caption" Value="Supplier details" />
+			<Item Name="Columns.Tax.Caption" Value="Tax" />
+			<Item Name="Columns.TOTAL.Caption" Value="TOTAL, €" />
+			<Item Name="Columns.Vat.Caption" Value="VAT, €" />
+			<Item Name="Columns.VATID.Caption" Value="VAT ID" />
+			<Item Name="Columns.ZIP.Caption" Value="ZIP/postal code" />
+			<Item Name="Columns.ZipFor.Caption" Value="ZIP/postal code" />
+		</Items>
+	</Group>
+</Resources>

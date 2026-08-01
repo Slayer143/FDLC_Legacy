@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="All'attivazione, genera il messaggio specificato. &#xA;Di conseguenza tutti gli elementi attivati [Wait for message] in processi che attendono lo stesso messaggio, attiveranno i loro flusso in uscita. Read more..." />
+		</Items>
+	</Group>
+</Resources>

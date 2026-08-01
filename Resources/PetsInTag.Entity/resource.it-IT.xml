@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Etichetta di registrazione della sezione animali domestici" />
+			<Item Name="Columns.Entity.Caption" Value="Animali domestici" />
+			<Item Name="Columns.Tag.Caption" Value="Etichetta della sezione animali domestici" />
+		</Items>
+	</Group>
+</Resources>

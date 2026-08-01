@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.FacebookMessage_Fail.Value" Value="Collegamento sbagliato" />
+			<Item Name="LocalizableStrings.FacebookMessage_Success.Value" Value="Aziende Facebook installato" />
+			<Item Name="LocalizableStrings.InstagramMessage_Fail.Value" Value="Collegamento sbagliato" />
+			<Item Name="LocalizableStrings.InstagramMessage_Success.Value" Value="Aziende Instagram installato" />
+		</Items>
+	</Group>
+</Resources>

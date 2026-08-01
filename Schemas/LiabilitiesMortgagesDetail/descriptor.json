@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "7fd0ba83-4db7-447f-bff0-87b4b9e57fa2",
+    "Name": "LiabilitiesMortgagesDetail",
+    "ModifiedOnUtc": "\/Date(1656684197000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Liabilities Mortgages\""
+  }
+}

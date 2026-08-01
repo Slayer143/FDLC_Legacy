@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Contracts&quot;" />
+			<Item Name="Images.bb6cef4b-271a-5673-d639-2763bdbc510c.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALDAAACwwBP0AiyAAAAAd0SU1FB90FGhEkEROMlckAAAMhSURBVDhPnZNZSJRRFMfv9+lszYzf52huow0JaepDZiXlSuqDBIKESAY9tBEUEgQplaFGRQhpaS65YQ+5lZkLo+YypaWViVuY5bxkgk1I9eKDkJ7OmWZp0jYffjP33Hvu//7Pvedj8JLnEB5xRqSIAlEjIqJB3C3QmOZUCOVQrhNCezkAYAQJ0gQtUMIGxAVxQ7wRX0RngcZeCK3RgSQqQWgvmTKLWgVpQY6QGLnRIv7IViTYQiCyGfFBrKK0hyqzuSRBqzsl4oqQM/+ZnqiM150JTZMdsc0TyFh7VNNQnX/jk2qXTFwnp1Q+VWQt3SZIJ8gQuhs62c9k0EaM6vctmqby4GN/IMwbdGB8KIe6PHF2slEWsdhvLp/ulEzY73INQSp307h+b/3c+BUAYwqsvGAw2SCF8lzh66MSWepsGx+Cgn6YR4fTnlWCFNgcznRtS3zVFr+8slAHGIOxWQIVucJS/TV5+tNKPuJ9Gx/0N4cU0CTdhzjSntBjmi4EmIqElSEG+lLNcssNZXZPMR89Wc+Hfu4xP5YnIlj22F/aImjtQflYW0zqu8F0AFMRwHNsq2cMFjoVMHFfB/11O6G7Sgett1wHxxqUAZhPFVFlq17Z3IemXlHeV+X6prXYCwzV7jDXLgUYQNHHDOYfOIE+XwHFF1xqDbcl2oVuc3tRy1jdOQiavxR9kVKouayOPX1QuqU8W5020poAyx9KYPouPkiO+C3/rDr74lFOW3CGc+u4ydHdOYrZBPGHguPJnGRXMHMJD2EeA/fiuj69LYPh2gAoyRK/5JxUpqXEc76Hkzj3rCOcavjOamdWbAPc4JS4h5O1VESEjer3w1BTMhSeE4ynDigidwQxz6RoTkSH8r5Szn5nv4gRDkH2MY4faNhdMdpxCAoyhd64cKm/z0amidnOqaiChqvcj9f8jRjhEHTXhHp3lmmWCs8LhX5evJegYqLWgyliw8yu/ihkxSFoL9HkVF4STzDGXBE1IkXMDfuv2AeMcdczhCD8VyFKREJzPyf/C/YBOkHIkQxxRv5bjLAPUABxQkh4XWLEmpPrB9h3Ry5SZUGZEHsAAAAASUVORK5CYII=" />
+			<Item Name="LocalizableStrings.ExpectedRevenueTabTabCaption.Value" Value="Expected Revenue" />
+			<Item Name="LocalizableStrings.BrokerCaption.Value" Value="Broker" />
+			<Item Name="LocalizableStrings.CalculationCarContractDetail2DetailCaptionOnPage.Value" Value="Calculation Car in Contract" />
+			<Item Name="LocalizableStrings.CalculationCarContractDetail42107fcaDetailCaptionOnPage.Value" Value="Calculation Car in Contract" />
+			<Item Name="LocalizableStrings.CalculationCarContractDetailDetailCaptionOnPage.Value" Value="Calculation Car in Contract" />
+			<Item Name="LocalizableStrings.CarContractDetail2DetailCaptionOnPage.Value" Value="Car in Contract" />
+			<Item Name="LocalizableStrings.CarContractDetailDetailCaptionOnPage.Value" Value="Car in Contract" />
+			<Item Name="LocalizableStrings.Client.Value" Value="Client" />
+			<Item Name="LocalizableStrings.ContributorCaption.Value" Value="Contributor" />
+			<Item Name="LocalizableStrings.DeadlineValidator.Value" Value="Enter a valid value: 01.01" />
+			<Item Name="LocalizableStrings.FormPaymentPeriodsModalPageButtonCaption.Value" Value="Create payment periods" />
+			<Item Name="LocalizableStrings.InsuredEstateDetailCombiHouseholdDetailCaptionOnPage.Value" Value="Insured Estate" />
+			<Item Name="LocalizableStrings.InsuredEstateDetailCRBuildingsDetailCaptionOnPage.Value" Value="Insured Estate" />
+			<Item Name="LocalizableStrings.InsuredEstateDetailDetailCaptionOnPage.Value" Value="Insured Estate" />
+			<Item Name="LocalizableStrings.InsuredEstateDetailPropsHouseholdDetailCaptionOnPage.Value" Value="Insured Estate" />
+			<Item Name="LocalizableStrings.LifeInsuranceDetailLifeInsuranceCapitalDetailCaptionOnPage.Value" Value="Life Insurance" />
+			<Item Name="LocalizableStrings.LifeInsuranceDetailLifeInsurancePensionDetailCaptionOnPage.Value" Value="Life Insurance" />
+			<Item Name="LocalizableStrings.MedicineInsuranceDetailHealthAccidentLossDetailCaptionOnPage.Value" Value="Medicine Insurance" />
+			<Item Name="LocalizableStrings.MedicineInsuranceDetailHealthCollectiveDetailCaptionOnPage.Value" Value="Medicine Insurance" />
+			<Item Name="LocalizableStrings.MedicineInsuranceDetailHealthDailyBenefitsDetailCaptionOnPage.Value" Value="Medicine Insurance" />
+			<Item Name="LocalizableStrings.MedicineInsuranceDetailHealthIndividualFundDetailCaptionOnPage.Value" Value="Medical Insurance" />
+			<Item Name="LocalizableStrings.MeetingsDetail9c7c56e1DetailCaptionOnPage.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.NoticeValidator.Value" Value="Enter a valid value: 30 / 90 / 180" />
+			<Item Name="LocalizableStrings.OpportunitiesDetail9c4c702aDetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.PaymentPeriodDetailDetailCaptionOnPage.Value" Value="Payment Periods" />
+			<Item Name="LocalizableStrings.Tab0616ecd8TabLabelGroupd7395782GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab0616ecd8TabLabelTabCaption.Value" Value="CR Buildings" />
+			<Item Name="LocalizableStrings.Tab0684c89bTabLabelGroupc3df1835GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab0684c89bTabLabelTabCaption.Value" Value="Machinery Insurance" />
+			<Item Name="LocalizableStrings.Tab117a3858TabLabelGroup5b041c20GroupCaption.Value" Value="Supplementary" />
+			<Item Name="LocalizableStrings.Tab117a3858TabLabelGroup6c5a7d4fGroupCaption.Value" Value="Base LAMal" />
+			<Item Name="LocalizableStrings.Tab117a3858TabLabelTabCaption.Value" Value="Health Insurance-Individual Health Fund" />
+			<Item Name="LocalizableStrings.Tab148305f2TabLabelGroup10af0663GroupCaption.Value" Value="Theft" />
+			<Item Name="LocalizableStrings.Tab148305f2TabLabelGroup3ef9350bGroupCaption.Value" Value="CR" />
+			<Item Name="LocalizableStrings.Tab148305f2TabLabelGroup562771fbGroupCaption.Value" Value="Water damage" />
+			<Item Name="LocalizableStrings.Tab148305f2TabLabelGroup65adfd3eGroupCaption.Value" Value="Glass breakage" />
+			<Item Name="LocalizableStrings.Tab148305f2TabLabelGroup6ec86363GroupCaption.Value" Value="Fire" />
+			<Item Name="LocalizableStrings.Tab148305f2TabLabelGroupeb06c727GroupCaption.Value" Value="Complementies" />
+			<Item Name="LocalizableStrings.Tab148305f2TabLabelTabCaption.Value" Value="Buildings Property Insurance" />
+			<Item Name="LocalizableStrings.Tab18e72d23TabLabelGroup052e929fGroupCaption.Value" Value="Tranche 2" />
+			<Item Name="LocalizableStrings.Tab18e72d23TabLabelGroup599df684GroupCaption.Value" Value="Tranche 3" />
+			<Item Name="LocalizableStrings.Tab18e72d23TabLabelGroup658675c5GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab18e72d23TabLabelGroupc2d1630eGroupCaption.Value" Value="Tranche 1" />
+			<Item Name="LocalizableStrings.Tab18e72d23TabLabelTabCaption.Value" Value="Mortgage" />
+			<Item Name="LocalizableStrings.Tab1f1f8fa4TabLabelTabCaption.Value" Value="Mandate Contract" />
+			<Item Name="LocalizableStrings.Tab20056193TabLabelGroupa37304f1GroupCaption.Value" Value="Base" />
+			<Item Name="LocalizableStrings.Tab20056193TabLabelGroupd00374b4GroupCaption.Value" Value="Supplementary" />
+			<Item Name="LocalizableStrings.Tab20056193TabLabelGroupfedabadbGroupCaption.Value" Value="CR Principal" />
+			<Item Name="LocalizableStrings.Tab20056193TabLabelTabCaption.Value" Value="Contractor's All Risk Insurance" />
+			<Item Name="LocalizableStrings.Tab2b51d505TabLabelGroupc019184fGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab2b51d505TabLabelTabCaption.Value" Value="Deposit" />
+			<Item Name="LocalizableStrings.Tab378cb453TabLabelTabCaption.Value" Value="delete" />
+			<Item Name="LocalizableStrings.Tab3e045770TabLabelGroup62be2ab1GroupCaption.Value" Value="Daily allowance" />
+			<Item Name="LocalizableStrings.Tab3e045770TabLabelGroup6a410760GroupCaption.Value" Value="Daily allowance for hospitalization" />
+			<Item Name="LocalizableStrings.Tab3e045770TabLabelTabCaption.Value" Value="Accident Insurance - Individual" />
+			<Item Name="LocalizableStrings.Tab45e2a9dbTabLabelGroupbd4933c6GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab45e2a9dbTabLabelTabCaption.Value" Value="CR Directors" />
+			<Item Name="LocalizableStrings.Tab465314e9TabLabelGroup2204bf51GroupCaption.Value" Value="Invalidite" />
+			<Item Name="LocalizableStrings.Tab465314e9TabLabelGroup7cf7b80cGroupCaption.Value" Value="Capital" />
+			<Item Name="LocalizableStrings.Tab465314e9TabLabelGroupb535c3feGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab465314e9TabLabelTabCaption.Value" Value="Life Insurance - Individual - Capital" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup045b36bcGroupCaption.Value" Value="Women. Supplementaries" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup0ad8e1abGroupCaption.Value" Value="Coverage Men. Independent" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup2a7d26eeGroupCaption.Value" Value="Coverage Men. Personal" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup2cceb927GroupCaption.Value" Value="Coverage Men. Supplementaries" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup38961a14GroupCaption.Value" Value="Coverage Women. Supplementaries" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup42e40c3aGroupCaption.Value" Value="Coverage Women. Independent" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup6f0611c6GroupCaption.Value" Value="Men. Independent" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup8189258cGroupCaption.Value" Value="Men. Personal" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup91ddda88GroupCaption.Value" Value="Men. Supplementaries" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroupaa8a3addGroupCaption.Value" Value="Women. Independent" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroupd0ba06adGroupCaption.Value" Value="Coverage Women. Personal" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroupdba04729GroupCaption.Value" Value="Women. Personal" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelTabCaption.Value" Value="Health Insurance - Collective" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroup1ab1d825GroupCaption.Value" Value="Payment Information" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroup46652398GroupCaption.Value" Value="Delete Column" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroup5fb243a2GroupCaption.Value" Value="System Info" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroup63647affGroupCaption.Value" Value="Account Information" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroup91cc809dGroupCaption.Value" Value="Date Information" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroupc59700a1GroupCaption.Value" Value="Information" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroupff4b6012GroupCaption.Value" Value="Policy Original" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelTabCaption.Value" Value="General Information" />
+			<Item Name="LocalizableStrings.Tab4fa1cc9bTabLabelGroup13667c78GroupCaption.Value" Value="Annuities" />
+			<Item Name="LocalizableStrings.Tab4fa1cc9bTabLabelGroup28315727GroupCaption.Value" Value="Supplementary Accident (LAA)" />
+			<Item Name="LocalizableStrings.Tab4fa1cc9bTabLabelGroup9c4717a3GroupCaption.Value" Value="Surplus Accident (LAA)" />
+			<Item Name="LocalizableStrings.Tab4fa1cc9bTabLabelGroupdab6d4beGroupCaption.Value" Value="Taux accident" />
+			<Item Name="LocalizableStrings.Tab4fa1cc9bTabLabelTabCaption.Value" Value="Accident Insurance - Supp and surplus" />
+			<Item Name="LocalizableStrings.Tab52f4cb95TabLabelGroup6fc97a1eGroupCaption.Value" Value="Taux accident" />
+			<Item Name="LocalizableStrings.Tab52f4cb95TabLabelGroup8a98b9efGroupCaption.Value" Value="Payroll" />
+			<Item Name="LocalizableStrings.Tab52f4cb95TabLabelTabCaption.Value" Value="Accident Insurance - LAA" />
+			<Item Name="LocalizableStrings.Tab5eb54924TabLabelGroup02d7d553GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab5eb54924TabLabelTabCaption.Value" Value="Travel Insurance - Company" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroup175744edGroupCaption.Value" Value="Legal protection" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroup191b951cGroupCaption.Value" Value="CR" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroup2402786aGroupCaption.Value" Value="Crisis management" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroup5bb25da8GroupCaption.Value" Value="Own damages" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroupc86436f6GroupCaption.Value" Value="Operational interruption" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelTabCaption.Value" Value="Cyber Risk" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelGroup06ad9a32GroupCaption.Value" Value="Annuities" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelGroup2b443e95GroupCaption.Value" Value="Accident (LAA) Payroll" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelGroup8e4169baGroupCaption.Value" Value="Taux accident" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelGroupac819521GroupCaption.Value" Value="Taux accident" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelGroupb7e6e118GroupCaption.Value" Value="Supplementary Accident (LAA)" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelGroupe41d969dGroupCaption.Value" Value="Daily benefits" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelTabCaption.Value" Value="Multirisk people" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelGroup038ce2f9GroupCaption.Value" Value="Disability pension. In event of an accident" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelGroup06e4a6beGroupCaption.Value" Value="Daily allowance. In event of an accident" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelGroup94d9bb84GroupCaption.Value" Value="Disability pension. In case of illness" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelGroupc43cc133GroupCaption.Value" Value="Daily allowance. In case of illness" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelTabCaption.Value" Value=" Health Accident Loss of income Insurance" />
+			<Item Name="LocalizableStrings.Tab6c0f4ce3TabLabelGroup0c2c40e2GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab6c0f4ce3TabLabelGroup19fb1300GroupCaption.Value" Value="Personal damages" />
+			<Item Name="LocalizableStrings.Tab6c0f4ce3TabLabelGroup9a65b2d5GroupCaption.Value" Value="Complemeties" />
+			<Item Name="LocalizableStrings.Tab6c0f4ce3TabLabelGroupab4f7ec4GroupCaption.Value" Value="Material damages" />
+			<Item Name="LocalizableStrings.Tab6c0f4ce3TabLabelTabCaption.Value" Value=" CR Business" />
+			<Item Name="LocalizableStrings.Tab70c01d81TabLabelGroup698ab6a5GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab70c01d81TabLabelTabCaption.Value" Value="CR Principal" />
+			<Item Name="LocalizableStrings.Tab74f8d3caTabLabelGroup8816626cGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab74f8d3caTabLabelTabCaption.Value" Value="General technical equipment Insurance (ATA)" />
+			<Item Name="LocalizableStrings.Tab79944c52TabLabelGroup4c6131f5GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab79944c52TabLabelTabCaption.Value" Value="Travel Insurance - Individual and Family" />
+			<Item Name="LocalizableStrings.Tab7db23ec4TabLabelGroup0bfe6affGroupCaption.Value" Value="Premiums releasing" />
+			<Item Name="LocalizableStrings.Tab7db23ec4TabLabelGroup1c3e480cGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab7db23ec4TabLabelGroup986b1768GroupCaption.Value" Value="Accident" />
+			<Item Name="LocalizableStrings.Tab7db23ec4TabLabelTabCaption.Value" Value="Life Insurance - Individual - Pension" />
+			<Item Name="LocalizableStrings.Tab818f8bb4TabLabelGroup503e3fabGroupCaption.Value" Value="CR Private" />
+			<Item Name="LocalizableStrings.Tab818f8bb4TabLabelGroup5b59fe1cGroupCaption.Value" Value="Complementies" />
+			<Item Name="LocalizableStrings.Tab818f8bb4TabLabelGroup66af4b53GroupCaption.Value" Value="Glass breakage" />
+			<Item Name="LocalizableStrings.Tab818f8bb4TabLabelGroup78995a34GroupCaption.Value" Value="Theft" />
+			<Item Name="LocalizableStrings.Tab818f8bb4TabLabelGroupbd05af4eGroupCaption.Value" Value="Fire" />
+			<Item Name="LocalizableStrings.Tab818f8bb4TabLabelGroupdf6b0e40GroupCaption.Value" Value="Water damage" />
+			<Item Name="LocalizableStrings.Tab818f8bb4TabLabelTabCaption.Value" Value="Properties - Household" />
+			<Item Name="LocalizableStrings.Tab8f62c714TabLabelGroup863bb707GroupCaption.Value" Value="Main driver" />
+			<Item Name="LocalizableStrings.Tab8f62c714TabLabelGroupe5c1f7fdGroupCaption.Value" Value="Comprehensive Partial" />
+			<Item Name="LocalizableStrings.Tab8f62c714TabLabelGroupe9dc7cf4GroupCaption.Value" Value="Occupants" />
+			<Item Name="LocalizableStrings.Tab8f62c714TabLabelGrouped8bd35fGroupCaption.Value" Value="Comprehensive Total" />
+			<Item Name="LocalizableStrings.Tab8f62c714TabLabelGroupfefe13caGroupCaption.Value" Value="CR" />
+			<Item Name="LocalizableStrings.Tab8f62c714TabLabelTabCaption.Value" Value=" Motor - Vehicle Fleet Insurance" />
+			<Item Name="LocalizableStrings.Tab93c21c76TabLabelGroup101eee22GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab93c21c76TabLabelTabCaption.Value" Value="CR Professional" />
+			<Item Name="LocalizableStrings.Tab9648c662TabLabelGroupea326795GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tab9648c662TabLabelGroupf207c547GroupCaption.Value" Value="Complementies" />
+			<Item Name="LocalizableStrings.Tab9648c662TabLabelTabCaption.Value" Value="CR Private" />
+			<Item Name="LocalizableStrings.Taba163323fTabLabelGroup242fb280GroupCaption.Value" Value="Company" />
+			<Item Name="LocalizableStrings.Taba163323fTabLabelGroup3c3401f1GroupCaption.Value" Value="Circulation" />
+			<Item Name="LocalizableStrings.Taba163323fTabLabelGroup58a5a00aGroupCaption.Value" Value="Private" />
+			<Item Name="LocalizableStrings.Taba163323fTabLabelGroupc6ed601cGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Taba163323fTabLabelGroupf81bab8bGroupCaption.Value" Value="Assistance" />
+			<Item Name="LocalizableStrings.Taba163323fTabLabelTabCaption.Value" Value="Legal protection Insurance" />
+			<Item Name="LocalizableStrings.Tabb394d5baTabLabelGroup829b65e8GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tabb394d5baTabLabelTabCaption.Value" Value="Floating Transport Insurance" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup08e18b41GroupCaption.Value" Value="Glass breakage (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup0f2b6bd2GroupCaption.Value" Value="Glass breakage (Furnit)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup10ee736fGroupCaption.Value" Value="Fire (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup218f1b29GroupCaption.Value" Value="Water damage (Furnit)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup32aaeb24GroupCaption.Value" Value="Complementies" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup3d7c720dGroupCaption.Value" Value="Fire (Furnit)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup72136fb6GroupCaption.Value" Value="CR (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup7229f838GroupCaption.Value" Value="Theft (Furnit)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup7e89e074GroupCaption.Value" Value="CR (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroupbcc85556GroupCaption.Value" Value="Insurance amount (CHF)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroupc6a70f83GroupCaption.Value" Value="Water damage (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroupee7017a6GroupCaption.Value" Value="Theft (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroupf3fc614cGroupCaption.Value" Value="CR (Furnit)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelTabCaption.Value" Value="Combi Household" />
+			<Item Name="LocalizableStrings.Tabba9c2cf4TabLabelGroup619c9f0fGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tabba9c2cf4TabLabelTabCaption.Value" Value="Construction Risk Insurance" />
+			<Item Name="LocalizableStrings.Tabbc8df417TabLabelGroupabc62e26GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tabbc8df417TabLabelTabCaption.Value" Value=" Electronic Data Processing Equipment Insurance" />
+			<Item Name="LocalizableStrings.Tabbe877540TabLabelGroup611f8d6fGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tabbe877540TabLabelTabCaption.Value" Value="Health Insurance - Daily benefits" />
+			<Item Name="LocalizableStrings.Tabc63aefecTabLabelGroup577d002bGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tabc63aefecTabLabelGroup7f1f36d3GroupCaption.Value" Value="Valuable objects" />
+			<Item Name="LocalizableStrings.Tabc63aefecTabLabelTabCaption.Value" Value="Value Object" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup1eb02138GroupCaption.Value" Value="Orphan's pension:" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup48696cabGroupCaption.Value" Value="Surviving spouse's pension" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup57e81710GroupCaption.Value" Value="Savings" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup6c3b9520GroupCaption.Value" Value="Others" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup728fce45GroupCaption.Value" Value="Disability pension" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup8b49082fGroupCaption.Value" Value="LPP Base" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup9059c9b6GroupCaption.Value" Value="Savings" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup9f0b7e3bGroupCaption.Value" Value="Disability pension" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroupb55320b5GroupCaption.Value" Value="Others" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroupbc4ac7ebGroupCaption.Value" Value="Salary" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroupd68bd1e4GroupCaption.Value" Value="Surviving spouse's pension" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroupe6813c38GroupCaption.Value" Value="Orphan's pension" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroupf99ffb70GroupCaption.Value" Value="LPP Supplementary Salary" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelTabCaption.Value" Value="Occupational Pension Plans" />
+			<Item Name="LocalizableStrings.Tabd3d46c5fTabLabelTabCaption.Value" Value="Sector diverse" />
+			<Item Name="LocalizableStrings.Tabd96849fcTabLabelGroup3338b10dGroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tabd96849fcTabLabelTabCaption.Value" Value="Annual Transport Insurance" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelGroup1c176759GroupCaption.Value" Value="Main Driver" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelGroup289680c6GroupCaption.Value" Value="Object Description" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelGroup59ce2a58GroupCaption.Value" Value="CR" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelGroup6eaf1d8eGroupCaption.Value" Value="Comprehensive Partial" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelGroup7f820e7bGroupCaption.Value" Value="Comprehensive Total" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelGroupc58a86fcGroupCaption.Value" Value="Car Information" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelGroupe5956d9eGroupCaption.Value" Value="Occupants" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelTabCaption.Value" Value="Motor - Vehicle Insurance - Private" />
+			<Item Name="LocalizableStrings.Tabed22e0e9TabLabelGroup1fb26a88GroupCaption.Value" Value="Occupational mobility amount" />
+			<Item Name="LocalizableStrings.Tabed22e0e9TabLabelGroup25239d34GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tabed22e0e9TabLabelTabCaption.Value" Value="Occupational mobility" />
+			<Item Name="LocalizableStrings.Tabf5bfe625TabLabelGroup0ec0a526GroupCaption.Value" Value="Benefits" />
+			<Item Name="LocalizableStrings.Tabf5bfe625TabLabelTabCaption.Value" Value=" Single transport Insurance" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroup1542af68GroupCaption.Value" Value="CR" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroup598f6f6fGroupCaption.Value" Value="Theft" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroup61bfb6efGroupCaption.Value" Value="Insured risk" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroupa63e0f9fGroupCaption.Value" Value="Operational Lost" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroupabd5dd1cGroupCaption.Value" Value="Fire" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroupbb48c3dbGroupCaption.Value" Value="Water damage" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroupdde3319aGroupCaption.Value" Value="Complementies" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroupe1b46b0bGroupCaption.Value" Value="Glass breakage" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelTabCaption.Value" Value="Commercial Insurance" />
+		</Items>
+	</Group>
+</Resources>

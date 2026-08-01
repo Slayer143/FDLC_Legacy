@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.AddressBook.Caption" Value="Address Book" />
+			<Item Name="Columns.DescriptionSurvey.Caption" Value="Description of Survey" />
+			<Item Name="Columns.Event.Caption" Value="Event" />
+			<Item Name="Columns.GoalSurvey.Caption" Value="Goal of Survey" />
+			<Item Name="Columns.SMSRecipientLists.Caption" Value="SMS Recipient Lists" />
+			<Item Name="Columns.UnsubscribeLists.Caption" Value="Unsubscribe Lists" />
+		</Items>
+	</Group>
+</Resources>

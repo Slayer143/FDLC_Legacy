@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "d5ed7441-ee5a-4bd1-b737-b9e94c9c7021",
+    "Name": "RetentionPlanPage",
+    "ModifiedOnUtc": "\/Date(1682398704000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Retention Plan\""
+  }
+}

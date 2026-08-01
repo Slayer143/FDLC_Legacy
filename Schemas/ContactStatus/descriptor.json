@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "72a40cdd-803a-410a-8626-b71fab3d1237",
+    "Name": "ContactStatus",
+    "ModifiedOnUtc": "\/Date(1656584374000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contact Status",
+    "DependsOn": []
+  }
+}

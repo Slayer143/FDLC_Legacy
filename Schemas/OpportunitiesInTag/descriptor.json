@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "efb649d4-aa41-433a-9916-d650d3811e9f",
+    "Name": "OpportunitiesInTag",
+    "ModifiedOnUtc": "\/Date(1656411569000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Opportunities section record tag",
+    "DependsOn": []
+  }
+}

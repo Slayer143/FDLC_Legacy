@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "00f8527d-6d80-4ce5-8550-cdf7f39a2505",
+    "Name": "WebForms",
+    "ModifiedOnUtc": "\/Date(1679598318000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Web Forms",
+    "DependsOn": []
+  }
+}

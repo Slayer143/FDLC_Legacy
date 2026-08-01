@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Families&quot;" />
+			<Item Name="LocalizableStrings.ContactAddressDetailV2DetailCaptionOnPage.Value" Value="Adressen" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailV2DetailCaptionOnPage.Value" Value="Wichtige Ereignisse" />
+			<Item Name="LocalizableStrings.ContractDetailV2DetailCaptionOnPage.Value" Value="Verträge" />
+		</Items>
+	</Group>
+</Resources>

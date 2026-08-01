@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a3359b8e-f425-48b7-96a6-0062642ffb4f",
+    "Name": "CompanyCategoriesInTag",
+    "ModifiedOnUtc": "\/Date(1676419178000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Company Categories section record tag",
+    "DependsOn": []
+  }
+}

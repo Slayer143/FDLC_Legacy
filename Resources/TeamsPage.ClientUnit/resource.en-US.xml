@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Teams&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV27a3d70c0DetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.CompoundTabTabCaption.Value" Value="Compound" />
+			<Item Name="LocalizableStrings.EmployeeInTeamDetailDetailCaptionOnPage.Value" Value="Employee in Team" />
+			<Item Name="LocalizableStrings.TeamEventsDetailDetailCaptionOnPage.Value" Value="Team Events" />
+			<Item Name="LocalizableStrings.TeamEventsTabTabCaption.Value" Value="Team Events" />
+			<Item Name="LocalizableStrings.TeamHolidaysDetailDetailCaptionOnPage.Value" Value="Team Holidays" />
+			<Item Name="LocalizableStrings.TeamHolidaysTabTabCaption.Value" Value="Team Holidays" />
+			<Item Name="LocalizableStrings.TeamVacationDetailDetailCaptionOnPage.Value" Value="Team Vacation" />
+			<Item Name="LocalizableStrings.TeamVacationTabTabCaption.Value" Value="Team Vacation" />
+			<Item Name="LocalizableStrings.Tab94071d76TabLabelTabCaption.Value" Value="Team Tasks" />
+		</Items>
+	</Group>
+</Resources>

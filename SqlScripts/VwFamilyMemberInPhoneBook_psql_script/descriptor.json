@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "cb33e235-c88b-cdc6-f1c7-7a168de03129",
+    "Name": "VwFamilyMemberInPhoneBook_psql_script",
+    "DBEngineType": 2,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1676974472000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

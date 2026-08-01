@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "974c4db8-95e5-4469-b7e4-f87db35b9d27",
+    "Name": "PetsInFolder",
+    "ModifiedOnUtc": "\/Date(1663883824000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Pets in Folder",
+    "DependsOn": []
+  }
+}

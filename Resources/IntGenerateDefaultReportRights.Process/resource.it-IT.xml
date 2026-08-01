@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Aggiungi diritti" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Considera il tempo nel filtro" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtri dell'origine dati" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Rico" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Imposta i valori delle colonne" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="ID record creato" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Rapporto creato" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="ID record" />
+			<Item Name="Caption" Value="Genera diritti di report predefiniti" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Set di corsie 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Corsia 1" />
+		</Items>
+	</Group>
+</Resources>

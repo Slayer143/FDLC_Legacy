@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "036256e1-e1e4-4d45-a9ed-f2e78170c625",
+    "Name": "CallListPage",
+    "ModifiedOnUtc": "\/Date(1683726798000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Call List\""
+  }
+}

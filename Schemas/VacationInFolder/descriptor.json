@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0f0f9f52-e1c8-4044-ae59-4ba5edc08a4f",
+    "Name": "VacationInFolder",
+    "ModifiedOnUtc": "\/Date(1677492970000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Vacations in Folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5f65a10d-ce06-463c-b1d0-0e66d78a5650",
+    "Name": "PaymentPeriod",
+    "ModifiedOnUtc": "\/Date(1679494519000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Payment Periods",
+    "DependsOn": []
+  }
+}

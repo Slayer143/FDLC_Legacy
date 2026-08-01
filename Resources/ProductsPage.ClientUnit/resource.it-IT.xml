@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Products&quot;" />
+			<Item Name="LocalizableStrings.ContractsDetail42c95d48DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.LaborInputDetail038dccd1DetailCaptionOnPage.Value" Value="Labor Input" />
+			<Item Name="LocalizableStrings.Schema4c598b40Detail5d6ee14aDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.SuppliersDetail80a72ea8DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.Schemabeeb529bDetail409b6736DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.Tab11e2108fTabLabelGroupca24f676GroupCaption.Value" Value="Prezzo base" />
+			<Item Name="LocalizableStrings.Tab11e2108fTabLabelGroupf3bcfeeeGroupCaption.Value" Value="Segmentazione" />
+		</Items>
+	</Group>
+</Resources>

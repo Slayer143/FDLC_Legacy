@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c4f812ed-2125-47d6-985c-c1d280019586",
+    "Name": "KnowledgeBasePageV2",
+    "ModifiedOnUtc": "\/Date(1668413936000)\/",
+    "Parent": {
+      "UId": "9dbd0611-fa52-4a90-9542-e5fd997b4afd",
+      "Name": "KnowledgeBasePageV2"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Knowledge base edit page"
+  }
+}

@@ -1,0 +1,111 @@
+#GalleryContainerContainerList {
+	width: 10000000px;
+}
+.image-tools-container {
+	width: 32px;
+	height: 96px;
+	float: left;
+	display: inline-block;
+	margin-left: -32px;
+	background: #f0f0f0;
+	opacity: 0;
+}
+.image-tools-container:hover {
+	opacity: 0.85;
+}
+.gallery-wrap-container {
+	height: 96px;
+}
+.gallery-wrap-container img {
+	/*min-width: 96px;*/
+	height: 96px;
+}
+.image-container-class {
+	text-align: center;
+	line-height: 96px;
+	float: left;
+}
+.image-wrapper {
+	float: left;
+	margin-right: 5px;
+	height: 96px;
+}
+.image-wrapper:last-of-type {
+	margin-right: 0;
+}
+.arrow-btn-class {
+	height: 96px;
+	display: inline-block;
+	float: left;
+	position: absolute;
+	padding: 0;
+	background: #f0f0f0;
+}
+.arrow-btn-image-class {
+	background-repeat: no-repeat;
+	margin-top: 40px;
+	margin-left: 5px;
+}
+.arrow-btn-class:first-of-type {
+	left: 0;
+}
+.arrow-btn-class:last-of-type {
+	right: 0;
+}
+.drag-and-drop-gallery-container {
+	text-align: center;
+	width: 96%;
+	display: inline-block;
+	height: 96px;
+	float: left;
+	margin-left: 21px;
+	position: absolute;
+	overflow-x: hidden;
+	overflow-y: hidden;
+}
+.drag-and-drop-container-border {
+	border: 1px dashed #999999;
+}
+.drag-and-drop-gallery-container-label {
+	font-size: 1.8em;
+	color: #6e6e70;
+	display: block;
+	margin-top: 1.7em;
+}
+.image-move-btn {
+	padding-top: 0;
+	padding-bottom: 0;
+	max-width: 32px;
+	max-height: 16px;
+	bottom: -10px;
+}
+.image-move-btn[data-tag="move-left"] {
+	padding-left: 0;
+}
+.image-move-btn[data-tag="move-right"] {
+	padding-right: 0;
+}
+.image-wrapper:first-child .image-tools-container .image-move-btn[data-tag="move-left"] {
+	display: none;
+}
+.image-wrapper:last-child .image-tools-container .image-move-btn[data-tag="move-right"] {
+	display: none;
+}
+.image-move-main-btn {
+	top: 13px;
+	padding-left: 9px;
+	padding-top: 0;
+	padding-bottom: 0;
+	max-width: 32px;
+	max-height: 16px;
+	
+	.t-btn-image-left {
+		background-size: contain;
+	}
+}
+#ListingGalleryDetailContainer .t-btn-wrapper.t-btn-style-default,
+#PropertyGalleryDetailContainer .t-btn-wrapper.t-btn-style-default {
+	border: 1px solid white;
+	margin-left: 0px;
+	padding-left: 0px;
+}

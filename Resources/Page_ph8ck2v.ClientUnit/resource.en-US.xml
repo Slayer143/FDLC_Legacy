@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Consultant homepage" />
+			<Item Name="LocalizableStrings.IndicatorWidget_p44n4cr_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_p44n4cr_title.Value" Value="My clients" />
+			<Item Name="LocalizableStrings.IndicatorWidget_y58cnez_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_y58cnez_title.Value" Value="My contracts" />
+		</Items>
+	</Group>
+</Resources>

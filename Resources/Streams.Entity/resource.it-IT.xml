@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Oggetto" />
+			<Item Name="Columns.EndDate.Caption" Value="Data di fine flusso" />
+			<Item Name="Columns.StartDate.Caption" Value="Data di inizio flusso" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ChangeSourceActionTypeWarningMessage.Value" Value="Sei sicuro di voler cambiare la sorgente? Tutti i valori dei campi andranno persi." />
+		</Items>
+	</Group>
+</Resources>

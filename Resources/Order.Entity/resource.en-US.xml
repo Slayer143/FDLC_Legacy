@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Orders" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.ActualEndDate.Caption" Value="Actual end date" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.ContractStatus.Caption" Value="Contract Status" />
+			<Item Name="Columns.Customer.Caption" Value="Customer" />
+			<Item Name="Columns.Date.Caption" Value="Date" />
+			<Item Name="Columns.DeliveryStatus.Caption" Value="Delivery status" />
+			<Item Name="Columns.Name.Caption" Value="Number" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.OrderChannel.Caption" Value="Order channel" />
+			<Item Name="Columns.OrderDeliveryType.Caption" Value="Delivery type" />
+			<Item Name="Columns.OrderPaymentType.Caption" Value="Payment Type" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PaymentAmount.Caption" Value="Payment amount" />
+			<Item Name="Columns.PaymentStatus.Caption" Value="Payment status" />
+			<Item Name="Columns.Phone.Caption" Value="Phone" />
+			<Item Name="Columns.PlannedEndDate.Caption" Value="Planned end date" />
+			<Item Name="Columns.RecipientName.Caption" Value="Recipient's name" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Total.Caption" Value="Total" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Account employees&quot;" />
+			<Item Name="LocalizableStrings.ContactsDetailDetailCaptionOnPage.Value" Value="Контакты контрагента" />
+			<Item Name="LocalizableStrings.ContractsDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+		</Items>
+	</Group>
+</Resources>

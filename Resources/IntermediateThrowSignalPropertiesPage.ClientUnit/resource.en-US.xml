@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Upon activation, it broadcasts the specified signal.&#xA;As a result, all activated [Wait for signal] elements in all active processes will activate their outgoing flows. Additionally, all processes whose starting signal elements wait for this signal will be activated. Read more..." />
+		</Items>
+	</Group>
+</Resources>

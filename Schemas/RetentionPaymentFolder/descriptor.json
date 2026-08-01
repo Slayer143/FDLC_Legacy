@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ca742886-d90d-428a-a049-8f44062e2fec",
+    "Name": "RetentionPaymentFolder",
+    "ModifiedOnUtc": "\/Date(1660742811000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Retention payments folder",
+    "DependsOn": []
+  }
+}

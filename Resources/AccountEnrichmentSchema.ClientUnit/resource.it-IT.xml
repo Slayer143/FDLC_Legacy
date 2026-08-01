@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="AziendeEnrichmentSchema" />
+			<Item Name="LocalizableStrings.HeaderCaption.Value" Value="Creatio found new information about this Aziende. Select data that you would like to add to the Aziende profile and click &quot;Add&quot;." />
+			<Item Name="LocalizableStrings.NoNewData.Value" Value="Creatio couldn't find new information about this Aziende. This means that all information in company profile is up to date. Great!" />
+			<Item Name="LocalizableStrings.NotEnoughInfo.Value" Value="Creatio could not find any information about this Aziende. Add more data on the Aziende page (such as web address) and try again. Find more in Academy." />
+			<Item Name="LocalizableStrings.NotFoundItems.Value" Value="Hm... Creatio could not find any information about this Aziende. Try again later as we always strive for excellence and constantly improve our services. Find more in Academy." />
+		</Items>
+	</Group>
+</Resources>

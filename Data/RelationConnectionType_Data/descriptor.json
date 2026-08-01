@@ -1,0 +1,91 @@
+﻿{
+  "Descriptor": {
+    "UId": "d6eeb354-f817-9e59-0b19-6dba20c432e4",
+    "Name": "RelationConnectionType_Data",
+    "ModifiedOnUtc": "\/Date(1671086960000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "fd62ea78-5401-4cbc-8a6c-c87d0c097e23",
+      "Name": "RelationType"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "f4e69913-fe63-4238-bf3c-1107f516ed75",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ForContactContact",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "a4671b71-f200-4c14-b7fa-2cb2fe5492b4",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ForAccountContact",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "09ad639a-d97b-457f-89a6-7a173badefb5",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ForContactAccount",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "6838568d-88cd-402c-bddf-c798342238f0",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ForAccountAccount",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "46e3c8e9-74e4-4da6-af3f-06ec44c5dc73",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ReverseRelationType",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "28c4f9c4-259b-4e3d-b174-fc03b0ec3b1b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "IncludeIntoContainer",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "a5ae7770-8661-4a18-a8e9-51367653dded",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Position",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "60278f83-fc0f-4bbf-8609-bf5e2705e222",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "RelationConnectionType",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

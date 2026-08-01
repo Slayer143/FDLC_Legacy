@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "979fa98b-60b2-4ea8-a5a1-e9c2bbf53285",
+    "Name": "MailPage",
+    "ModifiedOnUtc": "\/Date(1661850111000)\/",
+    "Parent": {
+      "UId": "7772f09e-7c12-4e26-9d87-040ffc7d648c",
+      "Name": "EmailPageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Email\""
+  }
+}

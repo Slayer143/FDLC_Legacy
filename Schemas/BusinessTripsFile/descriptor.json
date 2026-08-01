@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1decfa4a-3ca4-4af4-aec2-9010a89257c9",
+    "Name": "BusinessTripsFile",
+    "ModifiedOnUtc": "\/Date(1665661950000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Business Trips attachment",
+    "DependsOn": []
+  }
+}

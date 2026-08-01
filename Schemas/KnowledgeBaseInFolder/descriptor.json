@@ -1,0 +1,15 @@
+﻿{
+  "Descriptor": {
+    "UId": "144608f4-50f2-4866-9f5b-d28330bb8427",
+    "Name": "KnowledgeBaseInFolder",
+    "ModifiedOnUtc": "\/Date(1668666200000)\/",
+    "Parent": {
+      "UId": "d7811d81-e4fe-4d53-a49f-7873674f9d00",
+      "Name": "KnowledgeBaseInFolder"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Knowledge base in folder",
+    "DependsOn": []
+  }
+}

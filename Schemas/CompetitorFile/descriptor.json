@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c3f49ba4-c41b-4adf-a395-b42ca5b81785",
+    "Name": "CompetitorFile",
+    "ModifiedOnUtc": "\/Date(1660743256000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Competitors attachment",
+    "DependsOn": []
+  }
+}

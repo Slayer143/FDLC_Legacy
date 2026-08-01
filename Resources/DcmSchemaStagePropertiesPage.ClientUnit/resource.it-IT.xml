@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AddPermissionsButton.Value" Value="Aggiungi utente o ruolo" />
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Utilizzare le proprietà dello stadio per collegare gli stadi del caso ai valori di lookup, imposta le transizioni tra stadi, raggruppa gli stadi o cambia il colore degli stadi. Read more..." />
+		</Items>
+	</Group>
+</Resources>

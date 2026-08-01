@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "4c2b01de-df5d-42e7-a34d-8a8e29e10ba2",
+    "Name": "WorkSchedules",
+    "ModifiedOnUtc": "\/Date(1669365143000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Work Schedules"
+  }
+}

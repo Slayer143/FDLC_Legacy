@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.NotPossibleDeleteRuleCaption.Value" Value="You are attempting to delete deduplication rules for searching contacts and Aziendes that are similar to leads. These rules cannot be deleted. You can deactivate these rules by clearing the [Active] checkbox." />
+		</Items>
+	</Group>
+</Resources>

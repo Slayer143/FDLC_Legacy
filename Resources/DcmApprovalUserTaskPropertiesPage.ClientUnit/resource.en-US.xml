@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Creates an approval for specified record. This element is completed once the user set the approval status. The approval status determine the results of the process element. Read more..." />
+		</Items>
+	</Group>
+</Resources>

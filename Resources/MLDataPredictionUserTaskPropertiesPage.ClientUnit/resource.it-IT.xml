@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Use this element for predicting data. Make sure you configure and successfully train the machine learning models in the [ML models] section before using the element. Read more..." />
+		</Items>
+	</Group>
+</Resources>

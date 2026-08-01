@@ -1,0 +1,70 @@
+﻿{
+  "Descriptor": {
+    "UId": "29384290-1fcb-3d28-9792-6af1e86853ca",
+    "Name": "Channel_Omnichat",
+    "ModifiedOnUtc": "\/Date(1660559169000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "a26e0c98-9a52-4e80-9a04-75221742fed7",
+      "Name": "Channel"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "1fc650ac-b636-403d-9490-ce6e1f934537",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      },
+      {
+        "ColumnUId": "dd72812f-a6da-48bb-b7bf-5b0b6ca1daff",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Provider",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "b3e8f54d-e256-43f1-9941-697d03be1083",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "MsgSettingsId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "c09c9229-998c-461f-bb1a-5719860fd701",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ChatQueue",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "ab862d6b-9ce2-4788-b9e1-4b6557ed612d",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Source",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "e4f00381-8872-437f-97d4-7e0b9dc80d62",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "IsActive",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "5e187c78-acfc-d6b6-5380-ea06ce35015f",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Language",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

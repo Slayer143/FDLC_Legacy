@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d62daec3-2005-4d01-8bc7-7a8049a98dd8",
+    "Name": "ContactSectionV2",
+    "ModifiedOnUtc": "\/Date(1668067674000)\/",
+    "Parent": {
+      "UId": "0557bf34-e34a-46fa-990a-36ec59df39fa",
+      "Name": "ContactSectionV2"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Contacts\""
+  }
+}

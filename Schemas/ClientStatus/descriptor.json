@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "7d27fe90-aae3-4967-9872-f413c166c311",
+    "Name": "ClientStatus",
+    "ModifiedOnUtc": "\/Date(1658131888000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client Status"
+  }
+}

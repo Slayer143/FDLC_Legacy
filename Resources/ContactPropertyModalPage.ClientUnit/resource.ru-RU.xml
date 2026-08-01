@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Базовая схема модального окна" />
+			<Item Name="LocalizableStrings.CancelButtonCaption.Value" Value="Отмена" />
+			<Item Name="LocalizableStrings.SaveButtonCaption.Value" Value="Сохранить" />
+		</Items>
+	</Group>
+</Resources>

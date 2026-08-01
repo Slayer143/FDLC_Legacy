@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "8e7d1bfb-fd01-4f60-8261-739500736189",
+      "A2": "MobileJobExperienceContactRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "0af6b65f-108d-43c3-9376-890184b0b85c",
+          "A2": "SocialMessageDetailCaptionJobExperienceContact_caption",
+          "A3": "8e7d1bfb-fd01-4f60-8261-739500736189",
+          "A4": "8e7d1bfb-fd01-4f60-8261-739500736189",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "16f77b82-1ed8-4f0b-a964-50c4e3e60368",
+          "A2": "primaryColumnSetJobExperienceContact_caption",
+          "A3": "8e7d1bfb-fd01-4f60-8261-739500736189",
+          "A4": "8e7d1bfb-fd01-4f60-8261-739500736189",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

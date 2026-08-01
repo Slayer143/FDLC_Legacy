@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Cars" />
+			<Item Name="Columns.Brand.Caption" Value="Brand" />
+			<Item Name="Columns.Capacity.Caption" Value="Capacity" />
+			<Item Name="Columns.CarBody.Caption" Value="Car Body" />
+			<Item Name="Columns.CarMileage.Caption" Value="Car Mileage" />
+			<Item Name="Columns.CarPlateNumber.Caption" Value="Car Plate Number" />
+			<Item Name="Columns.Color.Caption" Value="Color" />
+			<Item Name="Columns.Contact.Caption" Value="Full Name" />
+			<Item Name="Columns.DateFirstRegister.Caption" Value="Date of first registration" />
+			<Item Name="Columns.DatePurchase.Caption" Value="Purchase date" />
+			<Item Name="Columns.DateWarranty.Caption" Value="Warranty up to " />
+			<Item Name="Columns.Drivetrain.Caption" Value="Drivetrain" />
+			<Item Name="Columns.EngineNumber.Caption" Value="Engine number" />
+			<Item Name="Columns.Gearbox.Caption" Value="Gearbox" />
+			<Item Name="Columns.InteriorColor.Caption" Value="Interior color" />
+			<Item Name="Columns.MaxWeight.Caption" Value="Maximum weight" />
+			<Item Name="Columns.Mileage.Caption" Value="Mileage " />
+			<Item Name="Columns.Model.Caption" Value="Model" />
+			<Item Name="Columns.Name.Caption" Value="Name of Car" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.SalesOrganization.Caption" Value="Sales organization" />
+			<Item Name="Columns.ServiceGarage.Caption" Value="Service garage" />
+			<Item Name="Columns.UpholsteryType.Caption" Value="Upholstery type" />
+			<Item Name="Columns.VIN.Caption" Value="VIN" />
+			<Item Name="Columns.YearManufa.Caption" Value="Year of manufacture " />
+		</Items>
+	</Group>
+</Resources>

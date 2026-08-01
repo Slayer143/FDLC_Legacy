@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Leads&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV2af7e0fdaDetailCaptionOnPage.Value" Value="Активности" />
+			<Item Name="LocalizableStrings.LeadActionPlanAuthorityDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanBudgetDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanNeedDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanTimeDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerAuthorityDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerMoneyDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerNeedDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerUrgencyDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.MailDetail3aa26e5dDetailCaptionOnPage.Value" Value="Email" />
+			<Item Name="LocalizableStrings.MeetingsDetailcff9ae05DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.Schema16936b18Detail62347160DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.Schema16936b18Detailaa7bf858DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.Schema16c8fcd0Detail9365f35bDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail44dbd34cDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.AnalyticDataDetailfd117f51DetailCaptionOnPage.Value" Value="Объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail24076d4c8DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail3c1bb29eeDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail4e19dd8d8DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail5fb071e37DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail690cb0c4bDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail74d7d5dbcDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.PostCommentaryDetail2befc67a0DetailCaptionOnPage.Value" Value="Объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail8c3f4852cDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.Schemaaea6fd7dDetail37b1c22eDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.Schemad77d035aDetailf56c2ad8DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail9b85b6282DetailCaptionOnPage.Value" Value="Базовый объект" />
+		</Items>
+	</Group>
+</Resources>

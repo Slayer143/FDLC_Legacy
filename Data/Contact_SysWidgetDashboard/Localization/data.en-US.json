@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "acf1dd72-0784-44f2-ac82-c779d2bab4e2"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicatore5251614-8ee7-422e-8e30-fbf914b0b0ab\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Clients monthly budget\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"065063c9-8180-e011-afbc-00155d04320c\",\"entitySchemaName\":\"Contact\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Contact\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":5,\"columnName\":\"ClientsMonthlyBudget\",\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator5a1cf744-c3df-4762-9dfc-d0942896798f\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Clients family members\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"065063c9-8180-e011-afbc-00155d04320c\",\"entitySchemaName\":\"Contact\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Contact\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":5,\"columnName\":\"ClientsFamilyMembers\",\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator512e2a27-d8a5-467e-be17-1dbb5f26ed40\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Number of clients cars\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"065063c9-8180-e011-afbc-00155d04320c\",\"entitySchemaName\":\"Contact\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Contact\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":5,\"columnName\":\"NumberOfClientsCars\",\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicatore8a91af8-ef9a-4769-b5cf-4aaede5722f3\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Date of the last checks\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"065063c9-8180-e011-afbc-00155d04320c\",\"entitySchemaName\":\"Contact\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Contact\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":5,\"columnName\":\"DateOfTheLastChecks\",\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

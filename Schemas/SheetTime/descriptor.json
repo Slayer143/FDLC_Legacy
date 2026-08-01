@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4ba3b20a-ec5f-4998-815b-2b5765994ab0",
+    "Name": "SheetTime",
+    "ModifiedOnUtc": "\/Date(1673869154000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Time Sheets",
+    "DependsOn": []
+  }
+}

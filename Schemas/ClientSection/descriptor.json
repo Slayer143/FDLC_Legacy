@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ed091770-86dc-4a04-a0df-ad5df82c70e7",
+    "Name": "ClientSection",
+    "ModifiedOnUtc": "\/Date(1658133047000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Clients\""
+  }
+}

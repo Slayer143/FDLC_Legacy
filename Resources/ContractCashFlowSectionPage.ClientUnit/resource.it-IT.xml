@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ChangeQueueItemDateButtonCaption.Value" Value="Rimanda a" />
+			<Item Name="LocalizableStrings.ESNTabCaption.Value" Value="Alimentazione" />
+			<Item Name="LocalizableStrings.MultipleQueueItemsFoundError.Value" Value="Più di un elemento della coda connesso al processo. ID processo: {0}" />
+			<Item Name="LocalizableStrings.NotesAndFilesTabCaption.Value" Value="Allegati e note" />
+			<Item Name="LocalizableStrings.NotesGroupCaption.Value" Value="Appunti" />
+			<Item Name="LocalizableStrings.PostponeQueueItemButtonCaption.Value" Value="Re-queue" />
+			<Item Name="LocalizableStrings.PostponeQueueItemError.Value" Value="Impossibile rimettere in coda l'elemento. Messaggio di errore: {0}" />
+			<Item Name="LocalizableStrings.QueueItemIsEmptyError.Value" Value="La pagina non è connessa all'elemento della coda del desktop dell'agente. Azione annullata." />
+			<Item Name="LocalizableStrings.QueueItemPostponeFailedMessage.Value" Value="Impossibile rimettere in coda l'elemento" />
+			<Item Name="LocalizableStrings.QueueItemPostponeSucceedMessage.Value" Value="Riaccodato con successo" />
+			<Item Name="LocalizableStrings.SubscribeCaption.Value" Value="Segui il feed" />
+			<Item Name="LocalizableStrings.SubscribedInformationDialog.Value" Value="Stai seguendo il feed: {0}" />
+			<Item Name="LocalizableStrings.TabVisaCaption.Value" Value="Approvazioni" />
+			<Item Name="LocalizableStrings.TimelineTabCaption.Value" Value="Sequenza temporale" />
+			<Item Name="LocalizableStrings.UnsubscribeCaption.Value" Value="Smetti di seguire il feed" />
+			<Item Name="LocalizableStrings.UnsubscribedInformationDialog.Value" Value="Hai smesso di seguire il feed: {0}" />
+		</Items>
+	</Group>
+</Resources>

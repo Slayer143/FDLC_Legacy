@@ -1,0 +1,356 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "02be6d5a-4dc6-4638-b8b6-509fff38306e"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "457f2aa6-8194-4656-b979-8612905243d5",
+          "DisplayValue": "Trigger Email Campaigns"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 199
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "0e683549-1599-4a7d-8496-61dacb2d6073"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "ee07208b-666b-4013-b36f-b33018c76da2",
+          "DisplayValue": "SMS Campaigns"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 180
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "245106dd-099e-4324-9892-e751ad8e8b71"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "60c570f4-6168-4da8-a698-f9c6e31d2c36",
+          "DisplayValue": "YouTube Channel"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 194
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "2d633471-43d8-4fd3-bdc7-12810718ba91"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "4ad545b2-8f45-48ca-905a-ea6679fe6127",
+          "DisplayValue": "SMS Marketing"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 182
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "3ec2e468-671e-4415-9b7d-92e097af4163"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "0011bf88-38c5-45b6-a52d-759db1f3ca7c",
+          "DisplayValue": "Address Books"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 167
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "59be94b2-da19-42c8-a142-bac3ba6b3a7c"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "2a1b6c89-5cae-4a38-b459-f8df962bf7db",
+          "DisplayValue": "Phone Book"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 176
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "5b6e1c46-d6ae-44a8-b4af-65a31db8e118"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "4bc4a48b-e0ac-4ac4-9d83-87ac89805355",
+          "DisplayValue": "Unsubscribe Lists"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 190
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "60c4ba66-2740-46c6-9ccd-2e1367cfc61f"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "20a3198a-7998-4f11-a005-13aaf63716ad",
+          "DisplayValue": "Letter Templates"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 170
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "6875e104-b87d-416e-945d-960c7c6f75e9"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "a9849292-d4a0-42ca-acb9-80f7603ef377",
+          "DisplayValue": "SMS UTM Links"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 188
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "9897258e-efd0-4fbf-8dab-e52cbab37274"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "38f260d7-a95d-4b24-8187-668635833d16",
+          "DisplayValue": "SMS Triggers"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 186
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "991f9c87-cc95-4a53-aad3-935249e89757"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "a0e45379-fca1-4f0b-b255-5b2c4704acf0",
+          "DisplayValue": "Senders"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 178
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "a3932b15-69ea-4737-9203-6dd809d72b01"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "f2445c3b-f290-4249-a633-5644b9c44609",
+          "DisplayValue": "Email Marketing"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 172
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "b2814e45-1797-4d08-bccb-db2d4b3c9036"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "f9e39f49-1de5-4a22-b60a-760e2b0f5371",
+          "DisplayValue": "SMS Templates"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 184
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e06a6885-f99f-49eb-b84a-87652594ddd4"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "27dfe885-7924-435c-8e15-37aa52ccdf6c",
+          "DisplayValue": "Email Senders"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 198
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e8a5c5cb-3120-40c2-8f16-e6eaeb9d5add"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "66733bcc-7315-402e-a769-cda14ddb0805",
+          "DisplayValue": "Reels"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 195
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "f2dfb000-614d-42fb-8721-b4ee463cab7e"
+        },
+        {
+          "SchemaColumnUId": "0e3d3857-2203-40e4-b1ec-8e972007650e",
+          "Value": "7bd949de-2d86-4e9a-865c-0fc3b3b4bd84",
+          "DisplayValue": "ALL"
+        },
+        {
+          "SchemaColumnUId": "991cf5ef-ffb8-49a5-add3-074a595f6c43",
+          "Value": "57902d27-fb95-44c0-964a-b08c74eb76c2",
+          "DisplayValue": "Posts"
+        },
+        {
+          "SchemaColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+          "Value": 192
+        }
+      ]
+    }
+  ]
+}

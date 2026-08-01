@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Client&quot;" />
+			<Item Name="LocalizableStrings.ContractDetailV1e26652ceDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.DetailContractDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.ExpensesDetail0ceeb654DetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.MeetingsDetail88e9d9d9DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.MeetingsDetaileb812fd8DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.SchemaDetailDetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.Schemaf0e10503Detail795ce5e7DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.onPublishButtonMessage_Success.Value" Value="Запись успешно обновлена" />
+		</Items>
+	</Group>
+</Resources>

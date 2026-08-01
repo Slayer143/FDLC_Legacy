@@ -1,0 +1,47 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e11fba6b-bf6f-4c11-b039-fdafe820ae76"
+        },
+        {
+          "SchemaColumnUId": "03a27b75-6d7f-4be4-b0fd-f03ffd8a7aab",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "216b38f5-e2c3-462b-ae2e-1df80fc21b33",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "3bb9d182-ad73-4379-9d51-2003c862a90c",
+          "Value": "OpportunitiesSectionGridSettingsGridDataView"
+        },
+        {
+          "SchemaColumnUId": "6851587b-0b7a-45cb-a5a5-31994420d81b",
+          "Value": "null"
+        },
+        {
+          "SchemaColumnUId": "986fc9ee-72b2-4cc9-af5e-ed64af54d30f",
+          "Value": "eyJ0aWxlZENvbHVtbnNDb25maWciOiJ7fSIsImxpc3RlZENvbHVtbnNDb25maWciOiJ7fSIsIkRhdGFHcmlkIjp7InRpbGVkQ29uZmlnIjoie1wiZ3JpZFwiOntcInJvd3NcIjowLFwiY29sdW1uc1wiOjI0fSxcIml0ZW1zXCI6W119IiwibGlzdGVkQ29uZmlnIjoie1wiaXRlbXNcIjpbe1wiZGF0YVZhbHVlVHlwZVwiOjEsXCJpc0NhcHRpb25IaWRkZW5cIjp0cnVlLFwiaXNDdXJyZW50XCI6dHJ1ZSxcImlzVGl0bGVUZXh0XCI6dHJ1ZSxcIm1ldGFQYXRoXCI6XCJOYW1lXCIsXCJpdGVtSWRcIjpcIjM2NzgxODBmLTZhNWYtNGRhNC04YTM5LTE2YTAyNzdkYWVlMFwiLFwibGVmdEV4cHJlc3Npb25DYXB0aW9uXCI6XCJOYW1lXCIsXCJiaW5kVG9cIjpcIk5hbWVcIixcImlzQmFja3dhcmRcIjpmYWxzZSxcImxlZnRFeHByZXNzaW9uQ29sdW1uUGF0aFwiOlwiTmFtZVwiLFwic2NoZW1hTmFtZVwiOlwiT3Bwb3J0dW5pdGllc1wiLFwiaXRlbURyb3BIaW50XCI6e1widmlzaWJsZVwiOmZhbHNlfSxcImNhcHRpb25cIjpcIk5hbWVcIixcInBvc2l0aW9uXCI6e1wiY29sdW1uXCI6MCxcImNvbFNwYW5cIjo1LFwicm93XCI6MX19LHtcImRhdGFWYWx1ZVR5cGVcIjoxMCxcImlzQ2FwdGlvbkhpZGRlblwiOmZhbHNlLFwiaXNDdXJyZW50XCI6dHJ1ZSxcImlzVGl0bGVUZXh0XCI6ZmFsc2UsXCJtZXRhUGF0aFwiOlwiU3RhdHVzXCIsXCJyZWZlcmVuY2VTY2hlbWFOYW1lXCI6XCJPcHBvcnR1bml0aWVzU3RhdHVzXCIsXCJpdGVtSWRcIjpcIjdhY2E0NzM1LWU2NTItNDZhZS1iY2E3LTgyOGQ2MmU5MTMyMFwiLFwibGVmdEV4cHJlc3Npb25DYXB0aW9uXCI6XCJTdGF0dXNcIixcImJpbmRUb1wiOlwiU3RhdHVzXCIsXCJpc0JhY2t3YXJkXCI6ZmFsc2UsXCJsZWZ0RXhwcmVzc2lvbkNvbHVtblBhdGhcIjpcIlN0YXR1c1wiLFwic2NoZW1hTmFtZVwiOlwiT3Bwb3J0dW5pdGllc1wiLFwiaXRlbURyb3BIaW50XCI6e1widmlzaWJsZVwiOmZhbHNlfSxcInJlc2l6ZUl0ZW1Qb3NpdGlvblwiOntcImV2ZW50XCI6XCJjbGVhclwiLFwicG9zaXRpb25cIjowfSxcImNhcHRpb25cIjpcIlN0YXR1c1wiLFwicG9zaXRpb25cIjp7XCJjb2x1bW5cIjo1LFwiY29sU3BhblwiOjQsXCJyb3dcIjoxfX0se1wiZGF0YVZhbHVlVHlwZVwiOjEwLFwiaXNDYXB0aW9uSGlkZGVuXCI6ZmFsc2UsXCJpc0N1cnJlbnRcIjp0cnVlLFwiaXNUaXRsZVRleHRcIjpmYWxzZSxcIm1ldGFQYXRoXCI6XCJOZXdDdXN0b21lclwiLFwicmVmZXJlbmNlU2NoZW1hTmFtZVwiOlwiQ29udGFjdFwiLFwiaXRlbUlkXCI6XCI4MTVhMDg0OS0wMTdlLTQ0ZDctYjJkZi0zZGVlOTgyMWQ1OWZcIixcImxlZnRFeHByZXNzaW9uQ2FwdGlvblwiOlwiTmV3IGN1c3RvbWVyXCIsXCJiaW5kVG9cIjpcIk5ld0N1c3RvbWVyXCIsXCJpc0JhY2t3YXJkXCI6ZmFsc2UsXCJsZWZ0RXhwcmVzc2lvbkNvbHVtblBhdGhcIjpcIk5ld0N1c3RvbWVyXCIsXCJzY2hlbWFOYW1lXCI6XCJPcHBvcnR1bml0aWVzXCIsXCJpdGVtRHJvcEhpbnRcIjp7XCJ2aXNpYmxlXCI6ZmFsc2V9LFwicmVzaXplSXRlbVBvc2l0aW9uXCI6e1wiZXZlbnRcIjpcImNsZWFyXCIsXCJwb3NpdGlvblwiOjI1OC42NjY2NjY2NjY2NjY3fSxcImNhcHRpb25cIjpcIk5ldyBjdXN0b21lclwiLFwicG9zaXRpb25cIjp7XCJjb2x1bW5cIjo5LFwiY29sU3BhblwiOjQsXCJyb3dcIjoxfX0se1wiZGF0YVZhbHVlVHlwZVwiOjEwLFwiaXNDYXB0aW9uSGlkZGVuXCI6ZmFsc2UsXCJpc0N1cnJlbnRcIjp0cnVlLFwiaXNUaXRsZVRleHRcIjpmYWxzZSxcIm1ldGFQYXRoXCI6XCJPd25lclwiLFwicmVmZXJlbmNlU2NoZW1hTmFtZVwiOlwiQ29udGFjdFwiLFwiaXRlbUlkXCI6XCI3MTE4NTA4OC03MWNiLTRlNTEtYTRlMy1jZjA1ZmExN2U1OTlcIixcImxlZnRFeHByZXNzaW9uQ2FwdGlvblwiOlwiT3duZXJcIixcImJpbmRUb1wiOlwiT3duZXJcIixcImlzQmFja3dhcmRcIjpmYWxzZSxcImxlZnRFeHByZXNzaW9uQ29sdW1uUGF0aFwiOlwiT3duZXJcIixcInNjaGVtYU5hbWVcIjpcIk9wcG9ydHVuaXRpZXNcIixcInJlc2l6ZUl0ZW1Qb3NpdGlvblwiOntcImV2ZW50XCI6XCJjbGVhclwiLFwicG9zaXRpb25cIjo1MTcuMzMzMzMzMzMzMzMzNH0sXCJpdGVtRHJvcEhpbnRcIjp7XCJ2aXNpYmxlXCI6ZmFsc2V9LFwiY2FwdGlvblwiOlwiT3duZXJcIixcInBvc2l0aW9uXCI6e1wiY29sdW1uXCI6MTMsXCJjb2xTcGFuXCI6NCxcInJvd1wiOjF9fSx7XCJkYXRhVmFsdWVUeXBlXCI6OCxcImlzQ2FwdGlvbkhpZGRlblwiOmZhbHNlLFwiaXNDdXJyZW50XCI6dHJ1ZSxcImlzVGl0bGVUZXh0XCI6ZmFsc2UsXCJtZXRhUGF0aFwiOlwiVmVyaWZpZWRPblwiLFwiaXRlbUlkXCI6XCI2MmFlY2I0OC0wMDQ1LTQ0MzEtYTY1NC0wOWNkY2Y0MDFmNjZcIixcImxlZnRFeHByZXNzaW9uQ2FwdGlvblwiOlwiVmVyaWZpZWQgb25cIixcImJpbmRUb1wiOlwiVmVyaWZpZWRPblwiLFwiaXNCYWNrd2FyZFwiOmZhbHNlLFwibGVmdEV4cHJlc3Npb25Db2x1bW5QYXRoXCI6XCJWZXJpZmllZE9uXCIsXCJzY2hlbWFOYW1lXCI6XCJPcHBvcnR1bml0aWVzXCIsXCJyZXNpemVJdGVtUG9zaXRpb25cIjp7XCJldmVudFwiOlwiY2xlYXJcIixcInBvc2l0aW9uXCI6Nzc2fSxcIml0ZW1Ecm9wSGludFwiOntcInZpc2libGVcIjpmYWxzZX0sXCJjYXB0aW9uXCI6XCJWZXJpZmllZCBvblwiLFwicG9zaXRpb25cIjp7XCJjb2x1bW5cIjoxNyxcImNvbFNwYW5cIjo0LFwicm93XCI6MX19XX0iLCJrZXkiOiJPcHBvcnR1bml0aWVzU2VjdGlvbkdyaWRTZXR0aW5nc0dyaWREYXRhVmlldyIsImlzVGlsZWQiOmZhbHNlLCJ0eXBlIjoibGlzdGVkIn0sImtleSI6Ik9wcG9ydHVuaXRpZXNTZWN0aW9uR3JpZFNldHRpbmdzR3JpZERhdGFWaWV3In0="
+        },
+        {
+          "SchemaColumnUId": "9928edec-4272-425a-93bb-48743fee4b04",
+          "Value": "\/Date(1656438082860+0300)\/"
+        },
+        {
+          "SchemaColumnUId": "99d21524-ccad-45c1-998d-e9de6a6412af",
+          "Value": "null"
+        },
+        {
+          "SchemaColumnUId": "fd26b95c-06ba-4595-915e-bc5657d10842",
+          "Value": "a5420246-0a8e-e111-84a3-00155d054c03",
+          "DisplayValue": "en-US"
+        }
+      ]
+    }
+  ]
+}

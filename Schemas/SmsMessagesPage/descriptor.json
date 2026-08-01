@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "4214f050-5c09-47b9-b034-735619324d53",
+    "Name": "SmsMessagesPage",
+    "ModifiedOnUtc": "\/Date(1672071121000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"SMS Messages\""
+  }
+}

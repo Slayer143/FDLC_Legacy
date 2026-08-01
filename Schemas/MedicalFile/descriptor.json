@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7661a35c-acad-4bac-bc8f-5bdb6a09dd6e",
+    "Name": "MedicalFile",
+    "ModifiedOnUtc": "\/Date(1657267917000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Attachments for \"Medical Files\"",
+    "DependsOn": []
+  }
+}

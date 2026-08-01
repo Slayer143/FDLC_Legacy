@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Projects&quot;" />
+			<Item Name="LocalizableStrings.ActivitiesTaskDetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.ActivityDetailV2DetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.ActivitiesDetailDetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.BusinessPurposesDetailDetailCaptionOnPage.Value" Value="Business Purpose" />
+			<Item Name="LocalizableStrings.BussinesPurposeDetailDetailCaptionOnPage.Value" Value="Purpose" />
+			<Item Name="LocalizableStrings.DocumentsDetailDetailCaptionOnPage.Value" Value="Documents" />
+			<Item Name="LocalizableStrings.EventsDetailDetailCaptionOnPage.Value" Value="Events" />
+			<Item Name="LocalizableStrings.HistoryTabTabCaption.Value" Value="History" />
+			<Item Name="LocalizableStrings.InvoicesDetailDetailCaptionOnPage.Value" Value="Invoices" />
+			<Item Name="LocalizableStrings.ProjectsStructureDetailabb7d48eDetailCaptionOnPage.Value" Value="Structure" />
+			<Item Name="LocalizableStrings.ProjectsStructureDetailDetailCaptionOnPage.Value" Value="Structure" />
+			<Item Name="LocalizableStrings.ResultsDetailDetailCaptionOnPage.Value" Value="Results" />
+			<Item Name="LocalizableStrings.StreamsDetailDetailCaptionOnPage.Value" Value="Streams" />
+			<Item Name="LocalizableStrings.StreamsTabTabCaption.Value" Value="Streams" />
+			<Item Name="LocalizableStrings.StructureDetailDetailCaptionOnPage.Value" Value="Structure" />
+			<Item Name="LocalizableStrings.TasksTabTabCaption.Value" Value="Tasks" />
+			<Item Name="LocalizableStrings.TeamsDetailDetailCaptionOnPage.Value" Value="Teams" />
+			<Item Name="LocalizableStrings.TeamsTabTabCaption.Value" Value="Teams" />
+			<Item Name="LocalizableStrings.Tab3a5b1895TabLabelGroup436a26b5GroupCaption.Value" Value="Financial Project Information" />
+			<Item Name="LocalizableStrings.Tab3a5b1895TabLabelGroup48a50a8bGroupCaption.Value" Value="Connected to" />
+			<Item Name="LocalizableStrings.Tab3a5b1895TabLabelGroupaf9380d1GroupCaption.Value" Value="Purpose and Results" />
+			<Item Name="LocalizableStrings.Tab3a5b1895TabLabelTabCaption.Value" Value="General Information" />
+			<Item Name="LocalizableStrings.TabStructureTabLabelTabCaption.Value" Value="Structure" />
+		</Items>
+	</Group>
+</Resources>

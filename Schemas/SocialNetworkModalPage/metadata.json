@@ -1,0 +1,44 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "93efcdd2-263b-4ed4-9476-6ce946efe6e8",
+      "A2": "SocialNetworkModalPage",
+      "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "3daf5fbc-68d6-95e3-c403-caa6ba41408e",
+          "A2": "CloseButton",
+          "A3": "93efcdd2-263b-4ed4-9476-6ce946efe6e8",
+          "A4": "93efcdd2-263b-4ed4-9476-6ce946efe6e8",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "504ef797-5fd8-d54b-e225-6621892bac13",
+          "A2": "CancelButton",
+          "A3": "93efcdd2-263b-4ed4-9476-6ce946efe6e8",
+          "A4": "93efcdd2-263b-4ed4-9476-6ce946efe6e8",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "c4912379-431f-cb65-4f38-074ad175a9ed",
+          "A2": "LinkValidation",
+          "A3": "93efcdd2-263b-4ed4-9476-6ce946efe6e8",
+          "A4": "93efcdd2-263b-4ed4-9476-6ce946efe6e8",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 2,
+      "HD6": "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.EDIT_VIEW_MODEL_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "22ea27d8-8ddf-40cf-9edf-d77c19a0a54c",
+    "Name": "SingleSMSMessagesDetail",
+    "ModifiedOnUtc": "\/Date(1678177489000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Single SMS Messages"
+  }
+}

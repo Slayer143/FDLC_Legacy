@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "81147063-ccfd-496c-ad31-fa054aeae1ee",
+    "Name": "Nationality",
+    "ModifiedOnUtc": "\/Date(1657784993000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Nationality",
+    "DependsOn": []
+  }
+}

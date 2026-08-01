@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7132967d-0fcd-419e-bfd5-02a44d058a0e",
+    "Name": "LanguageCantone",
+    "ModifiedOnUtc": "\/Date(1670835598000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Language Cantone",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2fcb2dd3-4447-446b-b723-52a994b2cf4e",
+    "Name": "WebFormsInTag",
+    "ModifiedOnUtc": "\/Date(1679598263000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Web Forms section record tag",
+    "DependsOn": []
+  }
+}

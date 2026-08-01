@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Upcoming Events" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.AnniversaryType.Caption" Value="Type of Event" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.DateOfCelebration.Caption" Value="Date of celebration" />
+			<Item Name="Columns.DeliveryAddress.Caption" Value="Delivery address" />
+			<Item Name="Columns.DeliveryStatus.Caption" Value="Delivery status" />
+			<Item Name="Columns.DeliveryType.Caption" Value="Delivery type" />
+			<Item Name="Columns.FeedBack.Caption" Value="Feedback of congratulation" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Status.Caption" Value="Status Congratulations" />
+			<Item Name="Columns.StatusEvents.Caption" Value="Status" />
+			<Item Name="Columns.TypeCongratulations.Caption" Value="Type of congratulation" />
+			<Item Name="Columns.TypeContact.Caption" Value="Type of Contact" />
+		</Items>
+	</Group>
+</Resources>

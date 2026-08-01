@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Parameters.SynchronizationSummary.DisplayValue" Value="Synchronization complete. Creatio:  - {0} record(s) added  - {1} record(s) updated - {2} record(s) excluded  Google Contacts: - {3} record(s) added  - {4} record(s) updated - {5} record(s) excluded" />
+			<Item Name="Parameters.SynchronizationSummary.Value" Value="Synchronization complete. Creatio:  - {0} record(s) added  - {1} record(s) updated - {2} record(s) excluded  Google Contacts: - {3} record(s) added  - {4} record(s) updated - {5} record(s) excluded" />
+			<Item Name="Parameters.SynchronizationSummaryLS.DisplayValue" Value="Synchronization complete. Creatio:  - {0} record(s) added  - {1} record(s) updated - {2} record(s) excluded  Google Contacts: - {3} record(s) added  - {4} record(s) updated - {5} record(s) excluded" />
+			<Item Name="Parameters.SynchronizationSummaryLS.Value" Value="Synchronization complete. Creatio:  - {0} record(s) added  - {1} record(s) updated - {2} record(s) excluded  Google Contacts: - {3} record(s) added  - {4} record(s) updated - {5} record(s) excluded" />
+		</Items>
+	</Group>
+</Resources>

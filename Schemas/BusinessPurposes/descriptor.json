@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c47ca52b-ef90-429f-86e1-d4082afa7b0c",
+    "Name": "BusinessPurposes",
+    "ModifiedOnUtc": "\/Date(1663765108000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Business Purpose (Project)",
+    "DependsOn": []
+  }
+}

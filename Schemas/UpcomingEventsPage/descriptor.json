@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f483f380-e4e3-4a01-bda9-4bd57f2027f6",
+    "Name": "UpcomingEventsPage",
+    "ModifiedOnUtc": "\/Date(1681719762000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Upcoming Events\""
+  }
+}

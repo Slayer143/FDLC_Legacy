@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileAziendeRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.AccountAddressDetailV2EmbeddedDetailAccount_caption.Value" Value="Aziende addresses" />
+			<Item Name="LocalizableStrings.AccountAnniversaryDetailV2EmbeddedDetailAccount_caption.Value" Value="Noteworthy events of Aziende" />
+			<Item Name="LocalizableStrings.AccountAnniversaryDetailV2StandardDetailAccount_caption.Value" Value="Noteworthy events of Aziende" />
+			<Item Name="LocalizableStrings.AccountBillingInfoDetailV2EmbeddedDetailAccount_caption.Value" Value="Banking details" />
+			<Item Name="LocalizableStrings.AccountBillingInfoDetailV2StandardDetailAccount_caption.Value" Value="Banking details" />
+			<Item Name="LocalizableStrings.AccountCommunicationDetailEmbeddedDetailAccount_caption.Value" Value="Aziende communication options" />
+			<Item Name="LocalizableStrings.AccountContactsDetailV2StandardDetailAccount_caption.Value" Value="Contacts" />
+			<Item Name="LocalizableStrings.AccountContactsDetailV2StandartDetailAccount_caption.Value" Value="Contacts" />
+			<Item Name="LocalizableStrings.AccountOrganizationChartDetailV2StandardDetailAccount_caption.Value" Value="Organizational structure" />
+			<Item Name="LocalizableStrings.ActivityDetailV2StandartDetailAccount_caption.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.ConfItemInAccountDetailEmbeddedDetailAccount_caption.Value" Value="Configuration items (by column Aziende)" />
+			<Item Name="LocalizableStrings.ConfItemInAccountDetailStandardDetailAccount_caption.Value" Value="Configuration items (by column Aziende)" />
+			<Item Name="LocalizableStrings.EmbeddedDetailAccount_caption.Value" Value="Aziende history" />
+			<Item Name="LocalizableStrings.FileDetailV2EmbeddedDetailAccount_caption.Value" Value="Aziende attachments" />
+			<Item Name="LocalizableStrings.FileDetailV2StandardDetailAccount_caption.Value" Value="Aziende attachments" />
+			<Item Name="LocalizableStrings.AccountAssetsDetailEmbeddedDetailAccount_caption.Value" Value="Aziende Assets" />
+			<Item Name="LocalizableStrings.AccountAssetsDetailStandardDetailAccount_caption.Value" Value="Aziende Assets" />
+			<Item Name="LocalizableStrings.primaryColumnSetAccount_caption.Value" Value="Aziende info" />
+			<Item Name="LocalizableStrings.StandardDetailAccount_caption.Value" Value="Aziende history" />
+		</Items>
+	</Group>
+</Resources>

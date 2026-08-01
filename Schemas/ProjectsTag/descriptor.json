@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3293005c-ccec-405d-b339-d361566a23b7",
+    "Name": "ProjectsTag",
+    "ModifiedOnUtc": "\/Date(1662461303000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Projects section tag",
+    "DependsOn": []
+  }
+}

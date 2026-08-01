@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "91df86d4-2b6b-4972-b334-5839a3d4f238",
+    "Name": "LiabilitiesMortgages",
+    "ModifiedOnUtc": "\/Date(1656592958000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Liabilities Mortgages",
+    "DependsOn": []
+  }
+}

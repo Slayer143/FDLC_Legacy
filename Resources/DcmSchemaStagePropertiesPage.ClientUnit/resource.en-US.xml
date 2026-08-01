@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Use the stage properties to connect case stages to lookup values, set up transitions between stages, group stages or change stage color. Read more..." />
+		</Items>
+	</Group>
+</Resources>

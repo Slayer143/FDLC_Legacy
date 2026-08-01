@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c69de424-359f-4482-ac11-815764d83d2c",
+    "Name": "FamilyMemberType",
+    "ModifiedOnUtc": "\/Date(1666772057000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Family Member Type",
+    "DependsOn": []
+  }
+}

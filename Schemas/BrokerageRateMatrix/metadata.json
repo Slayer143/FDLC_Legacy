@@ -1,0 +1,109 @@
+= MetaData.Schema.UId "f8eec2b7-6bff-4c54-973a-5c0e063c7789"
+= MetaData.Schema.A2 "BrokerageRateMatrix"
+= MetaData.Schema.A5 "9461f03a-df40-4b55-be63-7b42fd8ef613"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.UId "d2248b4b-8cbf-4a8c-9239-282614fb9f80"
+= MetaData.Schema.EG1.A2 "Entity_006758fEventsProcess"
+= MetaData.Schema.EG1.A5 "9461f03a-df40-4b55-be63-7b42fd8ef613"
++ MetaData.Schema.EG1.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK4.["08594d74-60b0-45ce-bf17-bac1a8b127f7"].CK2.["496d4a3c-b644-4a65-b0ed-2534d9236da5"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["90027ac8-c9c3-4d21-a4f9-da1cde752cd1"].CK2.["d8b8410f-5c8a-4ddc-8fc2-353483452aed"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["5f3bfbbe-1820-44ca-92f1-6f993169b2dd"].CK2.["d7c806b7-a29b-4ce5-9167-b3319472e772"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["dbf48103-dcf6-4f53-a052-d727a95ea0b4"].CK2.["933bf2fc-d052-40c8-a3e0-bf60049da5d8"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["f0646c74-f291-474f-9a10-143ee868f1c9"].CK2.["b3d5b61f-7afe-48b5-a8cc-40317ea9c428"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["8140d7e7-fb91-4999-8347-543345440efb"].CK2.["c803a450-c8dc-47a4-b704-7125c23db317"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
++ MetaData.Schema.EG1.Labels []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D2 {
+  "UId": "634d688d-d181-28c6-7cc4-1e879ebeb367",
+  "A2": "Sector",
+  "A3": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A4": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A5": "9461f03a-df40-4b55-be63-7b42fd8ef613",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "610f4340-543b-4b61-aaca-0914c83394c7",
+  "E6": true,
+  "E17": "SectorId",
+  "E18": "SectorName"
+}
++ MetaData.Schema.D2 {
+  "UId": "9f9db9e0-0654-31d9-4536-c4905f345554",
+  "A2": "BrokerageGroupFields",
+  "A3": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A4": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A5": "9461f03a-df40-4b55-be63-7b42fd8ef613",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "1062b34d-a32b-40c8-8f8e-7b67c0f1a993",
+  "E6": true,
+  "E17": "BrokerageGroupFieldsId",
+  "E18": "BrokerageGroupFieldsName"
+}
++ MetaData.Schema.D2 {
+  "UId": "7756c4e9-baf4-35d4-158e-d1e27d2ad955",
+  "A2": "CommisionRate",
+  "A3": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A4": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A5": "9461f03a-df40-4b55-be63-7b42fd8ef613",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "0f333a8d-cd21-e024-646d-eea838508fe5",
+  "A2": "InsuranceCompany",
+  "A3": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A4": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A5": "9461f03a-df40-4b55-be63-7b42fd8ef613",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "90f4611b-fecb-42c8-8def-e1a5fca07327",
+  "E6": true,
+  "E17": "InsuranceCompanyId",
+  "E18": "InsuranceCompanyName"
+}
++ MetaData.Schema.D2 {
+  "UId": "2a26bc3f-6c67-7800-29c5-33cd6f05871a",
+  "A2": "BrokerageRate",
+  "A3": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A4": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A5": "9461f03a-df40-4b55-be63-7b42fd8ef613",
+  "S2": "23018567-a13c-4320-8687-fd6f9e3699bd"
+}
++ MetaData.Schema.D2 {
+  "UId": "2c22e6f2-a38e-45e0-ee32-c338e62d2b33",
+  "A2": "PeriodStart",
+  "A3": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A4": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "40a42f3c-1247-d55d-4150-34004a0460c1",
+  "A2": "PeriodEnd",
+  "A3": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A4": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","634d688d-d181-28c6-7cc4-1e879ebeb367","9f9db9e0-0654-31d9-4536-c4905f345554","7756c4e9-baf4-35d4-158e-d1e27d2ad955","0f333a8d-cd21-e024-646d-eea838508fe5","2a26bc3f-6c67-7800-29c5-33cd6f05871a","2c22e6f2-a38e-45e0-ee32-c338e62d2b33","40a42f3c-1247-d55d-4150-34004a0460c1"]
+= MetaData.Schema.D20.A2 "BrokerageRateMatrixEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

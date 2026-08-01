@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ContainerPropertiesPageGeneralInformation.Value" Value="Informazione Generale" />
+			<Item Name="LocalizableStrings.EntityInGroupPropertiesDialogAddToGroup.Value" Value="Aggiungi al gruppo" />
+			<Item Name="LocalizableStrings.RelationshipDesignerDeleteItemMessage.Value" Value="Sei sicuro di voler eliminare l'elemento?" />
+		</Items>
+	</Group>
+</Resources>

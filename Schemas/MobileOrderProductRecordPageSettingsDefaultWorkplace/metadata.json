@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "eb178f2d-5c9b-4655-8fad-568a2b0106c6",
+      "A2": "MobileOrderProductRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "e3cff499-09b2-49b6-88ca-c9e2dfe377d8",
+          "A2": "SocialMessageDetailCaptionOrderProduct_caption",
+          "A3": "eb178f2d-5c9b-4655-8fad-568a2b0106c6",
+          "A4": "eb178f2d-5c9b-4655-8fad-568a2b0106c6",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "9c44f483-9d5e-4a7c-91ca-5ba4c261b216",
+          "A2": "primaryColumnSetOrderProduct_caption",
+          "A3": "eb178f2d-5c9b-4655-8fad-568a2b0106c6",
+          "A4": "eb178f2d-5c9b-4655-8fad-568a2b0106c6",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

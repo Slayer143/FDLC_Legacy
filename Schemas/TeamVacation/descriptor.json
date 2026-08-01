@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6d0f0bac-3149-4232-bd1a-e8a71fc41c74",
+    "Name": "TeamVacation",
+    "ModifiedOnUtc": "\/Date(1663802155000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Team Vacation",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AnswerItemPlaceholder.Value" Value="Opzioni risposta" />
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Mostra una pagina di dialogo con una domanda e un certo numero di opzioni. Le opzioni che l'utente sceglie determinano il risultato dell'elemento di processo e possono essere utilizzate per dividere il flusso di processo su più rami.  &#xA;&#xA;L'elemento di dialogo con l'utente consente di scegliere quale strada il processo debba prendere.  Scopri di più..." />
+		</Items>
+	</Group>
+</Resources>

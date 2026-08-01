@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "45dfa96c-39b6-454d-bf45-a01c53985bad",
+    "Name": "DocumentsPage",
+    "ModifiedOnUtc": "\/Date(1663154069000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Documents\""
+  }
+}

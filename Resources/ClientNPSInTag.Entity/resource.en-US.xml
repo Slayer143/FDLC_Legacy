@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Client NPS section record tag" />
+			<Item Name="Columns.Entity.Caption" Value="Client NPS" />
+			<Item Name="Columns.Tag.Caption" Value="Client NPS section tag" />
+		</Items>
+	</Group>
+</Resources>

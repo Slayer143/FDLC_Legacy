@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b211f611-508d-4f9d-befb-0797bbcf9427",
+    "Name": "OmniChatSection",
+    "ModifiedOnUtc": "\/Date(1659513070000)\/",
+    "Parent": {
+      "UId": "7ff2401e-3693-4b2a-958f-563426891328",
+      "Name": "OmniChatSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Chat\""
+  }
+}

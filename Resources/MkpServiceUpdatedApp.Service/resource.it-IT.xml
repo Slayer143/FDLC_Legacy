@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="ServiceMethods.MkpGetUpdatedApp.Response.Parameters.MkpChanged.Caption" Value="Cambiato" />
+			<Item Name="ServiceMethods.MkpGetUpdatedApp.Response.Parameters.MkpReleasenotes.Caption" Value="Release notes" />
+			<Item Name="ServiceMethods.MkpGetUpdatedApp.Response.Parameters.MkpVersion.Caption" Value="Versione" />
+		</Items>
+	</Group>
+</Resources>

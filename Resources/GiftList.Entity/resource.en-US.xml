@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Gifts List" />
+			<Item Name="Columns.Active.Caption" Value="Active" />
+			<Item Name="Columns.PlannedDateOfCongratulations.Caption" Value="Planned date of congratulations" />
+			<Item Name="Columns.Responsible.Caption" Value="Owner" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

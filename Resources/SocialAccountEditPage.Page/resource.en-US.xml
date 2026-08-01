@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Registration data in external resources" />
+			<Item Name="EventsProcessSchema.BaseElements.OpenMessageWindow.Parameters.MessageText.Value" Value="Please log in to social network in order to save record. Please note that your password will not be saved anywhere in Creatio. Open login page?" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.OpenMessageWindowText.Value" Value="Please log in to social network in order to save record. Please note that your password will not be saved anywhere in Creatio. Open login page?" />
+		</Items>
+	</Group>
+</Resources>

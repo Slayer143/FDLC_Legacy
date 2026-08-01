@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CreateSocialAccountUserTask.Caption" Value="CreateSocialAziendeUserTask" />
+			<Item Name="BaseElements.EventSubProcess3.Caption" Value="Impossibile creare l'Aziende" />
+			<Item Name="BaseElements.OpenMessageWindow.Caption" Value="Far diventare pubblico questo Aziende?" />
+			<Item Name="BaseElements.ScriptTask6.Caption" Value="Salva Aziende utente" />
+			<Item Name="BaseElements.ScriptTask7.Caption" Value="Trasforma in privato questo Aziende" />
+			<Item Name="BaseElements.SocialAccountCreatedSuccessfullyEventStartMessage.Caption" Value="SocialAziendeCreatedSuccessfully" />
+			<Item Name="BaseElements.SocialAccountCreationFailedEventStartMessage.Caption" Value="SocialAziendeCreationFailed" />
+			<Item Name="Caption" Value="Nuovo Aziende su risorsa esterna" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Call List" />
+			<Item Name="Columns.Active.Caption" Value="Active" />
+			<Item Name="Columns.CallDate.Caption" Value="Call Date" />
+			<Item Name="Columns.CallsPlanss.Caption" Value="Calls Plans" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.Purpose.Caption" Value="Purpose of the Call" />
+			<Item Name="Columns.Responsible.Caption" Value="Responsible" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

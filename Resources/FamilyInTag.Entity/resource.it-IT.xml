@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Etichetta di registrazione della sezione della famiglia" />
+			<Item Name="Columns.Entity.Caption" Value="Famiglia" />
+			<Item Name="Columns.Tag.Caption" Value="Etichetta della sezione della famiglia" />
+		</Items>
+	</Group>
+</Resources>

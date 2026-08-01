@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "aa1679aa-25d6-4329-b54d-2a5555355e1d",
+    "Name": "OpportunityClientType",
+    "ModifiedOnUtc": "\/Date(1666096160000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Opportunity Client Type",
+    "DependsOn": []
+  }
+}

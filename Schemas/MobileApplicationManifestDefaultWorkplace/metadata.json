@@ -1,0 +1,114 @@
+= MetaData.Schema.UId "02226c03-5255-40a7-8f3e-a6e2a52132cb"
+= MetaData.Schema.B2.["92e36358-22d2-4732-8e1e-21e008c9b198"].A4 "02226c03-5255-40a7-8f3e-a6e2a52132cb"
+= MetaData.Schema.B2.["5b5a4e75-72d4-46e8-ac07-5b20121ad5ba"].A4 "02226c03-5255-40a7-8f3e-a6e2a52132cb"
+= MetaData.Schema.B2.["d91abe07-d8d1-47e4-9723-2cfc31787fa9"].A4 "02226c03-5255-40a7-8f3e-a6e2a52132cb"
++ MetaData.Schema.B2 {
+  "UId": "c9663e11-6730-4bd1-9dfe-95d8871debd3",
+  "A2": "ContractSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "641f8810-4065-424b-b7fe-e3b38e15f740",
+  "A2": "OpportunitiesSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "8e517183-081d-482c-a924-9ff0f80fde8b",
+  "A2": "MandateContractSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "d3e173bb-880f-466d-92e1-cd5bc6b767f4",
+  "A2": "ProposalSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "fd695f89-cc9c-4d01-a09b-28bd8d9bc00c",
+  "A2": "ClaimSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "679d4abc-12b6-4246-8a08-15fc2b0ee512",
+  "A2": "ClientSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "b8c3e3ed-5a74-4e28-9b5b-c3542cb2f725",
+  "A2": "BrokerageRatesSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "095c5f0e-5ae4-40ef-b7d1-8442d217492e",
+  "A2": "FacebookLeadSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "6960e10e-4850-425e-87c6-a835ef8eebf2",
+  "A2": "ProductsSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "47db496a-d8cd-4f38-8cd4-ddfc02f1b780",
+  "A2": "MeetingsSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "0088db74-21b3-4c91-85ad-9bc34abdae3c",
+  "A2": "ProjectsSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "167c93ee-b57d-4500-b2a7-12fc26feb46c",
+  "A2": "ContactAnniversarySectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "f3565deb-46da-41cc-aecf-dfda43bdfefd",
+  "A2": "ClientGiftsSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "ada09030-39d9-4166-bfff-488e6025f305",
+  "A2": "MarketingActivitiesSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "da615381-c523-4cb2-ba94-7f4bb938829f",
+  "A2": "EventsSectionTitle",
+  "A3": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A4": "02226c03-5255-40a7-8f3e-a6e2a52132cb",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
+~ MetaData.Schema.B2 ["92e36358-22d2-4732-8e1e-21e008c9b198","5b5a4e75-72d4-46e8-ac07-5b20121ad5ba","d91abe07-d8d1-47e4-9723-2cfc31787fa9","c9663e11-6730-4bd1-9dfe-95d8871debd3","641f8810-4065-424b-b7fe-e3b38e15f740","8e517183-081d-482c-a924-9ff0f80fde8b","d3e173bb-880f-466d-92e1-cd5bc6b767f4","fd695f89-cc9c-4d01-a09b-28bd8d9bc00c","679d4abc-12b6-4246-8a08-15fc2b0ee512","b8c3e3ed-5a74-4e28-9b5b-c3542cb2f725","095c5f0e-5ae4-40ef-b7d1-8442d217492e","6960e10e-4850-425e-87c6-a835ef8eebf2","47db496a-d8cd-4f38-8cd4-ddfc02f1b780","0088db74-21b3-4c91-85ad-9bc34abdae3c","167c93ee-b57d-4500-b2a7-12fc26feb46c","f3565deb-46da-41cc-aecf-dfda43bdfefd","ada09030-39d9-4166-bfff-488e6025f305","da615381-c523-4cb2-ba94-7f4bb938829f"]
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+- MetaData.Schema.HD4
++ MetaData.Schema.B7 true

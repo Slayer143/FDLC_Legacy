@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "69fbc90b-b523-4fc5-8032-8923656af725",
+    "Name": "TeamsInTag",
+    "ModifiedOnUtc": "\/Date(1663796861000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Teams section record tag",
+    "DependsOn": []
+  }
+}

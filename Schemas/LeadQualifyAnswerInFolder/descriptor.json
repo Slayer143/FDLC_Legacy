@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "31be3e81-8619-44e1-a9da-b1f0c0b7d69c",
+    "Name": "LeadQualifyAnswerInFolder",
+    "ModifiedOnUtc": "\/Date(1678180034000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Lead Qualify Answer in Folder",
+    "DependsOn": []
+  }
+}

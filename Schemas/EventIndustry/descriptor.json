@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f54b1c74-02c3-41e6-b757-f4383b4fbbaa",
+    "Name": "EventIndustry",
+    "ModifiedOnUtc": "\/Date(1662460195000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Event Industry",
+    "DependsOn": []
+  }
+}

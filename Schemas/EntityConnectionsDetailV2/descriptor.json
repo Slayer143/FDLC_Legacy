@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4c1b1c21-3bab-43c2-ba02-31048d5df49f",
+    "Name": "EntityConnectionsDetailV2",
+    "ModifiedOnUtc": "\/Date(1677234685000)\/",
+    "Parent": {
+      "UId": "83e92bfd-9773-4516-a159-744723282dc4",
+      "Name": "EntityConnectionsDetailV2"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail - Object connections"
+  }
+}

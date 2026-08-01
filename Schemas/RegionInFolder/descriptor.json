@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c12439e0-aefa-4df8-8783-ce9dffd37a94",
+    "Name": "RegionInFolder",
+    "ModifiedOnUtc": "\/Date(1660742395000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Regions in Folder",
+    "DependsOn": []
+  }
+}

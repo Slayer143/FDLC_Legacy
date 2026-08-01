@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "992a7a61-2c4b-4d69-91f0-11a7b869ce68",
+    "Name": "UpholsteryType",
+    "ModifiedOnUtc": "\/Date(1657104794000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Upholstery Type",
+    "DependsOn": []
+  }
+}

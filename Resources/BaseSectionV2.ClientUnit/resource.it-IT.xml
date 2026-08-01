@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Images.1df8feda-02f3-45e1-9eb6-540e0bcdf881.Caption" Value="Un'icona RefreshDataButton" />
+			<Item Name="Images.96468d9c-a866-42e3-af08-9d8532c7db21.Caption" Value="KanbanViewIcona" />
+			<Item Name="LocalizableStrings.IntExcelReportsButtonCaption.Value" Value="Rapporti Excel" />
+			<Item Name="LocalizableStrings.KanbanHint.Value" Value="Kanban" />
+		</Items>
+	</Group>
+</Resources>

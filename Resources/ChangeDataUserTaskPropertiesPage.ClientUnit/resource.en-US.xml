@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Automatically edits specified records. Specify the object (section or lookup) whose records should be modified, the records and the columns to modify as well as the new values.&#xA;&#xA;For the user to edit records manually, use the [Open edit page] element and select “Edit existing record” mode in the [Editing mode] field.  Read more..." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.SearchHelpText.Value" Value="Due to changes in Facebook privacy policy, searching for a user profile by unique page name is unavailable for third-party applications. If the link to the Facebook profile of the Aziende does not have a numeric user ID, the profile will not be displayed among the search results." />
+		</Items>
+	</Group>
+</Resources>

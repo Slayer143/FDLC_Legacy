@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Lead Action Plan" />
+			<Item Name="Columns.Lead.Caption" Value="Lead" />
+			<Item Name="Columns.LeadActionPlanDescription.Caption" Value="Lead Action Plan Description" />
+			<Item Name="Columns.Moeny.Caption" Value="Moeny" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Need.Caption" Value="Need" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.SAuthority.Caption" Value="Authority" />
+			<Item Name="Columns.TypeLeadAction.Caption" Value="Type of Lead action plan" />
+			<Item Name="Columns.Urgency.Caption" Value="Urgency" />
+		</Items>
+	</Group>
+</Resources>

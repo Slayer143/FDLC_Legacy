@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6f6c90a0-f5f6-4bd3-b13d-600c5f7fbe08",
+    "Name": "PaymentPeriodFolder",
+    "ModifiedOnUtc": "\/Date(1660561784000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Payment Periods folder",
+    "DependsOn": []
+  }
+}

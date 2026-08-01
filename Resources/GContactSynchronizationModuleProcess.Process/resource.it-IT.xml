@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Parameters.AddContactLogMessage.DisplayValue" Value="Aggiunta di un contatto da Google {0}" />
+			<Item Name="Parameters.AddContactLogMessage.Value" Value="Aggiunta di un contatto da Google {0}" />
+			<Item Name="Parameters.SynchronizationAuthenticationErrorMessage.DisplayValue" Value="Could not authenticate to Google. Configure your Google Aziende in the Creatio application again." />
+			<Item Name="Parameters.SynchronizationAuthenticationErrorMessage.Value" Value="Could not authenticate to Google. Configure your Google Aziende in the Creatio application again." />
+			<Item Name="Parameters.SynchronizationSummary.DisplayValue" Value="Synchronization complete. Creatio:  - {0} record(s) added  - {1} record(s) updated - {2} record(s) excluded  Google Contacts: - {3} record(s) added  - {4} record(s) updated - {5} record(s) excluded" />
+			<Item Name="Parameters.SynchronizationSummary.Value" Value="Synchronization complete. Creatio:  - {0} record(s) added  - {1} record(s) updated - {2} record(s) excluded  Google Contacts: - {3} record(s) added  - {4} record(s) updated - {5} record(s) excluded" />
+			<Item Name="Parameters.SynchronizationSummaryLS.DisplayValue" Value="Synchronization complete. Creatio:  - {0} record(s) added  - {1} record(s) updated - {2} record(s) excluded  Google Contacts: - {3} record(s) added  - {4} record(s) updated - {5} record(s) excluded" />
+			<Item Name="Parameters.SynchronizationSummaryLS.Value" Value="Synchronization complete. Creatio:  - {0} record(s) added  - {1} record(s) updated - {2} record(s) excluded  Google Contacts: - {3} record(s) added  - {4} record(s) updated - {5} record(s) excluded" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "c5a8e3a2-5b76-4de0-bae7-aceab8698cb4",
+    "Name": "OrdersProcessingDetail",
+    "ModifiedOnUtc": "\/Date(1682485504000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Orders Processing\""
+  }
+}

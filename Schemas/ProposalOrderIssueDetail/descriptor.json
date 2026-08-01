@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "abb1e3de-9717-4541-be90-432007c2120b",
+    "Name": "ProposalOrderIssueDetail",
+    "ModifiedOnUtc": "\/Date(1682484879000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Proposal Order Issue\""
+  }
+}

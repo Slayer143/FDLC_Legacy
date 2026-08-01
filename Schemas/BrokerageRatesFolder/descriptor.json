@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "da91bacf-2714-4270-b134-5816e5704c39",
+    "Name": "BrokerageRatesFolder",
+    "ModifiedOnUtc": "\/Date(1658747596000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Brokerage Rates folder",
+    "DependsOn": []
+  }
+}

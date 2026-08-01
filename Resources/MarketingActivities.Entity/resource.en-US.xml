@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Marketing activities" />
+			<Item Name="Columns.ActBaseCurr.Caption" Value="Actual revenue, base currency" />
+			<Item Name="Columns.ActualBudgetWithsVAT.Caption" Value="Actual budget with VAT" />
+			<Item Name="Columns.ActualBudgetWithVAT.Caption" Value="Actual budget without VAT" />
+			<Item Name="Columns.ActualCost.Caption" Value="Actual cost, base currency" />
+			<Item Name="Columns.AgreedPlan.Caption" Value="Agreed inclusion in the plan" />
+			<Item Name="Columns.AllEmailsQuantity.Caption" Value="All Emails Quantity" />
+			<Item Name="Columns.AverageViewDuration.Caption" Value="Average View Duration" />
+			<Item Name="Columns.AverageViewPercentage.Caption" Value="Average View Percentage" />
+			<Item Name="Columns.BaseCur.Caption" Value="Expected budget, base currency" />
+			<Item Name="Columns.CallList.Caption" Value="Call List" />
+			<Item Name="Columns.CampaignActivityType.Caption" Value="Campaign Activity Type" />
+			<Item Name="Columns.CarryOverCostsWithoutVAT.Caption" Value="Carry-over costs without VAT" />
+			<Item Name="Columns.CarryOverCostsWithVAT.Caption" Value="Carry-over costs with VAT" />
+			<Item Name="Columns.Channel.Caption" Value="Channel" />
+			<Item Name="Columns.ChannelTitle.Caption" Value="Channel Title" />
+			<Item Name="Columns.Comments.Caption" Value="Comments" />
+			<Item Name="Columns.CompanyPrice.Caption" Value="Company Price" />
+			<Item Name="Columns.CreationDate.Caption" Value="Creation Date" />
+			<Item Name="Columns.DeadlineApproval.Caption" Value="Deadline Approval" />
+			<Item Name="Columns.DeadlineApproval2.Caption" Value="Deadline Approval" />
+			<Item Name="Columns.DeadlineApprovalFacebook.Caption" Value="Facebook Deadline Approval" />
+			<Item Name="Columns.DeadlineApprovalPost.Caption" Value="Post Deadline Approval" />
+			<Item Name="Columns.DeadlineApprovalReels.Caption" Value="Reels Deadline Approval" />
+			<Item Name="Columns.DeadlineApprovalSMS.Caption" Value="SMS Deadline Approval" />
+			<Item Name="Columns.DeadlineApprovalYouTube.Caption" Value="YouTube Deadline Approval" />
+			<Item Name="Columns.Delete2.Caption" Value="Delete" />
+			<Item Name="Columns.Delete24214.Caption" Value="Delete2213" />
+			<Item Name="Columns.Delivered2.Caption" Value="Delivered" />
+			<Item Name="Columns.DeliveredTimes.Caption" Value="Delivered Times" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.Dislikes.Caption" Value="Dislikes" />
+			<Item Name="Columns.DueDate.Caption" Value="Due Date" />
+			<Item Name="Columns.EmailMarketing2.Caption" Value="Email Marketing" />
+			<Item Name="Columns.Errors.Caption" Value="Errors" />
+			<Item Name="Columns.EstimatedMinutesWatched.Caption" Value="Estimated Minutes Watched" />
+			<Item Name="Columns.Event.Caption" Value="Event" />
+			<Item Name="Columns.EventBoolean.Caption" Value="Is Event" />
+			<Item Name="Columns.EventEndDate.Caption" Value="Event End Date" />
+			<Item Name="Columns.EventManual.Caption" Value="Event Manual" />
+			<Item Name="Columns.EventStartDate.Caption" Value="Event Start Date" />
+			<Item Name="Columns.ExbaseCur.Caption" Value="Expected revenue, base currency" />
+			<Item Name="Columns.Expired.Caption" Value="Expired" />
+			<Item Name="Columns.FacebookCommentsCount.Caption" Value="Facebook Comments Count" />
+			<Item Name="Columns.FacebookEngagedUsersCount.Caption" Value="Facebook Engaged Users Count" />
+			<Item Name="Columns.FacebookForm.Caption" Value="Facebook Form" />
+			<Item Name="Columns.FacebookLikesCount.Caption" Value="Facebook Likes Count" />
+			<Item Name="Columns.FacebookNegativeFeedbackCount.Caption" Value="Facebook Negative Feedback Count" />
+			<Item Name="Columns.FacebookNegativeFeedbackUniqueCount.Caption" Value="Facebook Negative Feedback Count" />
+			<Item Name="Columns.FacebookPage.Caption" Value="Facebook Page" />
+			<Item Name="Columns.FacebookReactionsTypeCount.Caption" Value="Facebook Reactions By Type Count" />
+			<Item Name="Columns.FacebookSharesCount.Caption" Value="Facebook Shares Count" />
+			<Item Name="Columns.FacebookUniqueClicksCount.Caption" Value="Facebook Unique Clicks Count" />
+			<Item Name="Columns.FacebookUniqueImpressionsCount.Caption" Value="Facebook Unique Impressions Count " />
+			<Item Name="Columns.FacebookVideoViewsCount.Caption" Value="Facebook Video Views Count" />
+			<Item Name="Columns.FacebookVideoViewsUniqueCount.Caption" Value="Facebook Video Views Unique Count" />
+			<Item Name="Columns.FacebookVideoViewTime.Caption" Value="Facebook Video View Time" />
+			<Item Name="Columns.Failed.Caption" Value="Failed" />
+			<Item Name="Columns.FormStatus.Caption" Value="Form Status" />
+			<Item Name="Columns.Goal.Caption" Value="Goal" />
+			<Item Name="Columns.Industry.Caption" Value="Industry" />
+			<Item Name="Columns.InstagramCommentsCount.Caption" Value="Instagram Comments Count" />
+			<Item Name="Columns.InstagramImpressionsCoint.Caption" Value="Instagram Impressions Coint" />
+			<Item Name="Columns.InstagramLikesCount.Caption" Value="Instagram Likes Count" />
+			<Item Name="Columns.InstagramReachCount.Caption" Value="Instagram Reach Count" />
+			<Item Name="Columns.InstagramSavesCount.Caption" Value="Instagram Saves Count" />
+			<Item Name="Columns.InstagramUsername.Caption" Value="Instagram Username" />
+			<Item Name="Columns.IsEmail.Caption" Value="Is Email" />
+			<Item Name="Columns.IsFacebook.Caption" Value="FB Forms" />
+			<Item Name="Columns.IsPost.Caption" Value="Is Post" />
+			<Item Name="Columns.IsReels.Caption" Value="Is Reels" />
+			<Item Name="Columns.IsSMS.Caption" Value="Is SMS" />
+			<Item Name="Columns.IsSurvey.Caption" Value="Is Survey" />
+			<Item Name="Columns.IsViber.Caption" Value="Is Viber" />
+			<Item Name="Columns.IsYouTube.Caption" Value="Is YouTube" />
+			<Item Name="Columns.LeadsCount.Caption" Value="Leads Count" />
+			<Item Name="Columns.Likes.Caption" Value="Likes" />
+			<Item Name="Columns.LinkedInClicksCount.Caption" Value="LinkedIn Clicks Count" />
+			<Item Name="Columns.LinkedInEngagementsCount.Caption" Value="LinkedIn Engagements Count" />
+			<Item Name="Columns.LinkedInImpressionsCount.Caption" Value="LinkedIn Impressions Count" />
+			<Item Name="Columns.LinkedInLikesCount.Caption" Value="LinkedIn Likes Count" />
+			<Item Name="Columns.LinkedInSharesCount.Caption" Value="LinkedIn Shares Count" />
+			<Item Name="Columns.LinkedInUniqueImpressionsCount.Caption" Value="LinkedIn Unique Impressions Count" />
+			<Item Name="Columns.LinkRedirects.Caption" Value="Link Redirects" />
+			<Item Name="Columns.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.GKInstagramEngagementCount.Caption" Value="Instagram Engagement Count" />
+			<Item Name="Columns.Opening.Caption" Value="Opening" />
+			<Item Name="Columns.OutOfBudget.Caption" Value="Out of budget" />
+			<Item Name="Columns.OverdraftPrice.Caption" Value="Overdraft Price" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.OwnerFacebook.Caption" Value="Facebook Owner" />
+			<Item Name="Columns.OwnerNewsletter.Caption" Value="Newsletter Owner" />
+			<Item Name="Columns.OwnerPost.Caption" Value="Post Owner" />
+			<Item Name="Columns.OwnerSMS.Caption" Value="SMS Owner" />
+			<Item Name="Columns.OwnerSurvey.Caption" Value="Survey Owner" />
+			<Item Name="Columns.OwnerYouTube.Caption" Value="YouTube Owner" />
+			<Item Name="Columns.PaidEmailsQuantity.Caption" Value=" Paid Emails Quantity" />
+			<Item Name="Columns.PlannedBudgetOutVAT.Caption" Value="Planned budget without VAT" />
+			<Item Name="Columns.PlannedBudgetWithVAT.Caption" Value="Planned budget with VAT" />
+			<Item Name="Columns.Post.Caption" Value="Post" />
+			<Item Name="Columns.PostCreationDate.Caption" Value="Post Creation Date" />
+			<Item Name="Columns.RealPrice.Caption" Value="Real Price" />
+			<Item Name="Columns.RealPrice2.Caption" Value="Real Price" />
+			<Item Name="Columns.Reels.Caption" Value="Reels" />
+			<Item Name="Columns.ReelsOwner.Caption" Value="Reels Owner" />
+			<Item Name="Columns.Region.Caption" Value="Region" />
+			<Item Name="Columns.Rejected.Caption" Value="Rejected" />
+			<Item Name="Columns.ReminderDate.Caption" Value="Reminder date" />
+			<Item Name="Columns.RootMarketingActivities.Caption" Value="Root Marketing Activities" />
+			<Item Name="Columns.RootMarketingActivities2.Caption" Value=" Root Marketing Activities" />
+			<Item Name="Columns.SendDate.Caption" Value="Send Date" />
+			<Item Name="Columns.SendDateSMS.Caption" Value="Send Date" />
+			<Item Name="Columns.Sent.Caption" Value="Sent" />
+			<Item Name="Columns.Sent2.Caption" Value="Sent " />
+			<Item Name="Columns.Shares.Caption" Value="Shares" />
+			<Item Name="Columns.SMSMarketing.Caption" Value="SMS Marketing" />
+			<Item Name="Columns.StartDate.Caption" Value="Start Date" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.SubscribersGained.Caption" Value="Subscribers Gained" />
+			<Item Name="Columns.SubscribersLost.Caption" Value="Subscribers Lost" />
+			<Item Name="Columns.Survey.Caption" Value="Survey" />
+			<Item Name="Columns.SurveyStartsCount.Caption" Value="Starts" />
+			<Item Name="Columns.TariffEmailsQuantity.Caption" Value="Tariff Emails Quantity" />
+			<Item Name="Columns.Territory.Caption" Value="Delete" />
+			<Item Name="Columns.Territory2.Caption" Value="Territory" />
+			<Item Name="Columns.TimeToComplete.Caption" Value="Time to complete" />
+			<Item Name="Columns.Tool.Caption" Value="Tool" />
+			<Item Name="Columns.TotalCompletionRate.Caption" Value="Total completion rate in %" />
+			<Item Name="Columns.TotalResponses.Caption" Value="Total responses" />
+			<Item Name="Columns.TotalViews.Caption" Value="Total views" />
+			<Item Name="Columns.Type.Caption" Value="Marketing Activity Type" />
+			<Item Name="Columns.Undelivered.Caption" Value="Undelivered" />
+			<Item Name="Columns.URL.Caption" Value="URL" />
+			<Item Name="Columns.UtilityExpensesss.Caption" Value="Utility Expenses" />
+			<Item Name="Columns.VideosAddedPlaylists.Caption" Value="Videos Added To Playlists" />
+			<Item Name="Columns.VideosRemovedFrom.Caption" Value="Videos Removed From Playlists" />
+			<Item Name="Columns.Views.Caption" Value="Views" />
+			<Item Name="Columns.YouTube.Caption" Value="YouTube" />
+		</Items>
+	</Group>
+</Resources>

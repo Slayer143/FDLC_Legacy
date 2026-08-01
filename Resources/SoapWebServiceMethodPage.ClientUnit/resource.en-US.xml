@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.UriTip.Value" Value="XML element name of root message element in . Usually the same as operation name in WSDL. For example, it will be &quot;MessageElementName&quot; in the following request body:&#xA;&#xA;    &#xA;        &#xA;            ..." />
+		</Items>
+	</Group>
+</Resources>

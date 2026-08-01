@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.RemindBeforeCaption.Value" Value="Ricorda in" />
+			<Item Name="LocalizableStrings.ShowInSchedulerCaption.Value" Value="Show in calendar" />
+		</Items>
+	</Group>
+</Resources>

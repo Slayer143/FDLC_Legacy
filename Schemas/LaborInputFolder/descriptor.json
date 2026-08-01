@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a3b5ba82-b772-40ca-a32b-3f14dde604ab",
+    "Name": "LaborInputFolder",
+    "ModifiedOnUtc": "\/Date(1681885697000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Labor Input folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1104d707-c3ca-4b5a-ba90-f5c267506170",
+    "Name": "LifeInsuranceFolder",
+    "ModifiedOnUtc": "\/Date(1665480356000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Life Insurance folder",
+    "DependsOn": []
+  }
+}

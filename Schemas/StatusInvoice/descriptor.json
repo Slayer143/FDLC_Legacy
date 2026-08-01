@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bc2579ae-4a5d-430f-82d7-66dc0db12bbe",
+    "Name": "StatusInvoice",
+    "ModifiedOnUtc": "\/Date(1670504878000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Status Invoice",
+    "DependsOn": []
+  }
+}

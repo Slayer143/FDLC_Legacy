@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6cfe9a28-7f53-49d2-982a-6ca014753fc1",
+    "Name": "Campaigns",
+    "ModifiedOnUtc": "\/Date(1662453075000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Campaigns",
+    "DependsOn": []
+  }
+}

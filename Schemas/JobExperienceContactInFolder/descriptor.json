@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "9019d689-91c5-4064-a8b8-bbde6f6fae09",
+    "Name": "JobExperienceContactInFolder",
+    "ModifiedOnUtc": "\/Date(1665670280000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Job Experience in Folder",
+    "DependsOn": []
+  }
+}

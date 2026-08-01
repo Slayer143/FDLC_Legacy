@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Target Campaigns&quot;" />
+			<Item Name="LocalizableStrings.ClientAGroupDetailDetailCaptionOnPage.Value" Value="Client A Group" />
+			<Item Name="LocalizableStrings.ClientBGroupDetailDetailCaptionOnPage.Value" Value="Client B Group" />
+			<Item Name="LocalizableStrings.ClientCGroupDetailDetailCaptionOnPage.Value" Value="Client C Group" />
+			<Item Name="LocalizableStrings.ClientDetailADetailCaptionOnPage.Value" Value="Clients A Group" />
+			<Item Name="LocalizableStrings.ClientDetailBDetailCaptionOnPage.Value" Value="Clients B Group" />
+			<Item Name="LocalizableStrings.ClientDetailDetailCaptionOnPage.Value" Value="Clients C Group" />
+			<Item Name="LocalizableStrings.EmployeeDetailDetailCaptionOnPage.Value" Value="Managers - Participants" />
+			<Item Name="LocalizableStrings.OpportunitiesDetailDetailCaptionOnPage.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.TabMainInformationTabLabelTabCaption.Value" Value="Main Information" />
+		</Items>
+	</Group>
+</Resources>

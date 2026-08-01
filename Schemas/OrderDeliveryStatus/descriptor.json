@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8f01fdf7-c7a7-4596-b760-e81a9cb1237e",
+    "Name": "OrderDeliveryStatus",
+    "ModifiedOnUtc": "\/Date(1662450363000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Order Delivery Status",
+    "DependsOn": []
+  }
+}

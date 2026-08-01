@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0a15fa0b-b43d-4c27-ae40-34f89ce3da97",
+    "Name": "OppStageDecoupling",
+    "ModifiedOnUtc": "\/Date(1658161870000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Available opportunity stage transitions (GKI)",
+    "DependsOn": []
+  }
+}

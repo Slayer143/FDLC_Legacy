@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "92074ca0-c2be-4210-91a5-539e813f6a84",
+    "Name": "InvoicesSection",
+    "ModifiedOnUtc": "\/Date(1668587949000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Invoices\""
+  }
+}

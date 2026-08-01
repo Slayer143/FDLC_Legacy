@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1062b34d-a32b-40c8-8f8e-7b67c0f1a993",
+    "Name": "BrokerageGroupFields",
+    "ModifiedOnUtc": "\/Date(1661865229000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Brokerage Group Fields",
+    "DependsOn": []
+  }
+}

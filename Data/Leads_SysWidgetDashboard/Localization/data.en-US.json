@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "31200128-b2bb-422a-9404-cf676a16a594"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicator9931a8d1-d251-4c89-8391-dbe42a002490\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Days in funnel\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"ec394fde-baf6-4244-ada7-7ee87d8d2e20\",\"entitySchemaName\":\"Leads\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Leads\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":2,\"columnName\":\"CreatedOn\",\"format\":{\"textDecorator\":\"{0}\",\"dateFormat\":\"n/j/Y g:i A\",\"type\":7},\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

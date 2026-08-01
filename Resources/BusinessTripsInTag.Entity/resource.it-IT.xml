@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Tag di registrazione della sezione Viaggi di lavoro" />
+			<Item Name="Columns.Entity.Caption" Value="Viaggi d'affari" />
+			<Item Name="Columns.Tag.Caption" Value="Tag della sezione Viaggi d'affari" />
+		</Items>
+	</Group>
+</Resources>

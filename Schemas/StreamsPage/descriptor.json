@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "975694d5-be16-4e39-b1a0-c3583edc8af9",
+    "Name": "StreamsPage",
+    "ModifiedOnUtc": "\/Date(1663818580000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Streams\""
+  }
+}

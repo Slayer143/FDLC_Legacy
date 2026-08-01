@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ee35981b-0ed6-4f92-846d-a7c34465600d",
+    "Name": "ClientCheck",
+    "ModifiedOnUtc": "\/Date(1673331435000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client Check",
+    "DependsOn": []
+  }
+}

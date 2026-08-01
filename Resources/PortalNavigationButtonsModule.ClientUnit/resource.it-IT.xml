@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ButtonGetConsultationsCaption.Value" Value="Ottieni consulenze" />
+			<Item Name="LocalizableStrings.ButtonMyClaimsCaption.Value" Value="Le mie affermazioni" />
+			<Item Name="LocalizableStrings.ButtonMyContractsCaption.Value" Value="I miei contratti" />
+			<Item Name="LocalizableStrings.ButtonMyProfileCaption.Value" Value="Il mio profilo" />
+			<Item Name="LocalizableStrings.ButtonPulstantoWebCaption.Value" Value=" web" />
+		</Items>
+	</Group>
+</Resources>

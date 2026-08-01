@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8d0ed7a3-55f3-4d1b-aa21-c3fb9f7fe95d",
+    "Name": "PartnerInTag",
+    "ModifiedOnUtc": "\/Date(1660741708000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Partners section record tag",
+    "DependsOn": []
+  }
+}

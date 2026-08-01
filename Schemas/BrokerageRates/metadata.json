@@ -1,0 +1,966 @@
+= MetaData.Schema.UId "84cb5dfb-02bc-45a3-95bc-3ba542cac80e"
+= MetaData.Schema.A2 "BrokerageRates"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.UId "5452a46e-9d91-458b-b400-cfb1a61e75b9"
+= MetaData.Schema.EG1.A2 "BrokerageRatesEventsProcess"
+= MetaData.Schema.EG1.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D4 "0f6bbb2e-8d4e-46f2-bfe9-16ef8e9f9773"
++ MetaData.Schema.D2 {
+  "UId": "0f6bbb2e-8d4e-46f2-bfe9-16ef8e9f9773",
+  "A2": "Name",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "2cfff061-a0d6-4492-8197-d7f6cbb7b48f",
+  "A2": "Notes",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "fe03b0c9-ecfb-4d30-b8a5-f1596bc76e54",
+  "A2": "GKIwner",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "GKIwnerId",
+  "E18": "GKIwnerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "503190fb-aade-40cd-9e72-ae5583bc45ee",
+  "A2": "ContactPerson",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "ContactPersonId",
+  "E18": "ContactPersonName"
+}
++ MetaData.Schema.D2 {
+  "UId": "9c7ca0f7-a13b-4a49-a484-e05607cdb325",
+  "A2": "Active",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "0ffc72fa-9cb0-434a-816d-b8ecca60d49d",
+  "A2": "PrestazioniAII",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "862cc864-f6ec-448c-869c-a8531c17b7b9",
+  "A2": "AltroAII",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "32e2a746-6a67-4f5f-a126-fbfd6a253cc2",
+  "A2": "PrestazioniLAINF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "69319675-2c41-4a64-970f-c62595bf49b3",
+  "A2": "AltroLAINF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "e89f2baa-ff6f-45e0-a992-cabaf74b5813",
+  "A2": "PersonaleColl",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "71f77ecf-d332-4e53-90e8-037f15057b94",
+  "A2": "QuadriColl",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a324a962-1cc1-43fe-bd40-931d814e8ece",
+  "A2": "IndipendentiColl",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "c041e9c1-66d2-4f7f-98a9-a60486961c84",
+  "A2": "AltroColl",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "7ab4f506-499c-4b11-b156-2e10d7fbbc0b",
+  "A2": "PrestazioniAIG",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "23e640c9-75b2-403e-b2a7-b5d5f2b3875f",
+  "A2": "AltroAIG",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "4719bdde-0c98-4684-96e0-ebd243b93be4",
+  "A2": "AltroRD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "7d3a3570-3902-465c-aa84-0c03c9164ef9",
+  "A2": "PrestazioniAVZ",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "4a167138-bf93-4d1b-9b76-0056d649704e",
+  "A2": "AltroAVZ",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "ae7ffe2b-6f45-454d-84cd-d1e26a12e160",
+  "A2": "PrestazioniAVI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "37e7fe36-ec2a-4198-b190-7ac7565c80bb",
+  "A2": "AltroAVI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "c00e978a-1c67-4bf2-9ff5-46dd43ddf676",
+  "A2": "RCCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "7479d9b4-0ff4-40e2-beeb-d8d976ad4928",
+  "A2": "AltroCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "0a37ae3c-0dd9-440c-a071-836b972594fe",
+  "A2": "PerditaPerIterruzioneDesercizioCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "abc3a433-4a20-4a7e-b09e-0cffbeff3e48",
+  "A2": "RotturaVetriCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "9d444105-83ba-4d0d-9b5b-9ac58518a7a7",
+  "A2": "FurtoCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "5eb32d6d-0d5a-48d3-a8c1-012ce97d108c",
+  "A2": "IncendioCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "7779e191-939f-4d73-9c5d-5ecae1267e0b",
+  "A2": "DanniCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "40d09a64-200f-4f26-a8ab-cd42bfc3f40b",
+  "A2": "DanniCI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "093eb2f7-a5df-482f-886d-737f01902173",
+  "A2": "FurtoCI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "38060997-f8b9-44b0-a8bc-bf014cf21945",
+  "A2": "IncendioCI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "6bc7d99b-f320-4467-ba9d-46a2e0d66add",
+  "A2": "RCCI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "50c475cc-b3b7-44c1-95a1-a31615c1f740",
+  "A2": "AltroCI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "62c4a72f-311e-4a06-a63b-3299c7fb2d0d",
+  "A2": "RotturaVetriCI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "1290d309-278f-4778-ab33-1d948b859861",
+  "A2": "PrestazioniCO",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "463a3950-57d3-4dfe-9942-02deece048de",
+  "A2": "AltroCO",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "4b363eaa-0931-4356-a3bf-f46aea505aae",
+  "A2": "ComplementareLAINF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "06de3d89-b9cc-45d0-8c77-3d94ffac023b",
+  "A2": "EccendetarioLAINF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "d6450cb1-cba5-4a4c-ad38-5e20d0ea7127",
+  "A2": "AltroAIC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "e9fe7808-b98e-4f01-a941-684685f45deb",
+  "A2": "PrestazioniGD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a22102b2-32e3-4a46-a3cb-18d4e3bc45dc",
+  "A2": "AltroGD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "1dc64ea7-909a-40b1-b778-c3778d0731d1",
+  "A2": "PrestazioniIETI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "495479a1-f5be-4ca8-b8e5-708ae96aa489",
+  "A2": "AltroIETI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "fc73ef6c-412f-4fce-aabc-78c032b399f8",
+  "A2": "DanniCMD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "05ef7984-7398-4c00-81ac-0371c486fec3",
+  "A2": "IncendioCMD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "367ae3ba-5c80-4f3d-8763-c4262f1244b5",
+  "A2": "FurtoCMD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "21719482-19c2-485e-a570-b3b2d3f46fdc",
+  "A2": "RotturaVetriCMD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "47895257-75ed-4913-9497-b902d5660390",
+  "A2": "AltroCMD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "8405a61f-8723-4764-a923-ed7266de3114",
+  "A2": "RCPrivataCMD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "d8101548-f3a4-44cd-bcae-b40ac8001d38",
+  "A2": "PrestazioniIT",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "57194676-c9c5-4945-b4c5-ec788035724d",
+  "A2": "PrestazioniTM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "4868341d-5e45-4a1b-87d5-c7c681343a15",
+  "A2": "PrestazioniPG",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "44717787-4334-4961-b030-739af44c6875",
+  "A2": "PrestazioniRCD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "7b33ddf9-25a9-4367-8397-0653819f8495",
+  "A2": "PrestazioniRCA",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "3e63848d-bb07-4973-860f-90dae870a5b6",
+  "A2": "PrestazioniRCI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "2eec47a4-1fc5-4cb4-8d45-c8d1342d1548",
+  "A2": "PrestazioniRCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "b3f92eb4-96e9-4d74-884a-2fa4c675f12a",
+  "A2": "PrestazioniRCP",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "dde6225f-1da5-499f-ae12-6e439c479173",
+  "A2": "PrestazioniRCProf",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a2be9484-27c0-4241-993b-833c63985af4",
+  "A2": "PrestazioniTA",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "3c6fd11a-743e-4b3b-8939-7bd9cafd88ca",
+  "A2": "PrestazioniTF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "f23b5164-fd8c-4159-9b01-865fc6650ef9",
+  "A2": "AltroIT",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "5c3eb673-d1de-48e9-90bc-214a449f3440",
+  "A2": "AltroTM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "ffa2f709-a211-428f-9977-59042251d57b",
+  "A2": "AltroPG",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "0ebad588-dbff-4663-91c2-904d5a969789",
+  "A2": "AltroRCD",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "2ca68627-0a31-4f66-bf20-50f26f878082",
+  "A2": "AltroRCA",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "991afe01-e866-43da-95a2-914408ee5dd2",
+  "A2": "AltroRCI",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "52b439db-e8da-4658-9982-e1355e3b1832",
+  "A2": "AltroRCC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "da562565-e609-4174-91a0-861aeea2eb2a",
+  "A2": "AltroRCP",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "650a516a-439c-469f-bf80-e9943981c414",
+  "A2": "AltroRCProf",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "49080be1-9d6a-4bf8-bdc0-a6981f447a40",
+  "A2": "AltroTA",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "8c63d1f3-020c-4c43-b2e9-29d65c049aea",
+  "A2": "AltroTF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "280bc7be-ca59-471f-954c-96cf61903123",
+  "A2": "AssistenzaPG",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "62651d9d-1ba8-488a-a8cd-ae2e02877dba",
+  "A2": "PrestazioniTU",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "90af8e30-e894-47c4-b8a8-4dedc53ac9d1",
+  "A2": "AltroTU",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "71c5f349-d324-45bb-8b26-4b2382389fb5",
+  "A2": "BaseLC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "67e03369-0a71-4367-a486-d9f30aef7ac7",
+  "A2": "ComplementareLC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "50d8e67f-159b-4b10-8969-3a3f553260c3",
+  "A2": "IncendioLC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "857bfce7-bd86-4f65-bc82-456ab3835dfb",
+  "A2": "AltroLC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a882deaf-ebf2-4ae7-92cc-0ab9d31ca0cc",
+  "A2": "RCMaitreLC",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "6fbdb760-d08d-4855-b381-82eb5d5390c6",
+  "A2": "ResponsabilitaVF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "eb173e70-d9b2-4b32-b727-cfb71c8cb0d3",
+  "A2": "CascoVF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "6e6654c0-2a91-434e-8e68-d454da441739",
+  "A2": "CascoParVF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "5be310b2-fee5-454e-8ed3-27c92544e6d6",
+  "A2": "OccupantiVF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "837eeeb7-a549-4df0-befd-1422ccde35b5",
+  "A2": "AssistenzaVF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a204e169-1fc6-47ac-9b32-ed03fbab57f0",
+  "A2": "AltroVF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "6ccbec40-c258-428f-bed1-86adca26635d",
+  "A2": "ProtezioneVF",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "fddce84c-7240-40dd-8e2c-f1cc2a0b9ab4",
+  "A2": "ResponsabilitaVM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "288b1b71-6427-4983-9ebc-8b851ba585bf",
+  "A2": "CascoVM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "61c37cb3-01e6-4ee3-b2a8-bc19844eb69a",
+  "A2": "CascoParVM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "9b31e14a-0ed8-4d01-9ae5-8cd2b2f0707d",
+  "A2": "OccupantiVM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "fb3cc75a-ba1e-4cbe-ac39-c2cb94f1e67f",
+  "A2": "AssistenzaVM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "b127b1dd-0f5f-4aad-8698-e39dbc0462f3",
+  "A2": "AltroVM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "bce615ad-3752-4446-9479-6fab05f82a31",
+  "A2": "ProtezioneVM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "386eacd7-f46d-44d7-a7b0-1b6e48ff8de8",
+  "A2": "DanniCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "bd04fd4e-e0ea-43bc-9641-d272c8578935",
+  "A2": "IncendioCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "5e82f9cc-720f-4031-ac3e-27139ff8c645",
+  "A2": "FurtoCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a563f8eb-4871-4da2-9146-f5ac25708ac8",
+  "A2": "RotturaCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "abf967ee-246f-4c72-9499-14b8e7c1621e",
+  "A2": "RCCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "50ebcf32-b851-46f5-92de-b0b1790e2231",
+  "A2": "DanniMobCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "3114a609-03be-4c49-9b20-065333884650",
+  "A2": "IncendioMobCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "ecb00369-b51f-40e2-8f98-1f3b4720530b",
+  "A2": "FurtoMobMV",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "28f1f45f-d8f8-4db2-ba93-3453e15804c7",
+  "A2": "RCMovCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "b9e17d1c-3ea3-423a-b441-8135b6c0af1d",
+  "A2": "RotturaMobCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "63c6f92f-6a20-4bf3-b54d-dcdb28e8c97b",
+  "A2": "AltroCM",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "6103b4a9-0e8c-4dfe-b35e-dcb1e93ae02c",
+  "A2": "PrestazioniGA",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "e132bded-2473-4f6e-96a4-8d5c9a9e5495",
+  "A2": "AltroGA",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "b6f731e8-5ee1-469e-9fd3-d00992ebe9d8",
+  "A2": "ResponsabilitaCR",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "c3bf8f1d-0c93-4cc6-9d8b-901cdd17f4cc",
+  "A2": "ProtezioneCR",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "f04783cb-f23d-4318-8a39-2d5638ddb02a",
+  "A2": "GestioneCR",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "71cfd01e-5b7c-462a-83a9-f30c8dc7a269",
+  "A2": "ProprioCR",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "f2a9f8e8-a7ff-43ef-8e9e-3332b5a7a247",
+  "A2": "InterruzioneCR",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "fd3c2f54-24c0-4c2e-9019-3ccc6bbb353d",
+  "A2": "AltroCR",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "41325b9d-4b6a-be63-5d1c-2e58d088f644",
+  "A2": "PeriodStart",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "920d8c1b-a2bd-8d87-0f32-55e35d89978e",
+  "A2": "PeriodEnd",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "9cc6e579-d171-7a9a-b13a-d3c7996328e3",
+  "A2": "InsuranceCompany",
+  "A3": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A4": "84cb5dfb-02bc-45a3-95bc-3ba542cac80e",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "90f4611b-fecb-42c8-8def-e1a5fca07327",
+  "E6": true,
+  "E17": "InsuranceCompanyId",
+  "E18": "InsuranceCompanyName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","0f6bbb2e-8d4e-46f2-bfe9-16ef8e9f9773","2cfff061-a0d6-4492-8197-d7f6cbb7b48f","fe03b0c9-ecfb-4d30-b8a5-f1596bc76e54","503190fb-aade-40cd-9e72-ae5583bc45ee","9c7ca0f7-a13b-4a49-a484-e05607cdb325","0ffc72fa-9cb0-434a-816d-b8ecca60d49d","862cc864-f6ec-448c-869c-a8531c17b7b9","32e2a746-6a67-4f5f-a126-fbfd6a253cc2","69319675-2c41-4a64-970f-c62595bf49b3","e89f2baa-ff6f-45e0-a992-cabaf74b5813","71f77ecf-d332-4e53-90e8-037f15057b94","a324a962-1cc1-43fe-bd40-931d814e8ece","c041e9c1-66d2-4f7f-98a9-a60486961c84","7ab4f506-499c-4b11-b156-2e10d7fbbc0b","23e640c9-75b2-403e-b2a7-b5d5f2b3875f","4719bdde-0c98-4684-96e0-ebd243b93be4","7d3a3570-3902-465c-aa84-0c03c9164ef9","4a167138-bf93-4d1b-9b76-0056d649704e","ae7ffe2b-6f45-454d-84cd-d1e26a12e160","37e7fe36-ec2a-4198-b190-7ac7565c80bb","c00e978a-1c67-4bf2-9ff5-46dd43ddf676","7479d9b4-0ff4-40e2-beeb-d8d976ad4928","0a37ae3c-0dd9-440c-a071-836b972594fe","abc3a433-4a20-4a7e-b09e-0cffbeff3e48","9d444105-83ba-4d0d-9b5b-9ac58518a7a7","5eb32d6d-0d5a-48d3-a8c1-012ce97d108c","7779e191-939f-4d73-9c5d-5ecae1267e0b","40d09a64-200f-4f26-a8ab-cd42bfc3f40b","093eb2f7-a5df-482f-886d-737f01902173","38060997-f8b9-44b0-a8bc-bf014cf21945","6bc7d99b-f320-4467-ba9d-46a2e0d66add","50c475cc-b3b7-44c1-95a1-a31615c1f740","62c4a72f-311e-4a06-a63b-3299c7fb2d0d","1290d309-278f-4778-ab33-1d948b859861","463a3950-57d3-4dfe-9942-02deece048de","4b363eaa-0931-4356-a3bf-f46aea505aae","06de3d89-b9cc-45d0-8c77-3d94ffac023b","d6450cb1-cba5-4a4c-ad38-5e20d0ea7127","e9fe7808-b98e-4f01-a941-684685f45deb","a22102b2-32e3-4a46-a3cb-18d4e3bc45dc","1dc64ea7-909a-40b1-b778-c3778d0731d1","495479a1-f5be-4ca8-b8e5-708ae96aa489","fc73ef6c-412f-4fce-aabc-78c032b399f8","05ef7984-7398-4c00-81ac-0371c486fec3","367ae3ba-5c80-4f3d-8763-c4262f1244b5","21719482-19c2-485e-a570-b3b2d3f46fdc","47895257-75ed-4913-9497-b902d5660390","8405a61f-8723-4764-a923-ed7266de3114","d8101548-f3a4-44cd-bcae-b40ac8001d38","57194676-c9c5-4945-b4c5-ec788035724d","4868341d-5e45-4a1b-87d5-c7c681343a15","44717787-4334-4961-b030-739af44c6875","7b33ddf9-25a9-4367-8397-0653819f8495","3e63848d-bb07-4973-860f-90dae870a5b6","2eec47a4-1fc5-4cb4-8d45-c8d1342d1548","b3f92eb4-96e9-4d74-884a-2fa4c675f12a","dde6225f-1da5-499f-ae12-6e439c479173","a2be9484-27c0-4241-993b-833c63985af4","3c6fd11a-743e-4b3b-8939-7bd9cafd88ca","f23b5164-fd8c-4159-9b01-865fc6650ef9","5c3eb673-d1de-48e9-90bc-214a449f3440","ffa2f709-a211-428f-9977-59042251d57b","0ebad588-dbff-4663-91c2-904d5a969789","2ca68627-0a31-4f66-bf20-50f26f878082","991afe01-e866-43da-95a2-914408ee5dd2","52b439db-e8da-4658-9982-e1355e3b1832","da562565-e609-4174-91a0-861aeea2eb2a","650a516a-439c-469f-bf80-e9943981c414","49080be1-9d6a-4bf8-bdc0-a6981f447a40","8c63d1f3-020c-4c43-b2e9-29d65c049aea","280bc7be-ca59-471f-954c-96cf61903123","62651d9d-1ba8-488a-a8cd-ae2e02877dba","90af8e30-e894-47c4-b8a8-4dedc53ac9d1","71c5f349-d324-45bb-8b26-4b2382389fb5","67e03369-0a71-4367-a486-d9f30aef7ac7","50d8e67f-159b-4b10-8969-3a3f553260c3","857bfce7-bd86-4f65-bc82-456ab3835dfb","a882deaf-ebf2-4ae7-92cc-0ab9d31ca0cc","6fbdb760-d08d-4855-b381-82eb5d5390c6","eb173e70-d9b2-4b32-b727-cfb71c8cb0d3","6e6654c0-2a91-434e-8e68-d454da441739","5be310b2-fee5-454e-8ed3-27c92544e6d6","837eeeb7-a549-4df0-befd-1422ccde35b5","a204e169-1fc6-47ac-9b32-ed03fbab57f0","6ccbec40-c258-428f-bed1-86adca26635d","fddce84c-7240-40dd-8e2c-f1cc2a0b9ab4","288b1b71-6427-4983-9ebc-8b851ba585bf","61c37cb3-01e6-4ee3-b2a8-bc19844eb69a","9b31e14a-0ed8-4d01-9ae5-8cd2b2f0707d","fb3cc75a-ba1e-4cbe-ac39-c2cb94f1e67f","b127b1dd-0f5f-4aad-8698-e39dbc0462f3","bce615ad-3752-4446-9479-6fab05f82a31","386eacd7-f46d-44d7-a7b0-1b6e48ff8de8","bd04fd4e-e0ea-43bc-9641-d272c8578935","5e82f9cc-720f-4031-ac3e-27139ff8c645","a563f8eb-4871-4da2-9146-f5ac25708ac8","abf967ee-246f-4c72-9499-14b8e7c1621e","50ebcf32-b851-46f5-92de-b0b1790e2231","3114a609-03be-4c49-9b20-065333884650","ecb00369-b51f-40e2-8f98-1f3b4720530b","28f1f45f-d8f8-4db2-ba93-3453e15804c7","b9e17d1c-3ea3-423a-b441-8135b6c0af1d","63c6f92f-6a20-4bf3-b54d-dcdb28e8c97b","6103b4a9-0e8c-4dfe-b35e-dcb1e93ae02c","e132bded-2473-4f6e-96a4-8d5c9a9e5495","b6f731e8-5ee1-469e-9fd3-d00992ebe9d8","c3bf8f1d-0c93-4cc6-9d8b-901cdd17f4cc","f04783cb-f23d-4318-8a39-2d5638ddb02a","71cfd01e-5b7c-462a-83a9-f30c8dc7a269","f2a9f8e8-a7ff-43ef-8e9e-3332b5a7a247","fd3c2f54-24c0-4c2e-9019-3ccc6bbb353d","41325b9d-4b6a-be63-5d1c-2e58d088f644","920d8c1b-a2bd-8d87-0f32-55e35d89978e","9cc6e579-d171-7a9a-b13a-d3c7996328e3"]
+= MetaData.Schema.D20.A2 "BrokerageRatesEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

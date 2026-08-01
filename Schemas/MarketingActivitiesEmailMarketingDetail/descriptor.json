@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "33f5507f-2c78-4c57-aaa1-32363e1b661d",
+    "Name": "MarketingActivitiesEmailMarketingDetail",
+    "ModifiedOnUtc": "\/Date(1679307803000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Email Marketing\""
+  }
+}

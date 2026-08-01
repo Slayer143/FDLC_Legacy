@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="RegistrazioneTimeoutJob" />
+			<Item Name="Description" Value="Elimina i collegamenti di registrazione scaduti o di ripristino della password" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.ProtectionMode.Caption" Value="Modalità di protezione" />
+			<Item Name="Columns.RuleType.Caption" Value="Tipo" />
+		</Items>
+	</Group>
+</Resources>

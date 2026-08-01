@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f960faa4-e3c1-4a02-95d5-5286f98bf544",
+    "Name": "LaborInputTag",
+    "ModifiedOnUtc": "\/Date(1681885704000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Labor Input section tag",
+    "DependsOn": []
+  }
+}

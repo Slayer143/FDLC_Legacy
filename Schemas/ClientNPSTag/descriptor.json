@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f03b47b4-3186-4fdf-b2a9-3ea9148dcacf",
+    "Name": "ClientNPSTag",
+    "ModifiedOnUtc": "\/Date(1673424874000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client NPS section tag",
+    "DependsOn": []
+  }
+}

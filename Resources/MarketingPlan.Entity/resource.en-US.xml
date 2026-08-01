@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Marketing plan" />
+			<Item Name="Columns.ActualBudget.Caption" Value="Current Budget of the Plan" />
+			<Item Name="Columns.Age.Caption" Value="Age" />
+			<Item Name="Columns.AvgFrstDealCustomer.Caption" Value="Avg. first deal per customer" />
+			<Item Name="Columns.AvgUpsalePerCustomer.Caption" Value="Avg. upsale per customer" />
+			<Item Name="Columns.Brand.Caption" Value="Brand" />
+			<Item Name="Columns.BudgetRest.Caption" Value="Budget Rest" />
+			<Item Name="Columns.CustomerAcquisitionCost.Caption" Value="Customer acquisition cost (CAC)" />
+			<Item Name="Columns.DueDate.Caption" Value="Due date" />
+			<Item Name="Columns.EmailMarketing.Caption" Value="Email Marketing" />
+			<Item Name="Columns.EnterOpportunitiesHere.Caption" Value="Enter Opportunities Here" />
+			<Item Name="Columns.EnterStrenghtsHere.Caption" Value="Enter Strenghts Here " />
+			<Item Name="Columns.EnterThreatsHere.Caption" Value="Enter Threats Here" />
+			<Item Name="Columns.EnterWeaknessesHere.Caption" Value="Enter Weaknesses Here" />
+			<Item Name="Columns.ExpectedResult.Caption" Value="Expected Result" />
+			<Item Name="Columns.FBForms.Caption" Value="FB Forms" />
+			<Item Name="Columns.Gender.Caption" Value="Gender" />
+			<Item Name="Columns.Goals.Caption" Value="Goals Description" />
+			<Item Name="Columns.Income.Caption" Value="Income" />
+			<Item Name="Columns.KPI1Text.Caption" Value="KPI 1: text" />
+			<Item Name="Columns.KPI2Text.Caption" Value="KPI 2: text" />
+			<Item Name="Columns.KPI3Text.Caption" Value="KPI 3: text" />
+			<Item Name="Columns.KPI4Text.Caption" Value="KPI 4: text" />
+			<Item Name="Columns.KPI5Text.Caption" Value="KPI 5: text" />
+			<Item Name="Columns.KPI6Text.Caption" Value="KPI 6: text" />
+			<Item Name="Columns.Location.Caption" Value="Location" />
+			<Item Name="Columns.MarketingPlanPeriodicity.Caption" Value="Marketing Plan Periodicity" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.OpportunitiesText.Caption" Value="Opportunities Info" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PerCustomer.Caption" Value="Avg. yearly income per customer" />
+			<Item Name="Columns.PlannedAmountLeads.Caption" Value="Planned amount of leads" />
+			<Item Name="Columns.PlannedBudget.Caption" Value="Planned Budget By Up" />
+			<Item Name="Columns.PlannedBudgetByDown.Caption" Value="Planned Budget By Down" />
+			<Item Name="Columns.PlannedBudgetRest.Caption" Value="Planned Budget Rest" />
+			<Item Name="Columns.Post.Caption" Value="Post" />
+			<Item Name="Columns.Reels.Caption" Value="Reels" />
+			<Item Name="Columns.Restriction.Caption" Value="Restriction" />
+			<Item Name="Columns.StartDate.Caption" Value="Start date" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Strenghts.Caption" Value="Strenghts Info" />
+			<Item Name="Columns.Tasks.Caption" Value="Tasks" />
+			<Item Name="Columns.Threats.Caption" Value="Threats Info" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+			<Item Name="Columns.Weaknesses.Caption" Value="Weaknesses Info" />
+			<Item Name="Columns.YouTube.Caption" Value="YouTube" />
+		</Items>
+	</Group>
+</Resources>

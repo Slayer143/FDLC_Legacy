@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "eb9d6200-21f5-4b1c-bbb0-f21219d7041f",
+    "Name": "CallActionPlanPage",
+    "ModifiedOnUtc": "\/Date(1683727811000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Call Action Plan\""
+  }
+}

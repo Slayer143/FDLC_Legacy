@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ExceptionErrorMessage.Value" Value="Dati non validi: API Secret deve contenere almeno 17 caratteri." />
+			<Item Name="LocalizableStrings.NoNewUsersWereAdded.Value" Value="Gli utenti esistono già - Non sono stati aggiunti nuovi utenti" />
+			<Item Name="LocalizableStrings.ZoomApiErrorMessage.Value" Value="Errore API Zoom: impossibile ottenere i dati dell'Aziende, controlla ApiKey e ApiSecre" />
+		</Items>
+	</Group>
+</Resources>

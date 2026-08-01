@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f17c5bd2-b065-490c-b2e8-4f2f5746e649",
+    "Name": "MarketingPlanPage",
+    "ModifiedOnUtc": "\/Date(1681230830000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Marketing plan\""
+  }
+}

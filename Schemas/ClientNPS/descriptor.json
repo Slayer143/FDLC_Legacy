@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d3580f98-7093-4f7c-8ea5-b9b9a6aa5acc",
+    "Name": "ClientNPS",
+    "ModifiedOnUtc": "\/Date(1679494415000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "NPS",
+    "DependsOn": []
+  }
+}

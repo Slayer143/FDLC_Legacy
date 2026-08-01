@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "45d37e59-73c8-43e1-ba80-3cdd55e0769e",
+    "Name": "CallListFile",
+    "ModifiedOnUtc": "\/Date(1664456678000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Call list attachment",
+    "DependsOn": []
+  }
+}

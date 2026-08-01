@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f91e8aba-0ec6-41c4-85c1-d069744408ac",
+    "Name": "VwFamilyMemberInSurveyResponseDetail",
+    "ModifiedOnUtc": "\/Date(1676978183000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Family Member In Survey Response\""
+  }
+}

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.DeletionErrorMessage.Caption" Value="Unable to delete role connected to users." />
+			<Item Name="LocalizableStrings.DeletionErrorMessage.Value" Value="Unable to delete role connected to users." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.LocalizableStrings.OverflowSSPAdministratedSchemaCountMessage.Value" Value="Quantity of objects managed by records and available on the portal under the current license: {0}.Quantity of objects managed by records and currently used on the portal: {1}.Adding new objects to be available on the portal is not possible." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.OverflowSSPSchemaCountMessage.Value" Value="Quantity of schemas of objects available on the portal under the current license: {0}.Quantity of objects currently used on the portal: {1}.Adding new objects to be available on the portal is not possible." />
+		</Items>
+	</Group>
+</Resources>

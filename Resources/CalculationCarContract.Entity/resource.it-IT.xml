@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Oggetto" />
+			<Item Name="Columns.Allowanse.Caption" Value="Indennità di hospi (CHF)" />
+			<Item Name="Columns.Assistance.Caption" Value="Assistenza (Rischio Assicurato)" />
+			<Item Name="Columns.Bonus.Caption" Value="Bonus, %" />
+			<Item Name="Columns.BrokenGlassExess.Caption" Value="Exess di vetro rotto (CHF)" />
+			<Item Name="Columns.DailyAllowance.Caption" Value="Indennità giornaliera (CHF)" />
+			<Item Name="Columns.DeathBenefit.Caption" Value="Indennità di morte (CHF)" />
+			<Item Name="Columns.Disability.Caption" Value="Invalidità (CHF)" />
+			<Item Name="Columns.LegalProtection.Caption" Value="Protezione legale (rischio assicurato)" />
+			<Item Name="Columns.ParkingDamages.Caption" Value="Danni da parcheggio" />
+			<Item Name="Columns.PersonalEffects.Caption" Value="Effetti personali (CHF)" />
+			<Item Name="Columns.TheftExcess.Caption" Value="Franchigia furto (CHF)" />
+		</Items>
+	</Group>
+</Resources>

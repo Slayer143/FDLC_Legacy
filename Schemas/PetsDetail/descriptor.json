@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "042b671e-640c-4a20-89b5-c42f4f496f5f",
+    "Name": "PetsDetail",
+    "ModifiedOnUtc": "\/Date(1676436208000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Pets"
+  }
+}

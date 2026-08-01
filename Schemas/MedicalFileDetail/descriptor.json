@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2cbd94d1-d5bc-4492-844a-a06a968f44e0",
+    "Name": "MedicalFileDetail",
+    "ModifiedOnUtc": "\/Date(1657265355000)\/",
+    "Parent": {
+      "UId": "0c43958a-a409-47bc-a3cb-9bc32451a45a",
+      "Name": "FileDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: Attachments for \"Medical Files\""
+  }
+}

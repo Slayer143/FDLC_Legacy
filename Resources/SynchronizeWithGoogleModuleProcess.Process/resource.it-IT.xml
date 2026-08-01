@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.SocialAccountCreatedSuccessfullyEventStartMessage.Caption" Value="SocialAziendeCreatedSuccessfully" />
+			<Item Name="Parameters.SynchronizationAuthenticationErrorMessage.DisplayValue" Value="Unable to authenticate in Google. Set up a Google Aziende manually in Creatio one more time." />
+			<Item Name="Parameters.SynchronizationAuthenticationErrorMessage.Value" Value="Unable to authenticate in Google. Set up a Google Aziende manually in Creatio one more time." />
+		</Items>
+	</Group>
+</Resources>

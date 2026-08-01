@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="LookupUtilitiesV2" />
+			<Item Name="LocalizableStrings.CanNotUseKeepAlive.Value" Value="La table de référence ne peut rester active. Cela provoquera le démarrage de la chaîne dans plusieurs conteneurs" />
+			<Item Name="LocalizableStrings.NotFoundSandbox.Value" Value="Le bac à sable ne peut être trouvé dans la config et 'étendue" />
+		</Items>
+	</Group>
+</Resources>

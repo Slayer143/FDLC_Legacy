@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "4111e0ed-596f-49c5-860d-a54f92b08b7c",
+    "Name": "AccountStatus1",
+    "ModifiedOnUtc": "\/Date(1664146485000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Account status"
+  }
+}

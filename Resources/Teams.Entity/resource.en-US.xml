@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Teams" />
+			<Item Name="Columns.Curator.Caption" Value="Team Curator" />
+			<Item Name="Columns.Event.Caption" Value="Event" />
+			<Item Name="Columns.MarketingPlan.Caption" Value="Marketing Plan" />
+			<Item Name="Columns.Name.Caption" Value="Title Team" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Project.Caption" Value="Project" />
+			<Item Name="Columns.Responsible.Caption" Value="Team Responsible" />
+		</Items>
+	</Group>
+</Resources>

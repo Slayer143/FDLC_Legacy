@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Animal passport" />
+			<Item Name="Columns.City.Caption" Value="City" />
+			<Item Name="Columns.Country.Caption" Value="Country" />
+			<Item Name="Columns.DateOfBirth.Caption" Value="Date of Birth" />
+			<Item Name="Columns.DescriptionOfTheAnimal.Caption" Value="Description of the animal" />
+			<Item Name="Columns.Floor.Caption" Value="Gender" />
+			<Item Name="Columns.Hairline.Caption" Value="Hairline" />
+			<Item Name="Columns.Pet.Caption" Value="Pet" />
+		</Items>
+	</Group>
+</Resources>

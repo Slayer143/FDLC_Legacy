@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Esperienza lavorativa" />
+			<Item Name="Columns.Client.Caption" Value="Cliente" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.ContactStatus.Caption" Value="Stato del contatto" />
+			<Item Name="Columns.ContractType.Caption" Value="Tipo di contratto" />
+			<Item Name="Columns.Current.Caption" Value="Attuale" />
+			<Item Name="Columns.Department.Caption" Value="Dipartimento" />
+			<Item Name="Columns.Description.Caption" Value="Descrizione" />
+			<Item Name="Columns.Email.Caption" Value="E-mail" />
+			<Item Name="Columns.EmployerAddress.Caption" Value="datore di lavoro Indirizzo" />
+			<Item Name="Columns.EmployerName.Caption" Value="Nome del datore di lavoro" />
+			<Item Name="Columns.EmploymentStatusCurrent.Caption" Value="Stato occupazionale attuale" />
+			<Item Name="Columns.EndDate.Caption" Value="Data di fine" />
+			<Item Name="Columns.FullName.Caption" Value="Nome e cognome" />
+			<Item Name="Columns.FullTitle.Caption" Value="Titolo di lavoro completo" />
+			<Item Name="Columns.Industry.Caption" Value="Industria" />
+			<Item Name="Columns.JobTitle.Caption" Value="Titolo di lavoro" />
+			<Item Name="Columns.MobilePhone.Caption" Value="Cellulare" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Owner.Caption" Value="Proprietario" />
+			<Item Name="Columns.Primary.Caption" Value="Primario" />
+			<Item Name="Columns.Profession.Caption" Value="Professione" />
+			<Item Name="Columns.ReasonChange.Caption" Value="Motivo del cambio di lavoro" />
+			<Item Name="Columns.Specialization.Caption" Value="Specializzazione" />
+			<Item Name="Columns.StartDate.Caption" Value="Data d'inizio" />
+			<Item Name="Columns.Type.Caption" Value="Tipo" />
+			<Item Name="Columns.WorkingAbility.Caption" Value="Capacità di lavoro" />
+			<Item Name="Columns.Industry.Caption" Value="Industria" />
+		</Items>
+	</Group>
+</Resources>

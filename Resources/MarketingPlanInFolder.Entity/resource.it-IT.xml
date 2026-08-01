@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Piano di marketing nella cartella" />
+			<Item Name="Columns.Folder.Caption" Value="Cartella del piano di marketing" />
+			<Item Name="Columns.MarketingPlan.Caption" Value="Piano di marketing" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "59f5be16-665b-1f48-740a-19c6dbfe0507",
+    "Name": "ChatQueueOperator_Omnichat",
+    "ModifiedOnUtc": "\/Date(1660558708000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "4682fa28-8b8d-4ee5-84c3-8c5f059a6714",
+      "Name": "ChatQueueOperator"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "e226146a-5168-4bb4-bfdf-e81e9869c778",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Operator",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "cf5ad38b-7988-4406-9dd5-b82ae5c97a7b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ChatQueue",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

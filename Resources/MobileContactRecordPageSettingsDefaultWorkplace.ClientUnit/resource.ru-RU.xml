@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActivityDetailV2StandartDetailContact_caption.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.BulkEmailSubscriptionDetailV2StandardDetailContact_caption.Value" Value="Bulk email subscription" />
+			<Item Name="LocalizableStrings.ContactAddressDetailV2EmbeddedDetailContact_caption.Value" Value="Contact addresses" />
+			<Item Name="LocalizableStrings.ContactAddressDetailV2StandardDetailContact_caption.Value" Value="Contact addresses" />
+			<Item Name="LocalizableStrings.ContactAnniversaryDetailV2EmbeddedDetailContact_caption.Value" Value="Noteworthy events for contact" />
+			<Item Name="LocalizableStrings.ContactCommunicationDetailEmbeddedDetailContact_caption.Value" Value="Contact communication options " />
+			<Item Name="LocalizableStrings.EducationAndCertificateDetailStandardDetailContact_caption.Value" Value="Education and certificate" />
+			<Item Name="LocalizableStrings.EmbeddedDetailContact_caption.Value" Value="Attachments and notes" />
+			<Item Name="LocalizableStrings.FormSubmitDetailEmbeddedDetailContact_caption.Value" Value="Submitted forms" />
+			<Item Name="LocalizableStrings.FormSubmitDetailStandardDetailContact_caption.Value" Value="Submitted forms" />
+			<Item Name="LocalizableStrings.ChildrenDetailEmbeddedDetailContact_caption.Value" Value="Childrens" />
+			<Item Name="LocalizableStrings.ChildrenDetailStandardDetailContact_caption.Value" Value="Childrens" />
+			<Item Name="LocalizableStrings.ClientCheckDetailEmbeddedDetailContact_caption.Value" Value="Client Check" />
+			<Item Name="LocalizableStrings.ClientCheckDetailStandardDetailContact_caption.Value" Value="Client Check" />
+			<Item Name="LocalizableStrings.ClientGiftsDetailEmbeddedDetailContact_caption.Value" Value="Client Gifts" />
+			<Item Name="LocalizableStrings.ClientGiftsDetailStandardDetailContact_caption.Value" Value="Client Gifts" />
+			<Item Name="LocalizableStrings.ContactCarDetailEmbeddedDetailContact_caption.Value" Value="Contact Car" />
+			<Item Name="LocalizableStrings.ContactCarDetailStandardDetailContact_caption.Value" Value="Contact Car" />
+			<Item Name="LocalizableStrings.ContactPropertyDetailEmbeddedDetailContact_caption.Value" Value="Contact Property" />
+			<Item Name="LocalizableStrings.ContactPropertyDetailStandardDetailContact_caption.Value" Value="Contact Property" />
+			<Item Name="LocalizableStrings.InstantAccessSavingsDetailEmbeddedDetailContact_caption.Value" Value="Instant Access Savings" />
+			<Item Name="LocalizableStrings.InstantAccessSavingsDetailStandardDetailContact_caption.Value" Value="Instant Access Savings" />
+			<Item Name="LocalizableStrings.InvestmentsIncludingBondsDetailEmbeddedDetailContact_caption.Value" Value="Investments Including Bonds" />
+			<Item Name="LocalizableStrings.InvestmentsIncludingBondsDetailStandardDetailContact_caption.Value" Value="Investments Including Bonds" />
+			<Item Name="LocalizableStrings.JobExperienceDetailEmbeddedDetailContact_caption.Value" Value="Job Experience" />
+			<Item Name="LocalizableStrings.JobExperienceDetailStandardDetailContact_caption.Value" Value="Job Experience" />
+			<Item Name="LocalizableStrings.LiabilitiesMortgagesDetailEmbeddedDetailContact_caption.Value" Value="Liabilities Mortgages" />
+			<Item Name="LocalizableStrings.LiabilitiesMortgagesDetailStandardDetailContact_caption.Value" Value="Liabilities Mortgages" />
+			<Item Name="LocalizableStrings.LoansOverdraftsDetailEmbeddedDetailContact_caption.Value" Value="Loans Overdrafts" />
+			<Item Name="LocalizableStrings.LoansOverdraftsDetailStandardDetailContact_caption.Value" Value="Loans Overdrafts" />
+			<Item Name="LocalizableStrings.MedicalFileDetailEmbeddedDetailContact_caption.Value" Value="Attachments for &quot;Medical Files&quot;" />
+			<Item Name="LocalizableStrings.MedicalFileDetailStandardDetailContact_caption.Value" Value="Attachments for &quot;Medical Files&quot;" />
+			<Item Name="LocalizableStrings.RealEstateDetailEmbeddedDetailContact_caption.Value" Value="Real Estate" />
+			<Item Name="LocalizableStrings.RealEstateDetailStandardDetailContact_caption.Value" Value="Real Estate" />
+			<Item Name="LocalizableStrings.RealEstateFileDetailEmbeddedDetailContact_caption.Value" Value="Attachments for &quot;Real Estate&quot;" />
+			<Item Name="LocalizableStrings.RealEstateFileDetailStandardDetailContact_caption.Value" Value="Attachments for &quot;Real Estate&quot;" />
+			<Item Name="LocalizableStrings.Schema8ba35854DetailEmbeddedDetailContact_caption.Value" Value="Family" />
+			<Item Name="LocalizableStrings.Schema8ba35854DetailStandardDetailContact_caption.Value" Value="Family" />
+			<Item Name="LocalizableStrings.VisitHospitalDetailEmbeddedDetailContact_caption.Value" Value="Visit Hospital" />
+			<Item Name="LocalizableStrings.VisitHospitalDetailStandardDetailContact_caption.Value" Value="Visit Hospital" />
+			<Item Name="LocalizableStrings.jobColumnSetContact_caption.Value" Value="Current employment" />
+			<Item Name="LocalizableStrings.primaryColumnSetContact_caption.Value" Value="Contact info" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionContact_caption.Value" Value="Feed" />
+			<Item Name="LocalizableStrings.StandardDetailContact_caption.Value" Value="Attachments and notes" />
+			<Item Name="LocalizableStrings.TouchDetailEmbeddedDetailContact_caption.Value" Value="Web sessions" />
+			<Item Name="LocalizableStrings.TouchDetailStandardDetailContact_caption.Value" Value="Web sessions" />
+		</Items>
+	</Group>
+</Resources>

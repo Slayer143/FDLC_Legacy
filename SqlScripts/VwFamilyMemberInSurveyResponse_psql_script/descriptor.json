@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "9892b98f-831a-2851-0e7a-e0f449e4d4ed",
+    "Name": "VwFamilyMemberInSurveyResponse_psql_script",
+    "DBEngineType": 2,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1676977880000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

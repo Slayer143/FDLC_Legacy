@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ba109305-b6a5-466c-95e1-f5cccd612de7",
+    "Name": "ContactCarInFolder",
+    "ModifiedOnUtc": "\/Date(1669026325000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contact Car in Folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Projects Timeline Item View Model" />
+			<Item Name="LocalizableStrings.StatusCaption.Value" Value="Status" />
+			<Item Name="LocalizableStrings.TypeCaption.Value" Value="Type" />
+			<Item Name="LocalizableStrings.NameCaption.Value" Value="Name" />
+		</Items>
+	</Group>
+</Resources>

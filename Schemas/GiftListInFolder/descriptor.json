@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "eef54586-f743-47e1-8903-8bdda647ad41",
+    "Name": "GiftListInFolder",
+    "ModifiedOnUtc": "\/Date(1664463505000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gifts List in Folder",
+    "DependsOn": []
+  }
+}

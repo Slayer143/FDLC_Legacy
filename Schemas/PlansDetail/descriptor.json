@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "7ac63eb9-adb7-4e78-8669-20ce06d59c1a",
+    "Name": "PlansDetail",
+    "ModifiedOnUtc": "\/Date(1673936759000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Plans\""
+  }
+}

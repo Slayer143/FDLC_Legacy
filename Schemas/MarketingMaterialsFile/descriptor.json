@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "de3dc135-cd59-4078-a004-15f1515fd6a0",
+    "Name": "MarketingMaterialsFile",
+    "ModifiedOnUtc": "\/Date(1679597653000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "MarketingMaterials attachment",
+    "DependsOn": []
+  }
+}

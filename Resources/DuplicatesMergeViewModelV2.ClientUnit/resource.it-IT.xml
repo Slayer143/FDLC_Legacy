@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AcademyLinkCaption.Value" Value="{0}Come funziona?{1}" />
+			<Item Name="LocalizableStrings.AccountDescriptionText.Value" Value="Si stanno per unire i duplicati delle aziende ({0}). Sono stati trovati alcuni conflitti da risolvere:" />
+		</Items>
+	</Group>
+</Resources>

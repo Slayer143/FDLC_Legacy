@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CanNotSendTestMessageCaption.Value" Value="Invio messaggio testo in corso:" />
+			<Item Name="LocalizableStrings.ConnectToImapServerCaption.Value" Value="Login al server della posta in arrivo:" />
+		</Items>
+	</Group>
+</Resources>

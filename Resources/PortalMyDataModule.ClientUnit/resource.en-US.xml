@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="PortalMyDataModule" />
+			<Item Name="LocalizableStrings.Address.Value" Value="Address" />
+			<Item Name="LocalizableStrings.BirthDayCaption.Value" Value="Birthday" />
+			<Item Name="LocalizableStrings.CountryCaption.Value" Value="Country" />
+			<Item Name="LocalizableStrings.Email.Value" Value="Email" />
+			<Item Name="LocalizableStrings.Facebook.Value" Value="Facebook" />
+			<Item Name="LocalizableStrings.Instagram.Value" Value="Instagram" />
+			<Item Name="LocalizableStrings.ModuleCaption.Value" Value="My data" />
+			<Item Name="LocalizableStrings.NameCaption.Value" Value="Name" />
+			<Item Name="LocalizableStrings.OldNumberClient.Value" Value="Number" />
+			<Item Name="LocalizableStrings.TypeCaption.Value" Value="Type" />
+		</Items>
+	</Group>
+</Resources>

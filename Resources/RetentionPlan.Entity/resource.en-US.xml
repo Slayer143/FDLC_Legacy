@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Retention Plan" />
+			<Item Name="Columns.CampaignDescription.Caption" Value="Campaign Description" />
+			<Item Name="Columns.MainGoal.Caption" Value="Main Goal" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Restriction.Caption" Value="Restriction" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.TargetContract.Caption" Value="Target Number of Contract" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+		</Items>
+	</Group>
+</Resources>

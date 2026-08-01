@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ab2d2cbd-fa92-47af-a394-4316b6f90cff",
+    "Name": "SalesPlan",
+    "ModifiedOnUtc": "\/Date(1682321976000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Sales Plan",
+    "DependsOn": []
+  }
+}

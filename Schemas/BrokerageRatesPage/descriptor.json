@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "379fe69f-df8d-4daf-bb04-8788ff934117",
+    "Name": "BrokerageRatesPage",
+    "ModifiedOnUtc": "\/Date(1662631579000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Brokerage Rates\""
+  }
+}

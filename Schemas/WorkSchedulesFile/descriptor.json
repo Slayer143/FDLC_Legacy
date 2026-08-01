@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "eee16a8d-d408-41f7-93a1-e74fa98b6264",
+    "Name": "WorkSchedulesFile",
+    "ModifiedOnUtc": "\/Date(1668678490000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Work Schedules attachment",
+    "DependsOn": []
+  }
+}

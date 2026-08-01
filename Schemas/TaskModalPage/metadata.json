@@ -1,0 +1,15 @@
+= MetaData.Schema.UId "16cb8d49-5a4f-438a-a69d-dd80ecef3b46"
+= MetaData.Schema.A2 "TaskModalPage"
++ MetaData.Schema.B2 {
+  "UId": "c9bd82fb-1598-6b13-a51b-f40f955f2847",
+  "A2": "FillingRequire",
+  "A3": "16cb8d49-5a4f-438a-a69d-dd80ecef3b46",
+  "A4": "16cb8d49-5a4f-438a-a69d-dd80ecef3b46",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
+= MetaData.Schema.B2.["2fb58fbd-0567-0199-6ba3-90a028a48ccf"].A4 "16cb8d49-5a4f-438a-a69d-dd80ecef3b46"
+= MetaData.Schema.B2.["988a37b0-f360-17ab-0ff0-6c2181bd67d2"].A4 "16cb8d49-5a4f-438a-a69d-dd80ecef3b46"
+= MetaData.Schema.B2.["a8378533-74c2-4aeb-8f9f-7ac63deac22a"].A4 "16cb8d49-5a4f-438a-a69d-dd80ecef3b46"
+~ MetaData.Schema.B2 ["c9bd82fb-1598-6b13-a51b-f40f955f2847","2fb58fbd-0567-0199-6ba3-90a028a48ccf","988a37b0-f360-17ab-0ff0-6c2181bd67d2","a8378533-74c2-4aeb-8f9f-7ac63deac22a"]
+= MetaData.Schema.HD1 "06495adb-a4f4-46ea-a712-8c2b481b05e8"
++ MetaData.Schema.B7 false

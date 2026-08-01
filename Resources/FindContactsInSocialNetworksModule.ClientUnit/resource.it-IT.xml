@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.SocialNetworkAuthError.Value" Value="Impossibie reperire i dati del social network. Effettuare la login a" />
+			<Item Name="LocalizableStrings.SocialNetworkError.Value" Value="Impossibile reperire i dati del social network" />
+			<Item Name="LocalizableStrings.SocialNetworksError.Value" Value="Impossibie reperire i dati del social network. Effettuare la login a" />
+		</Items>
+	</Group>
+</Resources>

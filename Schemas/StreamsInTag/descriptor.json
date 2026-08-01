@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0ea4499f-de3e-4f67-8f6b-0933c877233d",
+    "Name": "StreamsInTag",
+    "ModifiedOnUtc": "\/Date(1663817814000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Streams section record tag",
+    "DependsOn": []
+  }
+}

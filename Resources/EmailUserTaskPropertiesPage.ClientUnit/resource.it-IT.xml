@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Crea un'email con destinatari, oggetto e corpo del testo preconfigurati.Utilizza questo elemento se l'utente deve inviare email come parte del processo. Se serve che il processo invii email in automatico, come ad es. notifiche, utilizzare l'elemento di processo [Send email]. Per saperne di più..." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contact Address" />
+			<Item Name="LocalizableStrings.AddressCaption.Value" Value="Address" />
+			<Item Name="LocalizableStrings.AddressTypeCaption.Value" Value="Address type" />
+			<Item Name="LocalizableStrings.CancelButton.Value" Value="Cancel" />
+			<Item Name="LocalizableStrings.CityCaption.Value" Value="City" />
+			<Item Name="LocalizableStrings.CloseButton.Value" Value="Save" />
+			<Item Name="LocalizableStrings.CountryCaption.Value" Value="Country" />
+			<Item Name="LocalizableStrings.PrimaryCaption.Value" Value="Primary" />
+			<Item Name="LocalizableStrings.RegionCaption.Value" Value="State/province" />
+			<Item Name="LocalizableStrings.ZipCaption.Value" Value="ZIP/postal code" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.MyEmailsCaption.Value" Value="Compiti di oggi" />
+			<Item Name="LocalizableStrings.MyMeetings_Indicator_title.Value" Value="I Miei Appuntamenti" />
+			<Item Name="LocalizableStrings.MyMeetings_IndicatorTitle.Value" Value="I Miei Appuntamenti" />
+			<Item Name="LocalizableStrings.NewDocCaption.Value" Value="Nuovo documento" />
+			<Item Name="LocalizableStrings.NewEmailCaption.Value" Value="Nuovo Email" />
+			<Item Name="LocalizableStrings.NewNameCaption.Value" Value="Nuovo Nome" />
+			<Item Name="LocalizableStrings.NewTaskCaption.Value" Value="Nuovo compito" />
+			<Item Name="LocalizableStrings.TodayEventsCaption.Value" Value="Eventi di oggi" />
+			<Item Name="LocalizableStrings.TodayTasksCaption.Value" Value="Compiti di oggi" />
+		</Items>
+	</Group>
+</Resources>

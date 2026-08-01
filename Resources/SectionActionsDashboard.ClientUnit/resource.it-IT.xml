@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActualDcmSchemaInformationButtonCaption.Value" Value="Creatio has found a case that better fits the launch conditions. Launch..." />
+			<Item Name="LocalizableStrings.ActualDcmSchemaVersionInformationButtonCaption.Value" Value="Creatio has found another actual version of the case. Launch..." />
+		</Items>
+	</Group>
+</Resources>

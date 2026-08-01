@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.MobileFeedCommentsListLikeOther.Value" Value="Piace a {0}" />
+			<Item Name="LocalizableStrings.MobileFeedCommentsListLikeOthers.Value" Value="Piace a {0} persone" />
+		</Items>
+	</Group>
+</Resources>

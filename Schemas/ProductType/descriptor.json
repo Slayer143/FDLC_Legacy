@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d74e2931-a10c-4566-bb63-e370acffc3fd",
+    "Name": "ProductType",
+    "ModifiedOnUtc": "\/Date(1662387623000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Product Type",
+    "DependsOn": []
+  }
+}

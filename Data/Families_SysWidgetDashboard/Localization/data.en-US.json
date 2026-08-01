@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "1cca8059-36dd-4fd2-b4bd-098f39d3ddde"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicator3cf83a37-821c-406e-9f68-d8e0ff978c6f\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Number of all contracts\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-turquoise\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator1f4e9154-fd28-4050-bad9-5994ecbbe8d2\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Sum of all active contracts\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-turquoise\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator57c02710-f93a-493d-b994-10cacf255173\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Number of meetings held\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-turquoise\",\"fontStyle\":\"default-indicator-font-size\"}},\"Indicator1af3e41f-439f-4790-b026-9d8688a337d9\":{\"widgetType\":\"Indicator\",\"parameters\":{\"caption\":\"Last activity date\",\"sectionBindingColumn\":\"Id\",\"sectionId\":\"555d6094-e3d4-49b1-910e-6eb271fc936e\",\"entitySchemaName\":\"Family\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Family\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"format\":{\"textDecorator\":\"{0}\",\"thousandSeparator\":\",\",\"type\":4,\"dateFormat\":\"d.m.Y\",\"decimalPrecision\":0},\"style\":\"widget-turquoise\",\"fontStyle\":\"default-indicator-font-size\"}}}"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": ""
+        }
+      ]
+    }
+  ]
+}

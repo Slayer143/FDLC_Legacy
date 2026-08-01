@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "771a985d-78af-4d18-a766-df6086887abe",
+    "Name": "FamilytiesDetail",
+    "ModifiedOnUtc": "\/Date(1661900034000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"FamilytiesDetail\""
+  }
+}

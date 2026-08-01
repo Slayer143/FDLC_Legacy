@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CodeCaption.Value" Value="Code:" />
+			<Item Name="LocalizableStrings.CodeSymbol.Value" Value="#" />
+			<Item Name="LocalizableStrings.InfoDataSeparator.Value" Value="in" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "059850e1-e1f3-4175-90a6-8f10fa7e6be8",
+    "Name": "DelayedOpportunitiesDetail",
+    "ModifiedOnUtc": "\/Date(1673339116000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Delayed Opportunities Detail"
+  }
+}

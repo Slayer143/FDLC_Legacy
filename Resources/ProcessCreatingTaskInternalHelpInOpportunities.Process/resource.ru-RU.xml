@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Account.Caption" Value="Контрагент" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityCategory.Caption" Value="Категория" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityPriority.Caption" Value="Приоритет" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityResult.Caption" Value="Результат активности" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Application.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Case.Caption" Value="Обращение" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Change.Caption" Value="Изменение" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ConfItem.Caption" Value="Конфигурационная единица" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Contact.Caption" Value="Контакт" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ContactAnniversary.Caption" Value="Знаменательное событие контакта" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Contract.Caption" Value="Договор" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.CurrentActivityId.Caption" Value="Id задачи" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.CyclicTask.Caption" Value="Цикловое задание" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Document.Caption" Value="Документ" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Duration.Caption" Value="Длительность" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.DurationPeriod.Caption" Value="Длительность (период)" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Employee.Caption" Value="Сотрудник" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Event.Caption" Value="Мероприятие" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ExecutionContext.Caption" Value="Контекст выполнения" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.FinApplication.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.BusinessTrips.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Campaigns.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.CarContract.Caption" Value="Car in Contract" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Client.Caption" Value="Client" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ClientGifts.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Competitor.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Events.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.FacebookForm.Caption" Value="Facebook Form" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.FacebookLead.Caption" Value="Facebook Leads" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Family.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.GiftStorage.Caption" Value="Gift Storage" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Surveys.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.TargetList.Caption" Value="Объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InsuranceCompany.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InsuredEstate.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Invoices.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.MarketingActivities.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.MedicineInsurance.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Meetings.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Order.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Partner.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Pets.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Products.Caption" Value="Products" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Projects.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Region.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.TargetCampaign.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Incident.Caption" Value="Инцидент" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Caption" Value="Информация по шагу" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Invoice.Caption" Value="Счет" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.IsActivityCompleted.Caption" Value="Активность завершена" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Lead.Caption" Value="Лид" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Listing.Caption" Value="Листинги" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.OmniChat.Caption" Value="Чат" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Opportunity.Caption" Value="Продажа" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Order.Caption" Value="Заказ" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.OwnerId.Caption" Value="Ответственный" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Problem.Caption" Value="Проблема" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Project.Caption" Value="Проект" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Property.Caption" Value="Объекты недвижимости" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.QueueItem.Caption" Value="Элемент очереди" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Caption" Value="Рекомендация" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Release.Caption" Value="Релиз" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.RemindBefore.Caption" Value="За сколько напоминать ответственному" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.RemindBeforePeriod.Caption" Value="За сколько напоминать ответственному (период)" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Requests.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ShowExecutionPage.Caption" Value="Показывать страницу выполнения автоматически" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ShowInScheduler.Caption" Value="Отображать в расписании" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.StartIn.Caption" Value="Через сколько начать выполнение" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.StartInPeriod.Caption" Value="Через сколько начать выполнение (период)" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Account.Caption" Value="Контрагент" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityCategory.Caption" Value="Категория" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityPriority.Caption" Value="Приоритет" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityResult.Caption" Value="Результат активности" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Application.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Case.Caption" Value="Обращение" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Change.Caption" Value="Изменение" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ConfItem.Caption" Value="Конфигурационная единица" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Contact.Caption" Value="Контакт" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ContactAnniversary.Caption" Value="Знаменательное событие контакта" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Contract.Caption" Value="Договор" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.CurrentActivityId.Caption" Value="Id задачи" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.CyclicTask.Caption" Value="Цикловое задание" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Document.Caption" Value="Документ" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Duration.Caption" Value="Длительность" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.DurationPeriod.Caption" Value="Длительность (период)" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Employee.Caption" Value="Сотрудник" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Event.Caption" Value="Мероприятие" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ExecutionContext.Caption" Value="Контекст выполнения" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.FinApplication.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.BusinessTrips.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Campaigns.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.CarContract.Caption" Value="Car in Contract" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Client.Caption" Value="Client" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ClientGifts.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Competitor.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Events.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.FacebookForm.Caption" Value="Facebook Form" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.FacebookLead.Caption" Value="Facebook Leads" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Family.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.GiftStorage.Caption" Value="Gift Storage" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Surveys.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.TargetList.Caption" Value="Объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.InsuranceCompany.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.InsuredEstate.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Invoices.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.MarketingActivities.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.MedicineInsurance.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Meetings.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Order.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Partner.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Pets.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Products.Caption" Value="Products" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Projects.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Region.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.TargetCampaign.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Incident.Caption" Value="Инцидент" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.InformationOnStep.Caption" Value="Информация по шагу" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Invoice.Caption" Value="Счет" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.IsActivityCompleted.Caption" Value="Активность завершена" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Lead.Caption" Value="Лид" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Listing.Caption" Value="Листинги" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.OmniChat.Caption" Value="Чат" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Opportunity.Caption" Value="Продажа" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Order.Caption" Value="Заказ" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.OwnerId.Caption" Value="Ответственный" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Problem.Caption" Value="Проблема" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Project.Caption" Value="Проект" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Property.Caption" Value="Объекты недвижимости" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.QueueItem.Caption" Value="Элемент очереди" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Caption" Value="Рекомендация" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Release.Caption" Value="Релиз" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBefore.Caption" Value="За сколько напоминать ответственному" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBeforePeriod.Caption" Value="За сколько напоминать ответственному (период)" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Requests.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowExecutionPage.Caption" Value="Показывать страницу выполнения автоматически" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowInScheduler.Caption" Value="Отображать в расписании" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.StartIn.Caption" Value="Через сколько начать выполнение" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.StartInPeriod.Caption" Value="Через сколько начать выполнение (период)" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Account.Caption" Value="Контрагент" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ActivityCategory.Caption" Value="Категория" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ActivityPriority.Caption" Value="Приоритет" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ActivityResult.Caption" Value="Результат активности" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Application.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Case.Caption" Value="Обращение" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Change.Caption" Value="Изменение" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ConfItem.Caption" Value="Конфигурационная единица" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Contact.Caption" Value="Контакт" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ContactAnniversary.Caption" Value="Знаменательное событие контакта" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Contract.Caption" Value="Договор" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.CurrentActivityId.Caption" Value="Id задачи" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.CyclicTask.Caption" Value="Цикловое задание" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Document.Caption" Value="Документ" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Duration.Caption" Value="Длительность" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.DurationPeriod.Caption" Value="Длительность (период)" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Employee.Caption" Value="Сотрудник" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Event.Caption" Value="Мероприятие" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ExecutionContext.Caption" Value="Контекст выполнения" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.FinApplication.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.BusinessTrips.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Campaigns.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.CarContract.Caption" Value="Car in Contract" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Client.Caption" Value="Client" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ClientGifts.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Competitor.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Events.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.FacebookForm.Caption" Value="Facebook Form" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.FacebookLead.Caption" Value="Facebook Leads" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Family.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.GiftStorage.Caption" Value="Gift Storage" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Surveys.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.TargetList.Caption" Value="Объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.InsuranceCompany.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.InsuredEstate.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Invoices.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.MarketingActivities.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.MedicineInsurance.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Meetings.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Order.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Partner.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Pets.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Products.Caption" Value="Products" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Projects.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Region.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.TargetCampaign.Caption" Value="Базовый объект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Incident.Caption" Value="Инцидент" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.InformationOnStep.Caption" Value="Информация по шагу" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Invoice.Caption" Value="Счет" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.IsActivityCompleted.Caption" Value="Активность завершена" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Lead.Caption" Value="Лид" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Listing.Caption" Value="Листинги" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.OmniChat.Caption" Value="Чат" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Opportunity.Caption" Value="Продажа" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Order.Caption" Value="Заказ" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.OwnerId.Caption" Value="Ответственный" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Problem.Caption" Value="Проблема" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Project.Caption" Value="Проект" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Property.Caption" Value="Объекты недвижимости" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.QueueItem.Caption" Value="Элемент очереди" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Caption" Value="Рекомендация" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Release.Caption" Value="Релиз" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.RemindBefore.Caption" Value="За сколько напоминать ответственному" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.RemindBeforePeriod.Caption" Value="За сколько напоминать ответственному (период)" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Requests.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ShowExecutionPage.Caption" Value="Показывать страницу выполнения автоматически" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.ShowInScheduler.Caption" Value="Отображать в расписании" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.StartIn.Caption" Value="Через сколько начать выполнение" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.StartInPeriod.Caption" Value="Через сколько начать выполнение (период)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Имя колонки для агрегирующей функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Выполнять &quot;грязное чтение&quot;" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Учитывать время в фильтре" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Источник данных фильтров" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Перечень колонок для чтения" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Тип агрегирующей функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Не читать отображаемые значения колонок Справочников" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Количество записей для чтения" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Порядок сортировки колонок" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Читать первые" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Коллекция записей" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Количество записей" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Первый элемент результирующей коллекции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Результирующая коллекция" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Количество прочитанных записей" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Тип результата" />
+		</Items>
+	</Group>
+</Resources>

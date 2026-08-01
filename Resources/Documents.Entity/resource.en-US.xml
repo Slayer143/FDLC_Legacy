@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Documents" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.ContractStatus.Caption" Value="Contract Status" />
+			<Item Name="Columns.Date.Caption" Value="Date" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Projects.Caption" Value="Project" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+			<Item Name="Columns.Name.Caption" Value="Number" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

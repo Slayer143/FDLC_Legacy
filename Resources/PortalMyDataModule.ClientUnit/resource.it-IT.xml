@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.Address.Value" Value="Indirizzo" />
+			<Item Name="LocalizableStrings.BirthDayCaption.Value" Value="Compleanno" />
+			<Item Name="LocalizableStrings.CountryCaption.Value" Value="Paese" />
+			<Item Name="LocalizableStrings.Email.Value" Value="E-mail" />
+			<Item Name="LocalizableStrings.Facebook.Value" Value="Facebook" />
+			<Item Name="LocalizableStrings.Instagram.Value" Value="Instagram" />
+			<Item Name="LocalizableStrings.ModuleCaption.Value" Value="I miei dati" />
+			<Item Name="LocalizableStrings.NameCaption.Value" Value="Nome" />
+			<Item Name="LocalizableStrings.OldNumberClient.Value" Value="Numero" />
+			<Item Name="LocalizableStrings.TypeCaption.Value" Value="Tipo" />
+		</Items>
+	</Group>
+</Resources>

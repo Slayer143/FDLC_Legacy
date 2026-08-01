@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f8eec2b7-6bff-4c54-973a-5c0e063c7789",
+    "Name": "BrokerageRateMatrix",
+    "ModifiedOnUtc": "\/Date(1662632435000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Brokerage Rate Matrix",
+    "DependsOn": []
+  }
+}

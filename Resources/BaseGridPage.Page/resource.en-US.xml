@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.LocalizableStrings.ContextMenuSeparatorTemplatePattern.Value" Value="by &quot;{0}&quot;" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.ModuleProcessInstanceNotExistMessage.Value" Value="To start process \'{0}\' it must be saved" />
+		</Items>
+	</Group>
+</Resources>

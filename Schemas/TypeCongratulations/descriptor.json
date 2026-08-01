@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "46160405-8cf9-4cb8-a026-46ba022b5c72",
+    "Name": "TypeCongratulations",
+    "ModifiedOnUtc": "\/Date(1667288855000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Type Congratulations",
+    "DependsOn": []
+  }
+}

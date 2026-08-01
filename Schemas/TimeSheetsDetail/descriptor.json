@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "aca488dc-15f1-4ee6-921c-cb84091fa2dc",
+    "Name": "TimeSheetsDetail",
+    "ModifiedOnUtc": "\/Date(1667546557000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Job Records\""
+  }
+}

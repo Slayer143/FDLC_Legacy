@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Risparmio di accesso istantaneo" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.Currency.Caption" Value="Moneta" />
+			<Item Name="Columns.InterestRate.Caption" Value="Tasso d'interesse" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Provider.Caption" Value="Fornitore" />
+			<Item Name="Columns.Type.Caption" Value="Tipo" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.DeleteUserBlockQuestion.Value" Value="Sei sicuro di voler eliminare il blocco &quot;{0}&quot; dalla libreria dei blocchi?" />
+			<Item Name="LocalizableStrings.PropertiesPageContextHelp.Value" Value="Template allows to set basic styles for content. Read more" />
+		</Items>
+	</Group>
+</Resources>

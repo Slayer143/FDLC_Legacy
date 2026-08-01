@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "c404296e-490d-4ab7-8384-00577351e079",
+    "Name": "BusinessTripsPage",
+    "ModifiedOnUtc": "\/Date(1679492373000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Business Trips\""
+  }
+}

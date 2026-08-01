@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "9d7e4c31-2a6f-4932-b982-7337f6cb5a03",
+    "Name": "PreferableCommunicationChannel",
+    "ModifiedOnUtc": "\/Date(1678178545000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Preferable Communication Channel",
+    "DependsOn": []
+  }
+}

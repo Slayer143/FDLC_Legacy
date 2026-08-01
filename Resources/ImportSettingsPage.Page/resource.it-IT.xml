@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.LocalizableStrings.ErrorMessage.Value" Value="Errore importazione." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.ImportMessageWithUnique.Value" Value="Valori non univoci." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.ImportStartedMessage.Value" Value="Importazione avviata. Il sistema genererà una notica al momento del completamento." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.MissingDisplayValueErrorMessage.Value" Value="Il campo display principale è mancante." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.NotUniqueRecord.Value" Value=": valore non univoco" />
+		</Items>
+	</Group>
+</Resources>

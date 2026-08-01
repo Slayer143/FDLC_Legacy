@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "23129c40-d103-4447-82c0-795e7a6aa1f8",
+    "Name": "VisitHospitalDetail",
+    "ModifiedOnUtc": "\/Date(1657114940000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Visit Hospital\""
+  }
+}

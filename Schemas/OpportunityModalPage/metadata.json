@@ -1,0 +1,14 @@
+= MetaData.Schema.UId "6195a50e-57bd-437c-8f14-4e20a83f72f7"
+= MetaData.Schema.A2 "OpportunityModalPage"
++ MetaData.Schema.B2 {
+  "UId": "1407356b-dab3-dc5a-c524-9c5d1ecd45c0",
+  "A2": "HeaderCaption",
+  "A3": "6195a50e-57bd-437c-8f14-4e20a83f72f7",
+  "A4": "6195a50e-57bd-437c-8f14-4e20a83f72f7",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
+= MetaData.Schema.B2.["2fb58fbd-0567-0199-6ba3-90a028a48ccf"].A4 "6195a50e-57bd-437c-8f14-4e20a83f72f7"
+= MetaData.Schema.B2.["a8378533-74c2-4aeb-8f9f-7ac63deac22a"].A4 "6195a50e-57bd-437c-8f14-4e20a83f72f7"
+~ MetaData.Schema.B2 ["1407356b-dab3-dc5a-c524-9c5d1ecd45c0","2fb58fbd-0567-0199-6ba3-90a028a48ccf","a8378533-74c2-4aeb-8f9f-7ac63deac22a"]
+= MetaData.Schema.HD1 "06495adb-a4f4-46ea-a712-8c2b481b05e8"
++ MetaData.Schema.B7 false

@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "b28386f2-1d83-40e0-9d3d-a4e76f3e19e8",
+      "A2": "MobileRealEstateFileRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "348590f3-41f6-44e5-af7a-ad1aa1739ff1",
+          "A2": "SocialMessageDetailCaptionRealEstateFile_caption",
+          "A3": "b28386f2-1d83-40e0-9d3d-a4e76f3e19e8",
+          "A4": "b28386f2-1d83-40e0-9d3d-a4e76f3e19e8",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "38a65613-10df-44a4-bd23-f60473b76e2e",
+          "A2": "primaryColumnSetRealEstateFile_caption",
+          "A3": "b28386f2-1d83-40e0-9d3d-a4e76f3e19e8",
+          "A4": "b28386f2-1d83-40e0-9d3d-a4e76f3e19e8",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

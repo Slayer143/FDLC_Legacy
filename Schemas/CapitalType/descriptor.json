@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "10a2608e-399f-4637-8678-89bede0a7328",
+    "Name": "CapitalType",
+    "ModifiedOnUtc": "\/Date(1658413182000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Capital Type",
+    "DependsOn": []
+  }
+}

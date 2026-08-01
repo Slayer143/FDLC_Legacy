@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Detail schema: &quot;Gifts For Congratulations&quot;" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Gifts For Congratulations" />
+			<Item Name="LocalizableStrings.ClientGiftListIdIsNotSet.Value" Value="Client gift list id is not set" />
+			<Item Name="LocalizableStrings.RowCountLabel.Value" Value="Count: {0}" />
+		</Items>
+	</Group>
+</Resources>

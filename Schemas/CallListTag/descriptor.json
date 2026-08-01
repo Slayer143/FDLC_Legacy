@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2482a009-6443-472b-8e72-4b896b9c0a6b",
+    "Name": "CallListTag",
+    "ModifiedOnUtc": "\/Date(1664456720000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Call list section tag",
+    "DependsOn": []
+  }
+}

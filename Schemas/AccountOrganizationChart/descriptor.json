@@ -1,0 +1,15 @@
+﻿{
+  "Descriptor": {
+    "UId": "8135c659-f42a-4156-92f4-293272b57287",
+    "Name": "AccountOrganizationChart",
+    "ModifiedOnUtc": "\/Date(1677759720000)\/",
+    "Parent": {
+      "UId": "fa59be08-4036-420d-87ab-288d21ae2ed4",
+      "Name": "AccountOrganizationChart"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Account organizational structure",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "3357cfb3-ef91-4c6a-90f0-7a1890d14cf8",
+    "Name": "CardsTheConsignmentDetail",
+    "ModifiedOnUtc": "\/Date(1672028422000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Cards the consignment"
+  }
+}

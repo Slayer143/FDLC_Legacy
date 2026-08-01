@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "0b548512-3205-456d-9f3d-7448f639041b",
+    "Name": "Region",
+    "ModifiedOnUtc": "\/Date(1680245353000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Regions"
+  }
+}

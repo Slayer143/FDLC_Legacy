@@ -1,0 +1,58 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+      "A2": "PortalNavigationButtonsModule",
+      "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "40a5a3eb-a676-3562-27c9-c10b52faf79c",
+          "A2": "ButtonMyProfileCaption",
+          "A3": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A4": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "7f50a402-714d-a252-f3eb-e45b1c4db4ec",
+          "A2": "ButtonMyContractsCaption",
+          "A3": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A4": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "c9d9b32e-1264-4d26-abbf-3dfed6dd56b6",
+          "A2": "ButtonMyClaimsCaption",
+          "A3": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A4": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "bc581ac9-8cdf-94d6-7baa-9185fa41222c",
+          "A2": "ButtonGetConsultationsCaption",
+          "A3": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A4": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "673a956c-33f8-4f4b-0711-9c5854fcbc64",
+          "A2": "ButtonPulstantoWebCaption",
+          "A3": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A4": "22035b4a-41cf-4bf6-ad63-36a84f151b6d",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

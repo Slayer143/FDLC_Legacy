@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Partners" />
+			<Item Name="Columns.AccountContacts.Caption" Value="Account Contacts" />
+			<Item Name="Columns.AccountName.Caption" Value="Account Name" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Plans.Caption" Value="Plans" />
+			<Item Name="Columns.Relations.Caption" Value="Relations" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

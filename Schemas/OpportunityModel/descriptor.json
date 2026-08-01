@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3de780ad-f0ab-4dba-86d0-bd7bd65180e7",
+    "Name": "OpportunityModel",
+    "ModifiedOnUtc": "\/Date(1666096136000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Opportunity Model",
+    "DependsOn": []
+  }
+}

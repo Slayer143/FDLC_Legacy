@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.NotesMenuItemCaption.Value" Value="Appunti" />
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Mostra una pagina custom che viene generata automaticamente in base alle proprietà del processo. E' possibile specificare quali campi e bottoni personalizzati la pagina dovrà contenere. Perfetta per creare procedure guidate e moduli personalizzati. Read more..." />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7f88bee6-f1b6-4bac-8a74-76f17a47cf76",
+    "Name": "MarketingPlanInTag",
+    "ModifiedOnUtc": "\/Date(1662378446000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Marketing plan section record tag",
+    "DependsOn": []
+  }
+}

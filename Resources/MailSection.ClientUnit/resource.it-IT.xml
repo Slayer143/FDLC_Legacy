@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Schema della sezione: &quot;E-mail&quot;" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="E-mail" />
+			<Item Name="LocalizableStrings.AllMailboxesButtonCaption.Value" Value="Tutte le cassette postali" />
+			<Item Name="LocalizableStrings.DraftEmail.Value" Value="Brutta copia" />
+			<Item Name="LocalizableStrings.IncomingEmail.Value" Value="In arrivo" />
+			<Item Name="LocalizableStrings.MarkAsProcessedButtonCaption.Value" Value="Contrassegna come elaborato" />
+			<Item Name="LocalizableStrings.NotProcessed.Value" Value="Non processato" />
+			<Item Name="LocalizableStrings.OutgoingEmail.Value" Value="Estroverso" />
+			<Item Name="LocalizableStrings.Processed.Value" Value="Elaborato" />
+			<Item Name="LocalizableStrings.ReplyActionCaption.Value" Value="Rispondere" />
+			<Item Name="LocalizableStrings.ReplyAllActionCaption.Value" Value="Rispondi a tutti" />
+			<Item Name="LocalizableStrings.SendEmailAction.Value" Value="Inviare" />
+		</Items>
+	</Group>
+</Resources>

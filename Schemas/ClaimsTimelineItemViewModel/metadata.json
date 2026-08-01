@@ -1,0 +1,37 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "dcc7673e-6122-426c-83d0-7fd6462b9148",
+      "A2": "ClaimsTimelineItemViewModel",
+      "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "2258f0e1-43af-2402-bef2-788cabd92fbd",
+          "A2": "StatusCaption",
+          "A3": "dcc7673e-6122-426c-83d0-7fd6462b9148",
+          "A4": "dcc7673e-6122-426c-83d0-7fd6462b9148",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        },
+        {
+          "UId": "cdb958ad-914c-5fca-bc49-08e90c1f3ea1",
+          "A2": "AccountCaption",
+          "A3": "dcc7673e-6122-426c-83d0-7fd6462b9148",
+          "A4": "dcc7673e-6122-426c-83d0-7fd6462b9148",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

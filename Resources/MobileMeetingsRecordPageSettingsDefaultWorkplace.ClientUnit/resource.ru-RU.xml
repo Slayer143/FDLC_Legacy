@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileMeetingsRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.Attachments_and_NotesMeetings_caption.Value" Value="Attachments and Notes" />
+			<Item Name="LocalizableStrings.primaryColumnSetMeetings_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionMeetings_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

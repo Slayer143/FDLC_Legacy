@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "4787fc7e-0a1c-4d2e-9808-70b508462857",
+    "Name": "LoyaltyCardPage",
+    "ModifiedOnUtc": "\/Date(1672380413000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Loyalty Cards\""
+  }
+}

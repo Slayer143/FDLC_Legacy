@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActionDescription.Value" Value="To set proper access permissions, select the &quot;Managed by records&quot; checkbox for these  objects in the &quot;Objects permissions&quot; section of the System designer." />
+		</Items>
+	</Group>
+</Resources>

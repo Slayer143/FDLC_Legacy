@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "18b85ec4-9411-4ba1-b136-111cd323b04e",
+    "Name": "ActivitySectionV2",
+    "ModifiedOnUtc": "\/Date(1657799635000)\/",
+    "Parent": {
+      "UId": "569aaf1a-5943-4f87-ab47-948d941e4920",
+      "Name": "ActivitySectionV2"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Activities\""
+  }
+}

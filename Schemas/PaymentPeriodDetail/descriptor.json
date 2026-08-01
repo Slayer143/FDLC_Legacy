@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "fb30bfb7-c258-452b-853a-6ffe4f65fed5",
+    "Name": "PaymentPeriodDetail",
+    "ModifiedOnUtc": "\/Date(1664290517000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Payment Periods\""
+  }
+}

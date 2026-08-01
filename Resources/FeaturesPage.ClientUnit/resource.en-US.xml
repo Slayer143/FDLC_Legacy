@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.FeatureChangedMessage.Value" Value="The feature state has been changed successfully. The changes will take effect after you reload current page." />
+		</Items>
+	</Group>
+</Resources>

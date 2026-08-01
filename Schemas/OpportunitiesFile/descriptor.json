@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "87971e55-ebfb-430d-9964-69fcc4b6483c",
+    "Name": "OpportunitiesFile",
+    "ModifiedOnUtc": "\/Date(1656411533000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Opportunities attachment",
+    "DependsOn": []
+  }
+}

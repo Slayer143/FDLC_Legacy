@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.DatesUnknown.Caption" Value="Date sconosciute" />
+			<Item Name="Columns.FactBy.Caption" Value="Fatto, da" />
+			<Item Name="Columns.FactDuration.Caption" Value="Durata dei fatti, giorno" />
+			<Item Name="Columns.FactWith.Caption" Value="Fatto, con" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.Other.Caption" Value="Nome del partner" />
+			<Item Name="Columns.PlanBy.Caption" Value="Piano, di" />
+			<Item Name="Columns.PlannedDuration.Caption" Value="Durata prevista, giorno" />
+			<Item Name="Columns.PlanWith.Caption" Value="Piano, con" />
+			<Item Name="Columns.Purpose.Caption" Value="Scopo della visita" />
+		</Items>
+	</Group>
+</Resources>

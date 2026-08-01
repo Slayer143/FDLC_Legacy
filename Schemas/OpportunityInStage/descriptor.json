@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8029d9fd-a44b-45a8-8cc1-8b68eca5d92a",
+    "Name": "OpportunityInStage",
+    "ModifiedOnUtc": "\/Date(1658160330000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Opportunity In Stage (GKI)",
+    "DependsOn": []
+  }
+}

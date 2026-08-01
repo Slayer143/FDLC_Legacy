@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CronExpressionInfoButtonPattern.Value" Value="{0} {1}." />
+			<Item Name="LocalizableStrings.DaysPeriodJointCaption.Value" Value="giorno dopo" />
+			<Item Name="LocalizableStrings.DayTypeDayCaption.Value" Value="giorno" />
+			<Item Name="LocalizableStrings.DayTypeDayOffCaption.Value" Value="giorno libero" />
+			<Item Name="LocalizableStrings.DayTypeWorkDayCaption.Value" Value="Giornata lavorativa" />
+			<Item Name="LocalizableStrings.ExpressionTypeDayCaption.Value" Value="giorno" />
+			<Item Name="LocalizableStrings.MonthSectionDaysCaption.Value" Value="giorno di inizio" />
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="L'elemento mostra l'avvio del processo. Configura l'avvio del processo con una frequenza specificata. Per esempio il processo può essere avviato ogni lunedì alle 9:00 oppure ogni ultimo giorno del mese. Per saperne di più..." />
+			<Item Name="LocalizableStrings.YearStartDayLabel.Value" Value="giorno di inizio" />
+		</Items>
+	</Group>
+</Resources>

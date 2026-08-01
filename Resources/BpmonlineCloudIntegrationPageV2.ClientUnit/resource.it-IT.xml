@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AdditionalSettingsCaption.Value" Value="Altre impostazioni. Nelle impostazioni DNS del tuo dominio crea un nuovo record TXT per impostare le seguenti funzioni:." />
+			<Item Name="LocalizableStrings.DKIMTextLabelCaption.Value" Value="DKIM settings. In your domain's DNS settings create second TXT record with DKIM key. Copy and paste there the following text:" />
+			<Item Name="LocalizableStrings.DMARCSettingCaption.Value" Value="DMARC settings. In your domain's DNS settings create new TXT record with DMARC key. Copy and paste there the following text:" />
+			<Item Name="LocalizableStrings.MxTextLabelCaption.Value" Value="MX settings. In your domain's DNS settings create first MX record for your subdomain. Copy and paste there the following text:" />
+			<Item Name="LocalizableStrings.ProvidersDataNotAvailableBlankSlate.Value" Value="Email provider list is not available. Check the connections to Email service in &quot;General settings&quot; tab." />
+			<Item Name="LocalizableStrings.SenderDomainsHelpTextCaption.Value" Value="Per inviare le email dal proprio dominio, è necessario chiedere all'amministratore del dominio di modificare il record DNS nell'hosting del dominio. Utilizzate le seguenti istruzioni per l'impostazione. Per le guide di impostazione dei più diffusi fornitori di servizi di hosting visitate Academy.Per domini diversi ci sono istruzioni diverse. Dovete aggiungere e selezionare ogni singolo dominio per ottenere le diverse istruzioni.1. Aggiungere e selezionare il dominio dalla lista in questa pagina." />
+			<Item Name="LocalizableStrings.SPFTextLabelCaption.Value" Value="SPF settings. In your domain's DNS settings create first TXT record for your SPF key. Copy and paste there the following text:" />
+			<Item Name="LocalizableStrings.WebHooksInfoMessage.Value" Value="Your Creatio application domain URL accessible from the Internet in the format: http://yourdomain.com&quot;. Creatio cloud email service will send responses to this URL:  http://yourdomain.com/0/ServiceModel/CESWebhooksService.svc/HandleWebHooks" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1c50cce2-803c-47cc-840a-879aead60721",
+    "Name": "Competitor",
+    "ModifiedOnUtc": "\/Date(1666716835000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Competitors",
+    "DependsOn": []
+  }
+}

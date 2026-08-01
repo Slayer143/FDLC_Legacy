@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b168c197-512f-426a-bd38-eded9701b0ef",
+    "Name": "MailTag",
+    "ModifiedOnUtc": "\/Date(1661764523000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Email section tag",
+    "DependsOn": []
+  }
+}

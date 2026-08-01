@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CronExpressionInfoButtonPattern.Value" Value="{0} {1}." />
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Element displays the process start. Configure automatic process start with specified frequency. For example, the process can be started each Monday at 9:00 AM or each last day of the month. Read more..." />
+		</Items>
+	</Group>
+</Resources>

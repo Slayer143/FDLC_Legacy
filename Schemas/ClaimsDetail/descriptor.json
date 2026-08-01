@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "12880375-521e-433f-b9a8-d3357b2419d3",
+    "Name": "ClaimsDetail",
+    "ModifiedOnUtc": "\/Date(1661356514000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Claims\""
+  }
+}

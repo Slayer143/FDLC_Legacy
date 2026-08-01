@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.LocalizableStrings.WarningChangeEntitySchemaOnSave.Value" Value="For {0} signal to operate correctly, a number of system components will be added to object &quot;{1}&quot; during process publication to integrate this object into business processes." />
+		</Items>
+	</Group>
+</Resources>

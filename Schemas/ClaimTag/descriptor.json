@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5f8e11d7-8ced-44b0-88ea-78d4ccc5c4be",
+    "Name": "ClaimTag",
+    "ModifiedOnUtc": "\/Date(1656410255000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Claims section tag",
+    "DependsOn": []
+  }
+}

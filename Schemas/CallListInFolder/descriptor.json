@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "0816f640-fccc-41c1-a123-76185e6d83b2",
+    "Name": "CallListInFolder",
+    "ModifiedOnUtc": "\/Date(1664456705000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Call list in Folder",
+    "DependsOn": []
+  }
+}

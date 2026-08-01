@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b8d2e3af-efa7-4bcf-a8d8-555c1d335d6a",
+    "Name": "RealEstateFileDetail",
+    "ModifiedOnUtc": "\/Date(1657275894000)\/",
+    "Parent": {
+      "UId": "0c43958a-a409-47bc-a3cb-9bc32451a45a",
+      "Name": "FileDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Attachments for \"Real Estate\""
+  }
+}

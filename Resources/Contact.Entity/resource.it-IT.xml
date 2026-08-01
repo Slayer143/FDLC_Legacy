@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Age.Caption" Value="Anni" />
+			<Item Name="Columns.FacebookAFDA.Caption" Value="Aziende Facebook per accesso ai dati" />
+			<Item Name="Columns.FacebookAFDA.Description" Value="Aziende Facebook per accesso ai dati" />
+			<Item Name="Columns.AccountEmployees.Caption" Value="AziendeDipendenti" />
+			<Item Name="Columns.AgeCategory.Caption" Value="Categoria di età" />
+			<Item Name="Columns.AmounDepts.Caption" Value="Importo dei debiti" />
+			<Item Name="Columns.AmountFund.Caption" Value="Importo del fondo pensione" />
+			<Item Name="Columns.BasicSalary.Caption" Value="Salario di base" />
+			<Item Name="Columns.Cantone.Caption" Value="Cantone" />
+			<Item Name="Columns.CarAllowance.Caption" Value="Indennità auto" />
+			<Item Name="Columns.Client.Caption" Value="Cliente" />
+			<Item Name="Columns.ClientsFamilyMembers.Caption" Value="I membri della famiglia dei clienti" />
+			<Item Name="Columns.ClientsMonthlyBudget.Caption" Value="Budget mensile dei clienti" />
+			<Item Name="Columns.Competitor.Caption" Value="Concorrente" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.ContactStatus.Caption" Value="Stato del contatto" />
+			<Item Name="Columns.CountryFDL.Caption" Value="Paese" />
+			<Item Name="Columns.CreditCard.Caption" Value="Pagamenti con carta di credito" />
+			<Item Name="Columns.CreditRating.Caption" Value="Valutazione del credito" />
+			<Item Name="Columns.Current.Caption" Value="Conti correnti e di risparmio" />
+			<Item Name="Columns.CurrentBenefits.Caption" Value="Vantaggi attuali" />
+			<Item Name="Columns.CurrentPassport.Caption" Value="Passaporto attuale n." />
+			<Item Name="Columns.CurrentValue.Caption" Value="Valore corrente" />
+			<Item Name="Columns.CurrentValueDol.Caption" Value="Valore corrente" />
+			<Item Name="Columns.DateOfTheLastChecks.Caption" Value="Data degli ultimi controlli" />
+			<Item Name="Columns.DatesPermit.Caption" Value="Date del permesso" />
+			<Item Name="Columns.DeathBenefit.Caption" Value="Beneficio di morte per vedove/vedovi" />
+			<Item Name="Columns.DeathService.Caption" Value="Morte in servizio" />
+			<Item Name="Columns.Debts.Caption" Value="Debiti" />
+			<Item Name="Columns.DiscretionaryExpenditure.Caption" Value="Spesa discrezionale" />
+			<Item Name="Columns.DomesticHelp.Caption" Value="Aiuto domestico" />
+			<Item Name="Columns.DurationDebts.Caption" Value="Durata dei debiti" />
+			<Item Name="Columns.EmployerContribution.Caption" Value="Contributo del datore di lavoro" />
+			<Item Name="Columns.EmploymentStatus.Caption" Value="stato di impiego" />
+			<Item Name="Columns.Facebook.Caption" Value="Aziende Facebook" />
+			<Item Name="Columns.Father.Caption" Value="Padre" />
+			<Item Name="Columns.FixedAssets.Caption" Value="Immobilizzazioni" />
+			<Item Name="Columns.Food.Caption" Value="Cibo" />
+			<Item Name="Columns.HealthStatus.Caption" Value="Stato di salute" />
+			<Item Name="Columns.HighEducation.Caption" Value="Alta educazione" />
+			<Item Name="Columns.Hobby.Caption" Value="Passatempo" />
+			<Item Name="Columns.Honors.Caption" Value="Onori" />
+			<Item Name="Columns.HousingAllowance.Caption" Value="Indennità di alloggio" />
+			<Item Name="Columns.IDCard.Caption" Value="Carta d'identità n." />
+			<Item Name="Columns.Instagram.Caption" Value="Aziende Instagram" />
+			<Item Name="Columns.Insurance.Caption" Value="Assicurazione (malattia grave, medica e domestica)" />
+			<Item Name="Columns.InterestDebts.Caption" Value="Tasso di interesse dei debiti" />
+			<Item Name="Columns.InvestmentIncome.Caption" Value="Reddito da investimenti, ad es. Dividendi, affitto" />
+			<Item Name="Columns.Investments.Caption" Value="Investimenti" />
+			<Item Name="Columns.LifeInsurance.Caption" Value="Assicurazione sulla vita" />
+			<Item Name="Columns.MartialStatus.Caption" Value="Lo stato marziale" />
+			<Item Name="Columns.MedicalData.Caption" Value="Dati medici" />
+			<Item Name="Columns.MembershipsClubs.Caption" Value="Appartenenze nei club" />
+			<Item Name="Columns.MiddleEducation.Caption" Value="Istruzione media" />
+			<Item Name="Columns.Mortgage.Caption" Value="Mutuo" />
+			<Item Name="Columns.Mother.Caption" Value="Madre" />
+			<Item Name="Columns.NameCompany.Caption" Value="Nome della compagnia di assicurazioni" />
+			<Item Name="Columns.NationalInsurance.Caption" Value="Assicurazione nazionale n." />
+			<Item Name="Columns.Nationality.Caption" Value="Nazionalità" />
+			<Item Name="Columns.NumberOfClientsCars.Caption" Value="Numero di auto dei clienti" />
+			<Item Name="Columns.OldID.Caption" Value="Vecchio documento d'identità" />
+			<Item Name="Columns.OtherEarnings.Caption" Value="Altri guadagni, ad es. Bonus, straordinari" />
+			<Item Name="Columns.OtherInterests.Caption" Value="Altri Interessi" />
+			<Item Name="Columns.OtherLoans.Caption" Value="Altri prestiti" />
+			<Item Name="Columns.Owner.Caption" Value="Proprietario - Informazioni finanziarie" />
+			<Item Name="Columns.Partner.Caption" Value="Compagno" />
+			<Item Name="Columns.PensionContributions.Caption" Value="Contributi alla pensione" />
+			<Item Name="Columns.PensionIncome.Caption" Value="Reddito da pensione es. Società/Stato" />
+			<Item Name="Columns.Pensions.Caption" Value="Pensioni" />
+			<Item Name="Columns.PersonalContribution.Caption" Value="Contributo personale" />
+			<Item Name="Columns.PlaceBirth.Caption" Value="Luogo di nascita" />
+			<Item Name="Columns.PlanRetirement.Caption" Value="Pianificare l'età pensionabile" />
+			<Item Name="Columns.PreferredLanguage.Caption" Value="Lingua preferita" />
+			<Item Name="Columns.RegularSavings.Caption" Value="Risparmio regolare" />
+			<Item Name="Columns.Relationships.Caption" Value="Tipo di relazioni" />
+			<Item Name="Columns.Religion.Caption" Value="Religione" />
+			<Item Name="Columns.Rent.Caption" Value="Affitto" />
+			<Item Name="Columns.ResidentCountry.Caption" Value="Paese di residenza" />
+			<Item Name="Columns.Savings.Caption" Value="Risparmio" />
+			<Item Name="Columns.SchemeName.Caption" Value="Nome dello schema" />
+			<Item Name="Columns.SchoolAllowance.Caption" Value="Indennità per le tasse scolastiche" />
+			<Item Name="Columns.SchoolFees.Caption" Value="Tasse scolastiche" />
+			<Item Name="Columns.Smoker.Caption" Value="Fumatore (ultimi 12 mesi)" />
+			<Item Name="Columns.TaxRevenue.Caption" Value="Entrate fiscali (importo delle tasse)" />
+			<Item Name="Columns.TotalAssets.Caption" Value="Totale attivo" />
+			<Item Name="Columns.TotalExpenditure.Caption" Value="Spesa totale" />
+			<Item Name="Columns.TotalIncome.Caption" Value="Reddito totale" />
+			<Item Name="Columns.Travel.Caption" Value="Viaggiare" />
+			<Item Name="Columns.TravelConcession.Caption" Value="Concessione di viaggio" />
+			<Item Name="Columns.TypeBusinessInterests.Caption" Value="Tipo di interessi commerciali" />
+			<Item Name="Columns.TypeCollections.Caption" Value="Tipo Di Collezioni" />
+			<Item Name="Columns.TypeFund.Caption" Value="Tipo Di Fondo Pensione" />
+			<Item Name="Columns.TypePermit.Caption" Value="Tipo Di Permesso" />
+			<Item Name="Columns.TypePlan.Caption" Value="Tipo Di Piano" />
+			<Item Name="Columns.Utilities.Caption" Value="Utenze (ES. Telefono, Gas, Acqua ecc.)" />
+			<Item Name="Columns.LinkedInAFDA.Caption" Value="Aziende LinkedInper accesso dati" />
+			<Item Name="Columns.LinkedInAFDA.Description" Value="Aziende LinkedInper accesso dati" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.TwitterAFDA.Caption" Value="Aziende Twitter per accesso dati" />
+			<Item Name="Columns.TwitterAFDA.Description" Value="Aziende Twitter per accesso dati" />
+		</Items>
+	</Group>
+</Resources>

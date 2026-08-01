@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AccountCaption.Value" Value="Add Account" />
+			<Item Name="LocalizableStrings.ClientCaption.Value" Value="Add Client" />
+			<Item Name="LocalizableStrings.ContactCaption.Value" Value="Add Contact" />
+		</Items>
+	</Group>
+</Resources>

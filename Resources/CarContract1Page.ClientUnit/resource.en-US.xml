@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Insured Cars&quot;" />
+			<Item Name="LocalizableStrings.CalculationCarContractDetaile1f557ceDetailCaptionOnPage.Value" Value="Calculation Car in Contract" />
+			<Item Name="LocalizableStrings.ContractCarContractDetailDetailCaptionOnPage.Value" Value="Car in Contract" />
+			<Item Name="LocalizableStrings.ContractCarContractDetail8ce29032DetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.Schema7782245cDetailb7d24598DetailCaptionOnPage.Value" Value="Contracts" />
+			<Item Name="LocalizableStrings.Tab808ba779TabLabelTabCaption.Value" Value="Main Information" />
+		</Items>
+	</Group>
+</Resources>

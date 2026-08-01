@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ab796b91-7fc4-43f2-91c4-b501d6fc26db",
+    "Name": "WorkSchedulesInFolder",
+    "ModifiedOnUtc": "\/Date(1668678524000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Work Schedules in Folder",
+    "DependsOn": []
+  }
+}

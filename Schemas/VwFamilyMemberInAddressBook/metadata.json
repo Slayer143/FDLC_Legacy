@@ -1,0 +1,132 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "EntitySchemaManager",
+      "UId": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+      "A2": "VwFamilyMemberInAddressBook",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "EG1": {
+        "UId": "5858d6dd-1f69-4a78-ac92-1688f43d2589",
+        "A2": "Entity_683d230EventsProcess",
+        "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+        "B1": [],
+        "B2": [],
+        "B3": [],
+        "B8": "8.0.4.1870",
+        "FJ1": [],
+        "IJ3": false,
+        "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+        "BK15": [],
+        "BK37": {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+          "A2": "NotificationCaption",
+          "A3": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+          "A4": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+          "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+          "L8": {
+            "GS1": 3,
+            "GS2": "[#[PropertyValue:Caption]#]"
+          }
+        },
+        "BK1": "FFFFFFFF",
+        "BK2": "FFBBBBBB",
+        "BK3": [],
+        "BK5": [],
+        "BK4": [],
+        "BK9": [],
+        "BK10": true,
+        "BK34": "null",
+        "Labels": [],
+        "BK24": [],
+        "JC1": []
+      },
+      "D10": true,
+      "D8": "1b56b061-4e91-4974-9038-df8340e534f2",
+      "D29": "null",
+      "D30": "null",
+      "D31": "null",
+      "D3": "a9124cf6-9689-8876-bb25-32d5812292a2",
+      "D2": [
+        {
+          "UId": "eed15968-b70b-04ad-9406-4b0599472da1",
+          "A2": "AddressBook",
+          "A3": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A4": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "38903ec6-7bf8-4ed7-9c57-5c8764866b94",
+          "E6": true,
+          "E17": "AddressBookId",
+          "E18": "AddressBookName"
+        },
+        {
+          "UId": "996745b3-42d2-380e-28b1-080cd2db14a1",
+          "A2": "Family",
+          "A3": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A4": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "f91c97da-76d7-49ab-bf1c-aaa6b4584747",
+          "E6": true,
+          "E17": "FamilyId",
+          "E18": "FamilyTitle"
+        },
+        {
+          "UId": "98f58824-ee41-e4c3-790d-f414d6b98bc8",
+          "A2": "FamilyMember",
+          "A3": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A4": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "34e8c3c5-3eb3-4cef-b386-b7dc032dea44",
+          "E6": true,
+          "E17": "FamilyMemberId",
+          "E18": "FamilyMemberName"
+        },
+        {
+          "UId": "7c3c8aa8-729a-7558-b135-9d18eccf5000",
+          "A2": "AddressBookEmail",
+          "A3": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A4": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "c150ac7d-572b-4f6d-9207-3631f4349adc",
+          "E6": true,
+          "E17": "AddressBookEmailId",
+          "E18": "AddressBookEmailEmail"
+        },
+        {
+          "UId": "2a12f740-7afe-c7aa-6726-ffd87d0214d8",
+          "A2": "Contact",
+          "A3": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A4": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+          "E6": true,
+          "E17": "ContactId",
+          "E18": "ContactName"
+        },
+        {
+          "UId": "a9124cf6-9689-8876-bb25-32d5812292a2",
+          "A2": "Id",
+          "A3": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A4": "8a36ecdb-b2eb-4519-bf1f-814e63bc8ff2",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+          "S2": "23018567-a13c-4320-8687-fd6f9e3699bd"
+        }
+      ],
+      "D6": [],
+      "D20": {
+        "A2": "VwFamilyMemberInAddressBookEvents"
+      },
+      "D35": {}
+    }
+  }
+}

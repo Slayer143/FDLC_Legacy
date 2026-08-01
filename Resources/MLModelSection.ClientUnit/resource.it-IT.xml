@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ConsultationDialogCaption.Value" Value="Need help setting up a ML model?Request a consultation to receive comprehensive assistance from Creatio experts or check out Creatio Academy articles for more information on ML model setup." />
+			<Item Name="LocalizableStrings.RemindLaterButtonCaption.Value" Value="Ricordamelo dopo" />
+		</Items>
+	</Group>
+</Resources>

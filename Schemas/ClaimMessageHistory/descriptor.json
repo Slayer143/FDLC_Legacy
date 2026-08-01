@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5cbbf451-53a2-4586-8217-b98bd8d1b8d2",
+    "Name": "ClaimMessageHistory",
+    "ModifiedOnUtc": "\/Date(1657192596000)\/",
+    "Parent": {
+      "UId": "a8f74749-bbc1-47a6-84b6-10e974356e91",
+      "Name": "BaseMessageHistory"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Claim message history",
+    "DependsOn": []
+  }
+}

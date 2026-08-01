@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f252a1c8-a730-46e1-9c52-1bb20daa9358",
+    "Name": "InvestmentsIncludingBondsDetail",
+    "ModifiedOnUtc": "\/Date(1656685158000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Investments Including Bonds\""
+  }
+}

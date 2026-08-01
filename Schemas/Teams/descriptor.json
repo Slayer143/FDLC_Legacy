@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f30b24d1-8915-4fc1-9f25-e287978a49b9",
+    "Name": "Teams",
+    "ModifiedOnUtc": "\/Date(1674553808000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Teams",
+    "DependsOn": []
+  }
+}

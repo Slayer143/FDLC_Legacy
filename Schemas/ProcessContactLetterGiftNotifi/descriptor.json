@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "31a10f79-fce5-4c39-8068-d9bd54933b92",
+    "Name": "ProcessContactLetterGiftNotifi",
+    "ModifiedOnUtc": "\/Date(1666194807000)\/",
+    "Parent": {
+      "UId": "fd82f795-3c7c-4a8e-b39c-b74b8004ad5d",
+      "Name": "LetterGift"
+    },
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Letter Gift",
+    "DependsOn": []
+  }
+}

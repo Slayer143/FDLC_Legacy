@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Case For Section Leads" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Stages.Stage1.Caption" Value="Need qualify" />
+			<Item Name="Stages.Stage2.Caption" Value="Marketing qualify" />
+			<Item Name="Stages.Stage3.Caption" Value="Disqualify" />
+			<Item Name="Stages.Stage4.Caption" Value=" Qualification" />
+			<Item Name="Stages.Stage5.Caption" Value="MQL" />
+			<Item Name="Stages.Stage6.Caption" Value="Handoff to sales" />
+			<Item Name="Stages.Stage7.Caption" Value="Satisfied" />
+			<Item Name="Stages.Stage8.Caption" Value="Move to sale" />
+			<Item Name="Stages.Stage9.Caption" Value="Disqualify" />
+		</Items>
+	</Group>
+</Resources>

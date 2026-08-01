@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a94b156a-ad21-4f97-a1ec-58ed44a9057c",
+    "Name": "OrderVisa",
+    "ModifiedOnUtc": "\/Date(1662451301000)\/",
+    "Parent": {
+      "UId": "5fa90d0d-64eb-4f52-8d3d-c51fa6443b66",
+      "Name": "BaseVisa"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Approvals in section Orders",
+    "DependsOn": []
+  }
+}

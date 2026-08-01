@@ -1,0 +1,44 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "cb50ae01-1764-44df-80a9-ffaecba5bfc5",
+      "A2": "ProjectsTimelineItemViewModel",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "282e29bf-1b19-fcb3-ff9b-21d887f14bac",
+          "A2": "StatusCaption",
+          "A3": "cb50ae01-1764-44df-80a9-ffaecba5bfc5",
+          "A4": "cb50ae01-1764-44df-80a9-ffaecba5bfc5",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "d487c63e-4661-2c70-139b-f3e1b3cc0c56",
+          "A2": "TypeCaption",
+          "A3": "cb50ae01-1764-44df-80a9-ffaecba5bfc5",
+          "A4": "cb50ae01-1764-44df-80a9-ffaecba5bfc5",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        },
+        {
+          "UId": "d20f073d-9f10-a5ff-c4cf-d989cecd4fd7",
+          "A2": "NameCaption",
+          "A3": "cb50ae01-1764-44df-80a9-ffaecba5bfc5",
+          "A4": "cb50ae01-1764-44df-80a9-ffaecba5bfc5",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

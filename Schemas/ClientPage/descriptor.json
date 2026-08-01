@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2454f350-d3dc-412b-a91a-d2535e35f700",
+    "Name": "ClientPage",
+    "ModifiedOnUtc": "\/Date(1684365753000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Client\""
+  }
+}

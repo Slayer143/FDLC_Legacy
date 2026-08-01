@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "a9589732-5927-4e67-ba36-70b34db286ee",
+    "Name": "LifeInsurancePage",
+    "ModifiedOnUtc": "\/Date(1665752822000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Life Insurance\""
+  }
+}

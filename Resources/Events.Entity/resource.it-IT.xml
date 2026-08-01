@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Events" />
+			<Item Name="Columns.ActBaseCurr.Caption" Value="Entrate effettive, valuta di base" />
+			<Item Name="Columns.ActualCost.Caption" Value="Costo effettivo, valuta di base" />
+			<Item Name="Columns.ActualResponse.Caption" Value="Risposta reale" />
+			<Item Name="Columns.BaseCur.Caption" Value="Budget previsto, valuta di base" />
+			<Item Name="Columns.ExbaseCur.Caption" Value="Entrate previste, valuta di base" />
+			<Item Name="Columns.Goal.Caption" Value="Obiettivo" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+		</Items>
+	</Group>
+</Resources>

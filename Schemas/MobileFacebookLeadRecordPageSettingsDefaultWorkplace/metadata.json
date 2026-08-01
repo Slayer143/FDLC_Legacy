@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "5dd2d859-76ed-4f73-8ccc-c0e0b1ab0443",
+      "A2": "MobileFacebookLeadRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "e0675494-e000-4f45-90e0-6bf191af1079",
+          "A2": "SocialMessageDetailCaptionFacebookLead_caption",
+          "A3": "5dd2d859-76ed-4f73-8ccc-c0e0b1ab0443",
+          "A4": "5dd2d859-76ed-4f73-8ccc-c0e0b1ab0443",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "c4ace6ec-d821-4fe8-8cf6-4e7324186095",
+          "A2": "primaryColumnSetFacebookLead_caption",
+          "A3": "5dd2d859-76ed-4f73-8ccc-c0e0b1ab0443",
+          "A4": "5dd2d859-76ed-4f73-8ccc-c0e0b1ab0443",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

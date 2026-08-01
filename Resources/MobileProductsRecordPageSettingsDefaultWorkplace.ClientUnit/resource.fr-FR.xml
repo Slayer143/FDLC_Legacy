@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileProductsRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.Attachments_and_NotesProducts_caption.Value" Value="Attachments and Notes" />
+			<Item Name="LocalizableStrings.Base_priceProducts_caption.Value" Value="Base price" />
+			<Item Name="LocalizableStrings.primaryColumnSetProducts_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.SegmentationProducts_caption.Value" Value="Segmentation" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionProducts_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

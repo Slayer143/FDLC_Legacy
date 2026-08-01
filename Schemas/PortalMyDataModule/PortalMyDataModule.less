@@ -1,0 +1,94 @@
+@brand-primary: #010732;
+
+.contact-info-container {
+    color: @brand-primary;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    position: relative;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    border-radius: 20px;
+    transition: 1s;
+    will-change: transform;
+
+    &:after {
+        position: absolute;
+        content: "";
+        top: 20px;
+        left: 0px;
+        bottom: 20px;
+        border: 1.5px solid @brand-primary;
+        border-radius: 10px;
+        background: @brand-primary;
+    }
+}
+
+.contact-fields-container {
+    position: relative;
+    width: 100%;
+    height: 54px;
+    background-color: white;
+    padding: 2px;
+}
+
+.module-image-container {
+    display: flex;
+    width: 100%;
+    height: 30px;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+    color: @brand-primary;
+    margin-bottom: 5%;
+
+    .t-label {
+        font-size: 1.4em;
+    }
+}
+
+.ts-image-edit-inner-container {
+    height: 100%;
+    width: 100%;
+    align-content: center;
+}
+
+.ts-image-edit-full-size-element ts-image-style-rectangular{
+    height: 100%;
+    width: 100%;
+}
+
+.ts-image-edit-full-size-element {
+    height: fit-content;
+    width: fit-content;
+}
+
+.empty-element {
+    display: none;
+}
+
+.base-edit {
+    border: none;
+}
+
+#NameEditId-wrap,
+#ResidentCountryEditId-wrap,
+#TypeEditId-wrap,
+#AddressEditId-wrap,
+#EmailEditId-wrap,
+#FacebookEditId-wrap,
+#InstagramEditId-wrap,
+#OldNumberClientEditId-wrap {
+    background-color: white;
+}
+
+#NameEditId-el,
+#ResidentCountryEditId-el,
+#TypeEditId-el,
+#AddressEditId-el,
+#EmailEditId-el,
+#FacebookEditId-el,
+#InstagramEditId-el,
+#OldNumberClientEditId-el {
+    background-color: white;
+}

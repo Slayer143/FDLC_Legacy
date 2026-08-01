@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6ddba7e0-355e-4f5a-a740-6f81f207d455",
+    "Name": "InvoicesInFolder",
+    "ModifiedOnUtc": "\/Date(1662448686000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Invoices in Folder",
+    "DependsOn": []
+  }
+}

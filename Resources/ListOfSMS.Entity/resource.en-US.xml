@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="List of SMS" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.DeleveryType.Caption" Value="Delevery Date" />
+			<Item Name="Columns.SmsMessages.Caption" Value="SMS Messages" />
+			<Item Name="Columns.MessageTextTemplate.Caption" Value="Message Text or Template" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.PhoneRecipient.Caption" Value="Phone of Recipient" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

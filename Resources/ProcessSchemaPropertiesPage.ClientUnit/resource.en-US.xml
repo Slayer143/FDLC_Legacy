@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="The &quot;Settings&quot; tab contains general process properties, such as title, code and logging options.The &quot;Parameters&quot; tab contains a list of process parameters used for exchanging information between different processes or between elements of one process.On the &quot;Methods&quot; tab, software developers can add program methods to be used in a process. Read more..." />
+		</Items>
+	</Group>
+</Resources>

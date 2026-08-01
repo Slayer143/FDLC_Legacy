@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f9d068dd-8639-4863-9975-b04c27096a6c",
+    "Name": "GiftStorage",
+    "ModifiedOnUtc": "\/Date(1678880941000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Materials",
+    "DependsOn": []
+  }
+}

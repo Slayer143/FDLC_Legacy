@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Leads&quot;" />
+			<Item Name="Images.bb6cef4b-271a-5673-d639-2763bdbc510c.Image" Type="Image" Value="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALDAAACwwBP0AiyAAAAAd0SU1FB90FGhEkEROMlckAAAMhSURBVDhPnZNZSJRRFMfv9+lszYzf52huow0JaepDZiXlSuqDBIKESAY9tBEUEgQplaFGRQhpaS65YQ+5lZkLo+YypaWViVuY5bxkgk1I9eKDkJ7OmWZp0jYffjP33Hvu//7Pvedj8JLnEB5xRqSIAlEjIqJB3C3QmOZUCOVQrhNCezkAYAQJ0gQtUMIGxAVxQ7wRX0RngcZeCK3RgSQqQWgvmTKLWgVpQY6QGLnRIv7IViTYQiCyGfFBrKK0hyqzuSRBqzsl4oqQM/+ZnqiM150JTZMdsc0TyFh7VNNQnX/jk2qXTFwnp1Q+VWQt3SZIJ8gQuhs62c9k0EaM6vctmqby4GN/IMwbdGB8KIe6PHF2slEWsdhvLp/ulEzY73INQSp307h+b/3c+BUAYwqsvGAw2SCF8lzh66MSWepsGx+Cgn6YR4fTnlWCFNgcznRtS3zVFr+8slAHGIOxWQIVucJS/TV5+tNKPuJ9Gx/0N4cU0CTdhzjSntBjmi4EmIqElSEG+lLNcssNZXZPMR89Wc+Hfu4xP5YnIlj22F/aImjtQflYW0zqu8F0AFMRwHNsq2cMFjoVMHFfB/11O6G7Sgett1wHxxqUAZhPFVFlq17Z3IemXlHeV+X6prXYCwzV7jDXLgUYQNHHDOYfOIE+XwHFF1xqDbcl2oVuc3tRy1jdOQiavxR9kVKouayOPX1QuqU8W5020poAyx9KYPouPkiO+C3/rDr74lFOW3CGc+u4ydHdOYrZBPGHguPJnGRXMHMJD2EeA/fiuj69LYPh2gAoyRK/5JxUpqXEc76Hkzj3rCOcavjOamdWbAPc4JS4h5O1VESEjer3w1BTMhSeE4ynDigidwQxz6RoTkSH8r5Szn5nv4gRDkH2MY4faNhdMdpxCAoyhd64cKm/z0amidnOqaiChqvcj9f8jRjhEHTXhHp3lmmWCs8LhX5evJegYqLWgyliw8yu/ihkxSFoL9HkVF4STzDGXBE1IkXMDfuv2AeMcdczhCD8VyFKREJzPyf/C/YBOkHIkQxxRv5bjLAPUABxQkh4XWLEmpPrB9h3Ry5SZUGZEHsAAAAASUVORK5CYII=" />
+			<Item Name="LocalizableStrings.ActivityDetailV2af7e0fdaDetailCaptionOnPage.Value" Value="Activities" />
+			<Item Name="LocalizableStrings.CreatedOne387787d9fb14c3bb6faa9277428cd14LabelCaption.Value" Value="Dates of Lead Registration" />
+			<Item Name="LocalizableStrings.AddressBookDetail22b82709DetailCaptionOnPage.Value" Value="Address Books" />
+			<Item Name="LocalizableStrings.AddressBookDetailbbb58b6eDetailCaptionOnPage.Value" Value="Participation in The Email Newsletter" />
+			<Item Name="LocalizableStrings.AnalyticDataDetail40f58bfeDetailCaptionOnPage.Value" Value="Reports data" />
+			<Item Name="LocalizableStrings.LeadActionPlanAuthorityDetailDetailCaptionOnPage.Value" Value="Lead Action Plan Authority" />
+			<Item Name="LocalizableStrings.LeadActionPlanBudgetDetailDetailCaptionOnPage.Value" Value="Lead Action Plan Budget" />
+			<Item Name="LocalizableStrings.LeadActionPlanNeedDetailDetailCaptionOnPage.Value" Value="Lead Action Plan Need" />
+			<Item Name="LocalizableStrings.LeadActionPlanTimeDetailDetailCaptionOnPage.Value" Value="Lead Action Plan Time" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerAuthorityDetailDetailCaptionOnPage.Value" Value="Lead Qualify Answer Authority" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerMoneyDetailDetailCaptionOnPage.Value" Value="Lead Qualify Answer Money" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerNeedDetailDetailCaptionOnPage.Value" Value="Lead Qualify Answer Need" />
+			<Item Name="LocalizableStrings.LeadQualifyAnswerUrgencyDetailDetailCaptionOnPage.Value" Value="Lead Qualify Answer Urgency" />
+			<Item Name="LocalizableStrings.MailDetail3aa26e5dDetailCaptionOnPage.Value" Value="Emails" />
+			<Item Name="LocalizableStrings.MeetingsDetailcff9ae05DetailCaptionOnPage.Value" Value="Meetings" />
+			<Item Name="LocalizableStrings.PostCommentaryDetailc5a0b69cDetailCaptionOnPage.Value" Value="Commentaries" />
+			<Item Name="LocalizableStrings.RecipientListDetail762acc96DetailCaptionOnPage.Value" Value="Phone Books" />
+			<Item Name="LocalizableStrings.RecipientListInBroadcastDetail6bd98e3bDetailCaptionOnPage.Value" Value="Participation in SMS Mailing" />
+			<Item Name="LocalizableStrings.ResponseDetail4b221892DetailCaptionOnPage.Value" Value="Survey Responses" />
+			<Item Name="LocalizableStrings.Schema16936b18Detail62347160DetailCaptionOnPage.Value" Value="Lead Action Plan Budget" />
+			<Item Name="LocalizableStrings.Schema16936b18Detailaa7bf858DetailCaptionOnPage.Value" Value="Lead Action Plan Budget" />
+			<Item Name="LocalizableStrings.Schema16c8fcd0Detail9365f35bDetailCaptionOnPage.Value" Value="Lead Action Plan Authority" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail44dbd34cDetailCaptionOnPage.Value" Value="Lead Action Plan Authority" />
+			<Item Name="LocalizableStrings.AnalyticDataDetailfd117f51DetailCaptionOnPage.Value" Value="Clever Reach Email Responses" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail24076d4c8DetailCaptionOnPage.Value" Value="Lead Action Plan Authority" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail3c1bb29eeDetailCaptionOnPage.Value" Value="Lead Action Plan Needs" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail4e19dd8d8DetailCaptionOnPage.Value" Value="Lead Action Plan Goals" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail5fb071e37DetailCaptionOnPage.Value" Value="Lead Action Plan Challenges" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail690cb0c4bDetailCaptionOnPage.Value" Value="Lead Action Plan Time" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail74d7d5dbcDetailCaptionOnPage.Value" Value="Lead Action Plan Time" />
+			<Item Name="LocalizableStrings.PostCommentaryDetail2befc67a0DetailCaptionOnPage.Value" Value="Social Media Comments" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail8c3f4852cDetailCaptionOnPage.Value" Value="Lead Action Plan Plans" />
+			<Item Name="LocalizableStrings.Schemaaea6fd7dDetail37b1c22eDetailCaptionOnPage.Value" Value="Lead Action Plan Need" />
+			<Item Name="LocalizableStrings.Schemad77d035aDetailf56c2ad8DetailCaptionOnPage.Value" Value="Lead Action Plan Time" />
+			<Item Name="LocalizableStrings.LeadActionPlanDetail9b85b6282DetailCaptionOnPage.Value" Value="Lead Action Plan Budget" />
+			<Item Name="LocalizableStrings.TargetListDetail6ad5f2e5DetailCaptionOnPage.Value" Value="Participation in Email Newsletters Through" />
+			<Item Name="LocalizableStrings.TargetListDetailf5a30c74DetailCaptionOnPage.Value" Value="Target list" />
+			<Item Name="LocalizableStrings.Tab12786464TabLabelTabCaption.Value" Value="ANUM" />
+			<Item Name="LocalizableStrings.Tab140be9e2TabLabelTabCaption.Value" Value="Bant" />
+			<Item Name="LocalizableStrings.Tab17db88e9TabLabelTabCaption.Value" Value="Customer Need Details" />
+			<Item Name="LocalizableStrings.Tab36775479TabLabelTabCaption.Value" Value="History" />
+			<Item Name="LocalizableStrings.Tab47bcfa04TabLabelGroupa71c1816GroupCaption.Value" Value="Lead Engagement" />
+			<Item Name="LocalizableStrings.Tab47bcfa04TabLabelTabCaption.Value" Value="Lead Engagement" />
+			<Item Name="LocalizableStrings.Tab4ebf40b1TabLabelTabCaption.Value" Value="GPCTBA" />
+			<Item Name="LocalizableStrings.Tab8c56dab9TabLabelTabCaption.Value" Value="Engagement" />
+			<Item Name="LocalizableStrings.Tabaf4f1994TabLabelGroup7295604cGroupCaption.Value" Value="Starting info" />
+			<Item Name="LocalizableStrings.Tabaf4f1994TabLabelGroup7474a03eGroupCaption.Value" Value="Means of communication" />
+			<Item Name="LocalizableStrings.Tabaf4f1994TabLabelGroup7ff2d1dbGroupCaption.Value" Value="Registration info" />
+			<Item Name="LocalizableStrings.Tabaf4f1994TabLabelTabCaption.Value" Value="Lead Info" />
+			<Item Name="LocalizableStrings.Tabf5d238e1TabLabelGroupce4e2cc1GroupCaption.Value" Value="Opportunity information" />
+			<Item Name="LocalizableStrings.Tabf5d238e1TabLabelTabCaption.Value" Value="Opportunity info" />
+		</Items>
+	</Group>
+</Resources>

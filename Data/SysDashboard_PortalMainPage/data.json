@@ -1,0 +1,29 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "21145e0f-9081-4e27-93df-bc92a876f883"
+        },
+        {
+          "SchemaColumnUId": "78ed4015-b81f-49fc-9d50-847cf8df5e6c",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "9928edec-4272-425a-93bb-48743fee4b04",
+          "Value": "\/Date(1661339763058+0300)\/"
+        },
+        {
+          "SchemaColumnUId": "9eedf8ab-d02e-4a4a-9f9d-19ede1c873bc",
+          "Value": "199c794c-14fe-4b22-a11a-20e941e3458d",
+          "DisplayValue": "Main page (system)"
+        },
+        {
+          "SchemaColumnUId": "fb750eb9-35b6-463e-b3b8-1a69ec871e43",
+          "Value": "[{\"layout\":{\"column\":0,\"row\":2,\"colSpan\":5,\"rowSpan\":8},\"name\":\"Module40ccb426f9c8\",\"itemType\":4},{\"layout\":{\"column\":5,\"row\":2,\"colSpan\":5,\"rowSpan\":4},\"name\":\"Module423f1739df02\",\"itemType\":4},{\"layout\":{\"column\":5,\"row\":6,\"colSpan\":5,\"rowSpan\":4},\"name\":\"Indicator24d80f36d30b\",\"itemType\":4},{\"layout\":{\"column\":10,\"row\":2,\"colSpan\":8,\"rowSpan\":8},\"name\":\"DashboardGrid9b99772958c8\",\"itemType\":4},{\"layout\":{\"column\":18,\"row\":2,\"colSpan\":6,\"rowSpan\":8},\"name\":\"DashboardGrid38c8e8d133fd\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":1,\"colSpan\":5,\"rowSpan\":1},\"name\":\"Module803011c85306\",\"itemType\":4},{\"layout\":{\"column\":0,\"row\":0,\"colSpan\":24,\"rowSpan\":1},\"name\":\"Moduleb9f3989f1d11\",\"itemType\":4}]"
+        }
+      ]
+    }
+  ]
+}

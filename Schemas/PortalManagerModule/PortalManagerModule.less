@@ -1,0 +1,114 @@
+@color-widget: #ffffff;
+@width-hundred-percent: 100%;
+@height-hundred-percent: 100%;
+@brand-primary: #010732;
+@gki-grey: #5d607b;
+@gki-blue: #71c4f0;
+
+.manager-main-widget-metrics-container {
+    background-color: @color-widget;
+    display: table-cell;
+    vertical-align: middle;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    will-change: transform;
+
+    &:hover {
+    }
+
+    &:after {
+        position: absolute;
+        content: "";
+        top: 20px;
+        left: 0px;
+        bottom: 20px;
+        border: 1.5px solid @brand-primary;
+        border-radius: 10px;
+        background: @brand-primary;
+    }
+}
+
+.manager-widget-metrics-container {
+    background-color: @color-widget;
+    color: #ffffff;
+    display: table;
+    font-family: "Bpmonline Open Sans", serif;
+    height: @height-hundred-percent;
+    overflow: hidden;
+    text-align: center;
+    vertical-align: middle;
+    width: @width-hundred-percent;
+    height: 90%;
+    border-radius: 9px;
+}
+
+#PortalManagerSchemaContainer.schema-wrap.one-el {
+    display: table;
+    min-width: 0px;
+    height: @height-hundred-percent;
+    width: @width-hundred-percent;
+    border-radius: 20px;
+}
+
+.photo-icon-float {
+    cursor: default;
+}
+
+.manager-profile-margin {
+    display: table-cell;
+    vertical-align: middle;
+
+    .photo-icon-float,
+    .photo-icon {
+        padding: 0;
+        background-position: center;
+        width: 100%;
+        height: 100%;
+        max-height: 120px;
+        max-width: 120px;
+    }
+}
+
+.manager-name-label {
+    color: @brand-primary;
+    margin-bottom: 22px;
+    font-size: 19.6px;
+    font-family: "Bpmonline Open Sans";
+    text-transform: capitalize;
+}
+
+.manager-name-caption-label {
+    color: @gki-grey;
+    font-size: 16px;
+    margin-top: 0px;
+}
+
+.mail-to-btn {
+    cursor: default;
+
+    span {
+        background-repeat: no-repeat;
+        width: 24px;
+        height: 24px;
+        cursor: pointer;
+
+        &:hover {
+            background-position: 0px -24px;
+        }
+    }
+}
+
+.chats-btn {
+    cursor: default;
+
+    span {
+        background-repeat: no-repeat;
+        width: 24px;
+        height: 24px;
+        cursor: pointer;
+
+        &:hover {
+            background-position: 0px -24px;
+        }
+    }
+}

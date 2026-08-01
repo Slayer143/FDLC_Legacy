@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "48b52e8b-072b-4063-9bc3-3f9b24f6b0ce",
+    "Name": "ClientModalPage",
+    "ModifiedOnUtc": "\/Date(1663664793000)\/",
+    "Parent": {
+      "UId": "06495adb-a4f4-46ea-a712-8c2b481b05e8",
+      "Name": "BaseModalBoxMiniPage"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "ClientModalPage"
+  }
+}

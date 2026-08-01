@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Competitors section record tag" />
+			<Item Name="Columns.Entity.Caption" Value="Competitors" />
+			<Item Name="Columns.Tag.Caption" Value="Competitors section tag" />
+		</Items>
+	</Group>
+</Resources>

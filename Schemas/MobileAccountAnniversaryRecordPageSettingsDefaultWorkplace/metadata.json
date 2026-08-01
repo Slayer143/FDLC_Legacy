@@ -1,0 +1,36 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "8b9b0815-37e4-44b2-806a-e5a964ccd8bf",
+      "A2": "MobileAccountAnniversaryRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "e6bdf876-8641-4750-8873-b78b67b44652",
+          "A2": "SocialMessageDetailCaptionAccountAnniversary_caption",
+          "A3": "8b9b0815-37e4-44b2-806a-e5a964ccd8bf",
+          "A4": "8b9b0815-37e4-44b2-806a-e5a964ccd8bf",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "c93a0f29-665d-4dcb-8c42-4ba46ef57aa6",
+          "A2": "primaryColumnSetAccountAnniversary_caption",
+          "A3": "8b9b0815-37e4-44b2-806a-e5a964ccd8bf",
+          "A4": "8b9b0815-37e4-44b2-806a-e5a964ccd8bf",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

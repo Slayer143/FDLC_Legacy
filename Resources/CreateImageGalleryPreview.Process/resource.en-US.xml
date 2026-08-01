@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Base Gallery" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Parameters.GetSysImageCountSQL.Caption" Value="Fetch for a certain number of records" />
+			<Item Name="Parameters.GetSysImageCountSQL.DisplayValue" Value="select 	count(*) as [Count] from 	[SysImage] where 	[SysImage].[Id] in ( 		select 			[PhotoId]  		from 			 			[Property] 		 		where 			NOT [Property].[PhotoId] is null 		union 		select 			[PhotoId]	 		 		from 			 			[Listing] 		 		where 			NOT [Listing].[PhotoId] is null 	 	)  AND 	[SysImage].[PreviewData] is null AND	 	[SysImage].[Data] != 0x" />
+			<Item Name="Parameters.GetSysImageCountSQL.Value" Value="select 	count(*) as [Count] from 	[SysImage] where 	[SysImage].[Id] in ( 		select 			[PhotoId]  		from 			 			[Property] 		 		where 			NOT [Property].[PhotoId] is null 		union 		select 			[PhotoId]	 		 		from 			 			[Listing] 		 		where 			NOT [Listing].[PhotoId] is null 	 	)  AND 	[SysImage].[PreviewData] is null AND	 	[SysImage].[Data] != 0x" />
+		</Items>
+	</Group>
+</Resources>

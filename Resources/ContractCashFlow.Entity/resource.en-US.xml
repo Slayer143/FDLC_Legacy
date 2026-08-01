@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Cash Flow" />
+			<Item Name="Columns.CashFlowColumn.Caption" Value="Column" />
+			<Item Name="Columns.Contract.Caption" Value="Contract" />
+			<Item Name="Columns.Month.Caption" Value="Month" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.PaymentPeriod.Caption" Value="Payment Period" />
+			<Item Name="Columns.Value.Caption" Value="Value" />
+			<Item Name="Columns.Year.Caption" Value="Year" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Crea un'attività della categoia specificata (chiamata, appuntamento, lavoro d'ufficio).Questo elemento è completato nel momento in cui l'utente ha completato l'attività corrispondente. I risultati dell'attività determina i risultati dell'elemento del processo.&#xA;&#xA;Questo elemento viene utilizzato in particolare quando il processo deve attendere il completamento di certe azioni che si svolgono fuori dal processo. Read more..." />
+		</Items>
+	</Group>
+</Resources>

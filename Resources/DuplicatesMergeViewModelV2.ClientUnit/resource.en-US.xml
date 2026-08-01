@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AcademyLinkCaption.Value" Value="{0}How it works?{1}" />
+			<Item Name="LocalizableStrings.AccountDescriptionText.Value" Value="You are about to merge the account duplicates ({0}). We have found a few conflicts to be solved:" />
+		</Items>
+	</Group>
+</Resources>

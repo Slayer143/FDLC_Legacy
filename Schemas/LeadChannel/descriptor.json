@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b9066f93-8278-48ae-bd7e-f13081b8085c",
+    "Name": "LeadChannel",
+    "ModifiedOnUtc": "\/Date(1662376947000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Lead Channel",
+    "DependsOn": []
+  }
+}

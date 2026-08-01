@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2111a27f-84d5-496c-a906-186d06afed6a",
+    "Name": "ContactDetail",
+    "ModifiedOnUtc": "\/Date(1661989991000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"ContactDetail\""
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "08469bc5-5bc7-481d-897c-b3d0592baae7",
+    "Name": "LeadsInTag",
+    "ModifiedOnUtc": "\/Date(1662376238000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Leads section record tag",
+    "DependsOn": []
+  }
+}

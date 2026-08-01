@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.MeetingQuestAbout.Caption" Value="Question About" />
+			<Item Name="Columns.MeetingQuestOffers.Caption" Value="Question Offers" />
+			<Item Name="Columns.MeetingQuestOther.Caption" Value="Question Others" />
+			<Item Name="Columns.MeetingQuestProblems.Caption" Value="Question Problems" />
+			<Item Name="Columns.MeetingQuestProducts.Caption" Value="Question Products" />
+			<Item Name="Columns.MeetingQuestServices.Caption" Value="Question Services" />
+			<Item Name="Columns.Name.Caption" Value="Название" />
+			<Item Name="Columns.Notes.Caption" Value="Заметки" />
+			<Item Name="Columns.Question.Caption" Value="Question" />
+			<Item Name="Columns.Result.Caption" Value="Result" />
+			<Item Name="Columns.Yes.Caption" Value="Yes" />
+		</Items>
+	</Group>
+</Resources>

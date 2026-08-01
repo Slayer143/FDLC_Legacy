@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ae24286e-aa30-474a-9c89-5cf6c5843192",
+    "Name": "CarContractSection",
+    "ModifiedOnUtc": "\/Date(1666599869000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Insured Cars\""
+  }
+}

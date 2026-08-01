@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "cfc5b020-96ff-4984-af84-aeae7128c045",
+    "Name": "CompetitorFolder",
+    "ModifiedOnUtc": "\/Date(1660743281000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Competitors folder",
+    "DependsOn": []
+  }
+}

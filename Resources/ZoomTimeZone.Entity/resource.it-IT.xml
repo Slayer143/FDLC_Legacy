@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Zoom Fuso orario" />
+			<Item Name="Columns.TimeZone.Caption" Value="Fuso orario" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c59eea67-3ed1-4722-908f-3f43c904167e",
+    "Name": "AccountEmployeesInTag",
+    "ModifiedOnUtc": "\/Date(1660822926000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Account employees section record tag",
+    "DependsOn": []
+  }
+}

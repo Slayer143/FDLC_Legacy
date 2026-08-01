@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Sales Plan" />
+			<Item Name="Columns.CampaignDescription.Caption" Value="Campaign Description" />
+			<Item Name="Columns.KPI1.Caption" Value="KPI 1" />
+			<Item Name="Columns.KPI2.Caption" Value="KPI 2" />
+			<Item Name="Columns.KPI3.Caption" Value="KPI 3" />
+			<Item Name="Columns.KPI4.Caption" Value="KPI 4" />
+			<Item Name="Columns.KPI5.Caption" Value="KPI 5" />
+			<Item Name="Columns.KPI6.Caption" Value="KPI6" />
+			<Item Name="Columns.LeadsBudgetHS.Caption" Value="Leads Budget" />
+			<Item Name="Columns.LeadsBudgetMQL.Caption" Value="Leads Budget" />
+			<Item Name="Columns.LeadsBudgetNQ.Caption" Value="Leads Budget" />
+			<Item Name="Columns.LeadsBudgetQ.Caption" Value="Leads Budget" />
+			<Item Name="Columns.LeadsQuantityHS.Caption" Value="Leads Quantity" />
+			<Item Name="Columns.LeadsQuantityMQL.Caption" Value="Leads Quantity" />
+			<Item Name="Columns.LeadsQuantityNQ.Caption" Value="Leads Quantity" />
+			<Item Name="Columns.LeadsQuantityQ.Caption" Value="Leads Quantity" />
+			<Item Name="Columns.MainGoal.Caption" Value="Main Goal" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.OppoBudgetDev.Caption" Value="Oppo Budget" />
+			<Item Name="Columns.OppoBudgetP.Caption" Value="Oppo Budget" />
+			<Item Name="Columns.OppoBudgetPD.Caption" Value="Oppo Budget" />
+			<Item Name="Columns.OppoBudgetQ.Caption" Value="Oppo Budget" />
+			<Item Name="Columns.OppoQuantityDev.Caption" Value="Oppo Quantity" />
+			<Item Name="Columns.OppoQuantityP.Caption" Value="Oppo Quantity" />
+			<Item Name="Columns.OppoQuantityPD.Caption" Value="Oppo Quantity" />
+			<Item Name="Columns.OppoQuantityQ.Caption" Value="Oppo Quantity" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Restriction.Caption" Value="Restriction" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.TargetContracts.Caption" Value="Target Number of Contracts" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,58 @@
+= MetaData.Schema.UId "24123897-1d8c-4cc4-a0ea-1007f8ff32d4"
+= MetaData.Schema.A2 "ContactAnniversaryModalPage"
+= MetaData.Schema.A5 "d7dded82-087a-4966-bc5c-31151d15af29"
+= MetaData.Schema.B2.["2fb58fbd-0567-0199-6ba3-90a028a48ccf"].A4 "24123897-1d8c-4cc4-a0ea-1007f8ff32d4"
++ MetaData.Schema.B2 {
+  "UId": "3600c666-2a14-4374-aae3-02a84c429471",
+  "A2": "ChangeQueueItemDateButtonCaption",
+  "A3": "d3e2c3b2-19b8-4cd1-943c-795f543ffb08",
+  "A4": "24123897-1d8c-4cc4-a0ea-1007f8ff32d4",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
+= MetaData.Schema.B2.["988a37b0-f360-17ab-0ff0-6c2181bd67d2"].A4 "24123897-1d8c-4cc4-a0ea-1007f8ff32d4"
++ MetaData.Schema.B2 {
+  "UId": "585d36db-3b80-474f-ab2f-0ada774d1dd9",
+  "A2": "MultipleQueueItemsFoundError",
+  "A3": "d3e2c3b2-19b8-4cd1-943c-795f543ffb08",
+  "A4": "24123897-1d8c-4cc4-a0ea-1007f8ff32d4",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
++ MetaData.Schema.B2 {
+  "UId": "c49d2952-5443-4577-aed1-23fb950cdc8c",
+  "A2": "PostponeQueueItemButtonCaption",
+  "A3": "d3e2c3b2-19b8-4cd1-943c-795f543ffb08",
+  "A4": "24123897-1d8c-4cc4-a0ea-1007f8ff32d4",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
++ MetaData.Schema.B2 {
+  "UId": "56a72833-33af-49c4-a9e6-0d2b819384b3",
+  "A2": "PostponeQueueItemError",
+  "A3": "d3e2c3b2-19b8-4cd1-943c-795f543ffb08",
+  "A4": "24123897-1d8c-4cc4-a0ea-1007f8ff32d4",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
++ MetaData.Schema.B2 {
+  "UId": "f1b63420-41e3-4997-9e02-41d4a25c1614",
+  "A2": "QueueItemIsEmptyError",
+  "A3": "d3e2c3b2-19b8-4cd1-943c-795f543ffb08",
+  "A4": "24123897-1d8c-4cc4-a0ea-1007f8ff32d4",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
++ MetaData.Schema.B2 {
+  "UId": "a451895d-b5c8-432c-879f-fd3e5ac75b78",
+  "A2": "QueueItemPostponeFailedMessage",
+  "A3": "d3e2c3b2-19b8-4cd1-943c-795f543ffb08",
+  "A4": "24123897-1d8c-4cc4-a0ea-1007f8ff32d4",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
++ MetaData.Schema.B2 {
+  "UId": "fc0b0d3e-ec02-45b9-99b8-57013a70f105",
+  "A2": "QueueItemPostponeSucceedMessage",
+  "A3": "d3e2c3b2-19b8-4cd1-943c-795f543ffb08",
+  "A4": "24123897-1d8c-4cc4-a0ea-1007f8ff32d4",
+  "A5": "13590ff1-e4e5-4a89-b891-9a5f497fe6d9"
+}
+= MetaData.Schema.B2.["a8378533-74c2-4aeb-8f9f-7ac63deac22a"].A4 "24123897-1d8c-4cc4-a0ea-1007f8ff32d4"
+~ MetaData.Schema.B2 ["2fb58fbd-0567-0199-6ba3-90a028a48ccf","3600c666-2a14-4374-aae3-02a84c429471","988a37b0-f360-17ab-0ff0-6c2181bd67d2","585d36db-3b80-474f-ab2f-0ada774d1dd9","c49d2952-5443-4577-aed1-23fb950cdc8c","56a72833-33af-49c4-a9e6-0d2b819384b3","f1b63420-41e3-4997-9e02-41d4a25c1614","a451895d-b5c8-432c-879f-fd3e5ac75b78","fc0b0d3e-ec02-45b9-99b8-57013a70f105","a8378533-74c2-4aeb-8f9f-7ac63deac22a"]
+= MetaData.Schema.HD1 "06495adb-a4f4-46ea-a712-8c2b481b05e8"
++ MetaData.Schema.B7 false

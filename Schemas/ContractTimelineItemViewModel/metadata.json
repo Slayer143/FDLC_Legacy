@@ -1,0 +1,44 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "482d7d2a-87f8-40c5-be11-83d44f77e11e",
+      "A2": "ContractTimelineItemViewModel",
+      "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "36cd9bed-ffef-654b-e8d7-50351cb26dd0",
+          "A2": "AgencyCaption",
+          "A3": "482d7d2a-87f8-40c5-be11-83d44f77e11e",
+          "A4": "482d7d2a-87f8-40c5-be11-83d44f77e11e",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        },
+        {
+          "UId": "06dc718a-267e-e507-e4b7-5ceaf6d52d5b",
+          "A2": "NetworkTextCaption",
+          "A3": "482d7d2a-87f8-40c5-be11-83d44f77e11e",
+          "A4": "482d7d2a-87f8-40c5-be11-83d44f77e11e",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        },
+        {
+          "UId": "96adb403-d5eb-af68-cb88-fd361013c54a",
+          "A2": "SectorCaption",
+          "A3": "482d7d2a-87f8-40c5-be11-83d44f77e11e",
+          "A4": "482d7d2a-87f8-40c5-be11-83d44f77e11e",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

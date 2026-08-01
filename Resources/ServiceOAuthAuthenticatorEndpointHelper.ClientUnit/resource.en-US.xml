@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.RefreshTokenNotFound.Value" Value="A “refresh token” parameter necessary for obtaining long-term access was not passed when your user was added. It may cause this integration to stop working after a some time. More information is available at Creatio Academy." />
+			<Item Name="LocalizableStrings.UnableToProcessAuthorizationCode.Value" Value="Unable to add a user. Please check connection settings and retry. More information is available at Creatio Academy." />
+		</Items>
+	</Group>
+</Resources>

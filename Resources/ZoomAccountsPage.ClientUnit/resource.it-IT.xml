@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Zoom Aziendes&quot;" />
+			<Item Name="LocalizableStrings.ApiKeyTip.Value" Value="Genera chiave API https://marketplace.zoom.us Consulta il blog sulla migrazione per maggiori dettagli. 1. Vai al mercato2. Fare clic su Gestisci 3. Selezionare l'app JWT migrata per accedere alla chiave/segreto API." />
+			<Item Name="LocalizableStrings.ApiSecretTip.Value" Value="Genera API Secret https://marketplace.zoom.us Consulta il blog sulla migrazione per maggiori dettagli. 1. Vai al mercato2. Fare clic su Gestisci 3. Selezionare l'app JWT migrata per accedere alla chiave/segreto API." />
+			<Item Name="LocalizableStrings.Tabb22ed75fTabLabelTabCaption.Value" Value="Utenti" />
+		</Items>
+	</Group>
+</Resources>

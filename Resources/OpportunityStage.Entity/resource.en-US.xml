@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Opportunity stage (GKI)" />
+			<Item Name="Columns.Color.Caption" Value="Color" />
+			<Item Name="Columns.End.Caption" Value="Final" />
+			<Item Name="Columns.MaxProbability.Caption" Value="Maximum probability" />
+			<Item Name="Columns.NextStepTerm.Caption" Value="Period for planning the next step, days" />
+			<Item Name="Columns.Number.Caption" Value="Number" />
+			<Item Name="Columns.ShowInFunnel.Caption" Value="Show in funnel" />
+			<Item Name="Columns.ShowInProgressBar.Caption" Value="Show in progress bar" />
+			<Item Name="Columns.Successful.Caption" Value="Successful" />
+		</Items>
+	</Group>
+</Resources>

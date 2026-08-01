@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Available opportunity stage transitions (GKI)" />
+			<Item Name="Columns.AvailableStage.Caption" Value="Available stage" />
+			<Item Name="Columns.CurrentStage.Caption" Value="CurrentStage" />
+		</Items>
+	</Group>
+</Resources>

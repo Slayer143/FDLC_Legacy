@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Proposals attachment" />
+			<Item Name="Columns.Proposal.Caption" Value="Proposals" />
+		</Items>
+	</Group>
+</Resources>

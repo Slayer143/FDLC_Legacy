@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "76378df4-2842-42b8-a599-3b6d390aff67",
+    "Name": "FacebookLead",
+    "ModifiedOnUtc": "\/Date(1670316575000)\/",
+    "Parent": {
+      "UId": "7cd83143-58dd-4001-8214-fd7337637619",
+      "Name": "FacebookLead"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Facebook lead"
+  }
+}

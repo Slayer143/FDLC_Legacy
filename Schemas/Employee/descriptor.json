@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "91f27dab-4a97-4ab0-a124-e94ef982f893",
+    "Name": "Employee",
+    "ModifiedOnUtc": "\/Date(1667377130000)\/",
+    "Parent": {
+      "UId": "fb1c2bed-91d4-4b06-a28c-621a3d187008",
+      "Name": "Employee"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Employee"
+  }
+}

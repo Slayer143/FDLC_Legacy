@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Esegue uno script C#. Lo script è specificato nelle proprietà dell'elemento di processo.&#xA;&#xA;Utilizzare questo elemento per implementare una logica custom. Scopri di più..." />
+		</Items>
+	</Group>
+</Resources>

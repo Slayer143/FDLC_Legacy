@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6e5d9587-f6cb-49bb-be2a-aaea0710f287",
+    "Name": "CarContractInFolder",
+    "ModifiedOnUtc": "\/Date(1660289984000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insured Cars in Folder",
+    "DependsOn": []
+  }
+}

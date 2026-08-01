@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="MobileMarketingActivitiesRecordPageSettingsDefaultWorkplace" />
+			<Item Name="LocalizableStrings.DescriptionMarketingActivities_caption.Value" Value="Description" />
+			<Item Name="LocalizableStrings.primaryColumnSetMarketingActivities_caption.Value" Value="General information" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionMarketingActivities_caption.Value" Value="Feed" />
+		</Items>
+	</Group>
+</Resources>

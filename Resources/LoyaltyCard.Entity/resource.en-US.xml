@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Loyalty Cards" />
+			<Item Name="Columns.CreatedOn.Caption" Value="Created On" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.DateFirstPurchase.Caption" Value="Date of First Purchase" />
+			<Item Name="Columns.DateIssue.Caption" Value="Date of Issue" />
+			<Item Name="Columns.Discount.Caption" Value="Discount %" />
+			<Item Name="Columns.Invoice.Caption" Value="Invoice" />
+			<Item Name="Columns.LevelCard.Caption" Value="Level Card" />
+			<Item Name="Columns.Name.Caption" Value="Card Number" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.NumberPurchases.Caption" Value="Number Purchases" />
+			<Item Name="Columns.PurchaseAmount.Caption" Value="Purchase Amount" />
+			<Item Name="Columns.ReasonBlockingCard.Caption" Value="Reason Blocking Card" />
+			<Item Name="Columns.Score.Caption" Value="Score" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Total.Caption" Value="Total, €" />
+			<Item Name="Columns.ValidUntil.Caption" Value="Valid Until" />
+		</Items>
+	</Group>
+</Resources>

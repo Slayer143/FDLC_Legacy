@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+			<Item Name="Stages.Stage1.Caption" Value="Pianificato" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.Caption" Value="L'appuntamento è programmato" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Account.Caption" Value="Azienda" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Categoria" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priorità" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Risultato dell'attività" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Application.Caption" Value="Applicazione" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Case.Caption" Value="Caso" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Change.Caption" Value="Modificare" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Elemento di configurazione" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Contact.Caption" Value="Contatto" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Evento significativo di contatto" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Contract.Caption" Value="Contratto" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="ID attività" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Document.Caption" Value="Documento" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Duration.Caption" Value="Durata" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Durata (periodo)" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Event.Caption" Value="Evento" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Contesto di esecuzione" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Applicazione" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Claim.Caption" Value="Reclamo" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Client.Caption" Value="Cliente" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="I regali" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Competitor.Caption" Value="Concorrenti" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Contract.Caption" Value="Contratto" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.TargetList.Caption" Value="Elenco di destinazione" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Contratto di mandato" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunità" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Products.Caption" Value="Prodotti" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposta" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Region.Caption" Value="Regioni" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Campagne mirate" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Incident.Caption" Value="Incidente" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Informazioni sul passo" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Invoice.Caption" Value="Fattura" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Attività completata" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Listing.Caption" Value="Elenchi" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chiacchierata" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunità" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Order.Caption" Value="Ordine" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Proprietario" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Problem.Caption" Value="Problema" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Project.Caption" Value="Progetto" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Property.Caption" Value="Proprietà" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Elemento della coda" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Raccomandazione" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Recommendation.Value" Value="L'appuntamento è programmato" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Ricordare al proprietario in anticipo" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Ricordare al proprietario in anticipo (periodo)" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.Requests.Caption" Value="Richiesta" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.RoleId.Caption" Value="Ruolo" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Mostra automaticamente la pagina di esecuzione" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Mostra nel calendario" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.StartIn.Caption" Value="Inizia l'esecuzione in" />
+			<Item Name="Stages.Stage1.Elements.DcmElement1.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Inizia l'esecuzione tra (periodo)" />
+			<Item Name="Stages.Stage2.Caption" Value="Effettivo" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.Caption" Value="Ottieni conferma dell'attività del partner" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Account.Caption" Value="Azienda" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Categoria" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priorità" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Risultato dell'attività" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Application.Caption" Value="Applicazione" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Case.Caption" Value="Caso" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Change.Caption" Value="Modificare" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Elemento di configurazione" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Contact.Caption" Value="Contatto" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Evento significativo di contatto" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Contract.Caption" Value="Contratto" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="ID attività" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Document.Caption" Value="Documento" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Duration.Caption" Value="Durata" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Durata (periodo)" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Event.Caption" Value="Evento" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Contesto di esecuzione" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Applicazione" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Claim.Caption" Value="Reclamo" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Client.Caption" Value="Cliente" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="I regali" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Competitor.Caption" Value="Concorrenti" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Contract.Caption" Value="Contratto" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.TargetList.Caption" Value="Elenco di destinazione" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Contratto di mandato" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunità" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Products.Caption" Value="Prodotti" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposta" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Region.Caption" Value="Regioni" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Campagne mirate" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Incident.Caption" Value="Incidente" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Informazioni sul passo" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Invoice.Caption" Value="Fattura" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Attività completata" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Listing.Caption" Value="Elenchi" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chiacchierata" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunità" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Order.Caption" Value="Ordine" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Proprietario" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Problem.Caption" Value="Problema" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Project.Caption" Value="Progetto" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Property.Caption" Value="Proprietà" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Elemento della coda" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Raccomandazione" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Recommendation.Value" Value="Ottieni conferma dell'attività del partner" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Ricordare al proprietario in anticipo" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Ricordare al proprietario in anticipo (periodo)" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.Requests.Caption" Value="Richiesta" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.RoleId.Caption" Value="Ruolo" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Mostra automaticamente la pagina di esecuzione" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Mostra nel calendario" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.StartIn.Caption" Value="Inizia l'esecuzione in" />
+			<Item Name="Stages.Stage2.Elements.DcmElement2.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Inizia l'esecuzione tra (periodo)" />
+			<Item Name="Stages.Stage3.Caption" Value="Hai bisogno di attualizzare" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.Caption" Value="Apporta modifiche al partner" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Account.Caption" Value="Azienda" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Categoria" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priorità" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Risultato dell'attività" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Application.Caption" Value="Applicazione" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Case.Caption" Value="Caso" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Change.Caption" Value="Modificare" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Elemento di configurazione" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Contact.Caption" Value="Contatto" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Evento significativo di contatto" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Contract.Caption" Value="Contratto" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="ID attività" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Document.Caption" Value="Documento" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Duration.Caption" Value="Durata" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Durata (periodo)" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Event.Caption" Value="Evento" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Contesto di esecuzione" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Applicazione" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Claim.Caption" Value="Reclamo" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Client.Caption" Value="Cliente" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="I regali" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Competitor.Caption" Value="Concorrenti" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Contract.Caption" Value="Contratto" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.TargetList.Caption" Value="Elenco di destinazione" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Contratto di mandato" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunità" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Products.Caption" Value="Prodotti" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposta" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Region.Caption" Value="Regioni" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Campagne mirate" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Incident.Caption" Value="Incidente" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Informazioni sul passo" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Invoice.Caption" Value="Fattura" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Attività completata" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Listing.Caption" Value="Elenchi" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chiacchierata" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunità" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Order.Caption" Value="Ordine" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Proprietario" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Problem.Caption" Value="Problema" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Project.Caption" Value="Progetto" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Property.Caption" Value="Proprietà" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Elemento della coda" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Raccomandazione" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Ricordare al proprietario in anticipo" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Ricordare al proprietario in anticipo (periodo)" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.Requests.Caption" Value="Richiesta" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Mostra automaticamente la pagina di esecuzione" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Mostra nel calendario" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.StartIn.Caption" Value="Inizia l'esecuzione in" />
+			<Item Name="Stages.Stage3.Elements.DcmElement3.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Inizia l'esecuzione tra (periodo)" />
+			<Item Name="Stages.Stage4.Caption" Value="Hai bisogno di verificare" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.Caption" Value="Invia notifica" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Account.Caption" Value="Azienda" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Categoria" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priorità" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Risultato dell'attività" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Application.Caption" Value="Applicazione" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Case.Caption" Value="Caso" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Change.Caption" Value="Modificare" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Elemento di configurazione" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Contact.Caption" Value="Contatto" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Evento significativo di contatto" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Contract.Caption" Value="Contratto" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="ID attività" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Document.Caption" Value="Documento" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Duration.Caption" Value="Durata" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Durata (periodo)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Event.Caption" Value="Evento" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Contesto di esecuzione" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Applicazione" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Claim.Caption" Value="Reclamo" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Client.Caption" Value="Cliente" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="I regali" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Competitor.Caption" Value="Concorrenti" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Contract.Caption" Value="Contratto" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.TargetList.Caption" Value="Elenco di destinazione" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Contratto di mandato" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunità" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Products.Caption" Value="Prodotti" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposta" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Region.Caption" Value="Regioni" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Campagne mirate" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Incident.Caption" Value="Incidente" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Informazioni sul passo" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Invoice.Caption" Value="Fattura" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Attività completata" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Listing.Caption" Value="Elenchi" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chiacchierata" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunità" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Order.Caption" Value="Ordine" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Proprietario" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Problem.Caption" Value="Problema" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Project.Caption" Value="Progetto" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Property.Caption" Value="Proprietà" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Elemento della coda" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Raccomandazione" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Recommendation.Value" Value="Invia notifica" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Ricordare al proprietario in anticipo" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Ricordare al proprietario in anticipo (periodo)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Requests.Caption" Value="Richiesta" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.RoleId.Caption" Value="Ruolo" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Mostra automaticamente la pagina di esecuzione" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Mostra nel calendario" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.StartIn.Caption" Value="Inizia l'esecuzione in" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Inizia l'esecuzione tra (periodo)" />
+		</Items>
+	</Group>
+</Resources>

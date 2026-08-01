@@ -1,0 +1,260 @@
+= MetaData.Schema.UId "e16b4c95-9603-4174-8081-bf8bf4f13e76"
+= MetaData.Schema.A2 "CEOHomePage"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
++ MetaData.Schema.B2 {
+  "UId": "cbc95eec-d84a-9b6a-08b4-475d4038b649",
+  "A2": "IndicatorWidget_2pi5ppn_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "aa1fcaaf-47de-8d36-9f8f-e708e412f74a",
+  "A2": "IndicatorWidget_2pi5ppn_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "c4bfbc46-e1df-d24a-8a4b-8e102b0f5943",
+  "A2": "IndicatorWidget_nxl8f7l_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "9904b09d-0412-2d17-2f49-83fa6161a38a",
+  "A2": "IndicatorWidget_nxl8f7l_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "67d3c4d7-5a2f-e056-3232-0b16cf0bc50d",
+  "A2": "IndicatorWidget_1tojlw8_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "33059475-5a3d-5cab-3c46-cd7307d3cf06",
+  "A2": "IndicatorWidget_1tojlw8_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "d67e0922-5ca0-03c1-f911-5bbbb13ec340",
+  "A2": "IndicatorWidget_luyu5gl_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "4e0d652c-2299-6d68-2176-b2255a1d6c6f",
+  "A2": "IndicatorWidget_luyu5gl_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "e7bd465c-d2dc-af03-c2dd-cb6e2277d672",
+  "A2": "IndicatorWidget_fjd67lo_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "538d8c01-7e4d-4052-b015-65a26b7f824b",
+  "A2": "IndicatorWidget_fjd67lo_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "1ddbc4f1-ea03-ca2f-6964-95b027e56de5",
+  "A2": "IndicatorWidget_iv7iq1p_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "c00c0930-f05f-29f4-fba9-cd19a1a89497",
+  "A2": "IndicatorWidget_iv7iq1p_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "4f81e768-cb8e-5b2b-081e-0d92803ae89a",
+  "A2": "IndicatorWidget_qefirnl_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "962390f6-2812-98bd-d920-f9593b658155",
+  "A2": "IndicatorWidget_qefirnl_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "638555eb-646e-7d0e-eb24-831f6c120a47",
+  "A2": "IndicatorWidget_l79ykm9_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "bb5d0f1f-ac28-4bf2-3a14-54a19a395867",
+  "A2": "IndicatorWidget_l79ykm9_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "7eba41e7-9f43-c1cb-5a3a-676227374282",
+  "A2": "IndicatorWidget_ezdxjoc_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "d23a9ef2-192f-52de-8b1c-d28f275b3bdd",
+  "A2": "IndicatorWidget_ezdxjoc_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "3c65b209-f046-42c3-ffce-2771cc76c952",
+  "A2": "IndicatorWidget_qjg73vh_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "192f1da2-027d-0dc2-06fa-4b3a5d6d3738",
+  "A2": "IndicatorWidget_qjg73vh_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "6f84cdd6-d2a6-6585-c4d6-b829450f043c",
+  "A2": "IndicatorWidget_r2b6sq8_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "1cbaf769-9896-c164-c4bf-28e32ee19c67",
+  "A2": "IndicatorWidget_r2b6sq8_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "a04039f9-a0da-70a9-a80d-dd062e0994a1",
+  "A2": "IndicatorWidget_32jvacd_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "fe937696-a190-2310-5da6-e19ac505b8d2",
+  "A2": "IndicatorWidget_32jvacd_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "73ae9991-be74-95f4-dbbc-6e9bf02d8a75",
+  "A2": "IndicatorWidget_g60uj6m_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "bf6087cf-e9ed-ffeb-9830-054f1350c02c",
+  "A2": "IndicatorWidget_g60uj6m_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "361d6a3f-11f3-93e2-bff9-037624957aa0",
+  "A2": "IndicatorWidget_e6tgg0e_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "e31043df-3125-603e-9a45-a8441fd7b6d5",
+  "A2": "IndicatorWidget_e6tgg0e_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "1126f624-f944-b9f6-1bdd-99388e6f66ce",
+  "A2": "IndicatorWidget_2tzz3oo_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "b89a2613-e7d6-8bc7-f4d0-2b67138cc3ec",
+  "A2": "IndicatorWidget_2tzz3oo_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "654fa523-43ff-aa35-ef21-3713e0c43d37",
+  "A2": "IndicatorWidget_lpou2pm_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "fb49dd57-5468-1eb5-cf9d-0328f0312883",
+  "A2": "IndicatorWidget_lpou2pm_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "87230d92-6161-5211-2698-974e929d97c8",
+  "A2": "IndicatorWidget_ok579jg_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "c4851120-0fc7-9f9d-5702-3e591acc75fd",
+  "A2": "IndicatorWidget_ok579jg_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "c4bc2a90-1105-5d0b-9166-d8faa1b0ea9e",
+  "A2": "IndicatorWidget_vh0tltt_template",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
++ MetaData.Schema.B2 {
+  "UId": "66c8f526-8223-6e93-fe8c-dab98587e6df",
+  "A2": "IndicatorWidget_vh0tltt_title",
+  "A3": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A4": "e16b4c95-9603-4174-8081-bf8bf4f13e76",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+}
+~ MetaData.Schema.B2 ["cbc95eec-d84a-9b6a-08b4-475d4038b649","aa1fcaaf-47de-8d36-9f8f-e708e412f74a","c4bfbc46-e1df-d24a-8a4b-8e102b0f5943","9904b09d-0412-2d17-2f49-83fa6161a38a","67d3c4d7-5a2f-e056-3232-0b16cf0bc50d","33059475-5a3d-5cab-3c46-cd7307d3cf06","d67e0922-5ca0-03c1-f911-5bbbb13ec340","4e0d652c-2299-6d68-2176-b2255a1d6c6f","e7bd465c-d2dc-af03-c2dd-cb6e2277d672","538d8c01-7e4d-4052-b015-65a26b7f824b","1ddbc4f1-ea03-ca2f-6964-95b027e56de5","c00c0930-f05f-29f4-fba9-cd19a1a89497","4f81e768-cb8e-5b2b-081e-0d92803ae89a","962390f6-2812-98bd-d920-f9593b658155","638555eb-646e-7d0e-eb24-831f6c120a47","bb5d0f1f-ac28-4bf2-3a14-54a19a395867","7eba41e7-9f43-c1cb-5a3a-676227374282","d23a9ef2-192f-52de-8b1c-d28f275b3bdd","3c65b209-f046-42c3-ffce-2771cc76c952","192f1da2-027d-0dc2-06fa-4b3a5d6d3738","6f84cdd6-d2a6-6585-c4d6-b829450f043c","1cbaf769-9896-c164-c4bf-28e32ee19c67","a04039f9-a0da-70a9-a80d-dd062e0994a1","fe937696-a190-2310-5da6-e19ac505b8d2","73ae9991-be74-95f4-dbbc-6e9bf02d8a75","bf6087cf-e9ed-ffeb-9830-054f1350c02c","361d6a3f-11f3-93e2-bff9-037624957aa0","e31043df-3125-603e-9a45-a8441fd7b6d5","1126f624-f944-b9f6-1bdd-99388e6f66ce","b89a2613-e7d6-8bc7-f4d0-2b67138cc3ec","654fa523-43ff-aa35-ef21-3713e0c43d37","fb49dd57-5468-1eb5-cf9d-0328f0312883","87230d92-6161-5211-2698-974e929d97c8","c4851120-0fc7-9f9d-5702-3e591acc75fd","c4bc2a90-1105-5d0b-9166-d8faa1b0ea9e","66c8f526-8223-6e93-fe8c-dab98587e6df"]
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.HD1 "0c5cfb7a-1ed9-41b8-905e-9a38c6915550"
++ MetaData.Schema.B7 false

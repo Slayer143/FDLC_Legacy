@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Client&quot;" />
+			<Item Name="LocalizableStrings.ContractDetailV1e26652ceDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.DetailContractDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.ExpensesDetail0ceeb654DetailCaptionOnPage.Value" Value="Expenses" />
+			<Item Name="LocalizableStrings.MeetingsDetail88e9d9d9DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.MeetingsDetaileb812fd8DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.SchemaDetailDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.Schemaf0e10503Detail795ce5e7DetailCaptionOnPage.Value" Value="Contratti di mandato" />
+			<Item Name="LocalizableStrings.onPublishButtonMessage_Success.Value" Value="Record aggiornato correttamente" />
+			<Item Name="LocalizableStrings.Tab8cc3dcf6TabLabelGroupbf8e5a11GroupCaption.Value" Value="Informazioni sui contratti" />
+		</Items>
+	</Group>
+</Resources>

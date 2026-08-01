@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "79270475-d493-437b-9460-d70f94e06197",
+    "Name": "RegionSection",
+    "ModifiedOnUtc": "\/Date(1680240307000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Regions\""
+  }
+}

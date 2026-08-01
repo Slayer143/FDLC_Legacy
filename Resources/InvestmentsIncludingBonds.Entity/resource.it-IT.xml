@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Investimenti che includono obbligazioni" />
+			<Item Name="Columns.Contact.Caption" Value="Contatto" />
+			<Item Name="Columns.Contribution.Caption" Value="Contributo" />
+			<Item Name="Columns.Frequency.Caption" Value="Frequenza" />
+			<Item Name="Columns.MaturityDate.Caption" Value="Data di scadenza" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Provider.Caption" Value="Fornitore" />
+			<Item Name="Columns.StartDate.Caption" Value="Data d'inizio" />
+			<Item Name="Columns.Type.Caption" Value="Tipo" />
+		</Items>
+	</Group>
+</Resources>

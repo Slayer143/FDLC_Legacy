@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="GlbExtLightbox" />
+			<Item Name="LocalizableStrings.ImageCaptionTemplate.Value" Value="Image {0} of {1}" />
+			<Item Name="LocalizableStrings.Loading.Value" Value="Loading image..." />
+		</Items>
+	</Group>
+</Resources>

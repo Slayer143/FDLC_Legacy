@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "bcfac4fe-f56f-45fb-a5f5-98a95b4e0554",
+    "Name": "CallsPlanStatus",
+    "ModifiedOnUtc": "\/Date(1683725725000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Calls Plan Status",
+    "DependsOn": []
+  }
+}

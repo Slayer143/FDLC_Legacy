@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Proposal Creation Modal Page" />
+			<Item Name="LocalizableStrings.NumberCaption.Value" Value="Number" />
+			<Item Name="LocalizableStrings.ProposalTypeCaption.Value" Value="Proposal Type" />
+			<Item Name="LocalizableStrings.SellerMemoCaption.Value" Value="Seller`s Memo" />
+		</Items>
+	</Group>
+</Resources>

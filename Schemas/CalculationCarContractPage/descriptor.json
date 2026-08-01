@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "cfc10ec5-fb97-4cd4-b973-bf981298b83c",
+    "Name": "CalculationCarContractPage",
+    "ModifiedOnUtc": "\/Date(1660289230000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Карточка схемы: \"Calculation Car in Contract\""
+  }
+}

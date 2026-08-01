@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e7b4ba65-1ee6-46d8-bb35-b9236c0975d9",
+    "Name": "PolicyType",
+    "ModifiedOnUtc": "\/Date(1656511789000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Policy Type",
+    "DependsOn": []
+  }
+}

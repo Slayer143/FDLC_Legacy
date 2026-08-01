@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "733ab7d3-4d2a-4746-9cb5-585dc2b7c67f",
+    "Name": "PreferredLanguage",
+    "ModifiedOnUtc": "\/Date(1657783495000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Preferred Language",
+    "DependsOn": []
+  }
+}

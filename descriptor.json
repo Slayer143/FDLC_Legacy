@@ -1,0 +1,106 @@
+﻿{
+  "Descriptor": {
+    "UId": "865500cc-af8b-ecae-47b7-9f46749dad91",
+    "Name": "CreatioFDLCPackage",
+    "ModifiedOnUtc": "\/Date(1675918338000)\/",
+    "Maintainer": "Customer",
+    "Description": "FDL consulting",
+    "DependsOn": [
+      {
+        "UId": "02947595-4670-48e3-80ea-f278e3c9391c",
+        "PackageVersion": "7.8.0",
+        "Name": "MLBase"
+      },
+      {
+        "UId": "062de047-62f1-4580-85e2-0417d450a3a8",
+        "PackageVersion": "7.8.0",
+        "Name": "BaseScoring"
+      },
+      {
+        "UId": "0cf50818-ae59-37af-1551-e5d481e70ad5",
+        "Name": "Styles"
+      },
+      {
+        "UId": "148ab29f-ee31-44cb-9d3d-883c69ca3d1e",
+        "PackageVersion": "7.8.0",
+        "Name": "SspKnowledgeBase"
+      },
+      {
+        "UId": "2fc579bc-4e5a-de59-ed01-2d03d1abc3cb",
+        "Name": "CleverReach"
+      },
+      {
+        "UId": "3f6daa44-f953-ea2a-6f38-33bcd38e508d",
+        "Name": "Facebook"
+      },
+      {
+        "UId": "4e4b6967-e1ed-a55d-262c-8f13ec6be7a8",
+        "Name": "SendPulse"
+      },
+      {
+        "UId": "5048abef-9ed6-4a50-97bd-e91dea4ac632",
+        "PackageVersion": "7.8.0",
+        "Name": "CTIBase"
+      },
+      {
+        "UId": "516f7ad2-afe0-4d38-bdc6-9e3e15a172ef",
+        "PackageVersion": "7.8.0",
+        "Name": "BaseProcessDesigner"
+      },
+      {
+        "UId": "5be3998b-c5c3-42bb-a01c-2e4149059a97",
+        "PackageVersion": "7.8.0",
+        "Name": "Base"
+      },
+      {
+        "UId": "613fd913-be03-46ce-909b-f44e4225469e",
+        "PackageVersion": "7.8.0",
+        "Name": "UIv2"
+      },
+      {
+        "UId": "64e37945-d4f2-88e8-d276-f9ebff2420dc",
+        "Name": "RM"
+      },
+      {
+        "UId": "6688415a-fadb-494e-a018-5618e8b6926e",
+        "PackageVersion": "7.8.0",
+        "Name": "CalendarBase"
+      },
+      {
+        "UId": "683a3b98-c3bf-b165-e9dd-237e4dfa1074",
+        "Name": "CreatioExternalRegistryEntry"
+      },
+      {
+        "UId": "6cd46929-09d6-d88b-36b9-c5dbf12f2114",
+        "Name": "Ayrshare"
+      },
+      {
+        "UId": "7c0bbfb4-fe49-f7a0-7356-c56f44ce085c",
+        "Name": "Typeforms"
+      },
+      {
+        "UId": "918fa95e-24b9-fd94-6c7a-782784f4d6b8",
+        "Name": "MMDMS"
+      },
+      {
+        "UId": "a7d9c356-450c-46d7-bc85-72dca4e280ba",
+        "PackageVersion": "7.8.0",
+        "Name": "NUI"
+      },
+      {
+        "UId": "b2482e2c-3b9c-7417-ae38-475f25a86a10",
+        "Name": "GeoAdmin"
+      },
+      {
+        "UId": "b8bc60f4-5aef-4760-bd1b-57d7cbc48143",
+        "PackageVersion": "7.8.0",
+        "Name": "Base_ENU"
+      },
+      {
+        "UId": "eb74c841-b4d1-4bf3-a489-300c0a0f7133",
+        "PackageVersion": "7.8.0",
+        "Name": "KnowledgeBase"
+      }
+    ]
+  }
+}

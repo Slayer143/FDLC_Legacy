@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="LookupUtilitiesV2GKI" />
+			<Item Name="LocalizableStrings.CanNotUseKeepAlive.Value" Value="Lookup cann't use keepAlive. It will cause chain start in several containers" />
+			<Item Name="LocalizableStrings.NotFoundSandbox.Value" Value="Can not find sandbox in config and scope" />
+		</Items>
+	</Group>
+</Resources>

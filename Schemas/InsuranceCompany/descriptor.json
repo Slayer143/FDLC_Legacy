@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "90f4611b-fecb-42c8-8def-e1a5fca07327",
+    "Name": "InsuranceCompany",
+    "ModifiedOnUtc": "\/Date(1681885461000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Suppliers",
+    "DependsOn": []
+  }
+}

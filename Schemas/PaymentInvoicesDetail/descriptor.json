@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "a72d9369-624a-4292-a6d6-dd5ecedce447",
+    "Name": "PaymentInvoicesDetail",
+    "ModifiedOnUtc": "\/Date(1668588244000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Payment in Invoices\""
+  }
+}

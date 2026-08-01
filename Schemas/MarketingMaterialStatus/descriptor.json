@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c17f62ce-9f21-4fc6-8dd3-36e290d8da31",
+    "Name": "MarketingMaterialStatus",
+    "ModifiedOnUtc": "\/Date(1679597851000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Marketing Material Status",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2b3fe61e-3b0b-4c10-9f70-b16595360dfc",
+    "Name": "SalesPlanFolder",
+    "ModifiedOnUtc": "\/Date(1675895638000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "SalesP lan folder",
+    "DependsOn": []
+  }
+}

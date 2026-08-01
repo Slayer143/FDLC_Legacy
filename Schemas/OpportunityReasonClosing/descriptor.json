@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f9966fb4-c60f-4d01-af12-564775953371",
+    "Name": "OpportunityReasonClosing",
+    "ModifiedOnUtc": "\/Date(1656514026000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Opportunity Reason Closing",
+    "DependsOn": []
+  }
+}

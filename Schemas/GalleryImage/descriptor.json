@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "82ee2c8a-e168-42a0-b730-a519710be11e",
+    "Name": "GalleryImage",
+    "ModifiedOnUtc": "\/Date(1669365592000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "GalleryImage",
+    "DependsOn": []
+  }
+}

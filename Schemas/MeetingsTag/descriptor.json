@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1857ee87-c952-4980-9ff2-15a84e13506b",
+    "Name": "MeetingsTag",
+    "ModifiedOnUtc": "\/Date(1660746692000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meetings section tag",
+    "DependsOn": []
+  }
+}

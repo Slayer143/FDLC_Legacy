@@ -1,0 +1,24 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "e5b2c3e8-cdcd-4f9d-a739-c13986e62f95",
+      "A2": "RegionsCountersControlService",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "4a16f67f-a886-16c1-442d-a10d693dfff0",
+          "A2": "RegionCounterSuccessResultMessage",
+          "A3": "e5b2c3e8-cdcd-4f9d-a739-c13986e62f95",
+          "A4": "e5b2c3e8-cdcd-4f9d-a739-c13986e62f95",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "199ff1b5-4662-6d59-1336-535bb11e0bfe"
+        },
+        {
+          "SchemaColumnUId": "03d9f4d4-e5be-ef7b-8059-656642e1f453",
+          "Value": 1
+        },
+        {
+          "SchemaColumnUId": "114f5ac1-7326-48e5-a92f-c7cdccc873c1",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "25b81a92-15d8-43b3-a986-18007b5a2b9f",
+          "Value": "709008873998-hv181k0kc0pq4pf3hq367s8ok83bquab.apps.googleusercontent.com"
+        },
+        {
+          "SchemaColumnUId": "32329b4a-92b9-4af5-9b45-d2813b24528f",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "3724e6cd-8fb6-42bb-b0f6-e77ebc33c7de",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "42911b99-fe17-40a7-a9a2-c3e3331c76cf",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "54753aca-e9e6-4efc-b67f-163fcedefdcb",
+          "Value": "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"
+        },
+        {
+          "SchemaColumnUId": "636dcd5b-1bab-49e8-8f58-f1a3c9751525",
+          "Value": "GoogleOAuthClient"
+        },
+        {
+          "SchemaColumnUId": "7765873b-eeb6-4764-833e-75aa88f9dfd5",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "bc1a953f-394c-4cda-9149-4c568c4143b4",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "d849f752-56b3-483b-bc33-f51789c20a4c",
+          "Value": false
+        },
+        {
+          "SchemaColumnUId": "f7effb5b-0eb5-48c2-8357-7c0f833fbbbe",
+          "Value": "GoogleOAuthAuthenticator"
+        },
+        {
+          "SchemaColumnUId": "ff56ff05-b1c4-4cca-bb1c-b1e88ce1fb36",
+          "Value": "GoogleOAuthAuthenticator"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "c2d07b1e-8e0b-4e97-ab5f-5a4f551af714"
+        },
+        {
+          "SchemaColumnUId": "03d9f4d4-e5be-ef7b-8059-656642e1f453",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "114f5ac1-7326-48e5-a92f-c7cdccc873c1",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "25b81a92-15d8-43b3-a986-18007b5a2b9f",
+          "Value": "ClientID"
+        },
+        {
+          "SchemaColumnUId": "32329b4a-92b9-4af5-9b45-d2813b24528f",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "3724e6cd-8fb6-42bb-b0f6-e77ebc33c7de",
+          "Value": 0
+        },
+        {
+          "SchemaColumnUId": "42911b99-fe17-40a7-a9a2-c3e3331c76cf",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "54753aca-e9e6-4efc-b67f-163fcedefdcb",
+          "Value": "SecretKey"
+        },
+        {
+          "SchemaColumnUId": "636dcd5b-1bab-49e8-8f58-f1a3c9751525",
+          "Value": "GoogleSharedOAuthClient"
+        },
+        {
+          "SchemaColumnUId": "7765873b-eeb6-4764-833e-75aa88f9dfd5",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "bc1a953f-394c-4cda-9149-4c568c4143b4",
+          "Value": "null",
+          "DisplayValue": ""
+        },
+        {
+          "SchemaColumnUId": "d849f752-56b3-483b-bc33-f51789c20a4c",
+          "Value": false
+        },
+        {
+          "SchemaColumnUId": "f7effb5b-0eb5-48c2-8357-7c0f833fbbbe",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "ff56ff05-b1c4-4cca-bb1c-b1e88ce1fb36",
+          "Value": "GoogleSharedOAuthAuthenticator"
+        }
+      ]
+    }
+  ]
+}

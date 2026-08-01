@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ActivityParticipantDetailV2EmbeddedDetailActivity_caption.Value" Value="Участники Активности" />
+			<Item Name="LocalizableStrings.additionalColumnSetActivity_caption.Value" Value="Дополнительно" />
+			<Item Name="LocalizableStrings.additionalColumnsetColumnSetActivity_caption.Value" Value="Дополнительно" />
+			<Item Name="LocalizableStrings.primaryColumnSetActivity_caption.Value" Value="Основная информация" />
+			<Item Name="LocalizableStrings.relationsColumnSetActivity_caption.Value" Value="Связи" />
+			<Item Name="LocalizableStrings.relationsColumnsetColumnSetActivity_caption.Value" Value="Связи" />
+			<Item Name="LocalizableStrings.SocialMessageDetailCaptionContact_caption.Value" Value="Feed" />
+			<Item Name="LocalizableStrings.statusColumnSetActivity_caption.Value" Value="Состояние" />
+			<Item Name="LocalizableStrings.statusColumnsetColumnSetActivity_caption.Value" Value="Состояние" />
+		</Items>
+	</Group>
+</Resources>

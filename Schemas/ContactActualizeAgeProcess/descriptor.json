@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "90d4e080-0b2d-4125-b539-ec4c3c8e2b25",
+    "Name": "ContactActualizeAgeProcess",
+    "ModifiedOnUtc": "\/Date(1665667839000)\/",
+    "Parent": {
+      "UId": "51734939-e406-46f0-b832-0b87c66b860b",
+      "Name": "ContactActualizeAgeProcess"
+    },
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Actualize contact age process",
+    "DependsOn": []
+  }
+}

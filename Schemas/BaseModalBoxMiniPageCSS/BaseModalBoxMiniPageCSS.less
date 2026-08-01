@@ -1,0 +1,150 @@
+body .ts-modalbox .ts-modalbox-innerbox .schema-wrap:not(div[data-item-marker="SocialNetworkModalPageContainer"]) {
+    // @override
+    .ts-component-tooltip:hover:after {
+        width: 200px;
+        left: -207px;
+    }
+
+    .main-container {
+        margin: 0;
+
+
+        .control-width-15 .label-wrap {
+            margin-left: 30px;
+            display: flex;
+
+            .t-label {
+                text-align: left;
+            }
+        }
+
+        .control-width-15 .control-wrap {
+            max-width: 400px;
+            margin-left: -30px;
+            padding-left: 60px;
+        }
+    }
+
+    div[id*="Date"].control-width-15 {
+        margin: 0;
+
+        .base-edit {
+            margin-right: 20px;
+            width: 160px;
+        }
+
+        .base-edit-input {
+            width: 160px;
+        }
+
+        input[id*="TimeEdit"].base-edit-input {
+            width: 80px;
+        }
+
+        .label-wrap {
+            margin-left: 30px;
+            display: flex;
+
+            .t-label {
+                text-align: left;
+            }
+        }
+
+        .control-wrap {
+            margin-left: -30px;
+            padding-left: 60px;
+
+            div[id*="Date"] {
+                display: flex;
+
+                .base-edit-disabled-el-icon {
+                    display: none;
+                }
+            }
+        }
+    }
+    // @copy
+    .close-btn-container {
+        position: absolute;
+        right: 15px;
+        top: 15px;
+
+        .close-btn {
+            padding: 0;
+
+            .t-btn-image {
+                width: 32px;
+                height: 32px;
+            }
+        }
+    }
+
+    .header-name-container {
+        padding-top: 0.4em;
+
+        .t-label {
+            color: #64b8df;
+            font-size: 2.2em;
+            letter-spacing: -0.01em;
+        }
+    }
+    // @custom
+    .main-label {
+        font-family: "Segoe UI Light";
+        color: #64b8df;
+        font-size: 1.6em;
+        letter-spacing: -0.01em;
+        margin-left: 30px;
+        padding-bottom: 10px;
+    }
+
+    .button-container {
+        position: absolute;
+        bottom: 30px;
+        left: 30px;
+        display: flex;
+        width: 200px;
+        justify-content: left;
+    }
+
+    .cancel-button {
+        display: inline-block;
+        margin-left: auto;
+        width: 80px;
+    }
+
+    .save-button {
+        color: black;
+        display: inline-block;
+        width: 80px;
+    }
+
+    .customize-button {
+        width: 100%;
+    }
+
+    .button-container .save-button .gki-grey-btn-style {
+        color: white;
+        background-color: #5d607b;
+        border-radius: 6px;
+
+        &:hover {
+            color: white !important;
+            background-color: #6f7291 !important;
+        }
+    }
+
+    .button-container .cancel-button .gki-default-btn-style {
+        color: black;
+        border-radius: 6px;
+    }
+
+    // @not built in
+    .bool-container {
+        display: flex;
+
+        .label-wrap {
+            width: 100%;
+        }
+    }
+}

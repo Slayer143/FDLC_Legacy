@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "07a7346c-1aee-42fc-a665-20c2b8b4cbec",
+    "Name": "EmailNewsletterPage",
+    "ModifiedOnUtc": "\/Date(1682492196000)\/",
+    "Parent": {
+      "UId": "4ce42c49-60cc-4f9d-a353-d239ba2dbfa3",
+      "Name": "EmailNewsletterPage"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Email Newsletters\""
+  }
+}

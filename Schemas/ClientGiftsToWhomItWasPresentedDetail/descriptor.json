@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "8006ed61-f688-4fc5-b5a8-3bea0b2c4a38",
+    "Name": "ClientGiftsToWhomItWasPresentedDetail",
+    "ModifiedOnUtc": "\/Date(1668503468000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"To whom it was presented\""
+  }
+}

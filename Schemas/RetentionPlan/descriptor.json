@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "63514079-281d-4a61-95c6-283d77f06f6b",
+    "Name": "RetentionPlan",
+    "ModifiedOnUtc": "\/Date(1682398711000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Retention Plan",
+    "DependsOn": []
+  }
+}

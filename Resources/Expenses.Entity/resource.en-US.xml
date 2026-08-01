@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Expenses" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.Comment.Caption" Value="Commentary" />
+			<Item Name="Columns.CostAm.Caption" Value="Cost amount" />
+			<Item Name="Columns.CostCategories.Caption" Value="Cost Categories" />
+			<Item Name="Columns.DateCost.Caption" Value="Date Cost" />
+			<Item Name="Columns.Employee.Caption" Value="Employee" />
+			<Item Name="Columns.MarketingActivities.Caption" Value="Marketing Activities" />
+			<Item Name="Columns.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PaymentType.Caption" Value="Payment Type" />
+			<Item Name="Columns.Reimbursement.Caption" Value="Reimbursement of expenses" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

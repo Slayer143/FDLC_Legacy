@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Projects" />
+			<Item Name="Columns.Account.Caption" Value="Account" />
+			<Item Name="Columns.Calculate.Caption" Value="Calculate automatically" />
+			<Item Name="Columns.Completion.Caption" Value="Completion %" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.CostExternalWorks.Caption" Value="Cost of External Works" />
+			<Item Name="Columns.CostFixedAssets.Caption" Value="Cost of Fixed Assets" />
+			<Item Name="Columns.CostInternalWorks.Caption" Value="Cost of Internal Works" />
+			<Item Name="Columns.CostProjectSupport.Caption" Value="Cost Project Support" />
+			<Item Name="Columns.CostSpecifics.Caption" Value="Cost of Specifics" />
+			<Item Name="Columns.Deadline.Caption" Value="Deadline" />
+			<Item Name="Columns.Duration.Caption" Value="Duration" />
+			<Item Name="Columns.EndDate.Caption" Value="End Date" />
+			<Item Name="Columns.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Project Owner" />
+			<Item Name="Columns.ParentProject.Caption" Value="Parent Project" />
+			<Item Name="Columns.PaybackPeriodInvestment.Caption" Value="Payback Period of Investment" />
+			<Item Name="Columns.ProjectCurator.Caption" Value="Project Curator" />
+			<Item Name="Columns.ProjectManager.Caption" Value="Project Manager" />
+			<Item Name="Columns.StartDate.Caption" Value="Start Date" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.StructureIsRoot.Caption" Value="Is root" />
+			<Item Name="Columns.StructureIsSubordinate.Caption" Value="Is Subordinate" />
+			<Item Name="Columns.StructurePosition.Caption" Value="Structure Position" />
+			<Item Name="Columns.Supplier.Caption" Value="Supplier" />
+			<Item Name="Columns.TotalBudget.Caption" Value="Total Budget" />
+			<Item Name="Columns.ToWhomAccounts.Caption" Value="To whom (Account)" />
+			<Item Name="Columns.ToWhomClients.Caption" Value="To whom (Client)" />
+			<Item Name="Columns.ToWhomContacts.Caption" Value="To whom (Contact)" />
+			<Item Name="Columns.ToWhomPartners.Caption" Value="To whom (Partner)" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e7a5dfbe-89e2-4be8-a68e-4d3475d77762",
+    "Name": "GiftStorageStatus",
+    "ModifiedOnUtc": "\/Date(1678081678000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gift Storage Status",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "14f2faf6-e907-407a-b4fa-84c97b5dc4a6",
+    "Name": "ContactCommunication",
+    "ModifiedOnUtc": "\/Date(1657625401000)\/",
+    "Parent": {
+      "UId": "004a9121-21f8-4a1e-8918-45c0f756ea41",
+      "Name": "ContactCommunication"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contact communication option"
+  }
+}

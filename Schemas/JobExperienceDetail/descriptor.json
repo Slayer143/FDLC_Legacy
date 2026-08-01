@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "1e8a1c1f-030e-4f47-812f-993888375c40",
+    "Name": "JobExperienceDetail",
+    "ModifiedOnUtc": "\/Date(1663063139000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Job Experience\""
+  }
+}

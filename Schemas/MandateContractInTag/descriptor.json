@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "68b69771-2e23-4c4f-8ec6-b5b665a28a2e",
+    "Name": "MandateContractInTag",
+    "ModifiedOnUtc": "\/Date(1656411028000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Mandate Contracts section record tag",
+    "DependsOn": []
+  }
+}

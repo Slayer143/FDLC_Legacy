@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4efe9773-26fe-4bb3-bdf7-0282f5d6c738",
+    "Name": "ProposalOrderChannel",
+    "ModifiedOnUtc": "\/Date(1656504118000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Order Channel Proposal",
+    "DependsOn": []
+  }
+}

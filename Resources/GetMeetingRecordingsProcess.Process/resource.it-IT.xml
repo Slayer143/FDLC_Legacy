@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Nessuna risposta" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Arrenditi dopo 25 tentativi" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="ID attività negozio" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Contatore incrementale" />
+			<Item Name="BaseElements.IntermediateCatchTimer1.Caption" Value="Aspetta il timer" />
+			<Item Name="BaseElements.IntermediateCatchTimer1.Parameters.StartOffset.Caption" Value="Inizia tra (sec.)" />
+			<Item Name="BaseElements.LinkEntityToProcessUserTask1.Caption" Value="Allega attività" />
+			<Item Name="BaseElements.LinkEntityToProcessUserTask1.Parameters.EntityId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.LinkEntityToProcessUserTask1.Parameters.EntitySchemaId.Caption" Value="Schema di oggetti" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Leggi Attività" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Nome della colonna della funzione aggregata" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Leggi dati non committati" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Considera il tempo nel filtro" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Origine dati dei filtri" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Colonne da leggere" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Tipo di funzione aggregata" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Non leggere i valori visualizzati delle colonne di ricerca" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Ordine delle colonne" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Leggi per primo" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Raccolta di record" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Numero di record" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Primo elemento della raccolta risultante" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Raccolta risultante" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Tipo di risultato" />
+			<Item Name="BaseElements.SequenceFlow7.Caption" Value="Riprova" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Completato" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Identificatore univoco del record" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Registrazioni GetMeeting" />
+			<Item Name="BaseElements.UserTask1.Parameters.ActivityId.Caption" Value="ID attività" />
+			<Item Name="BaseElements.UserTask1.Parameters.ErrorDescription.Caption" Value="Descrizione dell'errore" />
+			<Item Name="BaseElements.UserTask1.Parameters.MeetingId.Caption" Value="MeetingId" />
+			<Item Name="BaseElements.UserTask1.Parameters.MeetingUuid.Caption" Value="Riunione UUID" />
+			<Item Name="BaseElements.UserTask1.Parameters.result.Caption" Value="Risultato" />
+			<Item Name="Caption" Value="Ottieni le registrazioni delle riunioni" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Set di corsie 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Corsia 1" />
+			<Item Name="NotificationCaption.Caption" Value="Didascalia dell'istanza di processo" />
+			<Item Name="Parameters.ProcessSchemaParameter1.Caption" Value="Contatore" />
+			<Item Name="Parameters.ProcessSchemaParameter2.Caption" Value="ID record" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4e7d8e91-c4e1-4476-9cc1-026b04deb7a4",
+    "Name": "OpportunityDivision",
+    "ModifiedOnUtc": "\/Date(1656514044000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Opportunity Division",
+    "DependsOn": []
+  }
+}

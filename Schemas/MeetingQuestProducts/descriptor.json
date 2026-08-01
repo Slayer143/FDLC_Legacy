@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "027f2cf5-dd2e-40d0-9921-e90710c6fa86",
+    "Name": "MeetingQuestProducts",
+    "ModifiedOnUtc": "\/Date(1669373278000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Products",
+    "DependsOn": []
+  }
+}

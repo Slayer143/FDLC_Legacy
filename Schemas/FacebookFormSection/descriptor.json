@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4237812b-2e80-48fa-a378-b8579c514da8",
+    "Name": "FacebookFormSection",
+    "ModifiedOnUtc": "\/Date(1663582241000)\/",
+    "Parent": {
+      "UId": "1a1e8e4c-8cfc-4e15-ae3b-1a16263366d0",
+      "Name": "FacebookFormSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Facebook Forms\""
+  }
+}

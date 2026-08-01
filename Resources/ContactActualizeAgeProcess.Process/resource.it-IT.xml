@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ScriptTask1.Caption" Value="Invia notifica di avvio del processo" />
+			<Item Name="BaseElements.ScriptTask2.Caption" Value="Invia notifica di completamento del processo" />
+			<Item Name="Caption" Value="Actualize contact age process" />
+			<Item Name="Parameters.FinishNotificationText.Caption" Value="Testo del messaggio di notifica del processo di completamento" />
+			<Item Name="Parameters.IsNeedToNotifyUser.Caption" Value="Notifica dell'inizio e della fine dell'attualizzazione" />
+			<Item Name="Parameters.StartNotificationText.Caption" Value="Avvia il testo del messaggio di notifica del processo" />
+		</Items>
+	</Group>
+</Resources>

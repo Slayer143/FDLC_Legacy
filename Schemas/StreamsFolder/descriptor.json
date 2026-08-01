@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c3136af1-ed00-4c70-901b-0148ba848330",
+    "Name": "StreamsFolder",
+    "ModifiedOnUtc": "\/Date(1663817795000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Streams folder",
+    "DependsOn": []
+  }
+}

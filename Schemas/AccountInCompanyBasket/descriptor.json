@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "02a1f16f-81a2-4dff-9616-e69d90c074d3",
+    "Name": "AccountInCompanyBasket",
+    "ModifiedOnUtc": "\/Date(1676539409000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Account In Company Basket",
+    "DependsOn": []
+  }
+}

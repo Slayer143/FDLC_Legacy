@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Gifts Presenting" />
+			<Item Name="Columns.Amount.Caption" Value="Amount" />
+			<Item Name="Columns.Category.Caption" Value="Category" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.CostOfProduction.Caption" Value="Сost of production" />
+			<Item Name="Columns.DeliveryAddress.Caption" Value="Delivery Address" />
+			<Item Name="Columns.DeliveryStatus.Caption" Value="Delivery status" />
+			<Item Name="Columns.DeliveryType.Caption" Value="Delivery type" />
+			<Item Name="Columns.Feedback.Caption" Value="Feedback congratulations" />
+			<Item Name="Columns.GiftDescription.Caption" Value="Gift Description" />
+			<Item Name="Columns.GiftList.Caption" Value="Gift List" />
+			<Item Name="Columns.GiftStatus.Caption" Value="Gift status" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.PlannedDateOfCongratulations.Caption" Value="Planned date of congratulations" />
+			<Item Name="Columns.PlannedDateOfReceipt.Caption" Value="Date of congratulations" />
+			<Item Name="Columns.Price.Caption" Value="Price" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.ToWhomAccounts.Caption" Value="To whom (Account)" />
+			<Item Name="Columns.ToWhomClients.Caption" Value="To whom (Client)" />
+			<Item Name="Columns.ToWhomContacts.Caption" Value="To whom (Contact)" />
+			<Item Name="Columns.TypeCon.Caption" Value="Type congratulations" />
+			<Item Name="Columns.TypeGift.Caption" Value="Type Of Gift" />
+			<Item Name="Columns.WishGift.Caption" Value="Wish For Next Gift" />
+		</Items>
+	</Group>
+</Resources>

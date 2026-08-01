@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8f416187-b96c-4588-9d09-b679fa983e5c",
+    "Name": "InsuranceCompanyTag",
+    "ModifiedOnUtc": "\/Date(1659647687000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insurance Companies section tag",
+    "DependsOn": []
+  }
+}

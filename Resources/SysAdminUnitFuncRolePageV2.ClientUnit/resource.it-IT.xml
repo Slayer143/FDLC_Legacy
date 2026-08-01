@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.DeletionErrorMessage.Caption" Value="Impossibile eliminare ruoli connessi ad utenti." />
+			<Item Name="LocalizableStrings.DeletionErrorMessage.Value" Value="Impossibile eliminare ruoli connessi ad utenti." />
+		</Items>
+	</Group>
+</Resources>

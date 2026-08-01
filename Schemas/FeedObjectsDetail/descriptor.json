@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "a3a3876e-0f82-469c-acb1-d9e5011aa0b5",
+    "Name": "FeedObjectsDetail",
+    "ModifiedOnUtc": "\/Date(1662541519000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Feed Objects\""
+  }
+}

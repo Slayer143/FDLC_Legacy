@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2bae7bf3-795f-4031-a0e2-452998a1d733",
+    "Name": "ContractCashFlowSection",
+    "ModifiedOnUtc": "\/Date(1664431822000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Cash Flow\""
+  }
+}

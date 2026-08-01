@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "136a0042-833f-4b3e-9ed8-5ded6f936f87",
+    "Name": "OrdersCard",
+    "ModifiedOnUtc": "\/Date(1672380812000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Orders by Card",
+    "DependsOn": []
+  }
+}

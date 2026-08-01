@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Autorizzazione concessa a segnalare" />
+			<Item Name="Columns.Caption.Caption" Value="Didascalia" />
+			<Item Name="Columns.ColumnPath.Caption" Value="Percorso della colonna" />
+			<Item Name="Columns.IntExcelReport.Caption" Value="Rapporto Excel" />
+			<Item Name="Columns.IntSysAdminUnit.Caption" Value="Utente/ruolo" />
+		</Items>
+	</Group>
+</Resources>

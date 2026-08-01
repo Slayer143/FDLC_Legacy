@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Contracts&quot;" />
+			<Item Name="LocalizableStrings.CalculationCarContractDetail2DetailCaptionOnPage.Value" Value="Calculation Car in Contract" />
+			<Item Name="LocalizableStrings.CalculationCarContractDetail42107fcaDetailCaptionOnPage.Value" Value="Calculation Car in Contract" />
+			<Item Name="LocalizableStrings.CarContractDetail2DetailCaptionOnPage.Value" Value="Car in Contract" />
+			<Item Name="LocalizableStrings.CarContractDetailDetailCaptionOnPage.Value" Value="Car in Contract" />
+			<Item Name="LocalizableStrings.Client.Value" Value="Client" />
+			<Item Name="LocalizableStrings.FormPaymentPeriodsModalPageButtonCaption.Value" Value="Create payment periods" />
+			<Item Name="LocalizableStrings.MedicineInsuranceDetailHealthAccidentLossDetailCaptionOnPage.Value" Value="Medicine Insurance" />
+			<Item Name="LocalizableStrings.MedicineInsuranceDetailHealthDailyBenefitsDetailCaptionOnPage.Value" Value="Medicine Insurance" />
+			<Item Name="LocalizableStrings.MedicineInsuranceDetailHealthIndividualFundDetailCaptionOnPage.Value" Value="Medicine Insurance" />
+			<Item Name="LocalizableStrings.MeetingsDetail9c7c56e1DetailCaptionOnPage.Value" Value="Базовый объект" />
+			<Item Name="LocalizableStrings.PaymentPeriodDetailDetailCaptionOnPage.Value" Value="Объект" />
+		</Items>
+	</Group>
+</Resources>

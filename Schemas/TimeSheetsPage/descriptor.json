@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "6ba50267-cebc-4d06-bf27-5854004799f9",
+    "Name": "TimeSheetsPage",
+    "ModifiedOnUtc": "\/Date(1673232031000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Time Sheets\""
+  }
+}

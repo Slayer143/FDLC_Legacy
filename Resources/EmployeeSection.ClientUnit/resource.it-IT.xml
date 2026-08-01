@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.Caption.Value" Value="Dipendenti" />
+			<Item Name="LocalizableStrings.DuplicatesActionCaptionPattern.Value" Value="Mostra &quot;{0}&quot; duplicato" />
+			<Item Name="LocalizableStrings.GenerateReportWithoutFiltersConfirmationMessage.Value" Value="Il report verrà generato per tutti i record nella sezione, senza filtri. Vuoi procedere?" />
+			<Item Name="LocalizableStrings.SubscribeCaption.Value" Value="Segui il feed" />
+			<Item Name="LocalizableStrings.UnsubscribeCaption.Value" Value="Smetti di seguire il feed" />
+		</Items>
+	</Group>
+</Resources>

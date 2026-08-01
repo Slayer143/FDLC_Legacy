@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Agenda.Caption" Value="Agenda" />
+			<Item Name="Columns.AlternativeHosts.Caption" Value="Host alternativi" />
+			<Item Name="Columns.ApprovalType.Caption" Value="Tipo di approvazione" />
+			<Item Name="Columns.Audio.Caption" Value="Audio" />
+			<Item Name="Columns.AutoRecording.Caption" Value="Registrazione automatica" />
+			<Item Name="Columns.ChinaMeeting.Caption" Value="Appuntamento in Cina" />
+			<Item Name="Columns.CreatedAt.Caption" Value="Creato a" />
+			<Item Name="Columns.Duration.Caption" Value="Durata" />
+			<Item Name="Columns.EndDateTime.Caption" Value="Data di fine Ora" />
+			<Item Name="Columns.EndTimes.Caption" Value="Fine dei tempi" />
+			<Item Name="Columns.EnforceLogin.Caption" Value="Imponi accesso" />
+			<Item Name="Columns.EnforceLoginDomains.Caption" Value="Applica domini di accesso" />
+			<Item Name="Columns.HostId.Caption" Value="ID host" />
+			<Item Name="Columns.HostVideo.Caption" Value="Presenta video" />
+			<Item Name="Columns.IndiaMeeting.Caption" Value="Appuntamento India" />
+			<Item Name="Columns.JoinBeforeHost.Caption" Value="Unisciti prima dell'host" />
+			<Item Name="Columns.JoinUrl.Caption" Value="Unisciti all'URL" />
+			<Item Name="Columns.MeetingId.Caption" Value="ID riunione" />
+			<Item Name="Columns.MeetingType.Caption" Value="Tipo di riunione" />
+			<Item Name="Columns.MeetingUuid.Caption" Value="Riunione UUID" />
+			<Item Name="Columns.MonthlyDay.Caption" Value="Giorno mensile" />
+			<Item Name="Columns.MonthlyWeek.Caption" Value="Settimana mensile" />
+			<Item Name="Columns.MonthlyWeekDay.Caption" Value="Giorno della settimana mensile" />
+			<Item Name="Columns.MuteUponEntry.Caption" Value="Muto all'ingresso" />
+			<Item Name="Columns.Name.Caption" Value="Nome" />
+			<Item Name="Columns.Notes.Caption" Value="Appunti" />
+			<Item Name="Columns.ParticipantVideo.Caption" Value="Video del partecipante" />
+			<Item Name="Columns.Password.Caption" Value="Parola d'ordine" />
+			<Item Name="Columns.RecurrenceType.Caption" Value="Tipo di ricorrenza" />
+			<Item Name="Columns.RegistrationType.Caption" Value="Tipo di registrazione" />
+			<Item Name="Columns.RegistrationUrl.Caption" Value="URL di registrazione" />
+			<Item Name="Columns.StartTime.Caption" Value="Ora di inizio" />
+			<Item Name="Columns.StartUrl.Caption" Value="URL di inizio" />
+			<Item Name="Columns.TimeZone.Caption" Value="Fuso orario" />
+			<Item Name="Columns.Topic.Caption" Value="Argomento" />
+			<Item Name="Columns.Type.Caption" Value="Tipo" />
+			<Item Name="Columns.UsePmi.Caption" Value="Usa PMI" />
+			<Item Name="Columns.Watermark.Caption" Value="Filigrana" />
+			<Item Name="Columns.WeeklyDays.Caption" Value="Giorni settimanali" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5a69b3c5-a8c2-498d-9527-da731e53fb93",
+    "Name": "PostCommentaryDetail",
+    "ModifiedOnUtc": "\/Date(1678090250000)\/",
+    "Parent": {
+      "UId": "7e9c819f-7960-4eb4-86fb-96b627ca289f",
+      "Name": "PostCommentaryDetail"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Commentaries\""
+  }
+}

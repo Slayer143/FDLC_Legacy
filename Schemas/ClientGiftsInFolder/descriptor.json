@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "42531c42-aeeb-4010-bfdf-1c5f7f5f99b2",
+    "Name": "ClientGiftsInFolder",
+    "ModifiedOnUtc": "\/Date(1660745664000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client Gifts in Folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "cd763cc4-414b-49d0-9acd-0dcaa2a00b3d",
+    "Name": "ContractPaymentPeriodDetail",
+    "ModifiedOnUtc": "\/Date(1666597485000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Payment Periods detail"
+  }
+}

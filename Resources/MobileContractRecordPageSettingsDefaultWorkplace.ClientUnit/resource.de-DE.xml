@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ContractProductDetailV2StandardDetailContract_caption.Value" Value="Products" />
+			<Item Name="LocalizableStrings.EmbeddedDetailContract_caption.Value" Value="Attachments and notes" />
+			<Item Name="LocalizableStrings.StandardDetailContract_caption.Value" Value="Attachments and notes" />
+			<Item Name="LocalizableStrings.VisaDetailV2StandardDetailContract_caption.Value" Value="Contract approvals" />
+		</Items>
+	</Group>
+</Resources>

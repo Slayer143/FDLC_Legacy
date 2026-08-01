@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.AccountEmployees.Caption" Value="AccountEmployees" />
+			<Item Name="Columns.AgeCategory.Caption" Value="Age category" />
+			<Item Name="Columns.AmounDepts.Caption" Value="Amount Of Debts" />
+			<Item Name="Columns.AmountFund.Caption" Value="Amount Of Pension Fund" />
+			<Item Name="Columns.BasicSalary.Caption" Value="Basic Salary" />
+			<Item Name="Columns.BWhatsApp.Caption" Value="WhatsApp" />
+			<Item Name="Columns.Cantone.Caption" Value="Cantone" />
+			<Item Name="Columns.CarAllowance.Caption" Value="Car Allowance" />
+			<Item Name="Columns.Client.Caption" Value="Client" />
+			<Item Name="Columns.ClientsFamilyMembers.Caption" Value="Clients family members" />
+			<Item Name="Columns.ClientsMonthlyBudget.Caption" Value="Clients monthly budget" />
+			<Item Name="Columns.Competitor.Caption" Value="Competitor" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.ContactStatus.Caption" Value="Contact Status" />
+			<Item Name="Columns.CountryFDL.Caption" Value="Country" />
+			<Item Name="Columns.CreditCard.Caption" Value="Credit Card Payments" />
+			<Item Name="Columns.CreditRating.Caption" Value="Credit Rating" />
+			<Item Name="Columns.Current.Caption" Value="Current &amp; Savings Accounts" />
+			<Item Name="Columns.CurrentBenefits.Caption" Value="Current Benefits" />
+			<Item Name="Columns.CurrentPassport.Caption" Value="Current Passport No." />
+			<Item Name="Columns.CurrentValue.Caption" Value="Current Value" />
+			<Item Name="Columns.CurrentValueDol.Caption" Value="Current Value" />
+			<Item Name="Columns.DateOfTheLastChecks.Caption" Value="Date of the last checks" />
+			<Item Name="Columns.DatesPermit.Caption" Value="Dates Of Permit" />
+			<Item Name="Columns.DeathBenefit.Caption" Value="Widow’s / Widower’s Death Benefit" />
+			<Item Name="Columns.DeathService.Caption" Value="Death In Service" />
+			<Item Name="Columns.Debts.Caption" Value="Debts" />
+			<Item Name="Columns.DiscretionaryExpenditure.Caption" Value="Discretionary Expenditure" />
+			<Item Name="Columns.DomesticHelp.Caption" Value="Domestic Help" />
+			<Item Name="Columns.DurationDebts.Caption" Value="Duration Of Debts" />
+			<Item Name="Columns.EmailNewsletter.Caption" Value="Email Newsletter" />
+			<Item Name="Columns.EmployerContribution.Caption" Value="Employer Contribution" />
+			<Item Name="Columns.EmploymentStatus.Caption" Value="Employment Status" />
+			<Item Name="Columns.Facebook.Caption" Value="Facebook account" />
+			<Item Name="Columns.FacebookBool.Caption" Value="Facebook" />
+			<Item Name="Columns.Father.Caption" Value="Father" />
+			<Item Name="Columns.FixedAssets.Caption" Value="Fixed Assets" />
+			<Item Name="Columns.Food.Caption" Value="Food" />
+			<Item Name="Columns.HealthStatus.Caption" Value="Health Status" />
+			<Item Name="Columns.HighEducation.Caption" Value="High Education" />
+			<Item Name="Columns.Hobby.Caption" Value="Hobby" />
+			<Item Name="Columns.Honors.Caption" Value="Honors" />
+			<Item Name="Columns.HousingAllowance.Caption" Value="Housing Allowance" />
+			<Item Name="Columns.IDCard.Caption" Value="ID Card No." />
+			<Item Name="Columns.Instagram.Caption" Value="Instagram account" />
+			<Item Name="Columns.Insurance.Caption" Value="Insurance (Critical Illness, Medical &amp; Home)" />
+			<Item Name="Columns.InterestDebts.Caption" Value="Interest Rate Of Debts" />
+			<Item Name="Columns.InvestmentIncome.Caption" Value="Investment Income E.G. Dividends, Rental" />
+			<Item Name="Columns.Investments.Caption" Value="Investments" />
+			<Item Name="Columns.JobTitleCategory.Caption" Value="Job Title Category" />
+			<Item Name="Columns.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="Columns.LinkedIn.Caption" Value="LinkedIn Account" />
+			<Item Name="Columns.MartialStatus.Caption" Value="Martial status" />
+			<Item Name="Columns.MedicalData.Caption" Value="Medical Data" />
+			<Item Name="Columns.MembershipsClubs.Caption" Value="Memberships In Clubs" />
+			<Item Name="Columns.MiddleEducation.Caption" Value="Middle Education" />
+			<Item Name="Columns.Mortgage.Caption" Value="Mortgage" />
+			<Item Name="Columns.Mother.Caption" Value="Mother" />
+			<Item Name="Columns.NameCompany.Caption" Value="Name Of Insurance Company" />
+			<Item Name="Columns.NameContactName.Caption" Value="Name" />
+			<Item Name="Columns.NationalInsurance.Caption" Value="National Insurance No." />
+			<Item Name="Columns.Nationality.Caption" Value="Nationality" />
+			<Item Name="Columns.NumberOfClientsCars.Caption" Value="Number of clients cars" />
+			<Item Name="Columns.OldID.Caption" Value="Old ID" />
+			<Item Name="Columns.OtherEarnings.Caption" Value="Other Earnings E.G. Bonuses, Overtime" />
+			<Item Name="Columns.OtherInterests.Caption" Value="Other Interests" />
+			<Item Name="Columns.OtherLoans.Caption" Value="Other Loans" />
+			<Item Name="Columns.Owner.Caption" Value="Owner - Financial Info" />
+			<Item Name="Columns.Partner.Caption" Value="Partner" />
+			<Item Name="Columns.PensionContributions.Caption" Value="Pension Contributions" />
+			<Item Name="Columns.PensionIncome.Caption" Value="Pension Income E.G. Company/State" />
+			<Item Name="Columns.Pensions.Caption" Value="Pensions" />
+			<Item Name="Columns.PersonalContribution.Caption" Value="Personal Contribution" />
+			<Item Name="Columns.PlaceBirth.Caption" Value="Place Of Birth" />
+			<Item Name="Columns.PlanRetirement.Caption" Value="Plan Retirement Age" />
+			<Item Name="Columns.PreferredLanguage.Caption" Value="Preferred language" />
+			<Item Name="Columns.RegistrationMethod.Caption" Value="Registration Method" />
+			<Item Name="Columns.RegularSavings.Caption" Value="Regular Savings" />
+			<Item Name="Columns.Relationships.Caption" Value="Kind of Relationships" />
+			<Item Name="Columns.Religion.Caption" Value="Religion" />
+			<Item Name="Columns.Rent.Caption" Value="Rent" />
+			<Item Name="Columns.ResidentCountry.Caption" Value="Resident Country" />
+			<Item Name="Columns.Savings.Caption" Value="Savings" />
+			<Item Name="Columns.SchemeName.Caption" Value="Scheme Name" />
+			<Item Name="Columns.SchoolAllowance.Caption" Value="School Fee Allowance" />
+			<Item Name="Columns.SchoolFees.Caption" Value="School Fees" />
+			<Item Name="Columns.Smoker.Caption" Value="Smoker (Last 12 Months)" />
+			<Item Name="Columns.SmsNewsletter.Caption" Value="Sms Newsletter" />
+			<Item Name="Columns.SurnameContactSecondName.Caption" Value="Surname" />
+			<Item Name="Columns.TaxRevenue.Caption" Value="Tax Revenue (Amount Of Taxes)" />
+			<Item Name="Columns.Telegram.Caption" Value="Telegram" />
+			<Item Name="Columns.TotalAssets.Caption" Value="Total Assets" />
+			<Item Name="Columns.TotalExpenditure.Caption" Value="Total Expenditure" />
+			<Item Name="Columns.TotalIncome.Caption" Value="Total Income" />
+			<Item Name="Columns.Travel.Caption" Value="Travel" />
+			<Item Name="Columns.TravelConcession.Caption" Value="Travel Concession" />
+			<Item Name="Columns.TypeBusinessInterests.Caption" Value="Type Of Business Interests" />
+			<Item Name="Columns.TypeCollections.Caption" Value="Type Of Collections" />
+			<Item Name="Columns.TypeFund.Caption" Value="Type Of Pension Fund" />
+			<Item Name="Columns.TypePermit.Caption" Value="Type Of Permit" />
+			<Item Name="Columns.TypePlan.Caption" Value="Type Of Plan" />
+			<Item Name="Columns.Utilities.Caption" Value="Utilities (E.G. Phone, Gas, Water Etc.)" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeAnniversary.Parameters.ChildEntitySchemaUId.Caption" Value="Subordinate object" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeAnniversary.Parameters.DefaultValues.Caption" Value="Default values for parent object columns" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeAnniversary.Parameters.DeletingFilters.Caption" Value="Filters for deleting records" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeAnniversary.Parameters.MappingColumns.Caption" Value="Connection between columns of parent and subordinate objects" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeAnniversary.Parameters.MultiRowsSearchFilters.Caption" Value="Filter to select several rows" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeAnniversary.Parameters.RequiredAllFields.Caption" Value="All fields are required" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeAnniversary.Parameters.RequiredFields.Caption" Value="Required fields in subordinate object" />
+			<Item Name="EventsProcessSchema.BaseElements.SynchronizeAnniversary.Parameters.SingleRowSearchFilters.Caption" Value="Filter to select single row" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c8d6aef9-4595-424a-9f26-42cff6a76e5e",
+    "Name": "ProjectType",
+    "ModifiedOnUtc": "\/Date(1662461938000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Project Type",
+    "DependsOn": []
+  }
+}

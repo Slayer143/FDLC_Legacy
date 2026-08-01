@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "48a3ffa4-d077-4420-b7f8-b5f22f06f515",
+    "Name": "OrdersByCardPage",
+    "ModifiedOnUtc": "\/Date(1672380881000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Orders by Card"
+  }
+}

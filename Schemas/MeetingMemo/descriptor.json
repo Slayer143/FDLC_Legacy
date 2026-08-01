@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "99c2aa7c-0446-43d1-8104-924835d68f4b",
+    "Name": "MeetingMemo",
+    "ModifiedOnUtc": "\/Date(1670222448000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meeting Memo"
+  }
+}

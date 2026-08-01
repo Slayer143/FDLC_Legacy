@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a1dbd8ce-ce9b-4037-9cb7-7f16b996a0d2",
+    "Name": "LeadActionPlanFolder",
+    "ModifiedOnUtc": "\/Date(1678179778000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Lead Action Plan folder",
+    "DependsOn": []
+  }
+}

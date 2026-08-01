@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f2e92102-0e3a-415a-b35d-30145365944d",
+    "Name": "TargetCampaignTag",
+    "ModifiedOnUtc": "\/Date(1660743830000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Target Campaigns section tag",
+    "DependsOn": []
+  }
+}

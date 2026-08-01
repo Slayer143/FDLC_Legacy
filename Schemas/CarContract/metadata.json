@@ -1,0 +1,183 @@
+= MetaData.Schema.UId "64302aea-0a11-4f38-b592-73ba102b8ee0"
+= MetaData.Schema.A2 "CarContract"
+= MetaData.Schema.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+= MetaData.Schema.B6 "865500cc-af8b-ecae-47b7-9f46749dad91"
+= MetaData.Schema.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.UId "425e0971-5c70-4b55-a535-96846fb51432"
+= MetaData.Schema.EG1.A2 "Entity_193bc49EventsProcess"
+= MetaData.Schema.EG1.A5 "caa79bbf-f1a0-44db-8d2e-754788217bb5"
++ MetaData.Schema.EG1.B8 "8.0.2.2446"
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK4.["08594d74-60b0-45ce-bf17-bac1a8b127f7"].CK2.["496d4a3c-b644-4a65-b0ed-2534d9236da5"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["90027ac8-c9c3-4d21-a4f9-da1cde752cd1"].CK2.["d8b8410f-5c8a-4ddc-8fc2-353483452aed"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["5f3bfbbe-1820-44ca-92f1-6f993169b2dd"].CK2.["d7c806b7-a29b-4ce5-9167-b3319472e772"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["dbf48103-dcf6-4f53-a052-d727a95ea0b4"].CK2.["933bf2fc-d052-40c8-a3e0-bf60049da5d8"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["f0646c74-f291-474f-9a10-143ee868f1c9"].CK2.["b3d5b61f-7afe-48b5-a8cc-40317ea9c428"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["8140d7e7-fb91-4999-8347-543345440efb"].CK2.["c803a450-c8dc-47a4-b704-7125c23db317"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
++ MetaData.Schema.EG1.Labels []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "5e2b8af0-84a6-a976-854d-7120bf9c3bef"
++ MetaData.Schema.D2 {
+  "UId": "6be72ab6-1a6a-86b6-2f71-68e2778fcdd8",
+  "A2": "LicenceDate",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "35a6f4cc-80c1-4dc8-2946-ec6ac6243d4a",
+  "A2": "Driver",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "DriverId",
+  "E18": "DriverName"
+}
++ MetaData.Schema.D2 {
+  "UId": "b25cc699-44f5-02cf-7351-367937d1b16e",
+  "A2": "HelpPointPlus",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "cf6fb1ba-0ce4-45f1-ab1f-87167245ec4f",
+  "E6": true,
+  "E17": "HelpPointPlusId",
+  "E18": "HelpPointPlusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "3b01f6ac-2426-f094-133f-7754228bc47a",
+  "A2": "Accessori",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "c90db94e-d2a8-4446-9d10-46a405e77f34",
+  "E6": true,
+  "E17": "AccessoriId",
+  "E18": "AccessoriName"
+}
++ MetaData.Schema.D2 {
+  "UId": "65fb2dee-b44d-b28d-0e6a-c3886269502b",
+  "A2": "CatalogPrice",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "ae07b2a9-42e4-b2f0-5a6c-e2241f9937f2",
+  "A2": "VehicleType",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "82c53129-79db-486f-ab21-dbbccdd8c709",
+  "E6": true,
+  "E17": "VehicleTypeId",
+  "E18": "VehicleTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "c1adb626-b674-e1bd-d89e-5150ac0787ec",
+  "A2": "CrashRecorded",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "938552d7-d4f4-0cf1-b691-181f77bea446",
+  "A2": "Lesaing",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "12345c88-6a65-3a3d-7865-1e480b9e512c",
+  "A2": "CarBrand",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "abba07c4-d8f8-40e2-ab65-67f02e3f38cb",
+  "E6": true,
+  "E17": "CarBrandId",
+  "E18": "CarBrandName"
+}
++ MetaData.Schema.D2 {
+  "UId": "5e2b8af0-84a6-a976-854d-7120bf9c3bef",
+  "A2": "CarModel",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "1831bd62-0294-3911-79bd-5fd200de0d55",
+  "A2": "RegistrationDate",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "7e2d0dc4-f9f0-6377-9a62-42d15bcc1533",
+  "A2": "LicencePlate",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "78e3d4dd-abaf-4582-8e8c-b8da5345be07",
+  "A2": "Notes",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "4d9fc94f-0e4c-4bf6-85b6-90337a38cc3f",
+  "A2": "Staus",
+  "A3": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A4": "64302aea-0a11-4f38-b592-73ba102b8ee0",
+  "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "bac6c3d7-da65-4b7e-b72b-27767623a869",
+  "E6": true,
+  "E20": true,
+  "E17": "StausId",
+  "E18": "StausName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","6be72ab6-1a6a-86b6-2f71-68e2778fcdd8","35a6f4cc-80c1-4dc8-2946-ec6ac6243d4a","b25cc699-44f5-02cf-7351-367937d1b16e","3b01f6ac-2426-f094-133f-7754228bc47a","65fb2dee-b44d-b28d-0e6a-c3886269502b","ae07b2a9-42e4-b2f0-5a6c-e2241f9937f2","c1adb626-b674-e1bd-d89e-5150ac0787ec","938552d7-d4f4-0cf1-b691-181f77bea446","12345c88-6a65-3a3d-7865-1e480b9e512c","5e2b8af0-84a6-a976-854d-7120bf9c3bef","1831bd62-0294-3911-79bd-5fd200de0d55","7e2d0dc4-f9f0-6377-9a62-42d15bcc1533","78e3d4dd-abaf-4582-8e8c-b8da5345be07","4d9fc94f-0e4c-4bf6-85b6-90337a38cc3f"]
+= MetaData.Schema.D20.A2 "CarContractEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

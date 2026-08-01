@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.IsSSPAvailableGroupCaption.Value" Value="Accesso per gli utenti del portale" />
+			<Item Name="LocalizableStrings.ReadRightsGroupCaption.Value" Value="Accesso in lettura per gli utenti interni" />
+			<Item Name="LocalizableStrings.ReadRightsGroupInfoButtonCaption.Value" Value="Users with permission to the &quot;Access to &quot;System settings&quot; section&quot; operation always have a full access." />
+			<Item Name="LocalizableStrings.ReadWriteRightsGroupInfoButtonCaption.Value" Value="Users with permission to the &quot;Access to &quot;System settings&quot; section&quot; operation always have a full access. Access for modification by operation also means a reading access." />
+			<Item Name="LocalizableStrings.WriteRightsGroupCaption.Value" Value="Accesso per modifica per utenti interni" />
+		</Items>
+	</Group>
+</Resources>

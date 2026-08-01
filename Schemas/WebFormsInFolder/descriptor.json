@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7e3501ab-1f88-4f6e-8839-cf916462c177",
+    "Name": "WebFormsInFolder",
+    "ModifiedOnUtc": "\/Date(1679598256000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Web Forms in Folder",
+    "DependsOn": []
+  }
+}

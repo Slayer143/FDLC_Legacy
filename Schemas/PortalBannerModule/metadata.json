@@ -1,0 +1,37 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "b7f06ec7-cb0e-4752-8be7-d22018db15fc",
+      "A2": "PortalBannerModule",
+      "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "85a0625a-5c94-2aa4-f2d8-8da0ad95f09d",
+          "A2": "ModuleCaption",
+          "A3": "b7f06ec7-cb0e-4752-8be7-d22018db15fc",
+          "A4": "b7f06ec7-cb0e-4752-8be7-d22018db15fc",
+          "A5": "b3f53936-8323-4397-86ba-eb4fbf64a8a2"
+        },
+        {
+          "UId": "6275bd0f-8a94-37f5-9845-175e9d9ed783",
+          "A2": "HeaderCaption",
+          "A3": "b7f06ec7-cb0e-4752-8be7-d22018db15fc",
+          "A4": "b7f06ec7-cb0e-4752-8be7-d22018db15fc",
+          "A5": "9334490f-f3cd-4d6f-93da-12753d71b35d"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

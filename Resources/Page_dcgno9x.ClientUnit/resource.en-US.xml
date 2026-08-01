@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Consultant homepage" />
+			<Item Name="LocalizableStrings.Button_ba9dvgl_caption.Value" Value="Button" />
+			<Item Name="LocalizableStrings.Button_g2r8up8_caption.Value" Value="Button" />
+			<Item Name="LocalizableStrings.Button_mydrh5f_caption.Value" Value="Button" />
+			<Item Name="LocalizableStrings.Button_r6zqnn1_caption.Value" Value="Button" />
+			<Item Name="LocalizableStrings.Button_wdwvy3q_caption.Value" Value="Button" />
+			<Item Name="LocalizableStrings.FullPipelineWidget_0emzzs2_title.Value" Value="New pipeline" />
+			<Item Name="LocalizableStrings.FullPipelineWidget_2nu6km3_title.Value" Value="New pipeline" />
+			<Item Name="LocalizableStrings.FunnelWidget_lwvkwhj_title.Value" Value="New pipeline" />
+		</Items>
+	</Group>
+</Resources>

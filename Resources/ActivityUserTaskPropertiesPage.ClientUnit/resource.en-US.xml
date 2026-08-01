@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Creates an activity of a specified category (call, meeting, paperwork). This element is completed once the user completes the corresponding activity. The activity results determine the results of the process element.&#xA;&#xA;This element is best used when the process must wait for the user to complete certain actions outside the process. Read more..." />
+		</Items>
+	</Group>
+</Resources>

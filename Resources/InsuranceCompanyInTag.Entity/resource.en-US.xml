@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Insurance Companies section record tag" />
+			<Item Name="Columns.Entity.Caption" Value="Insurance Companies" />
+			<Item Name="Columns.Tag.Caption" Value="Insurance Companies section tag" />
+		</Items>
+	</Group>
+</Resources>

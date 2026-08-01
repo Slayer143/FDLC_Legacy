@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "37fffa48-8fde-44c4-a6c9-8a7199a8e0ee",
+    "Name": "VwFamilyMemberInAddressBookDetail",
+    "ModifiedOnUtc": "\/Date(1676971652000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Family Member In Address Book\""
+  }
+}

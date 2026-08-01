@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "358f7a4e-9d94-4734-873e-e71cf5910d38",
+    "Name": "ContractCashFlowInTag",
+    "ModifiedOnUtc": "\/Date(1663248895000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Contract Cash Flow section record tag",
+    "DependsOn": []
+  }
+}

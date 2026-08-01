@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Да" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Да" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Нет" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="Нет" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Оповещать пользователя?" />
+			<Item Name="BaseElements.ExclusiveGateway2.Caption" Value="Оповещать пользователя?" />
+			<Item Name="BaseElements.ScriptTask1.Caption" Value="Отправить уведомление о старте актуализации возраста" />
+			<Item Name="BaseElements.ScriptTask2.Caption" Value="Отправить уведомление о завершении актуализации возраста" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Актуализировать возраст" />
+			<Item Name="BaseElements.UserTask1.Parameters.ChunkProcessingDelay.Caption" Value="Время задержки" />
+			<Item Name="BaseElements.UserTask1.Parameters.ChunkSize.Caption" Value="Количество записей в части коллекции" />
+			<Item Name="BaseElements.UserTask1.Parameters.DateFrom.Caption" Value="Начальная дата" />
+			<Item Name="BaseElements.UserTask1.Parameters.DateTo.Caption" Value="Дата рождеения" />
+			<Item Name="BaseElements.UserTask1.Parameters.IsActualizeAllRecord.Caption" Value="Актуализировать все записи" />
+			<Item Name="BaseElements.UserTask1.Parameters.MaxDegreeOfParallelism.Caption" Value="Количество потоков" />
+			<Item Name="Caption" Value="Актуализация возраста" />
+			<Item Name="Parameters.ChunkProcessingDelay.Caption" Value="Задержка перед обработкой порции записей" />
+			<Item Name="Parameters.ChunkProcessingDelay.DisplayValue" Value="0" />
+			<Item Name="Parameters.ChunkSize.Caption" Value="Количество записей в порции" />
+			<Item Name="Parameters.ChunkSize.DisplayValue" Value="0" />
+			<Item Name="Parameters.DateFrom.Caption" Value="Начальная дата" />
+			<Item Name="Parameters.DateTo.Caption" Value="Конечная дата" />
+			<Item Name="Parameters.FinishNotificationText.Caption" Value="Текст уведосления о завершения обновления данных физю лица" />
+			<Item Name="Parameters.FinishNotificationText.DisplayValue" Value="Обновление возраста физ. лиц завершено" />
+			<Item Name="Parameters.FinishNotificationText.Value" Value="Обновление возраста физ. лиц завершено" />
+			<Item Name="Parameters.IsActualizeAllRecord.Caption" Value="Актуализировать все записи" />
+			<Item Name="Parameters.IsNeedToNotifyUser.Caption" Value="Оповещать о начале и окончании актуализации" />
+			<Item Name="Parameters.IsNeedToNotifyUser.DisplayValue" Value="[#Логическое значение.Нет#]" />
+			<Item Name="Parameters.MaxDegreeOfParallelism.Caption" Value="Максимальное количество потоков" />
+			<Item Name="Parameters.MaxDegreeOfParallelism.DisplayValue" Value="0" />
+			<Item Name="Parameters.StartNotificationText.Caption" Value="Текст уведомления о начале обновления данных физ. лица" />
+			<Item Name="Parameters.StartNotificationText.DisplayValue" Value="Обновление возраста физ. лиц запущено" />
+			<Item Name="Parameters.StartNotificationText.Value" Value="Обновление возраста физ. лиц запущено" />
+		</Items>
+	</Group>
+</Resources>

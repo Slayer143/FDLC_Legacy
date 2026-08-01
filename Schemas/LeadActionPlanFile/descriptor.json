@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5ae89ee5-7b93-4a6c-809a-63864b82065d",
+    "Name": "LeadActionPlanFile",
+    "ModifiedOnUtc": "\/Date(1678179775000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Lead Action Plan attachment",
+    "DependsOn": []
+  }
+}

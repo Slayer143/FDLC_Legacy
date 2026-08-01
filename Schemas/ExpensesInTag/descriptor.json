@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "347966b2-1560-4744-b670-43752e7cd0bf",
+    "Name": "ExpensesInTag",
+    "ModifiedOnUtc": "\/Date(1666337668000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Expenses section record tag",
+    "DependsOn": []
+  }
+}

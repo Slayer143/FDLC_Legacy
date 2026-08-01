@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Work Schedules" />
+			<Item Name="Columns.DurationWorkingDay.Caption" Value="Duration of the Working Day" />
+			<Item Name="Columns.ScheduleExpirationDate.Caption" Value="Schedule Expiration Date" />
+			<Item Name="Columns.ScheduleType.Caption" Value="Schedule Type" />
+			<Item Name="Columns.ScheduleWorkingDays.Caption" Value="Schedule Working Days" />
+			<Item Name="Columns.WorkingBreak.Caption" Value="Working Break, hours" />
+			<Item Name="Columns.WorkTimeEnd.Caption" Value="Work Time End" />
+			<Item Name="Columns.WorkTimeStart.Caption" Value="Work Time Start" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+		</Items>
+	</Group>
+</Resources>

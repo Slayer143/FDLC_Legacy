@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CommunicationPanelTip.Value" Value="Communication panelMake calls, work with email, view notifications and reminders, read and post messages in the enterprise social networkRead more" />
+			<Item Name="LocalizableStrings.ESNFeedMenuHint.Caption" Value="ESNFeedMenuHint" />
+		</Items>
+	</Group>
+</Resources>

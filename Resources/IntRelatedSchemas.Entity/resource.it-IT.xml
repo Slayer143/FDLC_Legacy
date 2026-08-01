@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Schemi correlati" />
+			<Item Name="Columns.IntDetailColumnUId.Caption" Value="Colonna dei dettagli" />
+			<Item Name="Columns.IntEsq.Caption" Value="Query schema entità" />
+			<Item Name="Columns.IntExcelReport.Caption" Value="Rapporto Excel" />
+			<Item Name="Columns.IntMasterColumnUId.Caption" Value="Colonna principale" />
+			<Item Name="Columns.IntSchema.Caption" Value="Schema" />
+			<Item Name="Columns.IntSheetName.Caption" Value="Nome foglio" />
+		</Items>
+	</Group>
+</Resources>

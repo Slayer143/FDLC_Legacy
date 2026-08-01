@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "9204fca8-8f55-44fe-b8be-72a2b4972cec",
+    "Name": "ClientGiftsPage",
+    "ModifiedOnUtc": "\/Date(1673261779000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Gifts\""
+  }
+}

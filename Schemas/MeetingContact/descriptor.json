@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c64bb0d2-571b-4340-9776-53ef20d1cbe9",
+    "Name": "MeetingContact",
+    "ModifiedOnUtc": "\/Date(1668764192000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Meeting Contact",
+    "DependsOn": []
+  }
+}

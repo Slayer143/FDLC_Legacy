@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "48e882ac-9402-4f31-b475-d159150a1c87",
+    "Name": "AddressBookSection",
+    "ModifiedOnUtc": "\/Date(1682581840000)\/",
+    "Parent": {
+      "UId": "f144fe09-a4bb-4916-afdb-bc88493f9215",
+      "Name": "AddressBookSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Email Recipient Lists\""
+  }
+}

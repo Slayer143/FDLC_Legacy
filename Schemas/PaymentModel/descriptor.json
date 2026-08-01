@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b69ea308-2c62-4d35-8943-70de42191dec",
+    "Name": "PaymentModel",
+    "ModifiedOnUtc": "\/Date(1656511767000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Payment Model",
+    "DependsOn": []
+  }
+}

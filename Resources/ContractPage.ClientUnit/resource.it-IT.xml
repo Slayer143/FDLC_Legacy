@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ExpectedRevenueTabTabCaption.Value" Value="Entrate previste" />
+			<Item Name="LocalizableStrings.ContactCarDetailDetailCaptionOnPage.Value" Value="Contatta Auto" />
+			<Item Name="LocalizableStrings.DeadlineValidator.Value" Value="Immettere un valore valido: 01.01" />
+			<Item Name="LocalizableStrings.FormPaymentPeriodsModalPageButtonCaption.Value" Value="Crea periodi di pagamento" />
+			<Item Name="LocalizableStrings.MeetingsDetail9c7c56e1DetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.NoticeValidator.Value" Value="Immettere un valore valido: 30 / 90 / 180" />
+			<Item Name="LocalizableStrings.PaymentPeriodDetailDetailCaptionOnPage.Value" Value="Oggetto" />
+			<Item Name="LocalizableStrings.Tab18e72d23TabLabelGroup052e929fGroupCaption.Value" Value="Tranche 2" />
+			<Item Name="LocalizableStrings.Tab18e72d23TabLabelGroup599df684GroupCaption.Value" Value="Tranche 3" />
+			<Item Name="LocalizableStrings.Tab18e72d23TabLabelGroupc2d1630eGroupCaption.Value" Value="Tranche 1" />
+			<Item Name="LocalizableStrings.Tab20056193TabLabelGroupa37304f1GroupCaption.Value" Value="Base" />
+			<Item Name="LocalizableStrings.Tab3e045770TabLabelGroup62be2ab1GroupCaption.Value" Value="Indennità giornaliera" />
+			<Item Name="LocalizableStrings.Tab3e045770TabLabelGroup6a410760GroupCaption.Value" Value="Indennità giornaliera per ricovero" />
+			<Item Name="LocalizableStrings.Tab465314e9TabLabelGroup2204bf51GroupCaption.Value" Value="Invalido" />
+			<Item Name="LocalizableStrings.Tab465314e9TabLabelGroup7cf7b80cGroupCaption.Value" Value="Capitale" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup045b36bcGroupCaption.Value" Value="Donne. Supplementari" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup0ad8e1abGroupCaption.Value" Value="Uomini di copertura. Indipendente" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup2a7d26eeGroupCaption.Value" Value="Uomini di copertura. Personale" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup2cceb927GroupCaption.Value" Value="Uomini di copertura. Supplementari" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup38961a14GroupCaption.Value" Value="Donne di copertura. Supplementari" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup42e40c3aGroupCaption.Value" Value="Donne di copertura. Indipendente" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup6f0611c6GroupCaption.Value" Value="Uomini. Indipendente" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup8189258cGroupCaption.Value" Value="Uomini. Personale" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroup91ddda88GroupCaption.Value" Value="Uomini. Supplementari" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroupaa8a3addGroupCaption.Value" Value="Donne. Indipendente" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroupd0ba06adGroupCaption.Value" Value="Donne di copertura. Personale" />
+			<Item Name="LocalizableStrings.Tab4b3245bfTabLabelGroupdba04729GroupCaption.Value" Value="Donne. Personale" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroup46652398GroupCaption.Value" Value="Elimina colonna" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroup5fb243a2GroupCaption.Value" Value="Informazioni di sistema" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroup63647affGroupCaption.Value" Value="Informazioni Aziende" />
+			<Item Name="LocalizableStrings.Tab4cc4cdddTabLabelGroupff4b6012GroupCaption.Value" Value="Politica originale" />
+			<Item Name="LocalizableStrings.Tab4fa1cc9bTabLabelGroup9c4717a3GroupCaption.Value" Value="Surplus di incidente (LAA)" />
+			<Item Name="LocalizableStrings.Tab52f4cb95TabLabelGroup8a98b9efGroupCaption.Value" Value="Libro paga" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroup175744edGroupCaption.Value" Value="Protezione giuridica" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroup2402786aGroupCaption.Value" Value="Gestione della crisi" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroup5bb25da8GroupCaption.Value" Value="Danni propri" />
+			<Item Name="LocalizableStrings.Tab65354d92TabLabelGroupc86436f6GroupCaption.Value" Value="Interruzione operativa" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelGroup2b443e95GroupCaption.Value" Value="Infortuni (LAA) libro paga" />
+			<Item Name="LocalizableStrings.Tab68d264a9TabLabelGroupe41d969dGroupCaption.Value" Value="Benefici giornalieri" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelGroup038ce2f9GroupCaption.Value" Value="Pensione d'invalidità. In caso di incidente" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelGroup06e4a6beGroupCaption.Value" Value="Indennità giornaliera. In caso di incidente" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelGroup94d9bb84GroupCaption.Value" Value="Pensione d'invalidità. In caso di malattia" />
+			<Item Name="LocalizableStrings.Tab6c0b50a5TabLabelGroupc43cc133GroupCaption.Value" Value="Indennità giornaliera. In caso di malattia" />
+			<Item Name="LocalizableStrings.Tab6c0f4ce3TabLabelGroup19fb1300GroupCaption.Value" Value="Danni personali" />
+			<Item Name="LocalizableStrings.Tab6c0f4ce3TabLabelGroup9a65b2d5GroupCaption.Value" Value="Completi" />
+			<Item Name="LocalizableStrings.Tab6c0f4ce3TabLabelGroupab4f7ec4GroupCaption.Value" Value="Danni materiali" />
+			<Item Name="LocalizableStrings.Taba163323fTabLabelGroupf81bab8bGroupCaption.Value" Value="Assistenza" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup08e18b41GroupCaption.Value" Value="Rottura vetri (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup0f2b6bd2GroupCaption.Value" Value="Rottura vetri (mobili)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup10ee736fGroupCaption.Value" Value="Fuoco (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup218f1b29GroupCaption.Value" Value="Danni causati dall'acqua (mobili)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup3d7c720dGroupCaption.Value" Value="Fuoco (mobili)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroup7229f838GroupCaption.Value" Value="Furto (mobili)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroupc6a70f83GroupCaption.Value" Value="Danno da acqua (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroupee7017a6GroupCaption.Value" Value="Furto (RealEst)" />
+			<Item Name="LocalizableStrings.Tabb7293349TabLabelGroupf3fc614cGroupCaption.Value" Value="CR (mobili)" />
+			<Item Name="LocalizableStrings.Tabc63aefecTabLabelGroup7f1f36d3GroupCaption.Value" Value="Oggetti di valore" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup1eb02138GroupCaption.Value" Value="Pensione per orfani:" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroup8b49082fGroupCaption.Value" Value="Base LPP" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroupbc4ac7ebGroupCaption.Value" Value="Stipendio" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroupe6813c38GroupCaption.Value" Value="Pensione per orfani" />
+			<Item Name="LocalizableStrings.Tabced9f6faTabLabelGroupf99ffb70GroupCaption.Value" Value="Stipendio supplementare LPP" />
+			<Item Name="LocalizableStrings.Tabe38c7925TabLabelGroupc58a86fcGroupCaption.Value" Value="Informazioni sull'auto" />
+			<Item Name="LocalizableStrings.Tabed22e0e9TabLabelGroup1fb26a88GroupCaption.Value" Value="Importo mobilità professionale" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroup61bfb6efGroupCaption.Value" Value="Rischio assicurato" />
+			<Item Name="LocalizableStrings.Tabfcfc33fdTabLabelGroupa63e0f9fGroupCaption.Value" Value="Operativo perso" />
+		</Items>
+	</Group>
+</Resources>

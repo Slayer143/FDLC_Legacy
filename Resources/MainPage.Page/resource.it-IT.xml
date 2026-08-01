@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.LocalizableStrings.CCSettingsOpenFailMsg.Value" Value="Verificare le seguenti impostazioni di sistema &quot;Libreria di messaggistica predefinita&quot; e &quot;server di messaggistica&quot;" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.EditSocialAccountsButtonMenuItemCaption.Caption" Value="Configura Aziende social network" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.EditSocialAccountsButtonMenuItemCaption.Value" Value="Configura Aziende social network" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.ModuleProcessInstanceNotExistMessage.Value" Value="Il processo &quot;{0}&quot; non era stato pubblicato" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.RunFromRunProcessButtonErrorMessage.Value" Value="Il processo &quot;{0}&quot; non può essere avviato cliccando il bottone &quot;Start Process&quot;." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.StartTuningModeMessage.Value" Value="Modalità impostazione abilitata per la sezione &quot;{0}&quot;. Per aggiungere nuove azioni, aprire il menù &quot;Actions&quot; e per aggiungere nuovi grafici aprire il tab &quot;Analytics&quot;" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.WelcomeScreenCaption.Value" Value="Informazioni base sulla sezione &quot;{0}&quot;" />
+		</Items>
+	</Group>
+</Resources>

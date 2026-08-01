@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Zoom riunione nella cartella" />
+			<Item Name="Columns.Folder.Caption" Value="Zoom cartella Riunione" />
+			<Item Name="Columns.ZoomMeeting.Caption" Value="appuntamento Zoom" />
+		</Items>
+	</Group>
+</Resources>

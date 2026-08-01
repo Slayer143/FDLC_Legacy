@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Leads Creator Service" />
+			<Item Name="LocalizableStrings.ErrorResponse.Value" Value="Lead was not created cause of an system error" />
+			<Item Name="LocalizableStrings.LeadCommentariesMask.Value" Value="Commentaries: {0}" />
+			<Item Name="LocalizableStrings.SuccessResponse.Value" Value="Lead created with success" />
+		</Items>
+	</Group>
+</Resources>

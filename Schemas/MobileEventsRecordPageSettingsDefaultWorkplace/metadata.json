@@ -1,0 +1,50 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+      "A2": "MobileEventsRecordPageSettingsDefaultWorkplace",
+      "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "efa8ba23-ca3f-4134-9b9c-3cca7bd0e574",
+          "A2": "SocialMessageDetailCaptionEvents_caption",
+          "A3": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+          "A4": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "bd68377a-8a2b-4812-b53d-300f5deac2a8",
+          "A2": "primaryColumnSetEvents_caption",
+          "A3": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+          "A4": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "5b21185f-1bf2-4c29-8b1f-9f6d2d8e4866",
+          "A2": "Financial_indicatorsEvents_caption",
+          "A3": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+          "A4": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        },
+        {
+          "UId": "6bbcd31b-17df-4734-9cd9-cb53bf6a9771",
+          "A2": "Attachments_and_NotesEvents_caption",
+          "A3": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+          "A4": "067f0ecb-1240-46e4-81ba-6aa4091f575e",
+          "A5": "caa79bbf-f1a0-44db-8d2e-754788217bb5"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.2.2446",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD6": "null",
+      "HD5": [],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

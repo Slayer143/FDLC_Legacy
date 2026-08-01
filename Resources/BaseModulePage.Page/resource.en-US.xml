@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.LocalizableStrings.ModuleProcessInstanceNotExistMessage.Value" Value="To start process \'{0}\' it must be saved" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.RunFromModuleErrorMessage.Value" Value="Process \'{0}\' cannot be started from this section." />
+		</Items>
+	</Group>
+</Resources>

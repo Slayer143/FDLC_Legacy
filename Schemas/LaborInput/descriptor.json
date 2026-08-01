@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "76ed53e7-6c60-48d0-a1a3-fc397917febf",
+    "Name": "LaborInput",
+    "ModifiedOnUtc": "\/Date(1681886147000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Labor Input",
+    "DependsOn": []
+  }
+}

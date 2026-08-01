@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Payment in Invoices" />
+			<Item Name="Columns.Description.Caption" Value="Description" />
+			<Item Name="Columns.Hours.Caption" Value="Hours" />
+			<Item Name="Columns.Invoices.Caption" Value="Invoices" />
+			<Item Name="Columns.PriceHour.Caption" Value="Price per Hour, €" />
+			<Item Name="Columns.Total.Caption" Value="TOTAL, €" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+		</Items>
+	</Group>
+</Resources>

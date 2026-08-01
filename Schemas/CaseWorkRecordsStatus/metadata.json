@@ -1,0 +1,72 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "DcmSchemaManager",
+      "UId": "3eeef81f-3010-4eec-9ffd-a2a892b623de",
+      "A2": "CaseWorkRecordsStatus",
+      "A5": "d7fc07a9-cd3a-4584-b1ba-d425169e0db2",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "FJ1": [],
+      "IJ1": true,
+      "BK8": "51b280eb-d8a3-4932-81b9-ef61a0877aab",
+      "IJ10": true,
+      "EntitySchemaUId": "ef750980-6979-4f47-b11c-d475fb5291b3",
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "3eeef81f-3010-4eec-9ffd-a2a892b623de",
+        "A4": "3eeef81f-3010-4eec-9ffd-a2a892b623de",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "Stages": [
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "12e53918-e5d4-490f-bb7d-2732b99385ac",
+          "A2": "Stage1",
+          "A3": "3eeef81f-3010-4eec-9ffd-a2a892b623de",
+          "A4": "3eeef81f-3010-4eec-9ffd-a2a892b623de",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "Color": "#d60100",
+          "StageRecordId": "4c9541a2-98d3-47da-aa5f-ac7b31a71dae",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "f58093a3-8da4-4b3c-b445-664f4201e72d",
+          "A2": "Stage2",
+          "A3": "3eeef81f-3010-4eec-9ffd-a2a892b623de",
+          "A4": "3eeef81f-3010-4eec-9ffd-a2a892b623de",
+          "A5": "865500cc-af8b-ecae-47b7-9f46749dad91",
+          "Color": "#46b145",
+          "StageRecordId": "48fc8440-f543-4621-bc04-31a5594f1931",
+          "Elements": []
+        }
+      ],
+      "Transitions": [],
+      "StageConnections": {
+        "Connections": [
+          {
+            "Source": "f58093a3-8da4-4b3c-b445-664f4201e72d",
+            "Target": "12e53918-e5d4-490f-bb7d-2732b99385ac"
+          },
+          {
+            "Source": "12e53918-e5d4-490f-bb7d-2732b99385ac",
+            "Target": "f58093a3-8da4-4b3c-b445-664f4201e72d"
+          }
+        ]
+      },
+      "StageColumnUId": "52574b5b-ce23-48a3-94f1-c6db393bedc4",
+      "SystemElements": []
+    }
+  }
+}

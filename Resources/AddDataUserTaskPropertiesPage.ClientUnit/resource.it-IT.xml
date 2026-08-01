@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Aggiunge automaticamente record con i valori specificati dei campi all'oggetto specificato.&#xA;&#xA;Per consentire all'utente di aggiungere record manualmente riempiendo le pagine di modifica, utilizzare l'elemento di processo [Apri pagina di modifica]. Read more..." />
+		</Items>
+	</Group>
+</Resources>

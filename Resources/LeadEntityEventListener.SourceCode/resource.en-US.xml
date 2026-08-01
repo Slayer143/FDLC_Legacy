@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Lead Entity Event Listener" />
+			<Item Name="LocalizableStrings.OpportunityMask.Value" Value="Lead: {0}" />
+		</Items>
+	</Group>
+</Resources>

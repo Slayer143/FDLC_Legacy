@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "84df990c-24e7-4bef-a4da-057607c9a51e",
+    "Name": "EventsPage",
+    "ModifiedOnUtc": "\/Date(1678876567000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Events\""
+  }
+}

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CheckGoogleSettingsMessage.Value" Value="Your email or password is incorrect. If you have 2-Step-Verification enabled - please use the app password." />
+			<Item Name="LocalizableStrings.CheckOfficeSettingsMessage.Value" Value="Your email or password is incorrect. If you have 2-Step-Verification enabled - please use the app password." />
+			<Item Name="LocalizableStrings.ExchangeListenerNotDeployed.Value" Value="The ExchangeListener service is not deployed. Please contact your system administrator. The deployment instructions are available on Creatio Academy." />
+			<Item Name="LocalizableStrings.LoginError.Value" Value="Your email or password is incorrect. Please check the Email troubleshooting section on the Academy." />
+			<Item Name="LocalizableStrings.Other.Value" Value="Unable to add an account . Contact your system administrator" />
+		</Items>
+	</Group>
+</Resources>

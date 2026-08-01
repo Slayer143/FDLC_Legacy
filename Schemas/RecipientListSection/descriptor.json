@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3499d017-da8f-48e9-8f8b-2414a0ba6a92",
+    "Name": "RecipientListSection",
+    "ModifiedOnUtc": "\/Date(1678708880000)\/",
+    "Parent": {
+      "UId": "178c0876-b39b-4897-981a-45d3696314bc",
+      "Name": "RecipientListSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"SMS Recipient Lists\""
+  }
+}

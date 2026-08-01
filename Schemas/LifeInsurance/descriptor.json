@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4e86691b-22ab-43d8-8e11-02e3d3944ec0",
+    "Name": "LifeInsurance",
+    "ModifiedOnUtc": "\/Date(1665752841000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Life Insurance",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "131b66d0-db6f-4547-88f7-3c7047791f8a",
+    "Name": "CompetitorStatus",
+    "ModifiedOnUtc": "\/Date(1660821207000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Competitor Status",
+    "DependsOn": []
+  }
+}

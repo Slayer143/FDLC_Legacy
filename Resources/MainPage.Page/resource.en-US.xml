@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.LocalizableStrings.CCSettingsOpenFailMsg.Value" Value="Check the following system settings &quot;Default message exchange library&quot; and &quot;Message exchange server&quot;" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.ModuleProcessInstanceNotExistMessage.Value" Value="Process &quot;{0}&quot; was not published" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.RunFromRunProcessButtonErrorMessage.Value" Value="Process &quot;{0}&quot; cannot be started by clicking &quot;Start Process&quot; button." />
+			<Item Name="EventsProcessSchema.LocalizableStrings.StartTuningModeMessage.Value" Value="Settings mode enabled for the &quot;{0}&quot; section. To add new actions, open the &quot;Actions&quot; menu, and to add new charts – open the &quot;Analytics&quot; tab" />
+			<Item Name="EventsProcessSchema.LocalizableStrings.WelcomeScreenCaption.Value" Value="Getting started with &quot;{0}&quot; section" />
+		</Items>
+	</Group>
+</Resources>

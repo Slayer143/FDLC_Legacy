@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ChangeReportWarningMessage.Value" Value="Sei sicuro di voler modificare il rapporto? Tutti i valori dei campi e le impostazioni dei filtri andranno perduti." />
+		</Items>
+	</Group>
+</Resources>

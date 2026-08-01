@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Invoices&quot;" />
+			<Item Name="LocalizableStrings.ActivityDetailV217986526DetailCaptionOnPage.Value" Value="Attività" />
+			<Item Name="LocalizableStrings.MailDetailb7472032DetailCaptionOnPage.Value" Value="E-mail" />
+			<Item Name="LocalizableStrings.MeetingsDetail281ab93fDetailCaptionOnPage.Value" Value="Oggetto base" />
+			<Item Name="LocalizableStrings.Schemaf8cf4626Detailc92d7fd9DetailCaptionOnPage.Value" Value="Pagamenti" />
+			<Item Name="LocalizableStrings.Tab029c6ad4TabLabelGroup7a6500b0GroupCaption.Value" Value="Promemoria" />
+			<Item Name="LocalizableStrings.Tab029c6ad4TabLabelGroupdec8fc9fGroupCaption.Value" Value="Pagamento" />
+			<Item Name="LocalizableStrings.Tab2c883155TabLabelGroup275ebb31GroupCaption.Value" Value="Informazioni preparate" />
+			<Item Name="LocalizableStrings.Tab2c883155TabLabelGroup704f82a7GroupCaption.Value" Value="Per chi preparato" />
+			<Item Name="LocalizableStrings.Tab2c883155TabLabelTabCaption.Value" Value="Fatture di fatturazione" />
+		</Items>
+	</Group>
+</Resources>

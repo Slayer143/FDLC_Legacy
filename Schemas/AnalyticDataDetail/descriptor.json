@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f07e5a2a-cb12-441b-b51e-246fc103c6fb",
+    "Name": "AnalyticDataDetail",
+    "ModifiedOnUtc": "\/Date(1678702517000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Analytic Data"
+  }
+}

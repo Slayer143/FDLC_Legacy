@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "cf22e916-7717-4916-a3fa-e054a47a1fa4",
+    "Name": "MeetingsPage",
+    "ModifiedOnUtc": "\/Date(1681231102000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Meetings\""
+  }
+}

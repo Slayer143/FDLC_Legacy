@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ClientsGroupCaption.Value" Value="Clients" />
+			<Item Name="LocalizableStrings.GiftsGroupCaption.Value" Value="Gifts" />
+			<Item Name="LocalizableStrings.InsuranceGroupCaption.Value" Value="Insurance" />
+			<Item Name="LocalizableStrings.ManagementGroupCaption.Value" Value="Management" />
+			<Item Name="LocalizableStrings.OperationsGroupCaption.Value" Value="Operations" />
+			<Item Name="LocalizableStrings.OpportunitiesGroupCaption.Value" Value="Opportunities" />
+			<Item Name="LocalizableStrings.PeopleGroupCaption.Value" Value="People" />
+			<Item Name="LocalizableStrings.RisksGroupCaption.Value" Value="Risks" />
+			<Item Name="LocalizableStrings.SMSGroupCaption.Value" Value="SMS" />
+		</Items>
+	</Group>
+</Resources>

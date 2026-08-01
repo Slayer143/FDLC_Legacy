@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "89584a09-9836-44d0-97da-77bbfa2d6bd1",
+    "Name": "InvestmentsIncludingBonds",
+    "ModifiedOnUtc": "\/Date(1664956352000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Investments Including Bonds",
+    "DependsOn": []
+  }
+}

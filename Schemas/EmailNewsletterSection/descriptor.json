@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5eb4840a-9fc9-4909-b6c3-ccf78b6eeace",
+    "Name": "EmailNewsletterSection",
+    "ModifiedOnUtc": "\/Date(1676893200000)\/",
+    "Parent": {
+      "UId": "58ef14c2-6b5c-41cc-a8a3-a4999d244c44",
+      "Name": "EmailNewsletterSection"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Email Marketing\""
+  }
+}

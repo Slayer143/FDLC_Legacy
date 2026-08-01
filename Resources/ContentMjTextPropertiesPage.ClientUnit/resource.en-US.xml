@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.FontInfoText.Value" Value="Lookup &quot;Content builder font set&quot; allows to add fonts to select list. If custom font used, it should be also included into lookup.&#xA;Lookup &quot;Content builder customer fonts&quot; allows to use custom fonts in email template. Read more" />
+		</Items>
+	</Group>
+</Resources>

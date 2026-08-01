@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.EditExistingAccount.Caption" Value="Modifica Aziende email" />
+			<Item Name="LocalizableStrings.EditExistingAccount.Value" Value="Modifica Aziende email" />
+			<Item Name="LocalizableStrings.EmailboxSyncSettingsInsertedTooltipCaption.Value" Value="L'Aziende utente {0} è stati aggiunto con successo. Puoi modificare  le impostazioni valorizzate con valori predefiniti." />
+			<Item Name="LocalizableStrings.NewEmailAccountCaption.Caption" Value="Nuovo Aziende email" />
+			<Item Name="LocalizableStrings.NewEmailAccountCaption.Value" Value="Nuovo Aziende email" />
+		</Items>
+	</Group>
+</Resources>

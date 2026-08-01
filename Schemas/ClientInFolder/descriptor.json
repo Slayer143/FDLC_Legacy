@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "a0d3476a-a62f-42bf-9242-f459e1f99dc9",
+    "Name": "ClientInFolder",
+    "ModifiedOnUtc": "\/Date(1658131383000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Client in Folder"
+  }
+}

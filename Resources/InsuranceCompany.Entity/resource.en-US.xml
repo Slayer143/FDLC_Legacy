@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Suppliers" />
+			<Item Name="Columns.AccessPortal.Caption" Value="Access to the Portal" />
+			<Item Name="Columns.Company.Caption" Value="Company" />
+			<Item Name="Columns.DateFirstContract.Caption" Value="Date first contract" />
+			<Item Name="Columns.ManagerCompany.Caption" Value="Manager in Company" />
+			<Item Name="Columns.Name.Caption" Value="Company Title" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

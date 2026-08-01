@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "fbd57a75-108d-4da7-81e7-d829a56a904e",
+    "Name": "CallsPlansPage",
+    "ModifiedOnUtc": "\/Date(1683726951000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Calls Plan\""
+  }
+}

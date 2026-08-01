@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.AddPortalUser.Value" Value="Aggiungi contatti esistenti" />
+			<Item Name="LocalizableStrings.CreatePortalUsers.Value" Value="Aggiungi nuovi contatti" />
+			<Item Name="LocalizableStrings.PortalAccountNotExistErrorMessage.Value" Value="Organization wasn't created for this Aziende. &#xA;To create Organization please go to Organizational roles in System designer" />
+		</Items>
+	</Group>
+</Resources>

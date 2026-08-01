@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.CommunicationPanelTip.Value" Value="Pannello di comunicazioneFai chhiamate, lavora con le email, vedi notifiche e promemoria, leggi e posta messaggi nel social network aziendalePer saperne di più" />
+			<Item Name="LocalizableStrings.ESNFeedMenuHint.Caption" Value="ESNFeedMenuHint" />
+		</Items>
+	</Group>
+</Resources>

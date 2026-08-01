@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contratto" />
+			<Item Name="LocalizableStrings.AgencyCaption.Value" Value="Agenzia" />
+			<Item Name="LocalizableStrings.NetworkTextCaption.Value" Value="Rete" />
+			<Item Name="LocalizableStrings.SectorCaption.Value" Value="Settore" />
+		</Items>
+	</Group>
+</Resources>

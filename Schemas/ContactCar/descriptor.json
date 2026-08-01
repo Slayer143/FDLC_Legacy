@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b3b0593c-1e8c-4ddd-9ddb-093824b156b3",
+    "Name": "ContactCar",
+    "ModifiedOnUtc": "\/Date(1679494256000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Cars",
+    "DependsOn": []
+  }
+}

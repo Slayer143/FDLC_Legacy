@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Invia in automatico un email con l'oggetto, il testo, il mittente ed il destinatario specificati.&#xA;&#xA;Per aprire la pagina della email per l'utente prima dell'invio, utilizza l'elemento [Scrivi email]. Leggi di più..." />
+		</Items>
+	</Group>
+</Resources>

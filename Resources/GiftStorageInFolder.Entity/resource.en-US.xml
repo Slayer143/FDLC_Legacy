@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Gift Storage in Folder" />
+			<Item Name="Columns.Folder.Caption" Value="Gift Storage folder" />
+			<Item Name="Columns.GiftStorage.Caption" Value="Gift Storage" />
+		</Items>
+	</Group>
+</Resources>

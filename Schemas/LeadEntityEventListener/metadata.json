@@ -1,0 +1,24 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "9c6adeec-a85e-43e0-b46f-ee12364b1ede",
+      "A2": "LeadEntityEventListener",
+      "A5": "a7525e98-f081-4e4a-b577-416c48000ef2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "af3d6739-0f28-7305-c5c0-234b1278fc2d",
+          "A2": "OpportunityMask",
+          "A3": "9c6adeec-a85e-43e0-b46f-ee12364b1ede",
+          "A4": "9c6adeec-a85e-43e0-b46f-ee12364b1ede",
+          "A5": "a7525e98-f081-4e4a-b577-416c48000ef2"
+        }
+      ],
+      "B3": [],
+      "B6": "865500cc-af8b-ecae-47b7-9f46749dad91",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

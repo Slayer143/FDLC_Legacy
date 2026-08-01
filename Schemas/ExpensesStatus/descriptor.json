@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "fc4f69f5-f974-4979-b44b-d9f5777be250",
+    "Name": "ExpensesStatus",
+    "ModifiedOnUtc": "\/Date(1666338605000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Expenses Status",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "20450449-ed7b-88ec-17ad-904541695602",
+    "Name": "VwFamiliesContracts_pgsql_script",
+    "DBEngineType": 2,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1669719569000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

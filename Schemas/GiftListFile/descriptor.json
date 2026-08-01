@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "339278a9-c716-4035-baa0-8431e31dfd9f",
+    "Name": "GiftListFile",
+    "ModifiedOnUtc": "\/Date(1664463476000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Gifts List attachment",
+    "DependsOn": []
+  }
+}

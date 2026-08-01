@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3b1b49c3-3232-46f7-95f1-c02c1ac882b2",
+    "Name": "CompanyCategoriesDetail",
+    "ModifiedOnUtc": "\/Date(1676436937000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Company Categories",
+    "DependsOn": []
+  }
+}

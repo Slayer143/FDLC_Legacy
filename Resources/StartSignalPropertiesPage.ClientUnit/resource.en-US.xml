@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ProcessInformationText.Value" Value="Marks the beginning of a process. Can be used to set up automatic process start upon receiving a generated signal from another process (activation of the corresponding [Throw signal] element), or upon adding, editing or deleting a record in the specified system object. For example, a process can run each time a new contact is added in the system.  Read more..." />
+		</Items>
+	</Group>
+</Resources>

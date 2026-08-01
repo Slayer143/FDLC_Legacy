@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LargeSvgImage" Value=".st0{fill:#839DC3;}&#xA;	.st1{fill:#FFFFFF;}" />
+			<Item Name="SmallSvgImage" Value=".st0{fill:#839DC3;}&#xA;	.st1{fill:#FFFFFF;}" />
+			<Item Name="TitleSvgImage" Value=".st0{fill:#FFFFFF;}&#xA;	.st1{fill:#839DC3;}" />
+		</Items>
+	</Group>
+</Resources>

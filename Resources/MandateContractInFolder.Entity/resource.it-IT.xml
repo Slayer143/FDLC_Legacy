@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Contratti di mandato nella cartella" />
+			<Item Name="Columns.Folder.Caption" Value="Cartella Contratti di mandato" />
+			<Item Name="Columns.MandateContract.Caption" Value="Contratti di mandato" />
+		</Items>
+	</Group>
+</Resources>

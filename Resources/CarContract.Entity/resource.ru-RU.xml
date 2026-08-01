@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Car in Contract" />
+			<Item Name="Columns.Accessori.Caption" Value="Accessori CHF" />
+			<Item Name="Columns.CarBrand.Caption" Value="Car brand" />
+			<Item Name="Columns.CarModel.Caption" Value="Car model" />
+			<Item Name="Columns.CatalogPrice.Caption" Value="Catalog price (СHF)" />
+			<Item Name="Columns.CrashRecorded.Caption" Value="Crash recorded" />
+			<Item Name="Columns.Driver.Caption" Value="Driver " />
+			<Item Name="Columns.HelpPointPlus.Caption" Value="Help point Plus" />
+			<Item Name="Columns.Lesaing.Caption" Value="Lesaing" />
+			<Item Name="Columns.LicenceDate.Caption" Value="Driving licence date" />
+			<Item Name="Columns.LicencePlate.Caption" Value="Licence plate № " />
+			<Item Name="Columns.RegistrationDate.Caption" Value="1st registration" />
+			<Item Name="Columns.VehicleType.Caption" Value="Vehicle Type" />
+			<Item Name="EventsProcessSchema.Caption" Value="Бизнес-процесс" />
+		</Items>
+	</Group>
+</Resources>

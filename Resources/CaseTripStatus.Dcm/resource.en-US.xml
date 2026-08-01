@@ -1,0 +1,763 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Trips Status" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Stages.Stage1.Caption" Value="New" />
+			<Item Name="Stages.Stage2.Caption" Value="Approval" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.Caption" Value="Business Trip Approval" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.ApprovalSchemaUId.Caption" Value="Approval object" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.ApproverEmailTemplate.Caption" Value="Email template for the approver" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.ApproverType.Caption" Value="Approver type" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.ApproverType.DisplayValue" Value="User" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.AuthorEmailAddress.Caption" Value="Recipient" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.AuthorEmailTemplate.Caption" Value="Email template for the author" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.CurrentApprovalId.Caption" Value="Current Approval Id" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.EmployeeId.Caption" Value="Employee" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.EmployeeId.DisplayValue" Value="[#Main record.Owner#]" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.EntitySchemaUId.DisplayValue" Value="a0eb365b-cab8-46ef-babb-09cd84efb00b" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IgnoreEmailErrors.Caption" Value="Ignore email sending errors" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IgnoreEmailErrors.DisplayValue" Value="true" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IsAllowedToDelegate.Caption" Value="Approval may be delegated" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IsAllowedToDelegate.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IsRequiredDigitalSignature.Caption" Value="Digital signature required" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IsSendEmailToApprovers.Caption" Value="Send email to the approvers" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IsSendEmailToApprovers.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IsSendEmailToAuthor.Caption" Value="Send email to the author" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.IsSendEmailToAuthor.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.MasterColumnUId.Caption" Value="Master column" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.Purpose.Caption" Value="Approval purpose" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.Purpose.DisplayValue" Value="Approval required" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.Purpose.Value" Value="Approval required" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.RecordId.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.ResultParameter.Caption" Value="Result parameter" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.SectionId.Caption" Value="Section" />
+			<Item Name="Stages.Stage2.Elements.DcmElement8.ProcessFlowElement.Parameters.SectionId.DisplayValue" Value="2d64b806-0870-465e-8817-cd2ce338dc75" />
+			<Item Name="Stages.Stage3.Caption" Value="Re-Approval" />
+			<Item Name="Stages.Stage4.Caption" Value="Formalization" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.Caption" Value="Buy tickets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Account.Caption" Value="Account" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Application.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Case.Caption" Value="Case" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Change.Caption" Value="Change" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Document.Caption" Value="Document" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Event.Caption" Value="Event" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.BusinessTrips.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Client.Caption" Value="Client" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Events.Caption" Value="Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Family.Caption" Value="Families" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Products.Caption" Value="Products" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Order.Caption" Value="Order" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Project.Caption" Value="Project" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Recommendation.DisplayValue" Value="Buy tickets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Recommendation.Value" Value="Buy tickets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement1.ProcessFlowElement.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.Caption" Value="Book your stay" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Account.Caption" Value="Account" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Application.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Case.Caption" Value="Case" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Change.Caption" Value="Change" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Document.Caption" Value="Document" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Event.Caption" Value="Event" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.BusinessTrips.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Client.Caption" Value="Client" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Events.Caption" Value="Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Family.Caption" Value="Families" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Products.Caption" Value="Products" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Order.Caption" Value="Order" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Project.Caption" Value="Project" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Recommendation.DisplayValue" Value="Book your stay" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Recommendation.Value" Value="Book your stay" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement2.ProcessFlowElement.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.Caption" Value="Draw up internal documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Account.Caption" Value="Account" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Application.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Case.Caption" Value="Case" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Change.Caption" Value="Change" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Document.Caption" Value="Document" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Event.Caption" Value="Event" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.BusinessTrips.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Client.Caption" Value="Client" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Events.Caption" Value="Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Family.Caption" Value="Families" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Products.Caption" Value="Products" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Order.Caption" Value="Order" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Project.Caption" Value="Project" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Recommendation.DisplayValue" Value="Draw up internal documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Recommendation.Value" Value="Draw up internal documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement3.ProcessFlowElement.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.Caption" Value="Travel allowance calculation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Account.Caption" Value="Account" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Application.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Case.Caption" Value="Case" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Change.Caption" Value="Change" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Document.Caption" Value="Document" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Event.Caption" Value="Event" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.BusinessTrips.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Client.Caption" Value="Client" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Events.Caption" Value="Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Family.Caption" Value="Families" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Products.Caption" Value="Products" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Order.Caption" Value="Order" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Project.Caption" Value="Project" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Recommendation.DisplayValue" Value="Travel allowance calculation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Recommendation.Value" Value="Travel allowance calculation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement4.ProcessFlowElement.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.Caption" Value="Travel report" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Account.Caption" Value="Account" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Application.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Case.Caption" Value="Case" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Change.Caption" Value="Change" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Document.Caption" Value="Document" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Event.Caption" Value="Event" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.BusinessTrips.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Client.Caption" Value="Client" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Events.Caption" Value="Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Family.Caption" Value="Families" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Products.Caption" Value="Products" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Order.Caption" Value="Order" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Project.Caption" Value="Project" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Recommendation.DisplayValue" Value="Travel report" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Recommendation.Value" Value="Travel report" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement5.ProcessFlowElement.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.Caption" Value="Attach required reporting documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Account.Caption" Value="Account" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Application.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Case.Caption" Value="Case" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Change.Caption" Value="Change" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Document.Caption" Value="Document" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Event.Caption" Value="Event" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.BusinessTrips.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Client.Caption" Value="Client" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Events.Caption" Value="Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Family.Caption" Value="Families" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Products.Caption" Value="Products" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Order.Caption" Value="Order" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Project.Caption" Value="Project" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Recommendation.DisplayValue" Value="Attach required reporting documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Recommendation.Value" Value="Attach required reporting documents" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="Stages.Stage4.Elements.DcmElement6.ProcessFlowElement.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage5.Caption" Value="Canceled" />
+			<Item Name="Stages.Stage6.Caption" Value="Return Required" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.Caption" Value="Calculate the refund amount and prepare documents" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Account.Caption" Value="Account" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Application.Caption" Value="Application" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Case.Caption" Value="Case" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Change.Caption" Value="Change" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ContactAnniversary.Caption" Value="Noteworthy event of contact" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Document.Caption" Value="Document" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Employee.Caption" Value="Employee" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Event.Caption" Value="Event" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.BusinessTrips.Caption" Value="Business Trips" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.BusinessTrips.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.CallList.Caption" Value="Call List" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Campaigns.Caption" Value="Campaigns" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.CarContract.Caption" Value="Insured Cars" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Claim.Caption" Value="Claim" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Client.Caption" Value="Client" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ClientGifts.Caption" Value="Gifts" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Competitor.Caption" Value="Competitors" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Documents.Caption" Value="Documents" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Events.Caption" Value="Events" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Expenses.Caption" Value="Expenses" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.FacebookForm.Caption" Value="Facebook Forms" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.FacebookLead.Caption" Value="Facebook lead" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Family.Caption" Value="Families" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.GiftList.Caption" Value="Gift List" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.GiftStorage.Caption" Value="Gifts Storage" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Surveys.Caption" Value="Surveys" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.TargetList.Caption" Value="Target List" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.InsuranceCompany.Caption" Value="Insurance Companies" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.InsuredEstate.Caption" Value="Insured Estate" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Invoices.Caption" Value="Invoices" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.LifeInsurance.Caption" Value="Life Insurance" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.MandateContract.Caption" Value="Mandate Contract" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.MarketingActivities.Caption" Value="Marketing activities" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.MarketingPlan.Caption" Value="Marketing plan" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.MedicineInsurance.Caption" Value="Health insurance" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Meetings.Caption" Value="Meetings" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Opportunities.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Order.Caption" Value="Orders" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Partner.Caption" Value="Partners" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Pets.Caption" Value="Pets" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Products.Caption" Value="Products" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Projects.Caption" Value="Projects" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Proposal.Caption" Value="Proposal" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Region.Caption" Value="Regions" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.TargetCampaign.Caption" Value="Target Campaigns" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.UpcomingEvents.Caption" Value="Upcoming Events" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Order.Caption" Value="Order" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Project.Caption" Value="Project" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Recommendation.DisplayValue" Value="Calculate the refund amount and prepare documents" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Recommendation.Value" Value="Calculate the refund amount and prepare documents" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Release.Caption" Value="Release" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="Stages.Stage6.Elements.DcmElement7.ProcessFlowElement.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="Stages.Stage7.Caption" Value="Cancellation Requested" />
+			<Item Name="Stages.Stage8.Caption" Value="Completed" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.Caption" Value="Approval on the closure of a Business Trip" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.ApprovalSchemaUId.Caption" Value="Approval object" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.ApproverEmailTemplate.Caption" Value="Email template for the approver" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.ApproverType.Caption" Value="Approver type" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.ApproverType.DisplayValue" Value="User" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.AuthorEmailAddress.Caption" Value="Recipient" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.AuthorEmailTemplate.Caption" Value="Email template for the author" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.CurrentApprovalId.Caption" Value="Current Approval Id" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.EmployeeId.Caption" Value="Employee" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.EmployeeId.DisplayValue" Value="[#Main record.Owner#]" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.EntitySchemaUId.DisplayValue" Value="a0eb365b-cab8-46ef-babb-09cd84efb00b" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.IgnoreEmailErrors.Caption" Value="Ignore email sending errors" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.IgnoreEmailErrors.DisplayValue" Value="true" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.IsAllowedToDelegate.Caption" Value="Approval may be delegated" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.IsRequiredDigitalSignature.Caption" Value="Digital signature required" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.IsSendEmailToApprovers.Caption" Value="Send email to the approvers" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.IsSendEmailToAuthor.Caption" Value="Send email to the author" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.MasterColumnUId.Caption" Value="Master column" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.Purpose.Caption" Value="Approval purpose" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.Purpose.DisplayValue" Value="Approval required" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.Purpose.Value" Value="Approval required" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.RecordId.DisplayValue" Value="[#Main record.Id#]" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.ResultParameter.Caption" Value="Result parameter" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.SectionId.Caption" Value="Section" />
+			<Item Name="Stages.Stage8.Elements.DcmElement9.ProcessFlowElement.Parameters.SectionId.DisplayValue" Value="2d64b806-0870-465e-8817-cd2ce338dc75" />
+		</Items>
+	</Group>
+</Resources>

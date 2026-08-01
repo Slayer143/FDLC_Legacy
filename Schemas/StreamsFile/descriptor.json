@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "9e4235aa-7c14-4e89-bc2c-d7d39ca87b15",
+    "Name": "StreamsFile",
+    "ModifiedOnUtc": "\/Date(1663817789000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Streams attachment",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.ChildrenPresence.Caption" Value="La presenza dei bambini in famiglia" />
+			<Item Name="Columns.ElderlyPresence.Caption" Value="La presenza degli anziani in famiglia" />
+			<Item Name="Columns.Email.Caption" Value="E-mail di famiglia" />
+			<Item Name="Columns.FamilyAddress.Caption" Value="Indirizzo di famiglia" />
+			<Item Name="Columns.FamilyOwner.Caption" Value="Proprietario di famiglia" />
+			<Item Name="Columns.MailContact.Caption" Value="Contatto familiare principale" />
+			<Item Name="Columns.MembersNum.Caption" Value="Numero di membri della famiglia" />
+			<Item Name="Columns.Title.Caption" Value="Cognome" />
+		</Items>
+	</Group>
+</Resources>
